@@ -1233,8 +1233,7 @@
             if (old) { old.name = meta.name; return old; }
             return { id: m.id + '-' + meta.key, name: meta.name, icon: meta.icon, year: m.name, questions: BASIC_QUESTIONS[m.id][meta.key] };
         });
-        const basicIds = basics.map(s => s.id);
-        m.subjects = basics.concat(m.subjects.filter(s => basicIds.indexOf(s.id) === -1));
+        m.subjects = basics;
     });
 
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s)));
