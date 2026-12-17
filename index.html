@@ -191,6 +191,47 @@
 
         .hamburger { display: none; }
 
+        /* KMU mega menu */
+        .kmu-trigger {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            height: 40px; padding: 0 1rem; border-radius: 999px;
+            border: 1px solid var(--primary); background: var(--primary-soft);
+            color: var(--primary); font: inherit; font-weight: 700; font-size: 0.9rem;
+            cursor: pointer; transition: var(--transition); white-space: nowrap;
+        }
+        .kmu-trigger:hover, .kmu-trigger[aria-expanded="true"] { background: var(--primary); color: #fff; }
+        .kmu-trigger .fa-chevron-down { font-size: 0.7rem; transition: transform 0.2s; }
+        .kmu-trigger[aria-expanded="true"] .fa-chevron-down { transform: rotate(180deg); }
+        .kmu-mega {
+            position: fixed; top: 72px; left: 50%; transform: translateX(-50%);
+            width: min(1040px, calc(100% - 2rem)); max-height: calc(100vh - 90px); overflow-y: auto;
+            background: var(--bg-card); border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+            padding: 1.5rem; z-index: 200;
+        }
+        .kmu-mega-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+        .kmu-mega-head h2 { font-size: 1.15rem; }
+        .kmu-mega-head p { font-size: 0.85rem; color: var(--text-muted); }
+        .kmu-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .kmu-col { border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1rem; }
+        .kmu-col-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.25rem; }
+        .kmu-col-title h3 { font-size: 1rem; color: var(--primary); }
+        .kmu-col-desc { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem; line-height: 1.4; }
+        .kmu-list { list-style: none; display: flex; flex-direction: column; gap: 0.25rem; }
+        .kmu-item {
+            width: 100%; display: flex; align-items: center; gap: 0.6rem; text-align: left;
+            padding: 0.55rem 0.6rem; border: 0; border-radius: var(--radius-sm);
+            background: transparent; color: var(--text-primary); font: inherit; font-size: 0.9rem; cursor: pointer;
+        }
+        .kmu-item:hover, .kmu-item:focus-visible { background: var(--primary-soft); color: var(--primary); outline: none; }
+        .kmu-item i { width: 1.1rem; text-align: center; color: var(--primary); }
+        .kmu-item span { margin-left: auto; font-size: 0.75rem; color: var(--text-muted); }
+        .kmu-all { width: 100%; margin-top: 0.75rem; }
+        @media (max-width: 768px) {
+            .kmu-cols { grid-template-columns: 1fr; }
+            .kmu-trigger { padding: 0 0.75rem; }
+        }
+
         /* Buttons */
         .btn {
             padding: 0.7rem 1.35rem;
@@ -855,6 +896,9 @@
             </div>
 
             <div class="nav-actions">
+                <button class="kmu-trigger" id="kmuTrigger" aria-expanded="false" aria-controls="kmuMega" aria-haspopup="true">
+                    <i class="fa-solid fa-building-columns"></i> KMU Past Papers <i class="fa-solid fa-chevron-down"></i>
+                </button>
                 <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
                     <i class="fa-solid fa-moon"></i>
                 </button>
@@ -864,6 +908,15 @@
             </div>
         </div>
     </nav>
+
+    <!-- KMU Mega Menu -->
+    <div class="kmu-mega hidden" id="kmuMega" role="region" aria-label="KMU past papers">
+        <div class="kmu-mega-head">
+            <h2>KMU Past Papers</h2>
+            <p>Khyber Medical University &middot; choose a block, then a subject to practise.</p>
+        </div>
+        <div class="kmu-cols" id="kmuCols"></div>
+    </div>
 
     <!-- Mobile Dropdown Menu -->
     <div class="mobile-menu hidden" id="mobileMenu">
@@ -1157,7 +1210,7 @@
     ];
 
     const BASIC_META = [
-        { key: 'anatomy', name: 'Anatomy', icon: 'fa-skeleton' },
+        { key: 'anatomy', name: 'Anatomy', icon: 'fa-bone' },
         { key: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse' },
         { key: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask' },
         { key: 'histology', name: 'Histology', icon: 'fa-magnifying-glass' },
@@ -1305,6 +1358,35 @@
     }
 
     function renderDashboard() { renderTabs(); renderSubjects(); renderStats(); }
+
+    // ---------- KMU mega menu ----------
+    function setKmu(open) {
+        $('kmuMega').classList.toggle('hidden', !open);
+        $('kmuTrigger').setAttribute('aria-expanded', String(open));
+    }
+    $('kmuCols').innerHTML = MODULES.map(m => `
+        <div class="kmu-col">
+            <div class="kmu-col-title"><h3>${m.name} Past Papers</h3></div>
+            <p class="kmu-col-desc">${m.desc}</p>
+            <ul class="kmu-list">
+                ${m.subjects.map(s => `<li><button class="kmu-item" data-subject="${s.id}"><i class="fa-solid ${s.icon}"></i>${s.name}<span>${s.questions.length} MCQs</span></button></li>`).join('')}
+            </ul>
+            <button class="btn btn-outline btn-sm kmu-all" data-module="${m.id}">View all ${m.name} subjects</button>
+        </div>`).join('');
+    $('kmuTrigger').onclick = e => { e.stopPropagation(); setKmu($('kmuMega').classList.contains('hidden')); };
+    $('kmuMega').onclick = e => {
+        e.stopPropagation();
+        const item = e.target.closest('.kmu-item'), all = e.target.closest('.kmu-all');
+        if (item) { setKmu(false); openConfigModal(item.dataset.subject); }
+        if (all) {
+            activeModule = all.dataset.module; searchTerm = '';
+            $('subjectSearch').value = ''; $('mobileSearch').value = '';
+            setKmu(false); showView('dashboard');
+            $('moduleTabs').scrollIntoView({ behavior: 'smooth' });
+        }
+    };
+    document.addEventListener('click', () => setKmu(false));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setKmu(false); });
 
     window.showView = function (v) {
         ['dashboard', 'quiz', 'results'].forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
