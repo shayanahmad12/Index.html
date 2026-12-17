@@ -1156,6 +1156,87 @@
         ] }
     ];
 
+    const BASIC_META = [
+        { key: 'anatomy', name: 'Anatomy', icon: 'fa-skeleton' },
+        { key: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse' },
+        { key: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask' },
+        { key: 'histology', name: 'Histology', icon: 'fa-magnifying-glass' },
+        { key: 'embryology', name: 'Embryology', icon: 'fa-egg' }
+    ];
+
+    const BASIC_QUESTIONS = {
+        bA: {
+            anatomy: [
+                q('Which nerve is most commonly injured in fracture of the surgical neck of the humerus?', ['Radial', 'Axillary', 'Ulnar', 'Median'], 1, 'The axillary nerve winds around the surgical neck.', 'Easy'),
+                q('Which muscle is the chief flexor of the elbow?', ['Triceps brachii', 'Brachialis', 'Anconeus', 'Deltoid'], 1, 'Brachialis is the workhorse flexor of the elbow.', 'Medium'),
+                q('The rotator cuff does NOT include:', ['Supraspinatus', 'Infraspinatus', 'Teres major', 'Subscapularis'], 2, 'Teres minor, not teres major, forms part of the cuff.', 'Medium') ],
+            physiology: [
+                q('Resting membrane potential of a neuron is approximately:', ['-70 mV', '+30 mV', '0 mV', '-90 mV only'], 0, 'It is about -70 mV, maintained by Na+/K+ ATPase and K+ leak channels.', 'Easy'),
+                q('Which ion triggers neurotransmitter release at the nerve terminal?', ['Na+', 'K+', 'Ca2+', 'Cl-'], 2, 'Calcium influx triggers vesicle fusion.', 'Easy'),
+                q('Skeletal muscle contraction requires binding of Ca2+ to:', ['Tropomyosin', 'Troponin C', 'Myosin', 'Actin'], 1, 'Troponin C binding exposes the myosin-binding sites.', 'Medium') ],
+            biochemistry: [
+                q('Which enzyme is deficient in classic phenylketonuria?', ['Tyrosinase', 'Phenylalanine hydroxylase', 'Homogentisate oxidase', 'Fumarylacetoacetase'], 1, 'Phenylalanine cannot be converted to tyrosine.', 'Medium'),
+                q('Rate-limiting enzyme of glycolysis is:', ['Hexokinase', 'Phosphofructokinase-1', 'Pyruvate kinase', 'Enolase'], 1, 'PFK-1 is the main regulatory step.', 'Easy'),
+                q('Vitamin deficiency causing beriberi is:', ['Thiamine', 'Riboflavin', 'Niacin', 'Pyridoxine'], 0, 'Thiamine (B1) deficiency causes beriberi.', 'Easy') ]
+        },
+        bB: {
+            anatomy: [
+                q('The femoral nerve supplies which muscle group of the thigh?', ['Anterior compartment', 'Medial compartment', 'Posterior compartment', 'Gluteal region'], 0, 'It supplies quadriceps, sartorius and pectineus.', 'Easy'),
+                q('Which structure passes through the lesser sciatic foramen?', ['Piriformis', 'Obturator internus tendon', 'Superior gluteal nerve', 'Sciatic nerve'], 1, 'The obturator internus tendon exits via the lesser sciatic foramen.', 'Hard'),
+                q('The blood supply of the head of the femur in adults is mainly from the:', ['Medial circumflex femoral artery', 'Obturator artery only', 'Superior gluteal artery', 'Profunda femoris directly'], 0, 'Retinacular branches of the medial circumflex femoral artery.', 'Medium') ],
+            physiology: [
+                q('Which hormone surge triggers ovulation?', ['FSH', 'LH', 'Progesterone', 'Prolactin'], 1, 'The mid-cycle LH surge triggers follicular rupture.', 'Easy'),
+                q('Which hormone maintains the corpus luteum in early pregnancy?', ['hCG', 'Oxytocin', 'Estriol', 'Inhibin'], 0, 'hCG rescues the corpus luteum until the placenta takes over.', 'Easy'),
+                q('Bone resorption is stimulated by:', ['Calcitonin', 'Parathyroid hormone', 'Oestrogen', 'Vitamin D deficiency only'], 1, 'PTH increases osteoclast activity via osteoblasts.', 'Medium') ],
+            biochemistry: [
+                q('Which vitamin is required for gamma-carboxylation of clotting factors?', ['Vitamin A', 'Vitamin K', 'Vitamin C', 'Vitamin E'], 1, 'Vitamin K carboxylates factors II, VII, IX and X.', 'Easy'),
+                q('Collagen synthesis requires which vitamin for hydroxylation of proline?', ['Vitamin C', 'Vitamin D', 'Vitamin B12', 'Folate'], 0, 'Deficiency causes scurvy.', 'Easy'),
+                q('Steroid hormones are synthesised from:', ['Cholesterol', 'Tyrosine', 'Tryptophan', 'Arachidonic acid'], 0, 'Cholesterol is the common precursor.', 'Easy') ],
+            histology: [
+                q('Hyaline cartilage is found in the:', ['Intervertebral disc', 'Articular surface of joints', 'Pinna of the ear', 'Pubic symphysis'], 1, 'Articular cartilage is hyaline.', 'Easy'),
+                q('Cells that resorb bone are:', ['Osteoblasts', 'Osteocytes', 'Osteoclasts', 'Chondrocytes'], 2, 'Osteoclasts are multinucleated and derived from monocytes.', 'Easy'),
+                q('The Graafian follicle is lined by:', ['Granulosa cells', 'Sertoli cells', 'Leydig cells', 'Chief cells'], 0, 'Granulosa and theca cells surround the oocyte.', 'Medium') ],
+            embryology: [
+                q('Fertilisation normally occurs in the:', ['Ampulla of the uterine tube', 'Uterine cavity', 'Isthmus', 'Ovary'], 0, 'The ampulla is the usual site of fertilisation.', 'Easy'),
+                q('Implantation occurs approximately on day:', ['2', '6-7', '14', '21'], 1, 'The blastocyst implants around day 6 to 7.', 'Medium'),
+                q('The syncytiotrophoblast secretes:', ['hCG', 'FSH', 'LH', 'Inhibin only'], 0, 'hCG appears in maternal blood soon after implantation.', 'Easy') ]
+        },
+        bC: {
+            anatomy: [
+                q('The cerebellum is separated from the occipital lobe by the:', ['Falx cerebri', 'Tentorium cerebelli', 'Falx cerebelli', 'Diaphragma sellae'], 1, 'Tentorium cerebelli forms this partition.', 'Easy'),
+                q('The blood supply of the dorsolateral medulla is by the:', ['PICA', 'AICA', 'Basilar artery', 'Anterior spinal artery'], 0, 'PICA occlusion causes Wallenberg syndrome.', 'Medium'),
+                q('Which cranial nerve supplies the muscles of facial expression?', ['V', 'VII', 'IX', 'XI'], 1, 'The facial nerve (VII).', 'Easy') ],
+            physiology: [
+                q('Which neurotransmitter is deficient in Parkinson disease?', ['Dopamine', 'Serotonin', 'GABA', 'Acetylcholine'], 0, 'Loss of nigrostriatal dopaminergic neurons.', 'Easy'),
+                q('The main inhibitory neurotransmitter of the CNS is:', ['Glutamate', 'GABA', 'Dopamine', 'Noradrenaline'], 1, 'GABA is the main inhibitory transmitter.', 'Easy'),
+                q('Melatonin is secreted by the:', ['Pineal gland', 'Pituitary', 'Thyroid', 'Adrenal'], 0, 'The pineal gland regulates circadian rhythm.', 'Easy') ],
+            biochemistry: [
+                q('Which amino acid is the precursor of serotonin?', ['Tryptophan', 'Tyrosine', 'Histidine', 'Glycine'], 0, 'Tryptophan is converted to 5-HT.', 'Medium'),
+                q('Deficiency of niacin causes:', ['Pellagra', 'Scurvy', 'Rickets', 'Beriberi'], 0, 'Dermatitis, diarrhoea and dementia.', 'Easy'),
+                q('Melanin is synthesised from:', ['Tyrosine', 'Tryptophan', 'Cysteine', 'Methionine'], 0, 'Tyrosinase converts tyrosine to melanin.', 'Medium') ],
+            histology: [
+                q('Which layer of the epidermis contains keratohyalin granules?', ['Stratum basale', 'Stratum granulosum', 'Stratum lucidum', 'Stratum corneum'], 1, 'Granular layer cells contain keratohyalin granules.', 'Medium'),
+                q('Langerhans cells of the skin are:', ['Antigen-presenting cells', 'Pigment cells', 'Touch receptors', 'Sweat gland cells'], 0, 'They are dendritic antigen-presenting cells.', 'Medium'),
+                q('Melanocytes are located in the:', ['Stratum basale', 'Dermis only', 'Hypodermis', 'Stratum corneum'], 0, 'They lie in the basal layer of the epidermis.', 'Easy') ],
+            embryology: [
+                q('The brain develops from which germ layer?', ['Endoderm', 'Mesoderm', 'Ectoderm', 'Trophoblast'], 2, 'Neuroectoderm gives rise to the CNS.', 'Easy'),
+                q('The skin epidermis is derived from:', ['Surface ectoderm', 'Mesoderm', 'Endoderm', 'Neural crest only'], 0, 'Dermis arises from mesoderm.', 'Easy'),
+                q('Failure of closure of the caudal neuropore causes:', ['Spina bifida', 'Anencephaly', 'Cleft lip', 'Hydrocele'], 0, 'Spina bifida results from a caudal neural tube defect.', 'Medium') ]
+        }
+    };
+
+    MODULES.forEach(m => {
+        const existing = {};
+        m.subjects.forEach(s => { existing[s.id] = s; });
+        const basics = BASIC_META.map(meta => {
+            const old = existing[meta.key === 'embryology' ? 'embryo' : meta.key];
+            if (old) { old.name = meta.name; return old; }
+            return { id: m.id + '-' + meta.key, name: meta.name, icon: meta.icon, year: m.name, questions: BASIC_QUESTIONS[m.id][meta.key] };
+        });
+        const basicIds = basics.map(s => s.id);
+        m.subjects = basics.concat(m.subjects.filter(s => basicIds.indexOf(s.id) === -1));
+    });
+
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s)));
     const KEY = 'medprep_state_v2';
     const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [] }, JSON.parse(localStorage.getItem(KEY) || '{}'));
