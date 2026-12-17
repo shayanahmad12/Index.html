@@ -777,6 +777,43 @@
         .sb-row { display: flex; flex-direction: column; gap: 0.35rem; }
         .sb-head { display: flex; justify-content: space-between; font-size: 0.9rem; font-weight: 600; }
 
+        /* Module Tabs */
+        .module-tabs {
+            display: flex;
+            gap: 0.5rem;
+            overflow-x: auto;
+            padding-bottom: 0.25rem;
+            margin-bottom: 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .module-tab {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.75rem 1.1rem;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font: 600 0.95rem 'Inter', sans-serif;
+            cursor: pointer;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            margin-bottom: -1px;
+            transition: var(--transition);
+        }
+        .module-tab:hover { color: var(--primary); }
+        .module-tab.active { color: var(--primary); border-bottom-color: var(--primary); }
+        .module-tab .tab-count {
+            font-size: 0.72rem;
+            padding: 0.1rem 0.5rem;
+            border-radius: 50px;
+            background: var(--bg-hover);
+            color: var(--text-muted);
+        }
+        .module-tab.active .tab-count { background: var(--primary-soft); color: var(--primary); }
+        .module-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
+        .empty-state { grid-column: 1 / -1; text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); }
+
         /* Responsive */
         @media (max-width: 920px) {
             .quiz-layout { grid-template-columns: 1fr; }
@@ -895,11 +932,13 @@
                 </div>
             </div>
 
-            <!-- Subject Grid -->
+            <!-- Modules > Subjects -->
             <div class="section-header">
-                <h2><i class="fa-solid fa-layer-group" style="color:var(--primary)"></i> Subjects & Modules</h2>
-                <span style="font-size:0.88rem; color:var(--text-muted);" id="subjectCountLabel">12 Subjects Available</span>
+                <h2><i class="fa-solid fa-layer-group" style="color:var(--primary)"></i> Modules &amp; Subjects</h2>
+                <span style="font-size:0.88rem; color:var(--text-muted);" id="subjectCountLabel"></span>
             </div>
+            <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Modules"></div>
+            <p class="module-desc" id="moduleDesc"></p>
             <div class="subject-grid" id="subjectGrid"></div>
         </section>
 
@@ -1057,3 +1096,397 @@
                 <select id="configDifficulty">
                     <option value="ALL">All Difficulties</option>
                     <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+
+            <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="startQuizFromConfig()">
+                <i class="fa-solid fa-play"></i> Start Quiz
+            </button>
+        </div>
+    </div>
+
+<script>
+(function () {
+    const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
+
+    const MODULES = [
+        { id: 'bA', name: 'Block A', desc: 'Block A: basic structure, development and eye care.', subjects: [
+            { id: 'histology', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block A', questions: [
+                q('Which epithelium lines the urinary bladder?', ['Simple squamous', 'Transitional', 'Stratified columnar', 'Pseudostratified'], 1, 'Transitional epithelium (urothelium) stretches as the bladder fills.', 'Easy'),
+                q('Which cells secrete HCl in the stomach?', ['Chief cells', 'Parietal cells', 'Mucous neck cells', 'G cells'], 1, 'Parietal cells secrete HCl and intrinsic factor.', 'Easy'),
+                q('Hassall corpuscles are found in the:', ['Spleen', 'Thymus', 'Lymph node', 'Tonsil'], 1, 'They are whorled epithelial structures in the thymic medulla.', 'Medium') ] },
+            { id: 'embryo', name: 'Embryology', icon: 'fa-egg', year: 'Block A', questions: [
+                q('The neural tube closes during which week of development?', ['2nd', '4th', '6th', '8th'], 1, 'Cranial and caudal neuropores close in the 4th week.', 'Medium'),
+                q('Meckel diverticulum is a remnant of the:', ['Urachus', 'Vitelline duct', 'Allantois', 'Cloaca'], 1, 'It results from persistence of the vitelline duct.', 'Easy'),
+                q('The notochord induces formation of the:', ['Neural plate', 'Heart tube', 'Limb bud', 'Lens only'], 0, 'Notochord signalling induces the overlying ectoderm to form the neural plate.', 'Medium') ] },
+            { id: 'ophthal', name: 'Ophthalmology', icon: 'fa-eye', year: 'Block A', questions: [
+                q('Most common cause of treatable blindness worldwide is:', ['Glaucoma', 'Cataract', 'Trachoma', 'Diabetic retinopathy'], 1, 'Cataract is the leading cause of treatable blindness.', 'Easy'),
+                q('Cherry-red spot at the macula is seen in:', ['CRVO', 'CRAO', 'Retinal detachment', 'Papilloedema'], 1, 'Central retinal artery occlusion pales the retina around the fovea.', 'Medium'),
+                q('Initial drug in acute angle-closure glaucoma is:', ['Atropine', 'IV mannitol', 'Phenylephrine', 'Cyclopentolate'], 1, 'Osmotic agents lower IOP before definitive iridotomy.', 'Hard') ] }
+        ] },
+        { id: 'bB', name: 'Block B', desc: 'Block B: reproductive health and musculoskeletal disorders.', subjects: [
+            { id: 'obgyn', name: 'Obstetrics & Gynaecology', icon: 'fa-person-pregnant', year: 'Block B', questions: [
+                q('Drug of choice for eclamptic seizures is:', ['Diazepam', 'Magnesium sulphate', 'Phenytoin', 'Labetalol'], 1, 'MgSO4 reduces recurrence better than diazepam or phenytoin.', 'Easy'),
+                q('Most common site of ectopic pregnancy is the:', ['Ampulla', 'Isthmus', 'Ovary', 'Cervix'], 0, 'About 70% occur in the ampulla of the fallopian tube.', 'Easy'),
+                q('Hormone detected in pregnancy tests is:', ['LH', 'hCG', 'FSH', 'Prolactin'], 1, 'hCG is produced by the syncytiotrophoblast.', 'Easy') ] },
+            { id: 'ortho', name: 'Orthopaedics', icon: 'fa-bone', year: 'Block B', questions: [
+                q('Colles fracture involves the:', ['Distal radius', 'Scaphoid', 'Neck of femur', 'Clavicle'], 0, 'Dorsally displaced distal radius after a fall on an outstretched hand.', 'Easy'),
+                q('Most commonly fractured carpal bone is the:', ['Lunate', 'Scaphoid', 'Hamate', 'Capitate'], 1, 'Scaphoid fractures risk avascular necrosis of the proximal pole.', 'Easy'),
+                q('Volkmann ischaemic contracture follows fracture of the:', ['Supracondylar humerus', 'Clavicle', 'Tibial shaft', 'Pelvis'], 0, 'Brachial artery compromise causes forearm compartment ischaemia.', 'Medium') ] },
+            { id: 'radiology', name: 'Radiology', icon: 'fa-x-ray', year: 'Block B', questions: [
+                q('Investigation of choice for acute intracranial haemorrhage is:', ['MRI brain', 'Non-contrast CT head', 'Ultrasound', 'PET scan'], 1, 'Non-contrast CT is fast and highly sensitive for acute blood.', 'Easy'),
+                q('Air under the diaphragm on erect chest X-ray suggests:', ['Pneumonia', 'Perforated viscus', 'Pleural effusion', 'Cardiomegaly'], 1, 'Free gas indicates hollow viscus perforation.', 'Easy'),
+                q('Modality of choice for evaluating the soft-tissue knee is:', ['X-ray', 'CT', 'MRI', 'Bone scan'], 2, 'MRI best shows ligaments, menisci and cartilage.', 'Medium') ] }
+        ] },
+        { id: 'bC', name: 'Block C', desc: 'Block C: mental health, skin and anaesthesia.', subjects: [
+            { id: 'psych', name: 'Psychiatry', icon: 'fa-brain', year: 'Block C', questions: [
+                q('First-line drugs for major depression are:', ['SSRIs', 'MAO inhibitors', 'Tricyclics', 'Benzodiazepines'], 0, 'SSRIs are preferred for efficacy and tolerability.', 'Easy'),
+                q('Hallucinations and delusions are what type of symptoms of schizophrenia?', ['Positive', 'Negative', 'Cognitive', 'Residual'], 0, 'They are additional experiences, hence positive symptoms.', 'Easy'),
+                q('Drug of choice for acute alcohol withdrawal is:', ['Haloperidol', 'Chlordiazepoxide', 'Fluoxetine', 'Lithium'], 1, 'Long-acting benzodiazepines prevent seizures and delirium tremens.', 'Medium') ] },
+            { id: 'derm', name: 'Dermatology', icon: 'fa-hand-dots', year: 'Block C', questions: [
+                q('Auspitz sign is seen in:', ['Psoriasis', 'Lichen planus', 'Pemphigus', 'Eczema'], 0, 'Pinpoint bleeding on scale removal is characteristic of psoriasis.', 'Medium'),
+                q('Wickham striae are seen in:', ['Lichen planus', 'Psoriasis', 'Scabies', 'Vitiligo'], 0, 'White lacy streaks over papules of lichen planus.', 'Medium'),
+                q('Causative agent of scabies is:', ['Sarcoptes scabiei', 'Pediculus humanus', 'Demodex', 'Tinea'], 0, 'Burrows with intense nocturnal itching are typical.', 'Easy') ] },
+            { id: 'anaes', name: 'Anaesthesia', icon: 'fa-syringe', year: 'Block C', questions: [
+                q('Induction agent of choice in haemodynamically unstable patients is:', ['Propofol', 'Ketamine', 'Thiopentone', 'Etomidate only'], 1, 'Ketamine maintains blood pressure through sympathetic stimulation.', 'Medium'),
+                q('Depolarising muscle relaxant is:', ['Rocuronium', 'Succinylcholine', 'Vecuronium', 'Atracurium'], 1, 'Succinylcholine acts at the nicotinic receptor causing fasciculations.', 'Easy'),
+                q('Antidote for benzodiazepine overdose is:', ['Naloxone', 'Flumazenil', 'Neostigmine', 'Atropine'], 1, 'Flumazenil is a competitive GABA-A antagonist.', 'Easy') ] }
+        ] }
+    ];
+
+    const BASIC_META = [
+        { key: 'anatomy', name: 'Anatomy', icon: 'fa-skeleton' },
+        { key: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse' },
+        { key: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask' },
+        { key: 'histology', name: 'Histology', icon: 'fa-magnifying-glass' },
+        { key: 'embryology', name: 'Embryology', icon: 'fa-egg' }
+    ];
+
+    const BASIC_QUESTIONS = {
+        bA: {
+            anatomy: [
+                q('Which nerve is most commonly injured in fracture of the surgical neck of the humerus?', ['Radial', 'Axillary', 'Ulnar', 'Median'], 1, 'The axillary nerve winds around the surgical neck.', 'Easy'),
+                q('Which muscle is the chief flexor of the elbow?', ['Triceps brachii', 'Brachialis', 'Anconeus', 'Deltoid'], 1, 'Brachialis is the workhorse flexor of the elbow.', 'Medium'),
+                q('The rotator cuff does NOT include:', ['Supraspinatus', 'Infraspinatus', 'Teres major', 'Subscapularis'], 2, 'Teres minor, not teres major, forms part of the cuff.', 'Medium') ],
+            physiology: [
+                q('Resting membrane potential of a neuron is approximately:', ['-70 mV', '+30 mV', '0 mV', '-90 mV only'], 0, 'It is about -70 mV, maintained by Na+/K+ ATPase and K+ leak channels.', 'Easy'),
+                q('Which ion triggers neurotransmitter release at the nerve terminal?', ['Na+', 'K+', 'Ca2+', 'Cl-'], 2, 'Calcium influx triggers vesicle fusion.', 'Easy'),
+                q('Skeletal muscle contraction requires binding of Ca2+ to:', ['Tropomyosin', 'Troponin C', 'Myosin', 'Actin'], 1, 'Troponin C binding exposes the myosin-binding sites.', 'Medium') ],
+            biochemistry: [
+                q('Which enzyme is deficient in classic phenylketonuria?', ['Tyrosinase', 'Phenylalanine hydroxylase', 'Homogentisate oxidase', 'Fumarylacetoacetase'], 1, 'Phenylalanine cannot be converted to tyrosine.', 'Medium'),
+                q('Rate-limiting enzyme of glycolysis is:', ['Hexokinase', 'Phosphofructokinase-1', 'Pyruvate kinase', 'Enolase'], 1, 'PFK-1 is the main regulatory step.', 'Easy'),
+                q('Vitamin deficiency causing beriberi is:', ['Thiamine', 'Riboflavin', 'Niacin', 'Pyridoxine'], 0, 'Thiamine (B1) deficiency causes beriberi.', 'Easy') ]
+        },
+        bB: {
+            anatomy: [
+                q('The femoral nerve supplies which muscle group of the thigh?', ['Anterior compartment', 'Medial compartment', 'Posterior compartment', 'Gluteal region'], 0, 'It supplies quadriceps, sartorius and pectineus.', 'Easy'),
+                q('Which structure passes through the lesser sciatic foramen?', ['Piriformis', 'Obturator internus tendon', 'Superior gluteal nerve', 'Sciatic nerve'], 1, 'The obturator internus tendon exits via the lesser sciatic foramen.', 'Hard'),
+                q('The blood supply of the head of the femur in adults is mainly from the:', ['Medial circumflex femoral artery', 'Obturator artery only', 'Superior gluteal artery', 'Profunda femoris directly'], 0, 'Retinacular branches of the medial circumflex femoral artery.', 'Medium') ],
+            physiology: [
+                q('Which hormone surge triggers ovulation?', ['FSH', 'LH', 'Progesterone', 'Prolactin'], 1, 'The mid-cycle LH surge triggers follicular rupture.', 'Easy'),
+                q('Which hormone maintains the corpus luteum in early pregnancy?', ['hCG', 'Oxytocin', 'Estriol', 'Inhibin'], 0, 'hCG rescues the corpus luteum until the placenta takes over.', 'Easy'),
+                q('Bone resorption is stimulated by:', ['Calcitonin', 'Parathyroid hormone', 'Oestrogen', 'Vitamin D deficiency only'], 1, 'PTH increases osteoclast activity via osteoblasts.', 'Medium') ],
+            biochemistry: [
+                q('Which vitamin is required for gamma-carboxylation of clotting factors?', ['Vitamin A', 'Vitamin K', 'Vitamin C', 'Vitamin E'], 1, 'Vitamin K carboxylates factors II, VII, IX and X.', 'Easy'),
+                q('Collagen synthesis requires which vitamin for hydroxylation of proline?', ['Vitamin C', 'Vitamin D', 'Vitamin B12', 'Folate'], 0, 'Deficiency causes scurvy.', 'Easy'),
+                q('Steroid hormones are synthesised from:', ['Cholesterol', 'Tyrosine', 'Tryptophan', 'Arachidonic acid'], 0, 'Cholesterol is the common precursor.', 'Easy') ],
+            histology: [
+                q('Hyaline cartilage is found in the:', ['Intervertebral disc', 'Articular surface of joints', 'Pinna of the ear', 'Pubic symphysis'], 1, 'Articular cartilage is hyaline.', 'Easy'),
+                q('Cells that resorb bone are:', ['Osteoblasts', 'Osteocytes', 'Osteoclasts', 'Chondrocytes'], 2, 'Osteoclasts are multinucleated and derived from monocytes.', 'Easy'),
+                q('The Graafian follicle is lined by:', ['Granulosa cells', 'Sertoli cells', 'Leydig cells', 'Chief cells'], 0, 'Granulosa and theca cells surround the oocyte.', 'Medium') ],
+            embryology: [
+                q('Fertilisation normally occurs in the:', ['Ampulla of the uterine tube', 'Uterine cavity', 'Isthmus', 'Ovary'], 0, 'The ampulla is the usual site of fertilisation.', 'Easy'),
+                q('Implantation occurs approximately on day:', ['2', '6-7', '14', '21'], 1, 'The blastocyst implants around day 6 to 7.', 'Medium'),
+                q('The syncytiotrophoblast secretes:', ['hCG', 'FSH', 'LH', 'Inhibin only'], 0, 'hCG appears in maternal blood soon after implantation.', 'Easy') ]
+        },
+        bC: {
+            anatomy: [
+                q('The cerebellum is separated from the occipital lobe by the:', ['Falx cerebri', 'Tentorium cerebelli', 'Falx cerebelli', 'Diaphragma sellae'], 1, 'Tentorium cerebelli forms this partition.', 'Easy'),
+                q('The blood supply of the dorsolateral medulla is by the:', ['PICA', 'AICA', 'Basilar artery', 'Anterior spinal artery'], 0, 'PICA occlusion causes Wallenberg syndrome.', 'Medium'),
+                q('Which cranial nerve supplies the muscles of facial expression?', ['V', 'VII', 'IX', 'XI'], 1, 'The facial nerve (VII).', 'Easy') ],
+            physiology: [
+                q('Which neurotransmitter is deficient in Parkinson disease?', ['Dopamine', 'Serotonin', 'GABA', 'Acetylcholine'], 0, 'Loss of nigrostriatal dopaminergic neurons.', 'Easy'),
+                q('The main inhibitory neurotransmitter of the CNS is:', ['Glutamate', 'GABA', 'Dopamine', 'Noradrenaline'], 1, 'GABA is the main inhibitory transmitter.', 'Easy'),
+                q('Melatonin is secreted by the:', ['Pineal gland', 'Pituitary', 'Thyroid', 'Adrenal'], 0, 'The pineal gland regulates circadian rhythm.', 'Easy') ],
+            biochemistry: [
+                q('Which amino acid is the precursor of serotonin?', ['Tryptophan', 'Tyrosine', 'Histidine', 'Glycine'], 0, 'Tryptophan is converted to 5-HT.', 'Medium'),
+                q('Deficiency of niacin causes:', ['Pellagra', 'Scurvy', 'Rickets', 'Beriberi'], 0, 'Dermatitis, diarrhoea and dementia.', 'Easy'),
+                q('Melanin is synthesised from:', ['Tyrosine', 'Tryptophan', 'Cysteine', 'Methionine'], 0, 'Tyrosinase converts tyrosine to melanin.', 'Medium') ],
+            histology: [
+                q('Which layer of the epidermis contains keratohyalin granules?', ['Stratum basale', 'Stratum granulosum', 'Stratum lucidum', 'Stratum corneum'], 1, 'Granular layer cells contain keratohyalin granules.', 'Medium'),
+                q('Langerhans cells of the skin are:', ['Antigen-presenting cells', 'Pigment cells', 'Touch receptors', 'Sweat gland cells'], 0, 'They are dendritic antigen-presenting cells.', 'Medium'),
+                q('Melanocytes are located in the:', ['Stratum basale', 'Dermis only', 'Hypodermis', 'Stratum corneum'], 0, 'They lie in the basal layer of the epidermis.', 'Easy') ],
+            embryology: [
+                q('The brain develops from which germ layer?', ['Endoderm', 'Mesoderm', 'Ectoderm', 'Trophoblast'], 2, 'Neuroectoderm gives rise to the CNS.', 'Easy'),
+                q('The skin epidermis is derived from:', ['Surface ectoderm', 'Mesoderm', 'Endoderm', 'Neural crest only'], 0, 'Dermis arises from mesoderm.', 'Easy'),
+                q('Failure of closure of the caudal neuropore causes:', ['Spina bifida', 'Anencephaly', 'Cleft lip', 'Hydrocele'], 0, 'Spina bifida results from a caudal neural tube defect.', 'Medium') ]
+        }
+    };
+
+    MODULES.forEach(m => {
+        const existing = {};
+        m.subjects.forEach(s => { existing[s.id] = s; });
+        const basics = BASIC_META.map(meta => {
+            const old = existing[meta.key === 'embryology' ? 'embryo' : meta.key];
+            if (old) { old.name = meta.name; return old; }
+            return { id: m.id + '-' + meta.key, name: meta.name, icon: meta.icon, year: m.name, questions: BASIC_QUESTIONS[m.id][meta.key] };
+        });
+        m.subjects = basics;
+    });
+
+    const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s)));
+    const KEY = 'medprep_state_v2';
+    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [] }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+    const save = () => localStorage.setItem(KEY, JSON.stringify(store));
+    const $ = id => document.getElementById(id);
+    const qid = (sid, i) => sid + ':' + i;
+
+    let activeModule = MODULES[0].id;
+    let searchTerm = '';
+    let cfgScope = 'ALL', cfgMode = 'tutor';
+    let quiz = null, timerId = null;
+
+    // ---------- Dashboard ----------
+    function renderTabs() {
+        $('moduleTabs').innerHTML = MODULES.map(m => `
+            <button class="module-tab ${m.id === activeModule && !searchTerm ? 'active' : ''}" role="tab" aria-selected="${m.id === activeModule}" data-module="${m.id}">
+                ${m.name} <span class="tab-count">${m.subjects.length}</span>
+            </button>`).join('');
+        $('moduleTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
+            activeModule = b.dataset.module; searchTerm = '';
+            $('subjectSearch').value = ''; $('mobileSearch').value = '';
+            renderDashboard();
+        });
+    }
+
+    function renderSubjects() {
+        const mod = MODULES.find(m => m.id === activeModule);
+        let list;
+        if (searchTerm) {
+            list = ALL_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm));
+            $('moduleDesc').textContent = 'Search results across all modules';
+        } else {
+            list = ALL_SUBJECTS.filter(s => s.moduleId === mod.id);
+            $('moduleDesc').textContent = mod.desc;
+        }
+        $('subjectCountLabel').textContent = list.length + (list.length === 1 ? ' Subject' : ' Subjects');
+        $('subjectGrid').innerHTML = list.length ? list.map(s => {
+            const done = store.progress[s.id] || 0;
+            const pct = Math.round(done / s.questions.length * 100);
+            return `
+            <div class="subject-card" tabindex="0" role="button" data-subject="${s.id}">
+                <div class="subject-top">
+                    <div class="subject-icon"><i class="fa-solid ${s.icon}"></i></div>
+                    <span class="year-badge">${searchTerm ? s.moduleName : s.year}</span>
+                </div>
+                <div><h3>${s.name}</h3><p class="subject-meta">${s.questions.length} MCQs &middot; ${done} attempted</p></div>
+                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }).join('') : '<div class="empty-state">No subjects match your search.</div>';
+        $('subjectGrid').querySelectorAll('.subject-card').forEach(c => {
+            const open = () => openConfigModal(c.dataset.subject);
+            c.onclick = open;
+            c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+        });
+    }
+
+    function renderStats() {
+        $('statAttempted').textContent = store.attempted;
+        $('statAccuracy').textContent = (store.attempted ? Math.round(store.correct / store.attempted * 100) : 0) + '%';
+        $('statBookmarks').textContent = store.bookmarks.length;
+        const today = new Date().toDateString();
+        if (!store.days.includes(today)) { store.days.push(today); save(); }
+        let streak = 0; const d = new Date();
+        while (store.days.includes(d.toDateString())) { streak++; d.setDate(d.getDate() - 1); }
+        $('statStreak').textContent = streak + (streak === 1 ? ' Day' : ' Days');
+        $('continueSessionBtn').classList.toggle('hidden', !store.last);
+    }
+
+    function renderDashboard() { renderTabs(); renderSubjects(); renderStats(); }
+
+    window.showView = function (v) {
+        ['dashboard', 'quiz', 'results'].forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
+        if (v === 'dashboard') { stopTimer(); renderDashboard(); }
+        window.scrollTo({ top: 0 });
+    };
+
+    // ---------- Config modal ----------
+    window.openConfigModal = function (scope) {
+        cfgScope = scope;
+        const s = ALL_SUBJECTS.find(x => x.id === scope);
+        $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
+        $('configModal').classList.remove('hidden');
+    };
+    window.closeConfigModal = () => $('configModal').classList.add('hidden');
+    window.selectMode = function (m) {
+        cfgMode = m;
+        document.querySelectorAll('.mode-option').forEach(o => o.classList.toggle('active', o.dataset.mode === m));
+    };
+    window.startQuizFromConfig = function () {
+        const diff = $('configDifficulty').value, count = $('configCount').value;
+        let pool = [];
+        ALL_SUBJECTS.filter(s => cfgScope === 'ALL' || s.id === cfgScope).forEach(s =>
+            s.questions.forEach((x, i) => pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x))));
+        if (diff !== 'ALL') pool = pool.filter(x => x.difficulty === diff);
+        if (!pool.length) { alert('No questions match this difficulty. Try another filter.'); return; }
+        pool.sort(() => Math.random() - 0.5);
+        if (count !== 'all') pool = pool.slice(0, +count);
+        closeConfigModal();
+        beginQuiz(pool, cfgMode);
+    };
+    window.startBookmarksQuiz = function () {
+        const pool = [];
+        ALL_SUBJECTS.forEach(s => s.questions.forEach((x, i) => {
+            if (store.bookmarks.includes(qid(s.id, i))) pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x));
+        }));
+        if (!pool.length) { alert('You have no bookmarked questions yet.'); return; }
+        beginQuiz(pool, 'tutor');
+    };
+    window.continueLastSession = function () {
+        if (!store.last) return;
+        const pool = store.last.ids.map(id => {
+            const [sid, i] = id.split(':'); const s = ALL_SUBJECTS.find(x => x.id === sid);
+            return s && s.questions[+i] ? Object.assign({ subjectId: sid, subject: s.name, id }, s.questions[+i]) : null;
+        }).filter(Boolean);
+        if (pool.length) beginQuiz(pool, store.last.mode);
+    };
+    window.toggleMobileMenu = () => $('mobileMenu').classList.toggle('hidden');
+
+    // ---------- Quiz engine ----------
+    function beginQuiz(questions, mode) {
+        stopTimer();
+        quiz = { questions, mode, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
+        store.last = { ids: questions.map(x => x.id), mode }; save();
+        $('quizModeLabel').textContent = mode === 'exam' ? 'Exam Mode' : 'Tutor Mode';
+        $('timerPill').classList.toggle('hidden', mode !== 'exam');
+        if (mode === 'exam') {
+            tick();
+            timerId = setInterval(() => { quiz.timeLeft--; tick(); if (quiz.timeLeft <= 0) finishQuiz(true); }, 1000);
+        }
+        showView('quiz');
+        renderQuestion();
+    }
+    function tick() {
+        const t = Math.max(quiz.timeLeft, 0);
+        $('timerText').textContent = String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
+        $('timerPill').classList.toggle('urgent', t <= 60);
+    }
+    function stopTimer() { clearInterval(timerId); timerId = null; }
+
+    function renderQuestion() {
+        const qu = quiz.questions[quiz.current], i = quiz.current;
+        const picked = quiz.answers[i], reveal = picked !== undefined && quiz.mode === 'tutor';
+        $('qSubjectBadge').textContent = qu.subject;
+        const db = $('qDifficultyBadge'); db.textContent = qu.difficulty; db.className = 'badge badge-' + qu.difficulty.toLowerCase();
+        $('qProgressText').textContent = `Question ${i + 1} of ${quiz.questions.length}`;
+        $('qStem').textContent = qu.stem;
+        $('qImageBox').classList.add('hidden');
+        const bm = store.bookmarks.includes(qu.id);
+        $('bookmarkBtn').innerHTML = `<i class="fa-${bm ? 'solid' : 'regular'} fa-bookmark"></i> ${bm ? 'Bookmarked' : 'Bookmark'}`;
+        const struck = quiz.struck[i] || [];
+        $('optionsList').innerHTML = qu.options.map((o, k) => {
+            let cls = 'option-btn';
+            if (reveal) { if (k === qu.answer) cls += ' correct'; else if (k === picked) cls += ' incorrect'; }
+            else if (k === picked) cls += ' selected';
+            if (struck.includes(k)) cls += ' eliminated';
+            return `<div class="option-row"><button class="${cls}" data-k="${k}"><span class="option-letter">${'ABCD'[k]}</span><span>${o}</span></button>
+                <button class="strike-btn" data-s="${k}" title="Eliminate option" aria-label="Eliminate option ${'ABCD'[k]}"><i class="fa-solid fa-strikethrough"></i></button></div>`;
+        }).join('');
+        $('optionsList').querySelectorAll('.option-btn').forEach(b => b.onclick = () => answer(+b.dataset.k));
+        $('optionsList').querySelectorAll('.strike-btn').forEach(b => b.onclick = () => {
+            const k = +b.dataset.s, arr = quiz.struck[i] = quiz.struck[i] || [];
+            const at = arr.indexOf(k); at > -1 ? arr.splice(at, 1) : arr.push(k);
+            renderQuestion();
+        });
+        $('explanationBox').classList.toggle('hidden', !reveal);
+        $('explanationText').textContent = qu.explanation;
+        $('prevBtn').disabled = i === 0;
+        $('nextBtn').innerHTML = i === quiz.questions.length - 1 ? 'Finish <i class="fa-solid fa-flag-checkered"></i>' : 'Next <i class="fa-solid fa-chevron-right"></i>';
+        renderPalette();
+    }
+    function renderPalette() {
+        $('paletteGrid').innerHTML = quiz.questions.map((qu, i) => {
+            const a = quiz.answers[i]; let c = 'palette-num';
+            if (i === quiz.current) c += ' current';
+            if (a !== undefined) c += quiz.mode === 'tutor' ? (a === qu.answer ? ' correct' : ' incorrect') : ' answered';
+            if (store.bookmarks.includes(qu.id)) c += ' flagged';
+            return `<button class="${c}" data-i="${i}">${i + 1}</button>`;
+        }).join('');
+        $('paletteGrid').querySelectorAll('.palette-num').forEach(b => b.onclick = () => { quiz.current = +b.dataset.i; renderQuestion(); });
+    }
+    function answer(k) {
+        if (quiz.mode === 'tutor' && quiz.answers[quiz.current] !== undefined) return;
+        quiz.answers[quiz.current] = k;
+        renderQuestion();
+    }
+    window.navigateQuestion = function (d) {
+        const n = quiz.current + d;
+        if (n >= quiz.questions.length) return finishQuiz();
+        if (n < 0) return;
+        quiz.current = n; renderQuestion();
+    };
+    window.toggleBookmark = function () {
+        const id = quiz.questions[quiz.current].id, at = store.bookmarks.indexOf(id);
+        at > -1 ? store.bookmarks.splice(at, 1) : store.bookmarks.push(id);
+        save(); renderQuestion();
+    };
+    window.confirmExitQuiz = function () { if (confirm('Leave this quiz? Your progress will be lost.')) showView('dashboard'); };
+
+    window.finishQuiz = function (timeUp) {
+        if (!quiz) return;
+        stopTimer();
+        const total = quiz.questions.length, per = {};
+        let correct = 0, wrong = 0;
+        quiz.questions.forEach((qu, i) => {
+            const a = quiz.answers[i];
+            per[qu.subject] = per[qu.subject] || { c: 0, t: 0 }; per[qu.subject].t++;
+            if (a === undefined) return;
+            store.attempted++;
+            store.progress[qu.subjectId] = Math.min((store.progress[qu.subjectId] || 0) + 1, ALL_SUBJECTS.find(s => s.id === qu.subjectId).questions.length);
+            if (a === qu.answer) { correct++; store.correct++; per[qu.subject].c++; } else wrong++;
+        });
+        save();
+        quiz.result = { correct, wrong };
+        const pct = Math.round(correct / total * 100);
+        $('scoreCircle').style.setProperty('--pct', pct);
+        $('scorePct').textContent = pct + '%';
+        $('scoreHeading').textContent = pct >= 80 ? 'Excellent Work!' : pct >= 50 ? 'Good Effort!' : 'Keep Practising!';
+        $('scoreSubtext').textContent = (timeUp === true ? 'Time is up. ' : '') + `You scored ${correct} out of ${total}.`;
+        $('resCorrect').textContent = correct; $('resIncorrect').textContent = wrong; $('resSkipped').textContent = total - correct - wrong;
+        $('subjectBreakdown').innerHTML = Object.entries(per).map(([n, v]) => {
+            const p = Math.round(v.c / v.t * 100);
+            return `<div class="sb-row"><div class="sb-head"><span>${n}</span><span>${v.c}/${v.t} (${p}%)</span></div><div class="progress-track"><div class="progress-fill" style="width:${p}%"></div></div></div>`;
+        }).join('');
+        $('reviewIncorrectBtn').classList.toggle('hidden', wrong === 0);
+        showView('results');
+    };
+    window.reviewIncorrectOnly = function () {
+        const bad = quiz.questions.filter((qu, i) => quiz.answers[i] !== undefined && quiz.answers[i] !== qu.answer);
+        if (bad.length) beginQuiz(bad, 'tutor');
+    };
+    window.retakeQuiz = function () { beginQuiz(quiz.questions.slice().sort(() => Math.random() - 0.5), quiz.mode); };
+
+    // ---------- Events ----------
+    $('themeToggle').onclick = () => {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', dark ? 'light' : 'dark');
+        $('themeToggle').innerHTML = `<i class="fa-solid fa-${dark ? 'moon' : 'sun'}"></i>`;
+    };
+    $('hamburgerBtn').onclick = toggleMobileMenu;
+    const onSearch = e => { searchTerm = e.target.value.trim().toLowerCase(); $('subjectSearch').value = $('mobileSearch').value = e.target.value; renderTabs(); renderSubjects(); };
+    $('subjectSearch').oninput = onSearch; $('mobileSearch').oninput = onSearch;
+    $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
+    document.addEventListener('keydown', e => {
+        if ($('quizView').classList.contains('hidden') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+        const k = 'abcd'.indexOf(e.key.toLowerCase());
+        if (k > -1 && e.key.length === 1) answer(k);
+        else if (e.key === 'Enter') navigateQuestion(1);
+    });
+
+    renderDashboard();
+})();
+</script>
+</body>
+</html>
