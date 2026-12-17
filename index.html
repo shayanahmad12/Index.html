@@ -858,7 +858,7 @@
                 <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
                     <i class="fa-solid fa-moon"></i>
                 </button>
-                <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu">
+                <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -980,7 +980,8 @@
 
                     <div class="options-list" id="optionsList"></div>
 
-                    <div class="explanation-box hidden" id="explanationBox">
+                    <div class="explanation-box hidden" id="explanationBox" aria-live="polite">
+                        <p class="verdict" id="explanationVerdict"></p>
                         <h4><i class="fa-solid fa-circle-info"></i> Clinical Explanation</h4>
                         <p id="explanationText"></p>
                     </div>
@@ -999,6 +1000,7 @@
                 <!-- Question Palette Sidebar -->
                 <aside class="palette-card">
                     <h4>Question Palette</h4>
+                    <small class="palette-summary" id="paletteSummary"></small>
                     <div class="palette-grid" id="paletteGrid"></div>
                     <div class="legend">
                         <span><i class="dot" style="background:var(--primary)"></i> Answered</span>
@@ -1069,16 +1071,16 @@
             <div class="form-group">
                 <label>Quiz Mode</label>
                 <div class="mode-selector">
-                    <div class="mode-option active" data-mode="tutor" onclick="selectMode('tutor')">
-                        <i class="fa-solid fa-book-open-reader"></i>
+                    <button type="button" class="mode-option active" data-mode="tutor" aria-pressed="true" onclick="selectMode('tutor')">
+                        <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
                         <strong>Tutor Mode</strong>
                         <small>Instant feedback</small>
-                    </div>
-                    <div class="mode-option" data-mode="exam" onclick="selectMode('exam')">
-                        <i class="fa-solid fa-stopwatch"></i>
+                    </button>
+                    <button type="button" class="mode-option" data-mode="exam" aria-pressed="false" onclick="selectMode('exam')">
+                        <i class="fa-solid fa-stopwatch" aria-hidden="true"></i>
                         <strong>Exam Mode</strong>
                         <small>Timed, end results</small>
-                    </div>
+                    </button>
                 </div>
             </div>
 
@@ -1107,6 +1109,7 @@
         </div>
     </div>
 
+    <script src="questions.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
