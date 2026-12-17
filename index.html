@@ -1112,62 +1112,6 @@
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
 
     const MODULES = [
-        { id: 'm1', name: 'Module 1', desc: 'Foundations of the human body: structure, function and biochemistry.', subjects: [
-            { id: 'anatomy', name: 'Anatomy', icon: 'fa-bone', year: 'Year 1', questions: [
-                q('Which nerve is compressed in carpal tunnel syndrome?', ['Ulnar nerve', 'Median nerve', 'Radial nerve', 'Musculocutaneous nerve'], 1, 'The median nerve passes under the flexor retinaculum in the carpal tunnel.', 'Easy'),
-                q('The artery most commonly involved in an epidural hematoma is the:', ['Middle meningeal artery', 'Anterior cerebral artery', 'Basilar artery', 'Posterior communicating artery'], 0, 'Fracture of the pterion tears the middle meningeal artery.', 'Medium'),
-                q('Which muscle is the chief abductor of the vocal cords?', ['Cricothyroid', 'Lateral cricoarytenoid', 'Posterior cricoarytenoid', 'Thyroarytenoid'], 2, 'Posterior cricoarytenoid is the only abductor of the vocal folds.', 'Hard') ] },
-            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Year 1', questions: [
-                q('The pacemaker of the heart is the:', ['AV node', 'Bundle of His', 'SA node', 'Purkinje fibres'], 2, 'The SA node has the highest intrinsic rate of depolarization.', 'Easy'),
-                q('Which hormone is released from the posterior pituitary?', ['ACTH', 'Oxytocin', 'Prolactin', 'TSH'], 1, 'Oxytocin and ADH are synthesised in the hypothalamus and released from the posterior pituitary.', 'Easy'),
-                q('Which structure in the kidney is the main site of ADH action?', ['Proximal tubule', 'Loop of Henle descending limb', 'Collecting duct', 'Glomerulus'], 2, 'ADH inserts aquaporin-2 channels in the collecting duct.', 'Medium') ] },
-            { id: 'biochem', name: 'Biochemistry', icon: 'fa-flask', year: 'Year 1', questions: [
-                q('Rate-limiting enzyme of glycolysis is:', ['Hexokinase', 'Phosphofructokinase-1', 'Pyruvate kinase', 'Enolase'], 1, 'PFK-1 is the key regulated step of glycolysis.', 'Medium'),
-                q('Vitamin deficiency causing scurvy is:', ['Vitamin A', 'Vitamin B12', 'Vitamin C', 'Vitamin D'], 2, 'Vitamin C is needed for collagen hydroxylation.', 'Easy'),
-                q('Lesch-Nyhan syndrome is due to deficiency of:', ['HGPRT', 'Adenosine deaminase', 'Xanthine oxidase', 'PRPP synthetase'], 0, 'HGPRT deficiency impairs purine salvage causing hyperuricemia and self-mutilation.', 'Hard') ] }
-        ] },
-        { id: 'm2', name: 'Module 2', desc: 'Disease mechanisms, drugs and infectious agents.', subjects: [
-            { id: 'pathology', name: 'Pathology', icon: 'fa-microscope', year: 'Year 2', questions: [
-                q('Reed-Sternberg cells are characteristic of:', ['Non-Hodgkin lymphoma', 'Hodgkin lymphoma', 'Multiple myeloma', 'CML'], 1, 'Owl-eye binucleate RS cells define Hodgkin lymphoma.', 'Easy'),
-                q('Type of necrosis seen in tuberculosis is:', ['Coagulative', 'Liquefactive', 'Caseous', 'Fat necrosis'], 2, 'Caseous necrosis gives a cheese-like appearance.', 'Easy'),
-                q('Philadelphia chromosome is t(9;22) and is associated with:', ['AML', 'CML', 'CLL', 'ALL only'], 1, 'BCR-ABL fusion is the hallmark of CML.', 'Medium') ] },
-            { id: 'pharma', name: 'Pharmacology', icon: 'fa-pills', year: 'Year 2', questions: [
-                q('Antidote for paracetamol poisoning is:', ['Naloxone', 'N-acetylcysteine', 'Flumazenil', 'Atropine'], 1, 'NAC replenishes glutathione.', 'Easy'),
-                q('Which drug is a selective COX-2 inhibitor?', ['Aspirin', 'Ibuprofen', 'Celecoxib', 'Indomethacin'], 2, 'Celecoxib selectively inhibits COX-2.', 'Medium'),
-                q('First-line drug for anaphylaxis is:', ['Intramuscular adrenaline', 'IV hydrocortisone', 'Oral antihistamine', 'Salbutamol'], 0, 'Adrenaline IM is lifesaving first-line therapy.', 'Easy') ] },
-            { id: 'micro', name: 'Microbiology', icon: 'fa-virus', year: 'Year 2', questions: [
-                q('Causative organism of syphilis is:', ['Treponema pallidum', 'Borrelia burgdorferi', 'Leptospira', 'Neisseria gonorrhoeae'], 0, 'T. pallidum is a spirochete.', 'Easy'),
-                q('Gram-positive cocci in clusters, catalase and coagulase positive:', ['Streptococcus pyogenes', 'Staphylococcus aureus', 'Enterococcus', 'S. epidermidis'], 1, 'Coagulase positivity identifies S. aureus.', 'Medium'),
-                q('Negri bodies are seen in:', ['Polio', 'Rabies', 'Measles', 'Mumps'], 1, 'Negri bodies are eosinophilic inclusions in rabies neurons.', 'Medium') ] }
-        ] },
-        { id: 'm3', name: 'Module 3', desc: 'Population health, medico-legal practice and ENT.', subjects: [
-            { id: 'psm', name: 'Community Medicine', icon: 'fa-people-group', year: 'Year 3', questions: [
-                q('Incidence refers to:', ['All existing cases', 'New cases in a period', 'Deaths only', 'Prevalence at a point'], 1, 'Incidence counts new cases over time.', 'Easy'),
-                q('Vector of malaria is:', ['Aedes', 'Culex', 'Anopheles', 'Sandfly'], 2, 'Female Anopheles transmits Plasmodium.', 'Easy'),
-                q('Best indicator of the health status of a community is:', ['Crude death rate', 'Infant mortality rate', 'Bed occupancy', 'Literacy rate'], 1, 'IMR is a sensitive indicator of overall health.', 'Medium') ] },
-            { id: 'forensic', name: 'Forensic Medicine', icon: 'fa-scale-balanced', year: 'Year 3', questions: [
-                q('Earliest sign of death is:', ['Rigor mortis', 'Cessation of circulation and respiration', 'Livor mortis', 'Algor mortis'], 1, 'Cessation of vital functions is the earliest sign.', 'Medium'),
-                q('Rigor mortis first appears in:', ['Lower limbs', 'Upper limbs', 'Eyelids', 'Abdomen'], 2, 'It starts in involuntary muscle and eyelids.', 'Medium'),
-                q('Cherry-red post-mortem lividity suggests poisoning with:', ['Carbon monoxide', 'Cyanide only', 'Phosphorus', 'Arsenic'], 0, 'Carboxyhemoglobin gives a cherry-red colour.', 'Hard') ] },
-            { id: 'ent', name: 'ENT', icon: 'fa-ear-listen', year: 'Year 3', questions: [
-                q('Most common cause of conductive hearing loss in children is:', ['Otosclerosis', 'Otitis media with effusion', 'Meniere disease', 'Acoustic neuroma'], 1, 'Middle ear effusion is most common.', 'Easy'),
-                q('Little\'s area is a common site of:', ['Epistaxis', 'Hemoptysis', 'Otorrhea', 'Dysphagia'], 0, 'Anterior septal Kiesselbach plexus bleeds.', 'Easy'),
-                q('Rinne negative with Weber lateralised to the diseased ear suggests:', ['Sensorineural loss', 'Conductive loss', 'Normal hearing', 'Central lesion'], 1, 'Bone conduction exceeds air conduction in conductive loss.', 'Medium') ] }
-        ] },
-        { id: 'm4', name: 'Module 4', desc: 'Clinical disciplines: Medicine, Surgery and Paediatrics.', subjects: [
-            { id: 'medicine', name: 'Medicine', icon: 'fa-user-doctor', year: 'Final Year', questions: [
-                q('Most common cause of community-acquired pneumonia is:', ['Streptococcus pneumoniae', 'Klebsiella', 'Pseudomonas', 'Legionella'], 0, 'S. pneumoniae is the leading cause.', 'Easy'),
-                q('ECG finding in hyperkalemia is:', ['Peaked T waves', 'U waves', 'Short PR', 'ST depression only'], 0, 'Peaked T waves are the earliest sign.', 'Medium'),
-                q('HbA1c reflects glycemic control over about:', ['1 week', '2 weeks', '3 months', '1 year'], 2, 'Red cell lifespan makes it a 2-3 month average.', 'Easy') ] },
-            { id: 'surgery', name: 'Surgery', icon: 'fa-scissors', year: 'Final Year', questions: [
-                q('Charcot\'s triad of cholangitis includes:', ['Fever, jaundice, RUQ pain', 'Fever, rash, arthralgia', 'Pain, vomiting, distension', 'Jaundice, ascites, edema'], 0, 'Fever, jaundice and RUQ pain.', 'Medium'),
-                q('Most common site of carcinoid tumour is:', ['Appendix', 'Stomach', 'Colon', 'Pancreas'], 0, 'Appendix (historically) / small bowel are most common sites.', 'Hard'),
-                q('Initial management of a patient with trauma follows:', ['ABCDE approach', 'CT whole body', 'Surgery first', 'Analgesia first'], 0, 'ATLS: Airway, Breathing, Circulation, Disability, Exposure.', 'Easy') ] },
-            { id: 'peds', name: 'Paediatrics', icon: 'fa-baby', year: 'Final Year', questions: [
-                q('A child first sits without support at about:', ['3 months', '6 months', '9 months', '12 months'], 1, 'Sitting without support is a 6-month milestone.', 'Easy'),
-                q('Koplik spots are seen in:', ['Rubella', 'Measles', 'Mumps', 'Chickenpox'], 1, 'They appear on buccal mucosa before the rash.', 'Easy'),
-                q('Most common congenital heart disease is:', ['VSD', 'ASD', 'TOF', 'PDA'], 0, 'Ventricular septal defect is the commonest.', 'Medium') ] }
-        ] },
         { id: 'bA', name: 'Block A', desc: 'Block A: basic structure, development and eye care.', subjects: [
             { id: 'histology', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block A', questions: [
                 q('Which epithelium lines the urinary bladder?', ['Simple squamous', 'Transitional', 'Stratified columnar', 'Pseudostratified'], 1, 'Transitional epithelium (urothelium) stretches as the bladder fills.', 'Easy'),
