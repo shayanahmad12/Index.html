@@ -814,6 +814,62 @@
         .module-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
         .empty-state { grid-column: 1 / -1; text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); }
 
+        /* Interactive additions */
+        button.subject-card {
+            width: 100%;
+            text-align: left;
+            color: inherit;
+            font: inherit;
+        }
+        .subject-card .sb-head { margin-bottom: 0.35rem; }
+        .empty-state { color: var(--text-muted); grid-column: 1 / -1; padding: 2rem 0; text-align: center; }
+
+        button.mode-option {
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font: inherit;
+        }
+
+        .config-available { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem; }
+        .modal-actions { display: flex; justify-content: flex-end; gap: 0.75rem; }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        .option-btn:disabled { cursor: default; }
+        .option-status { margin-left: auto; color: var(--success); }
+
+        .verdict { font-weight: 700; margin-bottom: 0.5rem; font-family: 'Plus Jakarta Sans', sans-serif; }
+        .verdict-correct { color: var(--success); }
+        .verdict-incorrect { color: var(--error); }
+
+        #bookmarkBtn.is-bookmarked { color: var(--warning); border-color: var(--warning); background: var(--warning-soft); }
+
+        .palette-summary { color: var(--text-muted); font-size: 0.8rem; }
+
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 1.5rem;
+            transform: translate(-50%, 1rem);
+            background: var(--text-primary);
+            color: var(--bg-main);
+            padding: 0.7rem 1.15rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: var(--shadow-lg);
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            z-index: 3000;
+            max-width: 92%;
+        }
+        .toast.visible { opacity: 1; transform: translate(-50%, 0); }
+
+        button:focus-visible, .option-btn:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+
         /* Responsive */
         @media (max-width: 920px) {
             .quiz-layout { grid-template-columns: 1fr; }
