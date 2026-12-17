@@ -814,62 +814,6 @@
         .module-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
         .empty-state { grid-column: 1 / -1; text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); }
 
-        /* Interactive additions */
-        button.subject-card {
-            width: 100%;
-            text-align: left;
-            color: inherit;
-            font: inherit;
-        }
-        .subject-card .sb-head { margin-bottom: 0.35rem; }
-        .empty-state { color: var(--text-muted); grid-column: 1 / -1; padding: 2rem 0; text-align: center; }
-
-        button.mode-option {
-            background: var(--bg-card);
-            color: var(--text-primary);
-            font: inherit;
-        }
-
-        .config-available { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem; }
-        .modal-actions { display: flex; justify-content: flex-end; gap: 0.75rem; }
-        .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
-
-        .option-btn:disabled { cursor: default; }
-        .option-status { margin-left: auto; color: var(--success); }
-
-        .verdict { font-weight: 700; margin-bottom: 0.5rem; font-family: 'Plus Jakarta Sans', sans-serif; }
-        .verdict-correct { color: var(--success); }
-        .verdict-incorrect { color: var(--error); }
-
-        #bookmarkBtn.is-bookmarked { color: var(--warning); border-color: var(--warning); background: var(--warning-soft); }
-
-        .palette-summary { color: var(--text-muted); font-size: 0.8rem; }
-
-        .toast {
-            position: fixed;
-            left: 50%;
-            bottom: 1.5rem;
-            transform: translate(-50%, 1rem);
-            background: var(--text-primary);
-            color: var(--bg-main);
-            padding: 0.7rem 1.15rem;
-            border-radius: var(--radius-sm);
-            font-size: 0.9rem;
-            font-weight: 500;
-            box-shadow: var(--shadow-lg);
-            opacity: 0;
-            pointer-events: none;
-            transition: var(--transition);
-            z-index: 3000;
-            max-width: 92%;
-        }
-        .toast.visible { opacity: 1; transform: translate(-50%, 0); }
-
-        button:focus-visible, .option-btn:focus-visible {
-            outline: 2px solid var(--primary);
-            outline-offset: 2px;
-        }
-
         /* Responsive */
         @media (max-width: 920px) {
             .quiz-layout { grid-template-columns: 1fr; }
@@ -914,7 +858,7 @@
                 <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
                     <i class="fa-solid fa-moon"></i>
                 </button>
-                <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -1036,8 +980,7 @@
 
                     <div class="options-list" id="optionsList"></div>
 
-                    <div class="explanation-box hidden" id="explanationBox" aria-live="polite">
-                        <p class="verdict" id="explanationVerdict"></p>
+                    <div class="explanation-box hidden" id="explanationBox">
                         <h4><i class="fa-solid fa-circle-info"></i> Clinical Explanation</h4>
                         <p id="explanationText"></p>
                     </div>
@@ -1056,7 +999,6 @@
                 <!-- Question Palette Sidebar -->
                 <aside class="palette-card">
                     <h4>Question Palette</h4>
-                    <small class="palette-summary" id="paletteSummary"></small>
                     <div class="palette-grid" id="paletteGrid"></div>
                     <div class="legend">
                         <span><i class="dot" style="background:var(--primary)"></i> Answered</span>
@@ -1127,16 +1069,16 @@
             <div class="form-group">
                 <label>Quiz Mode</label>
                 <div class="mode-selector">
-                    <button type="button" class="mode-option active" data-mode="tutor" aria-pressed="true" onclick="selectMode('tutor')">
-                        <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+                    <div class="mode-option active" data-mode="tutor" onclick="selectMode('tutor')">
+                        <i class="fa-solid fa-book-open-reader"></i>
                         <strong>Tutor Mode</strong>
                         <small>Instant feedback</small>
-                    </button>
-                    <button type="button" class="mode-option" data-mode="exam" aria-pressed="false" onclick="selectMode('exam')">
-                        <i class="fa-solid fa-stopwatch" aria-hidden="true"></i>
+                    </div>
+                    <div class="mode-option" data-mode="exam" onclick="selectMode('exam')">
+                        <i class="fa-solid fa-stopwatch"></i>
                         <strong>Exam Mode</strong>
                         <small>Timed, end results</small>
-                    </button>
+                    </div>
                 </div>
             </div>
 
@@ -1159,12 +1101,326 @@
                 </select>
             </div>
 
-            <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="startQuiz()">
+            <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="startQuizFromConfig()">
                 <i class="fa-solid fa-play"></i> Start Quiz
             </button>
         </div>
     </div>
 
-    <script src="app.js"></script>
+<script>
+(function () {
+    const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
+
+    const MODULES = [
+        { id: 'm1', name: 'Module 1', desc: 'Foundations of the human body: structure, function and biochemistry.', subjects: [
+            { id: 'anatomy', name: 'Anatomy', icon: 'fa-bone', year: 'Year 1', questions: [
+                q('Which nerve is compressed in carpal tunnel syndrome?', ['Ulnar nerve', 'Median nerve', 'Radial nerve', 'Musculocutaneous nerve'], 1, 'The median nerve passes under the flexor retinaculum in the carpal tunnel.', 'Easy'),
+                q('The artery most commonly involved in an epidural hematoma is the:', ['Middle meningeal artery', 'Anterior cerebral artery', 'Basilar artery', 'Posterior communicating artery'], 0, 'Fracture of the pterion tears the middle meningeal artery.', 'Medium'),
+                q('Which muscle is the chief abductor of the vocal cords?', ['Cricothyroid', 'Lateral cricoarytenoid', 'Posterior cricoarytenoid', 'Thyroarytenoid'], 2, 'Posterior cricoarytenoid is the only abductor of the vocal folds.', 'Hard') ] },
+            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Year 1', questions: [
+                q('The pacemaker of the heart is the:', ['AV node', 'Bundle of His', 'SA node', 'Purkinje fibres'], 2, 'The SA node has the highest intrinsic rate of depolarization.', 'Easy'),
+                q('Which hormone is released from the posterior pituitary?', ['ACTH', 'Oxytocin', 'Prolactin', 'TSH'], 1, 'Oxytocin and ADH are synthesised in the hypothalamus and released from the posterior pituitary.', 'Easy'),
+                q('Which structure in the kidney is the main site of ADH action?', ['Proximal tubule', 'Loop of Henle descending limb', 'Collecting duct', 'Glomerulus'], 2, 'ADH inserts aquaporin-2 channels in the collecting duct.', 'Medium') ] },
+            { id: 'biochem', name: 'Biochemistry', icon: 'fa-flask', year: 'Year 1', questions: [
+                q('Rate-limiting enzyme of glycolysis is:', ['Hexokinase', 'Phosphofructokinase-1', 'Pyruvate kinase', 'Enolase'], 1, 'PFK-1 is the key regulated step of glycolysis.', 'Medium'),
+                q('Vitamin deficiency causing scurvy is:', ['Vitamin A', 'Vitamin B12', 'Vitamin C', 'Vitamin D'], 2, 'Vitamin C is needed for collagen hydroxylation.', 'Easy'),
+                q('Lesch-Nyhan syndrome is due to deficiency of:', ['HGPRT', 'Adenosine deaminase', 'Xanthine oxidase', 'PRPP synthetase'], 0, 'HGPRT deficiency impairs purine salvage causing hyperuricemia and self-mutilation.', 'Hard') ] }
+        ] },
+        { id: 'm2', name: 'Module 2', desc: 'Disease mechanisms, drugs and infectious agents.', subjects: [
+            { id: 'pathology', name: 'Pathology', icon: 'fa-microscope', year: 'Year 2', questions: [
+                q('Reed-Sternberg cells are characteristic of:', ['Non-Hodgkin lymphoma', 'Hodgkin lymphoma', 'Multiple myeloma', 'CML'], 1, 'Owl-eye binucleate RS cells define Hodgkin lymphoma.', 'Easy'),
+                q('Type of necrosis seen in tuberculosis is:', ['Coagulative', 'Liquefactive', 'Caseous', 'Fat necrosis'], 2, 'Caseous necrosis gives a cheese-like appearance.', 'Easy'),
+                q('Philadelphia chromosome is t(9;22) and is associated with:', ['AML', 'CML', 'CLL', 'ALL only'], 1, 'BCR-ABL fusion is the hallmark of CML.', 'Medium') ] },
+            { id: 'pharma', name: 'Pharmacology', icon: 'fa-pills', year: 'Year 2', questions: [
+                q('Antidote for paracetamol poisoning is:', ['Naloxone', 'N-acetylcysteine', 'Flumazenil', 'Atropine'], 1, 'NAC replenishes glutathione.', 'Easy'),
+                q('Which drug is a selective COX-2 inhibitor?', ['Aspirin', 'Ibuprofen', 'Celecoxib', 'Indomethacin'], 2, 'Celecoxib selectively inhibits COX-2.', 'Medium'),
+                q('First-line drug for anaphylaxis is:', ['Intramuscular adrenaline', 'IV hydrocortisone', 'Oral antihistamine', 'Salbutamol'], 0, 'Adrenaline IM is lifesaving first-line therapy.', 'Easy') ] },
+            { id: 'micro', name: 'Microbiology', icon: 'fa-virus', year: 'Year 2', questions: [
+                q('Causative organism of syphilis is:', ['Treponema pallidum', 'Borrelia burgdorferi', 'Leptospira', 'Neisseria gonorrhoeae'], 0, 'T. pallidum is a spirochete.', 'Easy'),
+                q('Gram-positive cocci in clusters, catalase and coagulase positive:', ['Streptococcus pyogenes', 'Staphylococcus aureus', 'Enterococcus', 'S. epidermidis'], 1, 'Coagulase positivity identifies S. aureus.', 'Medium'),
+                q('Negri bodies are seen in:', ['Polio', 'Rabies', 'Measles', 'Mumps'], 1, 'Negri bodies are eosinophilic inclusions in rabies neurons.', 'Medium') ] }
+        ] },
+        { id: 'm3', name: 'Module 3', desc: 'Population health, medico-legal practice and ENT.', subjects: [
+            { id: 'psm', name: 'Community Medicine', icon: 'fa-people-group', year: 'Year 3', questions: [
+                q('Incidence refers to:', ['All existing cases', 'New cases in a period', 'Deaths only', 'Prevalence at a point'], 1, 'Incidence counts new cases over time.', 'Easy'),
+                q('Vector of malaria is:', ['Aedes', 'Culex', 'Anopheles', 'Sandfly'], 2, 'Female Anopheles transmits Plasmodium.', 'Easy'),
+                q('Best indicator of the health status of a community is:', ['Crude death rate', 'Infant mortality rate', 'Bed occupancy', 'Literacy rate'], 1, 'IMR is a sensitive indicator of overall health.', 'Medium') ] },
+            { id: 'forensic', name: 'Forensic Medicine', icon: 'fa-scale-balanced', year: 'Year 3', questions: [
+                q('Earliest sign of death is:', ['Rigor mortis', 'Cessation of circulation and respiration', 'Livor mortis', 'Algor mortis'], 1, 'Cessation of vital functions is the earliest sign.', 'Medium'),
+                q('Rigor mortis first appears in:', ['Lower limbs', 'Upper limbs', 'Eyelids', 'Abdomen'], 2, 'It starts in involuntary muscle and eyelids.', 'Medium'),
+                q('Cherry-red post-mortem lividity suggests poisoning with:', ['Carbon monoxide', 'Cyanide only', 'Phosphorus', 'Arsenic'], 0, 'Carboxyhemoglobin gives a cherry-red colour.', 'Hard') ] },
+            { id: 'ent', name: 'ENT', icon: 'fa-ear-listen', year: 'Year 3', questions: [
+                q('Most common cause of conductive hearing loss in children is:', ['Otosclerosis', 'Otitis media with effusion', 'Meniere disease', 'Acoustic neuroma'], 1, 'Middle ear effusion is most common.', 'Easy'),
+                q('Little\'s area is a common site of:', ['Epistaxis', 'Hemoptysis', 'Otorrhea', 'Dysphagia'], 0, 'Anterior septal Kiesselbach plexus bleeds.', 'Easy'),
+                q('Rinne negative with Weber lateralised to the diseased ear suggests:', ['Sensorineural loss', 'Conductive loss', 'Normal hearing', 'Central lesion'], 1, 'Bone conduction exceeds air conduction in conductive loss.', 'Medium') ] }
+        ] },
+        { id: 'm4', name: 'Module 4', desc: 'Clinical disciplines: Medicine, Surgery and Paediatrics.', subjects: [
+            { id: 'medicine', name: 'Medicine', icon: 'fa-user-doctor', year: 'Final Year', questions: [
+                q('Most common cause of community-acquired pneumonia is:', ['Streptococcus pneumoniae', 'Klebsiella', 'Pseudomonas', 'Legionella'], 0, 'S. pneumoniae is the leading cause.', 'Easy'),
+                q('ECG finding in hyperkalemia is:', ['Peaked T waves', 'U waves', 'Short PR', 'ST depression only'], 0, 'Peaked T waves are the earliest sign.', 'Medium'),
+                q('HbA1c reflects glycemic control over about:', ['1 week', '2 weeks', '3 months', '1 year'], 2, 'Red cell lifespan makes it a 2-3 month average.', 'Easy') ] },
+            { id: 'surgery', name: 'Surgery', icon: 'fa-scissors', year: 'Final Year', questions: [
+                q('Charcot\'s triad of cholangitis includes:', ['Fever, jaundice, RUQ pain', 'Fever, rash, arthralgia', 'Pain, vomiting, distension', 'Jaundice, ascites, edema'], 0, 'Fever, jaundice and RUQ pain.', 'Medium'),
+                q('Most common site of carcinoid tumour is:', ['Appendix', 'Stomach', 'Colon', 'Pancreas'], 0, 'Appendix (historically) / small bowel are most common sites.', 'Hard'),
+                q('Initial management of a patient with trauma follows:', ['ABCDE approach', 'CT whole body', 'Surgery first', 'Analgesia first'], 0, 'ATLS: Airway, Breathing, Circulation, Disability, Exposure.', 'Easy') ] },
+            { id: 'peds', name: 'Paediatrics', icon: 'fa-baby', year: 'Final Year', questions: [
+                q('A child first sits without support at about:', ['3 months', '6 months', '9 months', '12 months'], 1, 'Sitting without support is a 6-month milestone.', 'Easy'),
+                q('Koplik spots are seen in:', ['Rubella', 'Measles', 'Mumps', 'Chickenpox'], 1, 'They appear on buccal mucosa before the rash.', 'Easy'),
+                q('Most common congenital heart disease is:', ['VSD', 'ASD', 'TOF', 'PDA'], 0, 'Ventricular septal defect is the commonest.', 'Medium') ] }
+        ] }
+    ];
+
+    const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s)));
+    const KEY = 'medprep_state_v2';
+    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [] }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+    const save = () => localStorage.setItem(KEY, JSON.stringify(store));
+    const $ = id => document.getElementById(id);
+    const qid = (sid, i) => sid + ':' + i;
+
+    let activeModule = MODULES[0].id;
+    let searchTerm = '';
+    let cfgScope = 'ALL', cfgMode = 'tutor';
+    let quiz = null, timerId = null;
+
+    // ---------- Dashboard ----------
+    function renderTabs() {
+        $('moduleTabs').innerHTML = MODULES.map(m => `
+            <button class="module-tab ${m.id === activeModule && !searchTerm ? 'active' : ''}" role="tab" aria-selected="${m.id === activeModule}" data-module="${m.id}">
+                ${m.name} <span class="tab-count">${m.subjects.length}</span>
+            </button>`).join('');
+        $('moduleTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
+            activeModule = b.dataset.module; searchTerm = '';
+            $('subjectSearch').value = ''; $('mobileSearch').value = '';
+            renderDashboard();
+        });
+    }
+
+    function renderSubjects() {
+        const mod = MODULES.find(m => m.id === activeModule);
+        let list;
+        if (searchTerm) {
+            list = ALL_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm));
+            $('moduleDesc').textContent = 'Search results across all modules';
+        } else {
+            list = ALL_SUBJECTS.filter(s => s.moduleId === mod.id);
+            $('moduleDesc').textContent = mod.desc;
+        }
+        $('subjectCountLabel').textContent = list.length + (list.length === 1 ? ' Subject' : ' Subjects');
+        $('subjectGrid').innerHTML = list.length ? list.map(s => {
+            const done = store.progress[s.id] || 0;
+            const pct = Math.round(done / s.questions.length * 100);
+            return `
+            <div class="subject-card" tabindex="0" role="button" data-subject="${s.id}">
+                <div class="subject-top">
+                    <div class="subject-icon"><i class="fa-solid ${s.icon}"></i></div>
+                    <span class="year-badge">${searchTerm ? s.moduleName : s.year}</span>
+                </div>
+                <div><h3>${s.name}</h3><p class="subject-meta">${s.questions.length} MCQs &middot; ${done} attempted</p></div>
+                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }).join('') : '<div class="empty-state">No subjects match your search.</div>';
+        $('subjectGrid').querySelectorAll('.subject-card').forEach(c => {
+            const open = () => openConfigModal(c.dataset.subject);
+            c.onclick = open;
+            c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+        });
+    }
+
+    function renderStats() {
+        $('statAttempted').textContent = store.attempted;
+        $('statAccuracy').textContent = (store.attempted ? Math.round(store.correct / store.attempted * 100) : 0) + '%';
+        $('statBookmarks').textContent = store.bookmarks.length;
+        const today = new Date().toDateString();
+        if (!store.days.includes(today)) { store.days.push(today); save(); }
+        let streak = 0; const d = new Date();
+        while (store.days.includes(d.toDateString())) { streak++; d.setDate(d.getDate() - 1); }
+        $('statStreak').textContent = streak + (streak === 1 ? ' Day' : ' Days');
+        $('continueSessionBtn').classList.toggle('hidden', !store.last);
+    }
+
+    function renderDashboard() { renderTabs(); renderSubjects(); renderStats(); }
+
+    window.showView = function (v) {
+        ['dashboard', 'quiz', 'results'].forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
+        if (v === 'dashboard') { stopTimer(); renderDashboard(); }
+        window.scrollTo({ top: 0 });
+    };
+
+    // ---------- Config modal ----------
+    window.openConfigModal = function (scope) {
+        cfgScope = scope;
+        const s = ALL_SUBJECTS.find(x => x.id === scope);
+        $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
+        $('configModal').classList.remove('hidden');
+    };
+    window.closeConfigModal = () => $('configModal').classList.add('hidden');
+    window.selectMode = function (m) {
+        cfgMode = m;
+        document.querySelectorAll('.mode-option').forEach(o => o.classList.toggle('active', o.dataset.mode === m));
+    };
+    window.startQuizFromConfig = function () {
+        const diff = $('configDifficulty').value, count = $('configCount').value;
+        let pool = [];
+        ALL_SUBJECTS.filter(s => cfgScope === 'ALL' || s.id === cfgScope).forEach(s =>
+            s.questions.forEach((x, i) => pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x))));
+        if (diff !== 'ALL') pool = pool.filter(x => x.difficulty === diff);
+        if (!pool.length) { alert('No questions match this difficulty. Try another filter.'); return; }
+        pool.sort(() => Math.random() - 0.5);
+        if (count !== 'all') pool = pool.slice(0, +count);
+        closeConfigModal();
+        beginQuiz(pool, cfgMode);
+    };
+    window.startBookmarksQuiz = function () {
+        const pool = [];
+        ALL_SUBJECTS.forEach(s => s.questions.forEach((x, i) => {
+            if (store.bookmarks.includes(qid(s.id, i))) pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x));
+        }));
+        if (!pool.length) { alert('You have no bookmarked questions yet.'); return; }
+        beginQuiz(pool, 'tutor');
+    };
+    window.continueLastSession = function () {
+        if (!store.last) return;
+        const pool = store.last.ids.map(id => {
+            const [sid, i] = id.split(':'); const s = ALL_SUBJECTS.find(x => x.id === sid);
+            return s && s.questions[+i] ? Object.assign({ subjectId: sid, subject: s.name, id }, s.questions[+i]) : null;
+        }).filter(Boolean);
+        if (pool.length) beginQuiz(pool, store.last.mode);
+    };
+    window.toggleMobileMenu = () => $('mobileMenu').classList.toggle('hidden');
+
+    // ---------- Quiz engine ----------
+    function beginQuiz(questions, mode) {
+        stopTimer();
+        quiz = { questions, mode, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
+        store.last = { ids: questions.map(x => x.id), mode }; save();
+        $('quizModeLabel').textContent = mode === 'exam' ? 'Exam Mode' : 'Tutor Mode';
+        $('timerPill').classList.toggle('hidden', mode !== 'exam');
+        if (mode === 'exam') {
+            tick();
+            timerId = setInterval(() => { quiz.timeLeft--; tick(); if (quiz.timeLeft <= 0) finishQuiz(true); }, 1000);
+        }
+        showView('quiz');
+        renderQuestion();
+    }
+    function tick() {
+        const t = Math.max(quiz.timeLeft, 0);
+        $('timerText').textContent = String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
+        $('timerPill').classList.toggle('urgent', t <= 60);
+    }
+    function stopTimer() { clearInterval(timerId); timerId = null; }
+
+    function renderQuestion() {
+        const qu = quiz.questions[quiz.current], i = quiz.current;
+        const picked = quiz.answers[i], reveal = picked !== undefined && quiz.mode === 'tutor';
+        $('qSubjectBadge').textContent = qu.subject;
+        const db = $('qDifficultyBadge'); db.textContent = qu.difficulty; db.className = 'badge badge-' + qu.difficulty.toLowerCase();
+        $('qProgressText').textContent = `Question ${i + 1} of ${quiz.questions.length}`;
+        $('qStem').textContent = qu.stem;
+        $('qImageBox').classList.add('hidden');
+        const bm = store.bookmarks.includes(qu.id);
+        $('bookmarkBtn').innerHTML = `<i class="fa-${bm ? 'solid' : 'regular'} fa-bookmark"></i> ${bm ? 'Bookmarked' : 'Bookmark'}`;
+        const struck = quiz.struck[i] || [];
+        $('optionsList').innerHTML = qu.options.map((o, k) => {
+            let cls = 'option-btn';
+            if (reveal) { if (k === qu.answer) cls += ' correct'; else if (k === picked) cls += ' incorrect'; }
+            else if (k === picked) cls += ' selected';
+            if (struck.includes(k)) cls += ' eliminated';
+            return `<div class="option-row"><button class="${cls}" data-k="${k}"><span class="option-letter">${'ABCD'[k]}</span><span>${o}</span></button>
+                <button class="strike-btn" data-s="${k}" title="Eliminate option" aria-label="Eliminate option ${'ABCD'[k]}"><i class="fa-solid fa-strikethrough"></i></button></div>`;
+        }).join('');
+        $('optionsList').querySelectorAll('.option-btn').forEach(b => b.onclick = () => answer(+b.dataset.k));
+        $('optionsList').querySelectorAll('.strike-btn').forEach(b => b.onclick = () => {
+            const k = +b.dataset.s, arr = quiz.struck[i] = quiz.struck[i] || [];
+            const at = arr.indexOf(k); at > -1 ? arr.splice(at, 1) : arr.push(k);
+            renderQuestion();
+        });
+        $('explanationBox').classList.toggle('hidden', !reveal);
+        $('explanationText').textContent = qu.explanation;
+        $('prevBtn').disabled = i === 0;
+        $('nextBtn').innerHTML = i === quiz.questions.length - 1 ? 'Finish <i class="fa-solid fa-flag-checkered"></i>' : 'Next <i class="fa-solid fa-chevron-right"></i>';
+        renderPalette();
+    }
+    function renderPalette() {
+        $('paletteGrid').innerHTML = quiz.questions.map((qu, i) => {
+            const a = quiz.answers[i]; let c = 'palette-num';
+            if (i === quiz.current) c += ' current';
+            if (a !== undefined) c += quiz.mode === 'tutor' ? (a === qu.answer ? ' correct' : ' incorrect') : ' answered';
+            if (store.bookmarks.includes(qu.id)) c += ' flagged';
+            return `<button class="${c}" data-i="${i}">${i + 1}</button>`;
+        }).join('');
+        $('paletteGrid').querySelectorAll('.palette-num').forEach(b => b.onclick = () => { quiz.current = +b.dataset.i; renderQuestion(); });
+    }
+    function answer(k) {
+        if (quiz.mode === 'tutor' && quiz.answers[quiz.current] !== undefined) return;
+        quiz.answers[quiz.current] = k;
+        renderQuestion();
+    }
+    window.navigateQuestion = function (d) {
+        const n = quiz.current + d;
+        if (n >= quiz.questions.length) return finishQuiz();
+        if (n < 0) return;
+        quiz.current = n; renderQuestion();
+    };
+    window.toggleBookmark = function () {
+        const id = quiz.questions[quiz.current].id, at = store.bookmarks.indexOf(id);
+        at > -1 ? store.bookmarks.splice(at, 1) : store.bookmarks.push(id);
+        save(); renderQuestion();
+    };
+    window.confirmExitQuiz = function () { if (confirm('Leave this quiz? Your progress will be lost.')) showView('dashboard'); };
+
+    window.finishQuiz = function (timeUp) {
+        if (!quiz) return;
+        stopTimer();
+        const total = quiz.questions.length, per = {};
+        let correct = 0, wrong = 0;
+        quiz.questions.forEach((qu, i) => {
+            const a = quiz.answers[i];
+            per[qu.subject] = per[qu.subject] || { c: 0, t: 0 }; per[qu.subject].t++;
+            if (a === undefined) return;
+            store.attempted++;
+            store.progress[qu.subjectId] = Math.min((store.progress[qu.subjectId] || 0) + 1, ALL_SUBJECTS.find(s => s.id === qu.subjectId).questions.length);
+            if (a === qu.answer) { correct++; store.correct++; per[qu.subject].c++; } else wrong++;
+        });
+        save();
+        quiz.result = { correct, wrong };
+        const pct = Math.round(correct / total * 100);
+        $('scoreCircle').style.setProperty('--pct', pct);
+        $('scorePct').textContent = pct + '%';
+        $('scoreHeading').textContent = pct >= 80 ? 'Excellent Work!' : pct >= 50 ? 'Good Effort!' : 'Keep Practising!';
+        $('scoreSubtext').textContent = (timeUp === true ? 'Time is up. ' : '') + `You scored ${correct} out of ${total}.`;
+        $('resCorrect').textContent = correct; $('resIncorrect').textContent = wrong; $('resSkipped').textContent = total - correct - wrong;
+        $('subjectBreakdown').innerHTML = Object.entries(per).map(([n, v]) => {
+            const p = Math.round(v.c / v.t * 100);
+            return `<div class="sb-row"><div class="sb-head"><span>${n}</span><span>${v.c}/${v.t} (${p}%)</span></div><div class="progress-track"><div class="progress-fill" style="width:${p}%"></div></div></div>`;
+        }).join('');
+        $('reviewIncorrectBtn').classList.toggle('hidden', wrong === 0);
+        showView('results');
+    };
+    window.reviewIncorrectOnly = function () {
+        const bad = quiz.questions.filter((qu, i) => quiz.answers[i] !== undefined && quiz.answers[i] !== qu.answer);
+        if (bad.length) beginQuiz(bad, 'tutor');
+    };
+    window.retakeQuiz = function () { beginQuiz(quiz.questions.slice().sort(() => Math.random() - 0.5), quiz.mode); };
+
+    // ---------- Events ----------
+    $('themeToggle').onclick = () => {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', dark ? 'light' : 'dark');
+        $('themeToggle').innerHTML = `<i class="fa-solid fa-${dark ? 'moon' : 'sun'}"></i>`;
+    };
+    $('hamburgerBtn').onclick = toggleMobileMenu;
+    const onSearch = e => { searchTerm = e.target.value.trim().toLowerCase(); $('subjectSearch').value = $('mobileSearch').value = e.target.value; renderTabs(); renderSubjects(); };
+    $('subjectSearch').oninput = onSearch; $('mobileSearch').oninput = onSearch;
+    $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
+    document.addEventListener('keydown', e => {
+        if ($('quizView').classList.contains('hidden') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+        const k = 'abcd'.indexOf(e.key.toLowerCase());
+        if (k > -1 && e.key.length === 1) answer(k);
+        else if (e.key === 'Enter') navigateQuestion(1);
+    });
+
+    renderDashboard();
+})();
+</script>
 </body>
 </html>
