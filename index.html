@@ -112,6 +112,20 @@ body.collapsed .topbar{left:76px}
 .college-group{margin-bottom:2.2rem}
 .college-group .section-header{margin-bottom:.2rem}
 .college-group .section-header h2{font-size:1.2rem}
+/* Notes placeholder page */
+.placeholder-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem;padding:3.5rem 1.5rem;border:1px dashed var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);margin-top:1rem}
+.placeholder-card i{font-size:2.4rem;color:var(--primary)}
+.placeholder-card h3{margin:0}
+.placeholder-card p{margin:0;color:var(--text-secondary);max-width:430px}
+/* Books page */
+.book-group{margin-bottom:2rem}
+.book-group h3{font-size:1.05rem;margin:0 0 .7rem}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:.9rem}
+.book-card{display:flex;gap:.9rem;padding:1rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-card)}
+.book-card>i{font-size:1.3rem;color:var(--primary);margin-top:.2rem}
+.book-card h4{margin:0 0 .15rem;font-size:1rem}
+.book-authors{margin:0 0 .35rem;font-size:.82rem;color:var(--text-muted);font-weight:700}
+.book-desc{margin:0;font-size:.88rem;color:var(--text-secondary);line-height:1.5}
 .module-tab:hover,.college-pill:hover{border-color:var(--primary);color:var(--primary)}
 .module-tab.active,.college-pill.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
 .tab-count{font-weight:400;font-size:.8rem;opacity:.8}
@@ -311,6 +325,8 @@ body.collapsed .topbar{left:76px}
             <button class="side-link active" data-view="home" onclick="showView('home')"><i class="fa-solid fa-house"></i><span>Home</span></button>
             <button class="side-link" data-view="subjects" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i><span>Subjects</span></button>
             <button class="side-link" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span></button>
+            <button class="side-link" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span></button>
+            <button class="side-link" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span></button>
             <button class="side-link" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
         </nav>
         <div class="side-foot">
@@ -405,7 +421,176 @@ body.collapsed .topbar{left:76px}
             </div>
         </section>
 
-        <!-- VIEW 5: QUIZ ENGINE -->
+        <!-- VIEW 5: NOTES -->
+        <section id="notesView" class="hidden">
+            <div class="section-header">
+                <h2>Notes</h2>
+            </div>
+            <div class="placeholder-card">
+                <i class="fa-solid fa-note-sticky"></i>
+                <h3>Notes are coming soon</h3>
+                <p>Quick revision notes will live here — one tidy place for the points you want to remember.</p>
+                <button class="btn btn-primary" onclick="showView('subjects')">Browse subjects</button>
+            </div>
+        </section>
+
+        <!-- VIEW 6: BOOKS -->
+        <section id="booksView" class="hidden">
+            <div class="section-header">
+                <h2>Books</h2>
+                <span style="font-size:0.88rem; color:var(--text-muted);">Recommended MBBS textbooks</span>
+            </div>
+
+            <div class="book-group">
+                <h3>Biochemistry</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Harper's Illustrated Biochemistry</h4>
+                            <p class="book-authors">Rodwell · Holtzapple · Botham</p>
+                            <p class="book-desc">The standard for metabolism and clinical biochemistry; mechanism-focused, exam-friendly chapters.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Lippincott's Illustrated Reviews: Biochemistry</h4>
+                            <p class="book-authors">Champe · Anderson</p>
+                            <p class="book-desc">Concise review-style text with strong illustrations; great for quick revision.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Satyanarayana's Biochemistry</h4>
+                            <p class="book-authors">Satyanarayana · Chakrapani</p>
+                            <p class="book-desc">Popular, student-friendly textbook with clinical cases and review questions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-group">
+                <h3>Physiology</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Guyton and Hall Textbook of Medical Physiology</h4>
+                            <p class="book-authors">Hall · Hall</p>
+                            <p class="book-desc">The classic depth reference for how the body works; ideal when you want the full explanation.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Ganong's Review of Medical Physiology</h4>
+                            <p class="book-authors">Barrett · Barman · et al.</p>
+                            <p class="book-desc">Tighter review text; good for exam prep after Guyton.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Textbook of Medical Physiology</h4>
+                            <p class="book-authors">Sembulingam · Sembulingam · Nisha</p>
+                            <p class="book-desc">Straightforward, exam-oriented writing widely used in South Asian medical colleges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-group">
+                <h3>Anatomy</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Gray's Anatomy for Students</h4>
+                            <p class="book-authors">Drake · Vogl · Mitchell</p>
+                            <p class="book-desc">Student-focused anatomy with clinical correlates and clear illustrations.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Snell's Clinical Anatomy by Regions</h4>
+                            <p class="book-authors">Wineski</p>
+                            <p class="book-desc">Region-by-region clinical anatomy; strong for viva and clinical questions.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>BD Chaurasia's Human Anatomy (4 volumes)</h4>
+                            <p class="book-authors">B.D. Chaurasia</p>
+                            <p class="book-desc">Upper Limb &amp; Thorax, Abdomen &amp; Pelvis, Head &amp; Neck, Lower Limb — the South Asian student favourite.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Moore's Clinically Oriented Anatomy</h4>
+                            <p class="book-authors">Moore · Dalley · Agur</p>
+                            <p class="book-desc">Clinical scenarios tied to gross anatomy; excellent for boards-style questions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-group">
+                <h3>Embryology</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Langman's Medical Embryology</h4>
+                            <p class="book-authors">Sadler</p>
+                            <p class="book-desc">The standard embryology text; clear staging and clinical correlates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-group">
+                <h3>Histology</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Junqueira's Basic Histology</h4>
+                            <p class="book-authors">Mescher</p>
+                            <p class="book-desc">Core histology with superb micrographs and concise explanations.</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Wheater's Functional Histology</h4>
+                            <p class="book-authors">Young · Heath</p>
+                            <p class="book-desc">Links histology structure to function; great figure legends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-group">
+                <h3>Pathology (foundation)</h3>
+                <div class="book-grid">
+                    <div class="book-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h4>Robbins Basic Pathology</h4>
+                            <p class="book-authors">Kumar · Abbas · Aster</p>
+                            <p class="book-desc">The pathology backbone — start here before Block B clinical sciences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW 7: QUIZ ENGINE -->
         <section id="quizView" class="hidden">
             <div class="quiz-topbar">
                 <div style="display:flex; align-items:center; gap:0.75rem;">
@@ -473,7 +658,7 @@ body.collapsed .topbar{left:76px}
             </div>
         </section>
 
-        <!-- VIEW 6: RESULTS SCREEN -->
+        <!-- VIEW 8: RESULTS SCREEN -->
         <section id="resultsView" class="hidden">
             <div class="results-card">
                 <div class="score-circle-wrap">
@@ -1011,11 +1196,11 @@ body.collapsed .topbar{left:76px}
     $('kmuCols').innerHTML = MODULES.map(m => `
         <div class="kmu-col"><h3>${m.name}</h3><p>${m.desc}</p><p>Papers not added yet</p></div>`).join('');
 
-    const MAIN_VIEWS = ['home', 'subjects', 'papers', 'progress', 'quiz', 'results'];
+    const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'quiz', 'results'];
     window.showView = function (v) {
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
-        if (['home', 'subjects', 'papers', 'progress'].includes(v)) { stopTimer(); renderDashboard(); }
+        if (!['quiz', 'results'].includes(v)) { stopTimer(); renderDashboard(); }
         document.querySelectorAll('.side-link').forEach(b => b.classList.toggle('active', b.dataset.view === v));
         if (window.innerWidth <= 768) { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); }
         window.scrollTo({ top: 0 });
