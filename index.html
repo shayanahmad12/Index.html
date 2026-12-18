@@ -39,7 +39,11 @@ button,input,select{font-family:inherit;color:inherit}
 .nav-inner{width:92%;max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .logo{display:flex;align-items:center;gap:.6rem;font:800 1.3rem var(--display);color:var(--text-primary);background:none;border:0;cursor:pointer}
 .logo i{color:var(--primary)}
-.search-bar{flex:1;max-width:420px;position:relative}
+.nav-links{display:flex;align-items:center;gap:.2rem;flex-shrink:0}
+.nav-link{background:none;border:0;padding:.45rem .72rem;border-radius:99px;font-weight:600;font-size:.9rem;color:var(--text-secondary);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.nav-link:hover{color:var(--primary)}
+.nav-link.active{background:var(--primary-soft);color:var(--primary)}
+.search-bar{flex:1;max-width:420px;position:relative;margin-left:auto}
 .search-bar i{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--text-muted)}
 .search-bar input{width:100%;padding:.65rem 1rem .65rem 2.6rem;border-radius:99px;border:1px solid var(--border-color);background:var(--bg-card);font-size:1rem}
 .nav-actions{display:flex;gap:.6rem}
@@ -219,10 +223,17 @@ button,input,select{font-family:inherit;color:inherit}
  .palette-card{position:static}
  .palette-grid{grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}
 }
+@media(max-width:1100px){
+ .nav-inner>.search-bar{max-width:240px}
+ .nav-link{padding:.4rem .5rem;font-size:.85rem}
+ .nav-inner{gap:.9rem}
+}
 @media(max-width:768px){
  .auth-user{display:none}
  .form-row{grid-template-columns:1fr}
  .nav-inner>.search-bar{display:none}
+ .nav-inner>.nav-links{display:none}
+ .mobile-nav-links{flex-wrap:wrap;justify-content:flex-start;margin-bottom:.75rem;gap:.35rem}
  .hamburger{display:flex}
  .mobile-menu{display:block;position:fixed;top:68px;left:0;width:100%;background:var(--bg-card);border-bottom:1px solid var(--border-color);padding:1rem;z-index:999;box-shadow:var(--shadow-md)}
  .mobile-menu .search-bar{max-width:100%;margin-bottom:.75rem}
@@ -259,10 +270,17 @@ button,input,select{font-family:inherit;color:inherit}
     <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-inner">
-            <button class="logo" onclick="showView('dashboard')">
+            <button class="logo" onclick="showView('home')">
                 <i class="fa-solid fa-stethoscope"></i>
                 <span>MedPrep Pro</span>
             </button>
+
+            <div class="nav-links" id="navLinks">
+                <button class="nav-link active" data-view="home" onclick="showView('home')">Home</button>
+                <button class="nav-link" data-view="subjects" onclick="showView('subjects')">Subjects</button>
+                <button class="nav-link" data-view="papers" onclick="showView('papers')">Past Papers</button>
+                <button class="nav-link" data-view="progress" onclick="showView('progress')">Progress</button>
+            </div>
 
             <div class="search-bar">
                 <i class="fa-solid fa-magnifying-glass"></i>
@@ -285,6 +303,12 @@ button,input,select{font-family:inherit;color:inherit}
 
     <!-- Mobile Dropdown Menu -->
     <div class="mobile-menu hidden" id="mobileMenu">
+        <div class="nav-links mobile-nav-links">
+            <button class="nav-link active" data-view="home" onclick="showView('home'); toggleMobileMenu()">Home</button>
+            <button class="nav-link" data-view="subjects" onclick="showView('subjects'); toggleMobileMenu()">Subjects</button>
+            <button class="nav-link" data-view="papers" onclick="showView('papers'); toggleMobileMenu()">Past Papers</button>
+            <button class="nav-link" data-view="progress" onclick="showView('progress'); toggleMobileMenu()">Progress</button>
+        </div>
         <div class="search-bar">
             <i class="fa-solid fa-magnifying-glass"></i>
             <input type="text" id="mobileSearch" placeholder="Search MBBS subjects...">
@@ -298,8 +322,8 @@ button,input,select{font-family:inherit;color:inherit}
     <!-- Main Content Container -->
     <main class="container">
 
-        <!-- VIEW 1: DASHBOARD -->
-        <section id="dashboardView">
+        <!-- VIEW 1: HOME -->
+        <section id="homeView">
             <div class="hero">
                 <div>
                     <h1>Practise MBBS MCQs until they feel easy</h1>
@@ -312,14 +336,10 @@ button,input,select{font-family:inherit;color:inherit}
                 </div>
                 <div class="sheet" id="trySheet"></div>
             </div>
+        </section>
 
-            <div class="stats-grid">
-                <div class="stat-card"><h3 id="statAttempted">0</h3><p>questions attempted</p></div>
-                <div class="stat-card"><h3 id="statAccuracy">0%</h3><p>accuracy</p></div>
-                <div class="stat-card"><h3 id="statStreak">1 Day</h3><p>study streak</p></div>
-                <div class="stat-card"><h3 id="statBookmarks">0</h3><p>bookmarked</p></div>
-                </div>
-
+        <!-- VIEW 2: SUBJECTS -->
+        <section id="subjectsView" class="hidden">
             <div class="section-header">
                 <h2>Subjects</h2>
                 <span class="section-note" id="libCountLabel"></span>
@@ -335,6 +355,10 @@ button,input,select{font-family:inherit;color:inherit}
             <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Modules"></div>
             <p class="module-desc" id="moduleDesc"></p>
             <div class="subject-grid" id="subjectGrid"></div>
+        </section>
+
+        <!-- VIEW 3: PAST PAPERS -->
+        <section id="papersView" class="hidden">
             <!-- College Past Papers (2023 - 2026) -->
             <div class="section-header">
                 <h2>College past papers</h2>
@@ -353,12 +377,25 @@ button,input,select{font-family:inherit;color:inherit}
             <div class="kmu-cols" id="kmuCols"></div>
         </section>
 
-        <!-- VIEW 2: QUIZ ENGINE -->
+        <!-- VIEW 4: PROGRESS -->
+        <section id="progressView" class="hidden">
+            <div class="section-header">
+                <h2>Progress</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><h3 id="statAttempted">0</h3><p>questions attempted</p></div>
+                <div class="stat-card"><h3 id="statAccuracy">0%</h3><p>accuracy</p></div>
+                <div class="stat-card"><h3 id="statStreak">1 Day</h3><p>study streak</p></div>
+                <div class="stat-card"><h3 id="statBookmarks">0</h3><p>bookmarked</p></div>
+            </div>
+        </section>
+
+        <!-- VIEW 5: QUIZ ENGINE -->
         <section id="quizView" class="hidden">
             <div class="quiz-topbar">
                 <div style="display:flex; align-items:center; gap:0.75rem;">
                     <button class="btn btn-outline btn-sm" onclick="confirmExitQuiz()">
-                        <i class="fa-solid fa-arrow-left"></i> Dashboard
+                        <i class="fa-solid fa-arrow-left"></i> Home
                     </button>
                     <strong id="quizModeLabel">Tutor Mode</strong>
                 </div>
@@ -421,7 +458,7 @@ button,input,select{font-family:inherit;color:inherit}
             </div>
         </section>
 
-        <!-- VIEW 3: RESULTS SCREEN -->
+        <!-- VIEW 6: RESULTS SCREEN -->
         <section id="resultsView" class="hidden">
             <div class="results-card">
                 <div class="score-circle-wrap">
@@ -460,8 +497,8 @@ button,input,select{font-family:inherit;color:inherit}
                     <button class="btn btn-primary" onclick="retakeQuiz()">
                         <i class="fa-solid fa-arrows-rotate"></i> Retake Quiz
                     </button>
-                    <button class="btn btn-outline" onclick="showView('dashboard')">
-                        <i class="fa-solid fa-house"></i> Return to Dashboard
+                    <button class="btn btn-outline" onclick="showView('home')">
+                        <i class="fa-solid fa-house"></i> Return to Home
                     </button>
                 </div>
             </div>
@@ -966,9 +1003,12 @@ button,input,select{font-family:inherit;color:inherit}
     $('kmuCols').innerHTML = MODULES.map(m => `
         <div class="kmu-col"><h3>${m.name}</h3><p>${m.desc}</p><p>Papers not added yet</p></div>`).join('');
 
+    const MAIN_VIEWS = ['home', 'subjects', 'papers', 'progress', 'quiz', 'results'];
     window.showView = function (v) {
-        ['dashboard', 'quiz', 'results'].forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
-        if (v === 'dashboard') { stopTimer(); renderDashboard(); }
+        if (v === 'dashboard') v = 'home'; // legacy callers
+        MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
+        if (['home', 'subjects', 'papers', 'progress'].includes(v)) { stopTimer(); renderDashboard(); }
+        document.querySelectorAll('.nav-link').forEach(b => b.classList.toggle('active', b.dataset.view === v));
         window.scrollTo({ top: 0 });
     };
 
@@ -1140,7 +1180,17 @@ button,input,select{font-family:inherit;color:inherit}
         localStorage.setItem('medprep_theme', t); setTheme(t);
     };
     $('hamburgerBtn').onclick = toggleMobileMenu;
-    const onSearch = e => { searchTerm = e.target.value.trim().toLowerCase(); $('subjectSearch').value = $('mobileSearch').value = e.target.value; renderLibrary(); renderTabs(); renderSubjects(); };
+    const onSearch = e => {
+        searchTerm = e.target.value.trim().toLowerCase();
+        $('subjectSearch').value = $('mobileSearch').value = e.target.value;
+        renderLibrary(); renderTabs(); renderSubjects();
+        // typing in the search bar takes you to the Subjects page
+        if (searchTerm) {
+            const cur = MAIN_VIEWS.find(n => !$(n + 'View').classList.contains('hidden'));
+            if (cur !== 'subjects') showView('subjects');
+            if (!$('mobileMenu').classList.contains('hidden')) $('mobileMenu').classList.add('hidden');
+        }
+    };
     $('subjectSearch').oninput = onSearch; $('mobileSearch').oninput = onSearch;
     $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
     $('fullPaperModal').onclick = e => { if (e.target === $('fullPaperModal')) closeFullPaperModal(); };
