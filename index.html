@@ -342,7 +342,7 @@ button,input,select{font-family:inherit;color:inherit}
                         <button class="btn btn-outline" id="prevBtn" onclick="navigateQuestion(-1)">
                             <i class="fa-solid fa-chevron-left"></i> Previous
                         </button>
-                        <small style="color:var(--text-muted);">Shortcuts: <strong>A–D</strong> to answer, <strong>Enter</strong> for Next</small>
+                        <small style="color:var(--text-muted);">Shortcuts: <strong>A–E</strong> to answer, <strong>Enter</strong> for Next</small>
                         <button class="btn btn-primary" id="nextBtn" onclick="navigateQuestion(1)">
                             Next <i class="fa-solid fa-chevron-right"></i>
                         </button>
@@ -475,6 +475,7 @@ button,input,select{font-family:inherit;color:inherit}
     </div>
 
 <script src="questions.js"></script>
+<script src="bkmc-2025-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -637,6 +638,10 @@ button,input,select{font-family:inherit;color:inherit}
             }))
         )
     );
+    // Real paper: BKMC 2025 Block A (88 MCQs)
+    ALL_COLLEGE_PAPERS.forEach(p => {
+        if (p.id === 'cp-2025-bA-bkmc') { p.questions = BKMC_2025_A; p.name = 'BKMC · Block A paper'; p.real = true; }
+    });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
     const LIBRARY = SUBJECTS.map(s => ({
         id: 'lib-' + s.id, name: s.name, icon: s.icon, year: s.year, topics: s.topics,
@@ -697,7 +702,7 @@ button,input,select{font-family:inherit;color:inherit}
     function renderTry() {
         const x = QUESTIONS.filter(i => !i.image)[tryAt % QUESTIONS.filter(i => !i.image).length];
         $('trySheet').innerHTML = `<h2>${x.stem}</h2>
-            ${x.options.map((o, k) => `<button class="try-opt" data-k="${k}"><span class="option-letter">${'ABCD'[k]}</span><span>${o}</span></button>`).join('')}
+            ${x.options.map((o, k) => `<button class="try-opt" data-k="${k}"><span class="option-letter">${'ABCDE'[k]}</span><span>${o}</span></button>`).join('')}
             <p class="try-note" aria-live="polite"></p>
             <div class="try-foot"><span>${SUBJECTS.find(s => s.id === x.subject).name}</span><button class="btn btn-outline btn-sm">Another question</button></div>`;
         const opts = $('trySheet').querySelectorAll('.try-opt');
@@ -783,7 +788,7 @@ button,input,select{font-family:inherit;color:inherit}
 
         const colObj = COLLEGES.find(c => c.id === activeCollege);
         const papers = ALL_COLLEGE_PAPERS.filter(p => p.yearKey === activeCollegeYear && p.collegeId === activeCollege);
-        $('collegeYearDesc').textContent = `${colObj.full}, ${activeCollegeYear}. These are sample questions for now. Real past papers have not been added yet.`;
+        $('collegeYearDesc').textContent = papers.some(p => p.real) ? `${colObj.full}, ${activeCollegeYear}. Real paper. Answers and explanations were added separately, so check any marked "Check:" against your key.` : `${colObj.full}, ${activeCollegeYear}. These are sample questions for now. Real past papers have not been added yet.`;
         $('collegeCountLabel').textContent = papers.length + (papers.length === 1 ? ' Paper' : ' Papers');
         $('collegePaperGrid').innerHTML = papers.map(p => {
             const done = store.progress[p.id] || 0;
@@ -921,8 +926,8 @@ button,input,select{font-family:inherit;color:inherit}
             if (reveal) { if (k === qu.answer) cls += ' correct'; else if (k === picked) cls += ' incorrect'; }
             else if (k === picked) cls += ' selected';
             if (struck.includes(k)) cls += ' eliminated';
-            return `<div class="option-row"><button class="${cls}" data-k="${k}"><span class="option-letter">${'ABCD'[k]}</span><span>${o}</span></button>
-                <button class="strike-btn" data-s="${k}" title="Eliminate option" aria-label="Eliminate option ${'ABCD'[k]}"><i class="fa-solid fa-strikethrough"></i></button></div>`;
+            return `<div class="option-row"><button class="${cls}" data-k="${k}"><span class="option-letter">${'ABCDE'[k]}</span><span>${o}</span></button>
+                <button class="strike-btn" data-s="${k}" title="Eliminate option" aria-label="Eliminate option ${'ABCDE'[k]}"><i class="fa-solid fa-strikethrough"></i></button></div>`;
         }).join('');
         $('optionsList').querySelectorAll('.option-btn').forEach(b => b.onclick = () => answer(+b.dataset.k));
         $('optionsList').querySelectorAll('.strike-btn').forEach(b => b.onclick = () => {
@@ -1016,7 +1021,7 @@ button,input,select{font-family:inherit;color:inherit}
     document.addEventListener('keydown', e => {
         if ($('quizView').classList.contains('hidden') || !$('configModal').classList.contains('hidden') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
         if (e.key === 'Enter' && e.target.tagName === 'BUTTON') return;
-        const k = 'abcd'.indexOf(e.key.toLowerCase());
+        const k = 'abcde'.indexOf(e.key.toLowerCase());
         if (k > -1 && e.key.length === 1) answer(k);
         else if (e.key === 'Enter') navigateQuestion(1);
     });
