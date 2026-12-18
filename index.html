@@ -109,6 +109,9 @@ body.collapsed .topbar{left:76px}
 .section-note{font-size:.92rem;color:var(--text-muted)}
 .module-tabs,.college-pills{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.9rem}
 .module-tab,.college-pill{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem 1rem;border-radius:99px;border:1px solid var(--border-color);background:var(--bg-card);color:var(--text-secondary);font-weight:700;font-size:.9rem;cursor:pointer}
+.college-group{margin-bottom:2.2rem}
+.college-group .section-header{margin-bottom:.2rem}
+.college-group .section-header h2{font-size:1.2rem}
 .module-tab:hover,.college-pill:hover{border-color:var(--primary);color:var(--primary)}
 .module-tab.active,.college-pill.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
 .tab-count{font-weight:400;font-size:.8rem;opacity:.8}
@@ -374,15 +377,12 @@ body.collapsed .topbar{left:76px}
 
         <!-- VIEW 3: PAST PAPERS -->
         <section id="papersView" class="hidden">
-            <!-- College Past Papers (2023 - 2026) -->
+            <!-- College Past Papers, grouped by college -->
             <div class="section-header">
                 <h2>College past papers</h2>
                 <span style="font-size:0.88rem; color:var(--text-muted);" id="collegeCountLabel"></span>
             </div>
-            <div class="module-tabs" id="collegeYearTabs" role="tablist" aria-label="College Past Paper Years"></div>
-            <div class="college-pills" id="collegeNameTabs" role="tablist" aria-label="Colleges"></div>
-            <p class="module-desc" id="collegeYearDesc"></p>
-            <div class="subject-grid" id="collegePaperGrid"></div>
+            <div id="collegePapersByCollege"></div>
 
             <!-- KMU Past Papers -->
             <div class="section-header">
@@ -838,8 +838,7 @@ body.collapsed .topbar{left:76px}
     const qid = (sid, i) => sid + ':' + i;
 
     let activeModule = MODULES[0].id;
-    let activeCollegeYear = COLLEGE_PAPERS[0].year;
-    let activeCollege = COLLEGES[0].id;
+
     let searchTerm = '';
     let cfgScope = 'ALL', cfgMode = 'tutor';
     let quiz = null, timerId = null;
@@ -946,39 +945,33 @@ body.collapsed .topbar{left:76px}
     }
 
     function renderCollegePapers() {
-        $('collegeYearTabs').innerHTML = COLLEGE_PAPERS.map(y => `
-            <button class="module-tab ${y.year === activeCollegeYear ? 'active' : ''}" role="tab" aria-selected="${y.year === activeCollegeYear}" data-year="${y.year}">
-                ${y.year} <span class="tab-count">${COLLEGES.length} Colleges</span>
-            </button>`).join('');
-        $('collegeYearTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
-            activeCollegeYear = b.dataset.year;
-            renderCollegePapers();
-        });
-
-        $('collegeNameTabs').innerHTML = COLLEGES.map(col => `
-            <button class="college-pill ${col.id === activeCollege ? 'active' : ''}" role="tab" aria-selected="${col.id === activeCollege}" data-college="${col.id}" title="${col.full}">
-                ${col.name}
-            </button>`).join('');
-        $('collegeNameTabs').querySelectorAll('.college-pill').forEach(b => b.onclick = () => {
-            activeCollege = b.dataset.college;
-            renderCollegePapers();
-        });
-
-        const colObj = COLLEGES.find(c => c.id === activeCollege);
-        const papers = ALL_COLLEGE_PAPERS.filter(p => p.yearKey === activeCollegeYear && p.collegeId === activeCollege);
-        $('collegeYearDesc').textContent = papers.some(p => p.real) ? `${colObj.full}, ${activeCollegeYear}. Real paper. If an explanation starts with "Check:", Claude added that answer, so verify it against your key.` : `${colObj.full}, ${activeCollegeYear}. These are sample questions for now. Real past papers have not been added yet.`;
-        $('collegeCountLabel').textContent = papers.length + (papers.length === 1 ? ' Paper' : ' Papers');
-        $('collegePaperGrid').innerHTML = papers.map(p => {
-            const done = store.progress[p.id] || 0;
-            const pct = Math.round(done / p.questions.length * 100);
+        const total = ALL_COLLEGE_PAPERS.length;
+        $('collegeCountLabel').textContent = total + (total === 1 ? ' Paper' : ' Papers');
+        // One section per college; its papers from all years (newest first), blocks in order
+        $('collegePapersByCollege').innerHTML = COLLEGES.map(col => {
+            const papers = ALL_COLLEGE_PAPERS
+                .filter(p => p.collegeId === col.id)
+                .sort((a, b) => b.yearKey.localeCompare(a.yearKey) || a.id.localeCompare(b.id));
+            if (!papers.length) return '';
             return `
-            <div class="subject-card" tabindex="0" role="button" data-paper="${p.id}">
-                <div class="subject-icon"><i class="fa-solid ${p.icon}"></i></div>
-                <div><h3>${p.name}</h3><p class="subject-meta">${p.questions.length} MCQs, ${done} done</p></div>
-                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            <div class="college-group">
+                <div class="section-header college-group-head">
+                    <h2>${col.name}</h2>
+                    <span class="section-note" title="${col.full}">${papers.length} ${papers.length === 1 ? 'Paper' : 'Papers'}</span>
+                </div>
+                <div class="subject-grid">${papers.map(p => {
+                    const done = store.progress[p.id] || 0;
+                    const pct = Math.round(done / p.questions.length * 100);
+                    return `
+                    <div class="subject-card" tabindex="0" role="button" data-paper="${p.id}">
+                        <div class="subject-icon"><i class="fa-solid ${p.icon}"></i></div>
+                        <div><h3>${p.name}</h3><p class="subject-meta">${p.yearKey} · ${p.questions.length} MCQs, ${done} done</p></div>
+                        <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+                    </div>`;
+                }).join('')}</div>
             </div>`;
         }).join('');
-        $('collegePaperGrid').querySelectorAll('.subject-card').forEach(c => {
+        $('collegePapersByCollege').querySelectorAll('.subject-card').forEach(c => {
             const open = () => openConfigModal(c.dataset.paper);
             c.onclick = open;
             c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
