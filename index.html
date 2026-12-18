@@ -577,6 +577,7 @@ button,input,select{font-family:inherit;color:inherit}
 <script src="kmc-2025-block-a.js"></script>
 <script src="kgmc-2023-block-a.js"></script>
 <script src="rmc-2023-block-a.js"></script>
+<script src="kgmc-2024-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -747,7 +748,8 @@ button,input,select{font-family:inherit;color:inherit}
         'cp-2023-bA-kmc': KMC_2023_A,
         'cp-2025-bA-kmc': KMC_2025_A,
         'cp-2023-bA-kgmc': KGMC_2023_A,
-        'cp-2023-bA-rmc': RMC_2023_A
+        'cp-2023-bA-rmc': RMC_2023_A,
+        'cp-2024-bA-kgmc': KGMC_2024_A
     };
     ALL_COLLEGE_PAPERS.forEach(p => {
         if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · Block A paper'; p.real = true; }
