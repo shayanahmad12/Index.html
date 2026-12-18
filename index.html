@@ -179,6 +179,9 @@ button,input,select{font-family:inherit;color:inherit}
 .sb-head{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;font-weight:700;margin-bottom:.3rem}
 .result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem}
 
+.modal-overlay.gate{background:var(--band)}
+.modal-overlay.loading .modal-box{visibility:hidden}
+.gate-tagline{color:var(--text-secondary);margin:-.5rem 0 1rem}
 .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;background:var(--bg-hover);padding:.3rem;border-radius:99px;margin-bottom:1.1rem}
 .auth-tab{border:0;background:none;padding:.5rem;border-radius:99px;font-weight:700;cursor:pointer}
 .auth-tab.active{background:var(--bg-card);color:var(--primary);box-shadow:var(--shadow-md)}
@@ -480,8 +483,9 @@ button,input,select{font-family:inherit;color:inherit}
         <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="authTitle">
             <div class="modal-header">
                 <h3 id="authTitle">Create your account</h3>
-                <button class="icon-btn" onclick="closeAuth()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                <button class="icon-btn" id="authClose" onclick="closeAuth()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
             </div>
+            <p class="gate-tagline hidden" id="authTagline">Sign up free to practise MBBS MCQs with explanations. Already have an account? Use the Log in tab.</p>
             <div class="auth-tabs" role="tablist">
                 <button type="button" class="auth-tab active" id="tabSignup" onclick="openAuth('signup')">Sign up</button>
                 <button type="button" class="auth-tab" id="tabLogin" onclick="openAuth('login')">Log in</button>
@@ -1097,9 +1101,22 @@ button,input,select{font-family:inherit;color:inherit}
         $('authModal').classList.remove('hidden');
         setTimeout(() => $(signup ? 'suName' : 'liEmail').focus(), 0);
     };
-    window.closeAuth = () => $('authModal').classList.add('hidden');
-    $('authModal').onclick = e => { if (e.target === $('authModal')) closeAuth(); };
+    let gated = false;
+    window.closeAuth = () => { if (!gated) $('authModal').classList.add('hidden'); };
+    // Require an account: cover the site and lock everything behind it until the user is signed in
+    function setGate(on) {
+        gated = on;
+        $('authModal').classList.toggle('gate', on);
+        $('authClose').classList.toggle('hidden', on);
+        $('authTagline').classList.toggle('hidden', !on);
+        document.querySelector('.navbar').inert = on;
+        document.querySelector('main').inert = on;
+        $('mobileMenu').classList.add('hidden');
+        if (on) openAuth($('tabLogin').classList.contains('active') ? 'login' : 'signup');
+        else $('authModal').classList.add('hidden');
+    }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAuth(); });
+    $('authModal').onclick = e => { if (e.target === $('authModal')) closeAuth(); };
 
     function showUser(user) {
         const name = user && user.user_metadata && user.user_metadata.full_name;
@@ -1107,6 +1124,7 @@ button,input,select{font-family:inherit;color:inherit}
         $('logoutBtn').classList.toggle('hidden', !user);
         $('authUser').classList.toggle('hidden', !user);
         $('authUser').textContent = user ? (name || user.email) : '';
+        if (sb) setGate(!user);
     }
     const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = on ? 'Please wait...' : label; };
 
@@ -1125,7 +1143,7 @@ button,input,select{font-family:inherit;color:inherit}
         });
         busy($('suBtn'), false, 'Create account');
         if (error) return msg(error.message, 'error');
-        if (data.session) { showUser(data.user); closeAuth(); }
+        if (data.session) showUser(data.user);
         else msg('Account created. Open the email we sent you and confirm your address, then log in.', 'ok');
     };
     $('loginForm').onsubmit = async e => {
@@ -1135,11 +1153,15 @@ button,input,select{font-family:inherit;color:inherit}
         const { data, error } = await sb.auth.signInWithPassword({ email: $('liEmail').value.trim(), password: $('liPass').value });
         busy($('liBtn'), false, 'Log in');
         if (error) return msg(error.message, 'error');
-        showUser(data.user); closeAuth();
+        showUser(data.user);
     };
     $('logoutBtn').onclick = async () => { if (sb) await sb.auth.signOut(); showUser(null); };
     if (sb) {
-        sb.auth.getSession().then(({ data }) => showUser(data.session && data.session.user));
+        // Hide the form until we know whether this visitor is already signed in
+        $('authModal').classList.add('loading');
+        setGate(true);
+        sb.auth.getSession().then(({ data }) => { $('authModal').classList.remove('loading'); showUser(data.session && data.session.user); })
+            .catch(() => $('authModal').classList.remove('loading'));
         sb.auth.onAuthStateChange((_e, s) => showUser(s && s.user));
     }
 
