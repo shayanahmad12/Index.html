@@ -744,8 +744,16 @@ button,input,select{font-family:inherit;color:inherit}
         if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · Block A paper'; p.real = true; }
     });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
+    // Which study-year tab each subject appears under
+    const LIB_YEARS = ['2nd Year', '3rd Year', '4th Year', 'Final Year'];
+    const LIB_YEAR = {
+        anatomy: '2nd Year', physiology: '2nd Year', biochemistry: '2nd Year',
+        pathology: '3rd Year', pharmacology: '3rd Year', microbiology: '3rd Year', forensic: '3rd Year',
+        community: '4th Year', ophthalmology: '4th Year', ent: '4th Year',
+        medicine: 'Final Year', surgery: 'Final Year'
+    };
     const LIBRARY = SUBJECTS.map(s => ({
-        id: 'lib-' + s.id, name: s.name, icon: s.icon, year: s.year, topics: s.topics,
+        id: 'lib-' + s.id, name: s.name, icon: s.icon, year: LIB_YEAR[s.id] || s.year, topics: s.topics,
         moduleId: 'lib', moduleName: s.year,
         questions: QUESTIONS.filter(x => x.subject === s.id).map(x => Object.assign({}, x, { subject: s.name }))
     }));
@@ -753,7 +761,7 @@ button,input,select{font-family:inherit;color:inherit}
     ALL_SUBJECTS.unshift(...LIBRARY);
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
-    let activeLibYear = 'All';
+    let activeLibYear = LIB_YEARS[0];
     const KEY = 'medprep_state_v2';
     const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [] }, JSON.parse(localStorage.getItem(KEY) || '{}'));
     const save = () => localStorage.setItem(KEY, JSON.stringify(store));
@@ -776,7 +784,7 @@ button,input,select{font-family:inherit;color:inherit}
         });
     }
     function renderLibrary() {
-        const years = ['All', ...new Set(LIBRARY.map(s => s.year))];
+        const years = LIB_YEARS;
         $('libTabs').innerHTML = years.map(y => `<button class="module-tab ${y === activeLibYear && !searchTerm ? 'active' : ''}" data-y="${y}">${y}</button>`).join('');
         $('libTabs').querySelectorAll('button').forEach(b => b.onclick = () => {
             activeLibYear = b.dataset.y; searchTerm = '';
@@ -785,7 +793,7 @@ button,input,select{font-family:inherit;color:inherit}
         });
         const list = LIBRARY.filter(s => searchTerm
             ? (s.name + ' ' + s.year + ' ' + s.topics.join(' ')).toLowerCase().includes(searchTerm)
-            : activeLibYear === 'All' || s.year === activeLibYear);
+            : s.year === activeLibYear);
         $('libCountLabel').textContent = list.reduce((n, s) => n + s.questions.length, 0) + ' questions';
         $('libGrid').innerHTML = list.length ? list.map(s => {
             const done = store.progress[s.id] || 0;
@@ -1115,7 +1123,7 @@ button,input,select{font-family:inherit;color:inherit}
         localStorage.setItem('medprep_theme', t); setTheme(t);
     };
     $('hamburgerBtn').onclick = toggleMobileMenu;
-    const onSearch = e => { searchTerm = e.target.value.trim().toLowerCase(); $('subjectSearch').value = $('mobileSearch').value = e.target.value; renderTabs(); renderSubjects(); };
+    const onSearch = e => { searchTerm = e.target.value.trim().toLowerCase(); $('subjectSearch').value = $('mobileSearch').value = e.target.value; renderLibrary(); renderTabs(); renderSubjects(); };
     $('subjectSearch').oninput = onSearch; $('mobileSearch').oninput = onSearch;
     $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
     $('fullPaperModal').onclick = e => { if (e.target === $('fullPaperModal')) closeFullPaperModal(); };
