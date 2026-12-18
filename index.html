@@ -27,7 +27,8 @@
  --success:#58CB92;--error:#F28580;--warning:#F0B65A;--band:#0A332F;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--body);background:var(--bg-main);color:var(--text-primary);line-height:1.6;min-height:100vh;padding-top:68px}
+body{font-family:var(--body);background:var(--bg-main);color:var(--text-primary);line-height:1.6;min-height:100vh;padding-top:64px;padding-left:264px;transition:padding-left .2s}
+body.collapsed{padding-left:76px}
 h1,h2,h3,h4{font-family:var(--display);font-weight:700;line-height:1.2}
 h2{font-size:1.55rem;letter-spacing:-.01em}
 button,input,select{font-family:inherit;color:inherit}
@@ -35,21 +36,40 @@ button,input,select{font-family:inherit;color:inherit}
 .hidden{display:none!important}
 .container{width:92%;max-width:1160px;margin:0 auto;padding:1.5rem 0 4rem}
 
-.navbar{position:fixed;inset:0 0 auto 0;height:68px;background:var(--bg-glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border-color);z-index:1000;display:flex;align-items:center}
-.nav-inner{width:92%;max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
-.logo{display:flex;align-items:center;gap:.6rem;font:800 1.3rem var(--display);color:var(--text-primary);background:none;border:0;cursor:pointer}
-.logo i{color:var(--primary)}
-.nav-links{display:flex;align-items:center;gap:.2rem;flex-shrink:0}
-.nav-link{background:none;border:0;padding:.45rem .72rem;border-radius:99px;font-weight:600;font-size:.9rem;color:var(--text-secondary);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
-.nav-link:hover{color:var(--primary)}
-.nav-link.active{background:var(--primary-soft);color:var(--primary)}
-.search-bar{flex:1;max-width:420px;position:relative;margin-left:auto}
+/* ---------- Left sidebar ---------- */
+.sidebar{position:fixed;inset:0 auto 0 0;width:264px;background:var(--bg-card);border-right:1px solid var(--border-color);display:flex;flex-direction:column;z-index:1000;transition:width .2s,transform .2s}
+body.collapsed .sidebar{width:76px}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:1rem .9rem .6rem}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.15rem var(--display);color:var(--text-primary);background:none;border:0;cursor:pointer;text-align:left;min-width:0}
+.logo i{color:var(--primary);font-size:1.25rem}
+.logo-copy{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap;overflow:hidden}
+.logo-copy small{font:600 .62rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+body.collapsed .logo-copy,body.collapsed .side-link span,body.collapsed .account-card{display:none}
+body.collapsed .side-head{justify-content:center;padding-inline:.5rem}
+body.collapsed .side-collapse{display:none}
+body.collapsed .side-link{justify-content:center;padding-inline:0}
+body.collapsed .side-foot{align-items:center}
+.side-collapse{width:32px;height:32px}
+.side-nav{display:flex;flex-direction:column;gap:.25rem;padding:.5rem .75rem}
+.side-link{display:flex;align-items:center;gap:.75rem;width:100%;padding:.68rem .85rem;border:0;border-radius:var(--radius-md);background:none;font-weight:600;font-size:.95rem;color:var(--text-secondary);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s;text-align:left}
+.side-link i{width:20px;font-size:1rem;text-align:center;flex-shrink:0}
+.side-link:hover{background:var(--primary-soft);color:var(--primary)}
+.side-link.active{background:var(--primary-soft);color:var(--primary)}
+.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:.7rem;padding:.9rem}
+.account-card{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.7rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-main)}
+.account-card .auth-user{flex:1;min-width:0}
+.side-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:999}
+.side-backdrop.show{display:block}
+/* ---------- Slim top bar ---------- */
+.topbar{position:fixed;top:0;right:0;left:264px;height:64px;display:flex;align-items:center;gap:1rem;padding:0 1.6rem;background:var(--bg-glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border-color);z-index:998}
+body.collapsed .topbar{left:76px}
+.topbar .search-bar{flex:1;max-width:560px;margin:0}
+.search-bar{flex:1;max-width:420px;position:relative}
 .search-bar i{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--text-muted)}
 .search-bar input{width:100%;padding:.65rem 1rem .65rem 2.6rem;border-radius:99px;border:1px solid var(--border-color);background:var(--bg-card);font-size:1rem}
-.nav-actions{display:flex;gap:.6rem}
 .icon-btn{width:40px;height:40px;flex-shrink:0;border-radius:50%;border:1px solid var(--border-color);background:var(--bg-card);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .icon-btn:hover{border-color:var(--primary);color:var(--primary)}
-.hamburger,.mobile-menu{display:none}
+.hamburger{display:none}
 
 .btn{padding:.72rem 1.3rem;border-radius:99px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem}
 .btn:disabled{opacity:.4;cursor:default}
@@ -224,19 +244,25 @@ button,input,select{font-family:inherit;color:inherit}
  .palette-grid{grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}
 }
 @media(max-width:1100px){
- .nav-inner>.search-bar{max-width:240px}
- .nav-link{padding:.4rem .5rem;font-size:.85rem}
- .nav-inner{gap:.9rem}
+ .topbar{padding:0 1rem;gap:.7rem}
+ .topbar .search-bar{max-width:320px}
 }
 @media(max-width:768px){
- .auth-user{display:none}
  .form-row{grid-template-columns:1fr}
- .nav-inner>.search-bar{display:none}
- .nav-inner>.nav-links{display:none}
- .mobile-nav-links{flex-wrap:wrap;justify-content:flex-start;margin-bottom:.75rem;gap:.35rem}
+ body{padding-left:0}
+ .sidebar{width:270px;transform:translateX(-100%);box-shadow:var(--shadow-md)}
+ .sidebar.open{transform:none}
+ .side-backdrop.show{display:block}
+ .topbar{left:0}
+ .side-collapse{display:none}
  .hamburger{display:flex}
- .mobile-menu{display:block;position:fixed;top:68px;left:0;width:100%;background:var(--bg-card);border-bottom:1px solid var(--border-color);padding:1rem;z-index:999;box-shadow:var(--shadow-md)}
- .mobile-menu .search-bar{max-width:100%;margin-bottom:.75rem}
+ body.collapsed .sidebar{width:270px}
+ body.collapsed .logo-copy{display:flex}
+ body.collapsed .side-link span{display:inline}
+ body.collapsed .account-card{display:flex}
+ body.collapsed .side-link{justify-content:flex-start;padding-inline:.85rem}
+ body.collapsed .side-head{justify-content:space-between;padding-inline:.9rem}
+ body.collapsed .side-foot{align-items:stretch}
  .stats-grid{grid-template-columns:1fr 1fr}
  .stat-card:nth-child(3){border-left:0}
  .stat-card:nth-child(n+3){border-top:1px solid var(--border-color)}
@@ -267,57 +293,46 @@ button,input,select{font-family:inherit;color:inherit}
     </div>
     <script>setTimeout(function(){var s=document.getElementById('splash');if(s)s.remove()},8000)</script>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="nav-inner">
-            <button class="logo" onclick="showView('home')">
+    <!-- Left sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="side-head">
+            <button class="logo" onclick="showView('home')" title="MedPrep Pro — Home">
                 <i class="fa-solid fa-stethoscope"></i>
-                <span>MedPrep Pro</span>
+                <span class="logo-copy">MedPrep Pro<small>MBBS MCQ practice</small></span>
             </button>
-
-            <div class="nav-links" id="navLinks">
-                <button class="nav-link active" data-view="home" onclick="showView('home')">Home</button>
-                <button class="nav-link" data-view="subjects" onclick="showView('subjects')">Subjects</button>
-                <button class="nav-link" data-view="papers" onclick="showView('papers')">Past Papers</button>
-                <button class="nav-link" data-view="progress" onclick="showView('progress')">Progress</button>
-            </div>
-
-            <div class="search-bar">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" id="subjectSearch" placeholder="Search MBBS subjects or modules...">
-            </div>
-
-            <div class="nav-actions">
+            <button class="icon-btn side-collapse" id="collapseBtn" title="Collapse sidebar">
+                <i class="fa-solid fa-angles-left"></i>
+            </button>
+        </div>
+        <nav class="side-nav" id="sideLinks" aria-label="Main">
+            <button class="side-link active" data-view="home" onclick="showView('home')"><i class="fa-solid fa-house"></i><span>Home</span></button>
+            <button class="side-link" data-view="subjects" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i><span>Subjects</span></button>
+            <button class="side-link" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span></button>
+            <button class="side-link" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
+        </nav>
+        <div class="side-foot">
+            <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <div class="account-card" id="accountCard">
                 <span class="auth-user hidden" id="authUser"></span>
                 <button class="btn btn-primary btn-sm" id="authOpenBtn" onclick="openAuth('signup')">Sign up</button>
                 <button class="btn btn-outline btn-sm hidden" id="logoutBtn">Log out</button>
-                <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-                <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu">
-                    <i class="fa-solid fa-bars"></i>
-                </button>
             </div>
         </div>
-    </nav>
+    </aside>
+    <div class="side-backdrop" id="sideBackdrop"></div>
 
-    <!-- Mobile Dropdown Menu -->
-    <div class="mobile-menu hidden" id="mobileMenu">
-        <div class="nav-links mobile-nav-links">
-            <button class="nav-link active" data-view="home" onclick="showView('home'); toggleMobileMenu()">Home</button>
-            <button class="nav-link" data-view="subjects" onclick="showView('subjects'); toggleMobileMenu()">Subjects</button>
-            <button class="nav-link" data-view="papers" onclick="showView('papers'); toggleMobileMenu()">Past Papers</button>
-            <button class="nav-link" data-view="progress" onclick="showView('progress'); toggleMobileMenu()">Progress</button>
-        </div>
+    <!-- Slim top bar -->
+    <header class="topbar" id="topbar">
+        <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
         <div class="search-bar">
             <i class="fa-solid fa-magnifying-glass"></i>
-            <input type="text" id="mobileSearch" placeholder="Search MBBS subjects...">
+            <input type="text" id="subjectSearch" placeholder="Search MBBS subjects or modules...">
         </div>
-        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <button class="btn btn-primary btn-sm" onclick="openConfigModal('ALL'); toggleMobileMenu()">Random Quiz</button>
-            <button class="btn btn-warning btn-sm" onclick="startBookmarksQuiz(); toggleMobileMenu()">Bookmarks</button>
-        </div>
-    </div>
+    </header>
 
     <!-- Main Content Container -->
     <main class="container">
@@ -842,7 +857,7 @@ button,input,select{font-family:inherit;color:inherit}
         $('libTabs').innerHTML = years.map(y => `<button class="module-tab ${y === activeLibYear && !searchTerm ? 'active' : ''}" data-y="${y}">${y}</button>`).join('');
         $('libTabs').querySelectorAll('button').forEach(b => b.onclick = () => {
             activeLibYear = b.dataset.y; searchTerm = '';
-            $('subjectSearch').value = $('mobileSearch').value = '';
+            $('subjectSearch').value = '';
             renderDashboard();
         });
         const list = LIBRARY.filter(s => searchTerm
@@ -885,7 +900,7 @@ button,input,select{font-family:inherit;color:inherit}
             </button>`).join('');
         $('moduleTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
             activeModule = b.dataset.module; searchTerm = '';
-            $('subjectSearch').value = ''; $('mobileSearch').value = '';
+            $('subjectSearch').value = '';
             renderDashboard();
         });
     }
@@ -1008,7 +1023,8 @@ button,input,select{font-family:inherit;color:inherit}
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
         if (['home', 'subjects', 'papers', 'progress'].includes(v)) { stopTimer(); renderDashboard(); }
-        document.querySelectorAll('.nav-link').forEach(b => b.classList.toggle('active', b.dataset.view === v));
+        document.querySelectorAll('.side-link').forEach(b => b.classList.toggle('active', b.dataset.view === v));
+        if (window.innerWidth <= 768) { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); }
         window.scrollTo({ top: 0 });
     };
 
@@ -1052,7 +1068,16 @@ button,input,select{font-family:inherit;color:inherit}
         }).filter(Boolean);
         if (pool.length) beginQuiz(pool, store.last.mode);
     };
-    window.toggleMobileMenu = () => $('mobileMenu').classList.toggle('hidden');
+    window.toggleMobileMenu = () => {
+        $('sidebar').classList.toggle('open');
+        $('sideBackdrop').classList.toggle('show', $('sidebar').classList.contains('open'));
+    };
+    $('sideBackdrop').onclick = () => { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); };
+    $('collapseBtn').onclick = () => {
+        document.body.classList.toggle('collapsed');
+        $('collapseBtn').querySelector('i').className =
+            document.body.classList.contains('collapsed') ? 'fa-solid fa-angles-right' : 'fa-solid fa-angles-left';
+    };
 
     // ---------- Quiz engine ----------
     function beginQuiz(questions, mode) {
@@ -1182,16 +1207,15 @@ button,input,select{font-family:inherit;color:inherit}
     $('hamburgerBtn').onclick = toggleMobileMenu;
     const onSearch = e => {
         searchTerm = e.target.value.trim().toLowerCase();
-        $('subjectSearch').value = $('mobileSearch').value = e.target.value;
+        $('subjectSearch').value = e.target.value;
         renderLibrary(); renderTabs(); renderSubjects();
         // typing in the search bar takes you to the Subjects page
         if (searchTerm) {
             const cur = MAIN_VIEWS.find(n => !$(n + 'View').classList.contains('hidden'));
             if (cur !== 'subjects') showView('subjects');
-            if (!$('mobileMenu').classList.contains('hidden')) $('mobileMenu').classList.add('hidden');
         }
     };
-    $('subjectSearch').oninput = onSearch; $('mobileSearch').oninput = onSearch;
+    $('subjectSearch').oninput = onSearch;
     $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
     $('fullPaperModal').onclick = e => { if (e.target === $('fullPaperModal')) closeFullPaperModal(); };
     document.addEventListener('keydown', e => {
@@ -1233,9 +1257,10 @@ button,input,select{font-family:inherit;color:inherit}
         $('authModal').classList.toggle('gate', on);
         $('authClose').classList.toggle('hidden', on);
         $('authTagline').classList.toggle('hidden', !on);
-        document.querySelector('.navbar').inert = on;
+        document.querySelector('.sidebar').inert = on;
+        document.querySelector('.topbar').inert = on;
         document.querySelector('main').inert = on;
-        $('mobileMenu').classList.add('hidden');
+        $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show');
         if (on) openAuth($('tabLogin').classList.contains('active') ? 'login' : 'signup');
         else $('authModal').classList.add('hidden');
     }
