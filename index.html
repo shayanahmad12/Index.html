@@ -179,6 +179,16 @@ button,input,select{font-family:inherit;color:inherit}
 .sb-head{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;font-weight:700;margin-bottom:.3rem}
 .result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem}
 
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;background:var(--bg-hover);padding:.3rem;border-radius:99px;margin-bottom:1.1rem}
+.auth-tab{border:0;background:none;padding:.5rem;border-radius:99px;font-weight:700;cursor:pointer}
+.auth-tab.active{background:var(--bg-card);color:var(--primary);box-shadow:var(--shadow-md)}
+.form-group input{width:100%;padding:.7rem;border-radius:var(--radius-sm);border:1px solid var(--border-color);background:var(--bg-main);font-size:1rem}
+.form-hint{font-size:.82rem;color:var(--text-muted);margin-top:.3rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.auth-msg{font-size:.92rem;margin-top:.9rem;padding:.7rem .9rem;border-radius:var(--radius-sm)}
+.auth-msg.error{background:var(--error-soft);color:var(--error)}
+.auth-msg.ok{background:var(--success-soft);color:var(--success)}
+.auth-user{font-size:.9rem;font-weight:700;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:920px){
  .hero{grid-template-columns:1fr}
  .quiz-layout{grid-template-columns:minmax(0,1fr)}
@@ -186,6 +196,8 @@ button,input,select{font-family:inherit;color:inherit}
  .palette-grid{grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}
 }
 @media(max-width:768px){
+ .auth-user{display:none}
+ .form-row{grid-template-columns:1fr}
  .nav-inner>.search-bar{display:none}
  .hamburger{display:flex}
  .mobile-menu{display:block;position:fixed;top:68px;left:0;width:100%;background:var(--bg-card);border-bottom:1px solid var(--border-color);padding:1rem;z-index:999;box-shadow:var(--shadow-md)}
@@ -215,6 +227,9 @@ button,input,select{font-family:inherit;color:inherit}
             </div>
 
             <div class="nav-actions">
+                <span class="auth-user hidden" id="authUser"></span>
+                <button class="btn btn-primary btn-sm" id="authOpenBtn" onclick="openAuth('signup')">Sign up</button>
+                <button class="btn btn-outline btn-sm hidden" id="logoutBtn">Log out</button>
                 <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
                     <i class="fa-solid fa-moon"></i>
                 </button>
@@ -460,6 +475,41 @@ button,input,select{font-family:inherit;color:inherit}
         </div>
     </div>
 
+    <!-- Sign up / Log in Modal -->
+    <div class="modal-overlay hidden" id="authModal">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+            <div class="modal-header">
+                <h3 id="authTitle">Create your account</h3>
+                <button class="icon-btn" onclick="closeAuth()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="auth-tabs" role="tablist">
+                <button type="button" class="auth-tab active" id="tabSignup" onclick="openAuth('signup')">Sign up</button>
+                <button type="button" class="auth-tab" id="tabLogin" onclick="openAuth('login')">Log in</button>
+            </div>
+
+            <form id="signupForm" novalidate>
+                <div class="form-group"><label for="suName">Full name</label><input id="suName" autocomplete="name" required></div>
+                <div class="form-group"><label for="suEmail">Email</label><input id="suEmail" type="email" autocomplete="email" required></div>
+                <div class="form-group"><label for="suPass">Password</label><input id="suPass" type="password" minlength="8" autocomplete="new-password" required><p class="form-hint">At least 8 characters.</p></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="suYear">MBBS year</label>
+                        <select id="suYear" required><option value="">Choose</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Final Year</option></select></div>
+                    <div class="form-group"><label for="suCollege">College</label>
+                        <select id="suCollege" required><option value="">Choose</option><option>KMC</option><option>KGMC</option><option>NWSM</option><option>GMC</option><option>BKMC</option><option>Other</option></select></div>
+                </div>
+                <div class="form-group"><label for="suWa">WhatsApp number</label><input id="suWa" type="tel" inputmode="tel" autocomplete="tel" placeholder="+92 300 1234567" required></div>
+                <button class="btn btn-primary" style="width:100%" type="submit" id="suBtn">Create account</button>
+            </form>
+
+            <form id="loginForm" class="hidden" novalidate>
+                <div class="form-group"><label for="liEmail">Email</label><input id="liEmail" type="email" autocomplete="email" required></div>
+                <div class="form-group"><label for="liPass">Password</label><input id="liPass" type="password" autocomplete="current-password" required></div>
+                <button class="btn btn-primary" style="width:100%" type="submit" id="liBtn">Log in</button>
+            </form>
+            <p class="auth-msg hidden" id="authMsg" role="alert"></p>
+        </div>
+    </div>
+
     <!-- Full Paper Viewer Modal -->
     <div class="modal-overlay hidden" id="fullPaperModal">
         <div class="modal-box" style="max-width: 780px; max-height: 88vh; overflow-y: auto;">
@@ -474,6 +524,8 @@ button,input,select{font-family:inherit;color:inherit}
         </div>
     </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="questions.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
 <script src="kmc-2024-block-a.js"></script>
@@ -1030,6 +1082,66 @@ button,input,select{font-family:inherit;color:inherit}
         if (k > -1 && e.key.length === 1) answer(k);
         else if (e.key === 'Enter') navigateQuestion(1);
     });
+
+    // ---------- Accounts (Supabase) ----------
+    const sb = (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+    const msg = (text, kind) => { const m = $('authMsg'); m.textContent = text || ''; m.className = 'auth-msg ' + (kind || '') + (text ? '' : ' hidden'); };
+    window.openAuth = function (mode) {
+        const signup = mode !== 'login';
+        $('authTitle').textContent = signup ? 'Create your account' : 'Welcome back';
+        $('signupForm').classList.toggle('hidden', !signup);
+        $('loginForm').classList.toggle('hidden', signup);
+        $('tabSignup').classList.toggle('active', signup);
+        $('tabLogin').classList.toggle('active', !signup);
+        msg(sb ? '' : 'Accounts are not switched on yet. The site owner still needs to add the Supabase keys.', sb ? '' : 'error');
+        $('authModal').classList.remove('hidden');
+        setTimeout(() => $(signup ? 'suName' : 'liEmail').focus(), 0);
+    };
+    window.closeAuth = () => $('authModal').classList.add('hidden');
+    $('authModal').onclick = e => { if (e.target === $('authModal')) closeAuth(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAuth(); });
+
+    function showUser(user) {
+        const name = user && user.user_metadata && user.user_metadata.full_name;
+        $('authOpenBtn').classList.toggle('hidden', !!user);
+        $('logoutBtn').classList.toggle('hidden', !user);
+        $('authUser').classList.toggle('hidden', !user);
+        $('authUser').textContent = user ? (name || user.email) : '';
+    }
+    const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = on ? 'Please wait...' : label; };
+
+    $('signupForm').onsubmit = async e => {
+        e.preventDefault();
+        if (!sb) return openAuth('signup');
+        const v = id => $(id).value.trim();
+        const wa = v('suWa').replace(/[\s-]/g, '');
+        if (!v('suName') || !v('suEmail') || !v('suYear') || !v('suCollege')) return msg('Fill in every field.', 'error');
+        if ($('suPass').value.length < 8) return msg('Use a password with at least 8 characters.', 'error');
+        if (!/^\+?\d{10,15}$/.test(wa)) return msg('Enter a WhatsApp number with 10 to 15 digits, for example +923001234567.', 'error');
+        busy($('suBtn'), true, 'Create account'); msg('');
+        const { data, error } = await sb.auth.signUp({
+            email: v('suEmail'), password: $('suPass').value,
+            options: { data: { full_name: v('suName'), mbbs_year: v('suYear'), college: v('suCollege'), whatsapp: wa } }
+        });
+        busy($('suBtn'), false, 'Create account');
+        if (error) return msg(error.message, 'error');
+        if (data.session) { showUser(data.user); closeAuth(); }
+        else msg('Account created. Open the email we sent you and confirm your address, then log in.', 'ok');
+    };
+    $('loginForm').onsubmit = async e => {
+        e.preventDefault();
+        if (!sb) return openAuth('login');
+        busy($('liBtn'), true, 'Log in'); msg('');
+        const { data, error } = await sb.auth.signInWithPassword({ email: $('liEmail').value.trim(), password: $('liPass').value });
+        busy($('liBtn'), false, 'Log in');
+        if (error) return msg(error.message, 'error');
+        showUser(data.user); closeAuth();
+    };
+    $('logoutBtn').onclick = async () => { if (sb) await sb.auth.signOut(); showUser(null); };
+    if (sb) {
+        sb.auth.getSession().then(({ data }) => showUser(data.session && data.session.user));
+        sb.auth.onAuthStateChange((_e, s) => showUser(s && s.user));
+    }
 
     renderTry();
     renderDashboard();
