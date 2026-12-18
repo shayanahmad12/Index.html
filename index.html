@@ -476,6 +476,7 @@ button,input,select{font-family:inherit;color:inherit}
 
 <script src="questions.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
+<script src="kmc-2024-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -638,15 +639,19 @@ button,input,select{font-family:inherit;color:inherit}
             }))
         )
     );
-    // Real paper: BKMC 2025 Block A (88 MCQs)
+    // Real papers, keyed by paper id
+    const REAL_PAPERS = {
+        'cp-2025-bA-bkmc': BKMC_2025_A,
+        'cp-2024-bA-kmc': KMC_2024_A
+    };
     ALL_COLLEGE_PAPERS.forEach(p => {
-        if (p.id === 'cp-2025-bA-bkmc') { p.questions = BKMC_2025_A; p.name = 'BKMC · Block A paper'; p.real = true; }
+        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · Block A paper'; p.real = true; }
     });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
     const LIBRARY = SUBJECTS.map(s => ({
         id: 'lib-' + s.id, name: s.name, icon: s.icon, year: s.year, topics: s.topics,
         moduleId: 'lib', moduleName: s.year,
-        questions: QUESTIONS.filter(x => x.subject === s.id)
+        questions: QUESTIONS.filter(x => x.subject === s.id).map(x => Object.assign({}, x, { subject: s.name }))
     }));
     const BLOCK_SUBJECTS = ALL_SUBJECTS.filter(s => !s.yearKey);
     ALL_SUBJECTS.unshift(...LIBRARY);
@@ -788,7 +793,7 @@ button,input,select{font-family:inherit;color:inherit}
 
         const colObj = COLLEGES.find(c => c.id === activeCollege);
         const papers = ALL_COLLEGE_PAPERS.filter(p => p.yearKey === activeCollegeYear && p.collegeId === activeCollege);
-        $('collegeYearDesc').textContent = papers.some(p => p.real) ? `${colObj.full}, ${activeCollegeYear}. Real paper. Answers and explanations were added separately, so check any marked "Check:" against your key.` : `${colObj.full}, ${activeCollegeYear}. These are sample questions for now. Real past papers have not been added yet.`;
+        $('collegeYearDesc').textContent = papers.some(p => p.real) ? `${colObj.full}, ${activeCollegeYear}. Real paper. If an explanation starts with "Check:", Claude added that answer, so verify it against your key.` : `${colObj.full}, ${activeCollegeYear}. These are sample questions for now. Real past papers have not been added yet.`;
         $('collegeCountLabel').textContent = papers.length + (papers.length === 1 ? ' Paper' : ' Papers');
         $('collegePaperGrid').innerHTML = papers.map(p => {
             const done = store.progress[p.id] || 0;
