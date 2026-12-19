@@ -177,6 +177,7 @@ body.collapsed .topbar{left:76px}
 .subject-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
 .subject-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1rem 1.1rem;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:.6rem .85rem;align-items:center}
 .subject-card:hover{border-color:var(--primary);box-shadow:var(--shadow-md)}
+a.notes-subject-card{cursor:pointer;text-decoration:none;color:var(--text-primary)}
 .subject-icon{width:44px;height:44px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
 .subject-card h3{font-size:1.08rem}
 .subject-meta{font-size:.84rem;color:var(--text-muted)}
@@ -547,7 +548,7 @@ body.collapsed .topbar{left:76px}
         <section id="notesView" class="hidden">
             <div class="section-header">
                 <h2>Notes</h2>
-                <span class="section-note">Choose a block, then add notes under each subject</span>
+                <span class="section-note">Choose a block or browse the Minor notes section</span>
             </div>
             <div class="module-tabs" id="notesBlockTabs" role="tablist" aria-label="Notes block"></div>
             <p class="module-desc" id="notesBlockDesc"></p>
@@ -1208,12 +1209,22 @@ body.collapsed .topbar{left:76px}
     }
     let activeNotesBlock = MODULES[0].id;
     function renderNotesSection() {
-        $('notesBlockTabs').innerHTML = MODULES.map(m =>
-            `<button class="module-tab ${activeNotesBlock === m.id ? 'active' : ''}" role="tab" aria-selected="${activeNotesBlock === m.id}" data-notes-module="${m.id}">${m.name}</button>`).join('');
+        const notesSections = [...MODULES.map(m => ({ id: m.id, name: m.name })), { id: 'minor', name: 'Minor' }];
+        $('notesBlockTabs').innerHTML = notesSections.map(section =>
+            `<button class="module-tab ${activeNotesBlock === section.id ? 'active' : ''}" role="tab" aria-selected="${activeNotesBlock === section.id}" data-notes-module="${section.id}">${section.name}</button>`).join('');
         $('notesBlockTabs').querySelectorAll('[data-notes-module]').forEach(tab => tab.onclick = () => {
             activeNotesBlock = tab.dataset.notesModule;
             renderNotesSection();
         });
+        if (activeNotesBlock === 'minor') {
+            $('notesBlockDesc').textContent = 'Block A · Minor subjects review';
+            $('notesSubjectsGrid').innerHTML = `
+                <a class="subject-card notes-subject-card" href="assets/block-a-minors-review-notes.pdf" target="_blank" rel="noopener">
+                    <div class="subject-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div><h3>Block A Minors Review Notes</h3><p class="subject-meta">Clear Edition · PDF · Open notes</p></div>
+                </a>`;
+            return;
+        }
         const module = MODULES.find(m => m.id === activeNotesBlock) || MODULES[0];
         $('notesBlockDesc').textContent = `${module.desc} · ${module.subjects.length} subjects`;
         $('notesSubjectsGrid').innerHTML = module.subjects.map(subject => `
