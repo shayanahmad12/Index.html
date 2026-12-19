@@ -1011,6 +1011,7 @@ body.collapsed .topbar{left:76px}
 <script src="kgmc-2025-block-c.js"></script>
 <script src="kgmc-preprof-block-b.js"></script>
 <script src="nwsm-7th-block-b.js"></script>
+<script src="nwsm-block-c.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
@@ -1180,6 +1181,8 @@ body.collapsed .topbar{left:76px}
         { id: 'cp-preprof-bB-kgmc', name: 'KGMC · Block B Preprof', displayName: 'KGMC · Block B Preprof', icon: 'fa-bone', year: 'Preprof · KGMC', yearKey: 'Preprof', collegeId: 'kgmc', collegeName: 'KGMC', moduleId: 'cp-preprof-kgmc', moduleName: 'KGMC Preprof', questions: [] },
         { id: 'cp-7th-bB-nwsm', name: 'NWSM · Block II MSK-I · Batch 7', displayName: 'NWSM · Block II MSK-I · Batch 7', icon: 'fa-bone', year: 'Batch 7 · NWSM', yearKey: 'Batch 7', collegeId: 'nwsm', collegeName: 'NWSM', moduleId: 'cp-batch-7-nwsm', moduleName: 'NWSM Batch 7', questions: [] }
     );
+    // Give the requested NWSM Block C paper its supplied display title.
+    ALL_COLLEGE_PAPERS.find(p => p.id === 'cp-2025-bC-nwsm').displayName = 'NWSM Block C';
     // Real papers, keyed by paper id
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
@@ -1193,6 +1196,7 @@ body.collapsed .topbar{left:76px}
         'cp-2024-bB-gmc': GMC_2024_B,
         'cp-preprof-bB-kgmc': KGMC_PREPROF_B,
         'cp-7th-bB-nwsm': NWSM_7TH_BLOCK_B,
+        'cp-2025-bC-nwsm': NWSM_BLOCK_C,
         'cp-2023-bB-rmc': RMC_2023_B,
         'cp-2023-bB-smc': SMC_2023_B,
         'cp-2024-bA-kmc': KMC_2024_A,
