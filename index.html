@@ -996,6 +996,7 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-2019-block-b.js"></script>
 <script src="kmu-2022-block-b.js"></script>
 <script src="bkmc-2025-block-b.js"></script>
+<script src="kmc-2025-block-b.js"></script>
 <script src="kmu-2023-block-b.js"></script>
 <script src="kmu-2024-block-b.js"></script>
 <script src="gmc-2023-block-b.js"></script>
@@ -1183,6 +1184,7 @@ body.collapsed .topbar{left:76px}
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
         'cp-2025-bB-bkmc': BKMC_2025_B,
+        'cp-2025-bB-kmc': KMC_2025_B,
         'cp-2025-bC-bkmc': BKMC_2025_C,
         'cp-2025-bC-kmc': KMC_2025_C,
         'cp-2025-bC-gmc': GMC_2025_C,
@@ -1230,6 +1232,7 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.push({ id: 'kmu-2022-block-b', name: 'KMU Block B · 2022', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2022_B });
     ALL_SUBJECTS.push({ id: 'kmu-2023-block-b', name: 'KMU Block B · 2023', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2023_B });
     ALL_SUBJECTS.push({ id: 'kmu-2024-block-b', name: 'KMU Block B · 2024', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2024_B });
+    ALL_SUBJECTS.push({ id: 'kmu-2025-block-b', name: 'KMU Block B · 2025', icon: 'fa-file-circle-question', year: 'Block B', questions: KMC_2025_B });
     ALL_SUBJECTS.push({ id: 'kmu-2023-block-c', name: 'KMU Block C · 2023', icon: 'fa-file-circle-question', year: 'Block C', questions: KMU_2023_C });
     ALL_SUBJECTS.push({ id: 'kmu-2024-block-c', name: 'KMU Block C · 2024', icon: 'fa-file-circle-question', year: 'Block C', questions: KMU_2024_C });
     // Random quizzes skip college papers, which reuse block questions
@@ -1548,7 +1551,8 @@ body.collapsed .topbar{left:76px}
                 { year: '2019', id: 'kmu-2019-block-b', count: 108 },
                 { year: '2022', id: 'kmu-2022-block-b', count: 120 },
                 { year: '2023', id: 'kmu-2023-block-b', count: 120 },
-                { year: '2024', id: 'kmu-2024-block-b', count: 120 }
+                { year: '2024', id: 'kmu-2024-block-b', count: 120 },
+                { year: '2025', id: 'kmu-2025-block-b', count: 109 }
             ],
             C: [
                 { year: '2023', id: 'kmu-2023-block-c', count: 120 },
