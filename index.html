@@ -1297,7 +1297,7 @@ body.collapsed .topbar{left:76px}
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     const KEY = 'medprep_state_v2';
-    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, recentSubjects: [], days: [], dailyAttempts: {}, examDate: '' }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, recentSubjects: [], activeQuiz: null, days: [], dailyAttempts: {}, examDate: '' }, JSON.parse(localStorage.getItem(KEY) || '{}'));
     store.recentSubjects = store.recentSubjects || [];
     store.dailyAttempts = store.dailyAttempts || {};
     const save = () => localStorage.setItem(KEY, JSON.stringify(store));
@@ -1642,7 +1642,11 @@ body.collapsed .topbar{left:76px}
             return `<div class="week-day ${done ? 'done' : ''} ${isToday ? 'today' : ''}" aria-label="${label}${isToday ? ', today' : ''}${done ? ', practiced' : ', no practice yet'}"><span class="week-dot">${done ? '<i class="fa-solid fa-check"></i>' : ''}</span><span>${label.slice(0, 1)}</span></div>`;
         }).join('');
         const recent = store.recentSubjects.map(item => ({ item, subject: ALL_SUBJECTS.find(subject => subject.id === item.id) })).filter(entry => entry.subject);
-        $('recentGrid').innerHTML = recent.length ? recent.map(({ item, subject }) => {
+        const active = store.activeQuiz && store.activeQuiz.ids && store.activeQuiz.ids.length ? store.activeQuiz : null;
+        const activeAnswered = active ? Object.keys(active.answers || {}).length : 0;
+        const activeLabel = active ? (active.ids.length > 1 ? 'Practice session' : (() => { const [sid] = active.ids[0].split(':'); return ALL_SUBJECTS.find(subject => subject.id === sid)?.name || 'Practice session'; })()) : '';
+        const activeCard = active ? `<article class="recent-card"><div class="recent-card-copy"><h3>${activeLabel}</h3><p class="recent-card-meta">${active.endedAt ? 'Paused quiz' : 'Quiz in progress'}</p><button class="recent-continue" type="button" onclick="resumeActiveQuiz()">Continue</button></div><div class="recent-ring" style="--recent-pct:${Math.round(activeAnswered / active.ids.length * 100)}%" role="img" aria-label="${activeAnswered} of ${active.ids.length} questions answered"><span>${activeAnswered}/${active.ids.length}</span></div></article>` : '';
+        $('recentGrid').innerHTML = activeCard + (recent.length ? recent.map(({ item, subject }) => {
             const total = subject.questions.length;
             const done = Math.min(store.progress[subject.id] || 0, total);
             const age = Math.max(0, Date.now() - item.updatedAt);
@@ -1650,7 +1654,7 @@ body.collapsed .topbar{left:76px}
             const when = daysAgo < 1 ? 'Today' : daysAgo === 1 ? '1 day ago' : daysAgo < 30 ? `${daysAgo} days ago` : `${Math.floor(daysAgo / 30)} month${Math.floor(daysAgo / 30) === 1 ? '' : 's'} ago`;
             const pct = total ? Math.round(done / total * 100) : 0;
             return `<article class="recent-card"><div class="recent-card-copy"><h3>${subject.name}</h3><p class="recent-card-meta">${when}</p><button class="recent-continue" type="button" data-resume-subject="${subject.id}">Continue</button></div><div class="recent-ring" style="--recent-pct:${pct}%" role="img" aria-label="${done} of ${total} questions completed"><span>${done}/${total}</span></div></article>`;
-        }).join('') : '<p class="recent-empty">Your recently practiced subjects will appear here.</p>';
+        }).join('') : active ? '' : '<p class="recent-empty">Your recently practiced subjects will appear here.</p>');
         $('recentGrid').querySelectorAll('[data-resume-subject]').forEach(button => button.onclick = () => openConfigModal(button.dataset.resumeSubject));
     }
 
@@ -1728,6 +1732,27 @@ body.collapsed .topbar{left:76px}
         }).filter(Boolean);
         if (pool.length) beginQuiz(pool, store.last.mode);
     };
+    window.resumeActiveQuiz = function () {
+        const saved = store.activeQuiz;
+        if (!saved || !saved.ids || !saved.ids.length) return;
+        const questions = saved.ids.map(id => {
+            const [sid, index] = id.split(':');
+            const subject = ALL_SUBJECTS.find(item => item.id === sid);
+            return subject && subject.questions[+index] ? Object.assign({ subjectId: sid, subject: subject.name, id }, subject.questions[+index]) : null;
+        });
+        if (questions.some(question => !question)) { store.activeQuiz = null; save(); renderHomeSection(); return; }
+        stopTimer();
+        quiz = { questions, mode: saved.mode || 'tutor', answers: saved.answers || {}, struck: saved.struck || {}, current: Math.min(saved.current || 0, questions.length - 1), timeLeft: saved.timeLeft || questions.length * 60 };
+        history.pushState({ quizSession: true }, '');
+        $('quizModeLabel').textContent = quiz.mode === 'exam' ? 'Exam Mode' : 'Tutor Mode';
+        $('timerPill').classList.toggle('hidden', quiz.mode !== 'exam');
+        if (quiz.mode === 'exam') {
+            tick();
+            timerId = setInterval(() => { quiz.timeLeft--; tick(); persistActiveQuiz(); if (quiz.timeLeft <= 0) finishQuiz(true); }, 1000);
+        }
+        showView('quiz');
+        renderQuestion();
+    };
     window.toggleMobileMenu = () => {
         $('sidebar').classList.toggle('open');
         $('sideBackdrop').classList.toggle('show', $('sidebar').classList.contains('open'));
@@ -1740,15 +1765,26 @@ body.collapsed .topbar{left:76px}
     };
 
     // ---------- Quiz engine ----------
+    function persistActiveQuiz() {
+        if (!quiz) return;
+        store.activeQuiz = {
+            ids: quiz.questions.map(question => question.id), mode: quiz.mode,
+            answers: quiz.answers, struck: quiz.struck, current: quiz.current,
+            timeLeft: quiz.timeLeft, updatedAt: Date.now()
+        };
+        save();
+    }
     function beginQuiz(questions, mode) {
         stopTimer();
         quiz = { questions, mode, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
-        store.last = { ids: questions.map(x => x.id), mode }; save();
+        store.last = { ids: questions.map(x => x.id), mode };
+        persistActiveQuiz();
+        history.pushState({ quizSession: true }, '');
         $('quizModeLabel').textContent = mode === 'exam' ? 'Exam Mode' : 'Tutor Mode';
         $('timerPill').classList.toggle('hidden', mode !== 'exam');
         if (mode === 'exam') {
             tick();
-            timerId = setInterval(() => { quiz.timeLeft--; tick(); if (quiz.timeLeft <= 0) finishQuiz(true); }, 1000);
+            timerId = setInterval(() => { quiz.timeLeft--; tick(); persistActiveQuiz(); if (quiz.timeLeft <= 0) finishQuiz(true); }, 1000);
         }
         showView('quiz');
         renderQuestion();
@@ -1784,6 +1820,7 @@ body.collapsed .topbar{left:76px}
         $('optionsList').querySelectorAll('.strike-btn').forEach(b => b.onclick = () => {
             const k = +b.dataset.s, arr = quiz.struck[i] = quiz.struck[i] || [];
             const at = arr.indexOf(k); at > -1 ? arr.splice(at, 1) : arr.push(k);
+            persistActiveQuiz();
             renderQuestion();
         });
         $('explanationBox').classList.toggle('hidden', !reveal);
@@ -1800,25 +1837,26 @@ body.collapsed .topbar{left:76px}
             if (store.bookmarks.includes(qu.id)) c += ' flagged';
             return `<button class="${c}" data-i="${i}">${i + 1}</button>`;
         }).join('');
-        $('paletteGrid').querySelectorAll('.palette-num').forEach(b => b.onclick = () => { quiz.current = +b.dataset.i; renderQuestion(); });
+        $('paletteGrid').querySelectorAll('.palette-num').forEach(b => b.onclick = () => { quiz.current = +b.dataset.i; persistActiveQuiz(); renderQuestion(); });
     }
     function answer(k) {
         if (quiz.mode === 'tutor' && quiz.answers[quiz.current] !== undefined) return;
         quiz.answers[quiz.current] = k;
+        persistActiveQuiz();
         renderQuestion();
     }
     window.navigateQuestion = function (d) {
         const n = quiz.current + d;
         if (n >= quiz.questions.length) return finishQuiz();
         if (n < 0) return;
-        quiz.current = n; renderQuestion();
+        quiz.current = n; persistActiveQuiz(); renderQuestion();
     };
     window.toggleBookmark = function () {
         const id = quiz.questions[quiz.current].id, at = store.bookmarks.indexOf(id);
         at > -1 ? store.bookmarks.splice(at, 1) : store.bookmarks.push(id);
         save(); renderQuestion();
     };
-    window.confirmExitQuiz = function () { if (confirm('Leave this quiz? Your progress will be lost.')) showView('dashboard'); };
+    window.confirmExitQuiz = function () { persistActiveQuiz(); showView('home'); };
 
     window.finishQuiz = function (timeUp) {
         if (!quiz) return;
@@ -1846,6 +1884,7 @@ body.collapsed .topbar{left:76px}
             store.recentSubjects.unshift({ id: subject.id, updatedAt: Date.now() });
         });
         store.recentSubjects = store.recentSubjects.slice(0, 8);
+        store.activeQuiz = null;
         if (store.dailyAttempts[todayKey] && !store.days.includes(todayKey)) store.days.push(todayKey);
         save();
         quiz.result = { correct, wrong };
@@ -1988,6 +2027,10 @@ body.collapsed .topbar{left:76px}
         sb.auth.onAuthStateChange((_e, s) => showUser(s && s.user));
     }
 
+    window.addEventListener('beforeunload', persistActiveQuiz);
+    window.addEventListener('popstate', () => {
+        if (!$('quizView').classList.contains('hidden')) { persistActiveQuiz(); showView('home'); }
+    });
     renderTry();
     renderDashboard();
     if (!sb) hideSplash();
