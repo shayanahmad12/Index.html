@@ -829,6 +829,7 @@ body.collapsed .topbar{left:76px}
 <script src="gmc-2024-block-a.js"></script>
 <script src="kmu-2020-block-a.js"></script>
 <script src="kmu-2022-block-a.js"></script>
+<script src="kmu-2023-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -1026,6 +1027,7 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.unshift(...LIBRARY);
     ALL_SUBJECTS.push({ id: 'kmu-2020-block-a', name: 'KMU Block A · 2020', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2020_A });
     ALL_SUBJECTS.push({ id: 'kmu-2022-block-a', name: 'KMU Block A · 2022', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2022_A });
+    ALL_SUBJECTS.push({ id: 'kmu-2023-block-a', name: 'KMU Block A · 2023', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2023_A });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1233,7 +1235,8 @@ body.collapsed .topbar{left:76px}
         const availablePapers = {
             A: [
                 { year: '2020', id: 'kmu-2020-block-a' },
-                { year: '2022', id: 'kmu-2022-block-a' }
+                { year: '2022', id: 'kmu-2022-block-a' },
+                { year: '2023', id: 'kmu-2023-block-a' }
             ],
             B: [],
             C: []
