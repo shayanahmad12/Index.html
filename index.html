@@ -910,6 +910,18 @@ body.collapsed .topbar{left:76px}
                 </select>
             </div>
 
+            <div class="form-group hidden" id="chapterFilterGroup">
+                <label for="configChapter">Chapter</label>
+                <select id="configChapter">
+                    <option value="all">All Chapters</option>
+                    <option value="Homeostasis, Control Systems &amp; Body Fluid Compartments">1 · Homeostasis, Control Systems &amp; Body Fluid Compartments (40)</option>
+                    <option value="Cell Physiology, Membrane Transport &amp; Osmolarity">2 · Cell Physiology, Membrane Transport &amp; Osmolarity (45)</option>
+                    <option value="Resting Membrane Potential &amp; Action Potentials">3 · Resting Membrane Potential &amp; Action Potentials (40)</option>
+                    <option value="Neuromuscular Junction &amp; Excitation–Contraction Coupling">4 · Neuromuscular Junction &amp; Excitation–Contraction Coupling (40)</option>
+                    <option value="Skeletal &amp; Smooth Muscle Mechanics &amp; Clinical Correlations">5 · Skeletal &amp; Smooth Muscle Mechanics &amp; Clinical Correlations (35)</option>
+                </select>
+            </div>
+
             <div class="form-group">
                 <label for="configDifficulty">Difficulty Filter</label>
                 <select id="configDifficulty">
@@ -979,6 +991,7 @@ body.collapsed .topbar{left:76px}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="supabase-config.js"></script>
 <script src="questions.js"></script>
+<script src="kmu-foundation-physiology-200.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
 <script src="kmc-2024-block-a.js"></script>
 <script src="kmc-2023-block-a.js"></script>
@@ -1130,6 +1143,8 @@ body.collapsed .topbar{left:76px}
                 q('Failure of closure of the caudal neuropore causes:', ['Spina bifida', 'Anencephaly', 'Cleft lip', 'Hydrocele'], 0, 'Spina bifida results from a caudal neural tube defect.', 'Medium') ]
         }
     };
+
+    BASIC_QUESTIONS.bA.physiology.push(...KMU_FOUNDATION_PHYSIOLOGY_200);
 
     MODULES.forEach(m => {
         const existing = {};
@@ -1634,6 +1649,9 @@ body.collapsed .topbar{left:76px}
         cfgScope = scope;
         const s = ALL_SUBJECTS.find(x => x.id === scope);
         $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
+        const chapterFilter = scope === 'physiology';
+        $('chapterFilterGroup').classList.toggle('hidden', !chapterFilter);
+        if (chapterFilter) $('configChapter').value = 'all';
         $('configModal').classList.remove('hidden');
     };
     window.startQuickFive = function () {
@@ -1650,6 +1668,9 @@ body.collapsed .topbar{left:76px}
         let pool = [];
         (cfgScope === 'ALL' ? RANDOM_POOL : ALL_SUBJECTS.filter(s => s.id === cfgScope)).forEach(s =>
             s.questions.forEach((x, i) => pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x))));
+        if (cfgScope === 'physiology' && $('configChapter').value !== 'all') {
+            pool = pool.filter(x => x.chapter === $('configChapter').value);
+        }
         if (diff !== 'ALL') pool = pool.filter(x => x.difficulty === diff);
         if (!pool.length) { alert('No questions match this difficulty. Try another filter.'); return; }
         pool.sort(() => Math.random() - 0.5);
