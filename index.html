@@ -354,6 +354,7 @@ body.collapsed .topbar{left:76px}
             <button class="side-link" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span></button>
             <button class="side-link" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span></button>
             <button class="side-link" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
+            <button class="side-link" data-view="leaderboard" onclick="showView('leaderboard')"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span></button>
         </nav>
         <div class="side-foot">
             <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
@@ -464,7 +465,20 @@ body.collapsed .topbar{left:76px}
             </div>
         </section>
 
-        <!-- VIEW 5: NOTES -->
+        <!-- VIEW 5: LEADERBOARD -->
+        <section id="leaderboardView" class="hidden">
+            <div class="section-header">
+                <h2>Leaderboard</h2>
+                <span class="section-note">Practice rankings</span>
+            </div>
+            <div class="placeholder-card">
+                <i class="fa-solid fa-trophy"></i>
+                <h3>Leaderboard coming soon</h3>
+                <p>Community rankings will appear here once leaderboard data is available.</p>
+            </div>
+        </section>
+
+        <!-- VIEW 6: NOTES -->
         <section id="notesView" class="hidden">
             <div class="section-header">
                 <h2>Notes</h2>
@@ -1312,7 +1326,7 @@ body.collapsed .topbar{left:76px}
 
     function renderDashboard() { renderLibrary(); renderModuleOverview(); renderTabs(); renderSubjects(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
-    const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'quiz', 'results'];
+    const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
     window.showView = function (v) {
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
