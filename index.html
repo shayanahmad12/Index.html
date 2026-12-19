@@ -177,10 +177,29 @@ body.collapsed .topbar{left:76px}
 .subject-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
 .subject-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1rem 1.1rem;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:.6rem .85rem;align-items:center}
 .subject-card:hover{border-color:var(--primary);box-shadow:var(--shadow-md)}
-.notes-subject-card.has-notes-pdf{grid-template-columns:auto minmax(0,1fr) auto}
-.notes-file-toggle{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--border-color);border-radius:9px;background:var(--primary-soft);color:var(--primary);font-size:.88rem;cursor:pointer}
-.notes-file-toggle:hover{border-color:var(--primary);background:var(--primary);color:var(--on-primary)}
-.notes-pdf-frame{grid-column:1/-1;display:block;width:100%;height:min(78vh,1000px);min-height:520px;border:1px solid var(--border-color);border-radius:var(--radius-md);background:#fff}
+.resources-shell{padding:1.4rem;border-radius:22px;background:#10131b;color:#e7eaf2;min-height:70vh}
+.resources-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.resources-header h2{font-size:1.55rem;color:#f1f3f8}
+.resources-header p{color:#8e95a5;font-size:1rem;margin-top:.25rem}
+.resource-filters{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:.8rem}
+.resource-filter{padding:.7rem 1.25rem;border:1px solid #303543;border-radius:18px;background:transparent;color:#9299a8;font:600 .95rem var(--body);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.resource-filter:hover{border-color:#1788ff;color:#dceaff}
+.resource-filter.active{background:#1387f5;border-color:#1387f5;color:white}
+.resources-count{color:#838b9a;font-size:.84rem;margin:.5rem 0 1rem}
+.resources-empty{grid-column:1/-1;padding:1.5rem;border:1px dashed #343a47;border-radius:16px;color:#9299a8;text-align:center}
+.resources-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:1rem}
+.resource-card{display:block;overflow:hidden;padding:0;border:1px solid #242936;border-radius:20px;background:#191c25;color:#edf0f6;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}
+.resource-card:hover{transform:translateY(-3px);border-color:#3d4658;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.resource-cover{display:block;height:238px;overflow:hidden;background:#fff}
+.resource-cover img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}
+.resource-card-info{display:grid;gap:.3rem;padding:.9rem 1rem 1rem}
+.resource-card-title{font:700 1.02rem var(--display);color:#edf0f6}
+.resource-card-meta{font-size:.82rem;color:#969dad}
+.resource-reader{margin-top:1.3rem;padding:1rem;border:1px solid #292f3c;border-radius:18px;background:#191c25}
+.resource-reader-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
+.resource-reader-header h3{font-size:1.1rem;color:#f1f3f8}
+.resource-close{width:38px;height:38px;border:1px solid #394151;border-radius:50%;background:#222733;color:#e7eaf2;cursor:pointer}
+.resource-reader iframe{width:100%;height:min(78vh,1000px);min-height:520px;border:0;border-radius:10px;background:#fff}
 .subject-icon{width:44px;height:44px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
 .subject-card h3{font-size:1.08rem}
 .subject-meta{font-size:.84rem;color:var(--text-muted)}
@@ -314,6 +333,11 @@ body.collapsed .topbar{left:76px}
 }
 @media(max-width:768px){
  .form-row{grid-template-columns:1fr}
+ .resources-shell{padding:.9rem;border-radius:16px}
+ .resource-filter{padding:.58rem .85rem;font-size:.85rem}
+ .resources-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.7rem}
+ .resource-cover{height:190px}
+ .resource-reader iframe{min-height:65vh}
  body{padding-left:0}
  .sidebar{width:270px;transform:translateX(-100%);box-shadow:var(--shadow-md)}
  .sidebar.open{transform:none}
@@ -549,13 +573,18 @@ body.collapsed .topbar{left:76px}
 
         <!-- VIEW 6: NOTES -->
         <section id="notesView" class="hidden">
-            <div class="section-header">
-                <h2>Notes</h2>
-                <span class="section-note">Choose a block or browse the Minor notes section</span>
+            <div class="resources-shell">
+                <header class="resources-header">
+                    <div><h2>Resources</h2><p>Notes and review materials for your course.</p></div>
+                </header>
+                <div class="resource-filters" id="notesBlockTabs" role="tablist" aria-label="Resource categories"></div>
+                <p class="resources-count" id="notesBlockDesc"></p>
+                <div class="resources-grid" id="notesSubjectsGrid"></div>
+                <section class="resource-reader hidden" id="notesReader" aria-label="Notes reader">
+                    <div class="resource-reader-header"><h3 id="notesReaderTitle">Reading notes</h3><button type="button" class="resource-close" id="closeNotesReader" aria-label="Close notes reader"><i class="fa-solid fa-xmark"></i></button></div>
+                    <iframe id="notesReaderFrame" title="Read-only notes viewer" loading="lazy"></iframe>
+                </section>
             </div>
-            <div class="module-tabs" id="notesBlockTabs" role="tablist" aria-label="Notes block"></div>
-            <p class="module-desc" id="notesBlockDesc"></p>
-            <div class="subject-grid" id="notesSubjectsGrid"></div>
         </section>
 
         <!-- VIEW 6: BOOKS -->
@@ -1210,60 +1239,44 @@ body.collapsed .topbar{left:76px}
         });
         $('trySheet').querySelector('.try-foot button').onclick = () => { tryAt++; renderTry(); };
     }
-    let activeNotesBlock = MODULES[0].id;
-    function bindNotesPdfControls() {
-        $('notesSubjectsGrid').querySelectorAll('.notes-file-toggle').forEach(button => button.onclick = () => {
-            const frame = button.closest('.notes-subject-card').querySelector('.notes-pdf-frame');
-            const isOpening = frame.classList.contains('hidden');
-            if (isOpening) {
-                if (!frame.src || frame.src === window.location.href) frame.src = button.dataset.pdf + '#toolbar=0&navpanes=0';
-                frame.classList.remove('hidden');
-            } else frame.classList.add('hidden');
-            button.setAttribute('aria-expanded', String(isOpening));
-            button.setAttribute('aria-label', `${isOpening ? 'Hide' : 'View'} ${button.dataset.title}`);
-        });
-    }
+    let activeNotesCategory = 'all';
     function renderNotesSection() {
-        const notesSections = [...MODULES.map(m => ({ id: m.id, name: m.name })), { id: 'minor', name: 'Minor' }];
-        $('notesBlockTabs').innerHTML = notesSections.map(section =>
-            `<button class="module-tab ${activeNotesBlock === section.id ? 'active' : ''}" role="tab" aria-selected="${activeNotesBlock === section.id}" data-notes-module="${section.id}">${section.name}</button>`).join('');
-        $('notesBlockTabs').querySelectorAll('[data-notes-module]').forEach(tab => tab.onclick = () => {
-            activeNotesBlock = tab.dataset.notesModule;
+        const resources = [
+            { id: 'minor', title: 'Block A Minors Review Notes', category: 'Minor Notes', block: 'Minor', src: 'assets/block-a-minors-review-notes.pdf', preview: 'assets/previews/block-a-minors-review-notes.jpg' },
+            { id: 'histology', title: 'Histology Review Notes', category: 'Histology Notes', block: 'Block A', src: 'assets/block-a-histology-review-notes.pdf', preview: 'assets/previews/block-a-histology-review-notes.jpg' },
+            { id: 'physiology', title: 'Physiology Review Notes', category: 'Physiology Notes', block: 'Block A', src: 'assets/block-a-physiology-review-notes.pdf', preview: 'assets/previews/block-a-physiology-review-notes.jpg' }
+        ];
+        const categories = [
+            { id: 'all', label: 'All' }, { id: 'block-a', label: 'Block A' },
+            { id: 'block-b', label: 'Block B' }, { id: 'block-c', label: 'Block C' },
+            { id: 'minor', label: 'Minor' }, { id: 'histology', label: 'Histology' }, { id: 'physiology', label: 'Physiology' }
+        ];
+        $('notesBlockTabs').innerHTML = categories.map(category =>
+            `<button class="resource-filter ${activeNotesCategory === category.id ? 'active' : ''}" role="tab" aria-selected="${activeNotesCategory === category.id}" data-note-filter="${category.id}">${category.label}</button>`).join('');
+        $('notesBlockTabs').querySelectorAll('[data-note-filter]').forEach(button => button.onclick = () => {
+            activeNotesCategory = button.dataset.noteFilter;
             renderNotesSection();
         });
-        if (activeNotesBlock === 'minor') {
-            $('notesBlockDesc').textContent = 'Block A · Minor subjects review';
-            $('notesSubjectsGrid').innerHTML = `
-                <article class="subject-card notes-subject-card has-notes-pdf">
-                    <div class="subject-icon"><i class="fa-solid fa-note-sticky"></i></div>
-                    <div><h3>Block A Minors Review Notes</h3><p class="subject-meta">Clear Edition</p></div>
-                    <button class="notes-file-toggle" type="button" data-pdf="assets/block-a-minors-review-notes.pdf" data-title="Block A Minors Review Notes" aria-label="View Block A Minors Review Notes" aria-expanded="false"><i class="fa-solid fa-file-pdf"></i></button>
-                    <iframe class="notes-pdf-frame hidden" title="Block A Minors Review Notes — read-only PDF viewer" loading="lazy"></iframe>
-                </article>`;
-            bindNotesPdfControls();
-            return;
-        }
-        const module = MODULES.find(m => m.id === activeNotesBlock) || MODULES[0];
-        $('notesBlockDesc').textContent = `${module.desc} · ${module.subjects.length} subjects`;
-        const notePdfs = {
-            histology: { title: 'Histology Review Notes', src: 'assets/block-a-histology-review-notes.pdf' },
-            physiology: { title: 'Physiology Review Notes', src: 'assets/block-a-physiology-review-notes.pdf' }
+        const visible = activeNotesCategory === 'all' ? resources : activeNotesCategory.startsWith('block-')
+            ? resources.filter(r => r.block.toLowerCase().replace(' ', '-') === activeNotesCategory)
+            : resources.filter(r => r.id === activeNotesCategory);
+        $('notesBlockDesc').textContent = visible.length ? `${visible.length} ${visible.length === 1 ? 'resource' : 'resources'}` : 'No notes uploaded yet';
+        $('notesSubjectsGrid').innerHTML = visible.length ? visible.map(resource => `
+            <button class="resource-card" type="button" data-note-resource="${resource.id}" aria-label="Read ${resource.title}">
+                <span class="resource-cover"><img src="${resource.preview}" alt="Preview of ${resource.title}" loading="lazy"></span>
+                <span class="resource-card-info"><span class="resource-card-title">${resource.title}</span><span class="resource-card-meta">${resource.block} · ${resource.category}</span></span>
+            </button>`).join('') : '<div class="resources-empty">No notes have been added to this section yet.</div>';
+        $('notesSubjectsGrid').querySelectorAll('[data-note-resource]').forEach(button => button.onclick = () => {
+            const resource = resources.find(item => item.id === button.dataset.noteResource);
+            $('notesReaderTitle').textContent = resource.title;
+            $('notesReaderFrame').src = resource.src + '#toolbar=0&navpanes=0';
+            $('notesReader').classList.remove('hidden');
+            $('notesReader').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        $('closeNotesReader').onclick = () => {
+            $('notesReader').classList.add('hidden');
+            $('notesReaderFrame').src = 'about:blank';
         };
-        $('notesSubjectsGrid').innerHTML = module.subjects.map(subject => {
-            const note = notePdfs[subject.id];
-            return note ? `
-                <article class="subject-card notes-subject-card has-notes-pdf">
-                    <div class="subject-icon"><i class="fa-solid ${subject.icon || 'fa-note-sticky'}"></i></div>
-                    <div><h3>${subject.name}</h3><p class="subject-meta">${note.title} · Clear Edition</p></div>
-                    <button class="notes-file-toggle" type="button" data-pdf="${note.src}" data-title="${subject.name} Review Notes" aria-label="View ${subject.name} Review Notes" aria-expanded="false"><i class="fa-solid fa-file-pdf"></i></button>
-                    <iframe class="notes-pdf-frame hidden" title="${subject.name} Review Notes — read-only PDF viewer" loading="lazy"></iframe>
-                </article>` : `
-                <article class="subject-card notes-subject-card">
-                    <div class="subject-icon"><i class="fa-solid ${subject.icon || 'fa-note-sticky'}"></i></div>
-                    <div><h3>${subject.name}</h3><p class="subject-meta">No notes uploaded yet</p></div>
-                </article>`;
-        }).join('');
-        bindNotesPdfControls();
     }
 
     function renderModuleOverview() {
