@@ -996,6 +996,10 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-2019-block-b.js"></script>
 <script src="kmu-2022-block-b.js"></script>
 <script src="bkmc-2025-block-b.js"></script>
+<script src="kmu-2023-block-b.js"></script>
+<script src="gmc-2023-block-b.js"></script>
+<script src="rmc-2023-block-b.js"></script>
+<script src="smc-2023-block-b.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
@@ -1132,7 +1136,8 @@ body.collapsed .topbar{left:76px}
         { id: 'nwsm', name: 'NWSM', full: 'Northwest School of Medicine' },
         { id: 'gmc', name: 'GMC', full: 'Gomal Medical College' },
         { id: 'bkmc', name: 'BKMC', full: 'Bacha Khan Medical College' },
-        { id: 'rmc', name: 'RMC', full: 'Rehman Medical College' }
+        { id: 'rmc', name: 'RMC', full: 'Rehman Medical College' },
+        { id: 'smc', name: 'SMC', full: 'Saidu Medical College' }
     ];
 
     const COLLEGE_PAPERS = ['2023', '2024', '2025', '2026'].map(year => ({
@@ -1164,6 +1169,9 @@ body.collapsed .topbar{left:76px}
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
         'cp-2025-bB-bkmc': BKMC_2025_B,
+        'cp-2023-bB-gmc': GMC_2023_B,
+        'cp-2023-bB-rmc': RMC_2023_B,
+        'cp-2023-bB-smc': SMC_2023_B,
         'cp-2024-bA-kmc': KMC_2024_A,
         'cp-2023-bA-kmc': KMC_2023_A,
         'cp-2025-bA-kmc': KMC_2025_A,
@@ -1199,6 +1207,7 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.push({ id: 'kmu-2023-block-a', name: 'KMU Block A · 2023', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2023_A });
     ALL_SUBJECTS.push({ id: 'kmu-2019-block-b', name: 'KMU Block B · 2019', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2019_B });
     ALL_SUBJECTS.push({ id: 'kmu-2022-block-b', name: 'KMU Block B · 2022', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2022_B });
+    ALL_SUBJECTS.push({ id: 'kmu-2023-block-b', name: 'KMU Block B · 2023', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2023_B });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1513,7 +1522,8 @@ body.collapsed .topbar{left:76px}
             ],
             B: [
                 { year: '2019', id: 'kmu-2019-block-b', count: 108 },
-                { year: '2022', id: 'kmu-2022-block-b', count: 120 }
+                { year: '2022', id: 'kmu-2022-block-b', count: 120 },
+                { year: '2023', id: 'kmu-2023-block-b', count: 120 }
             ],
             C: []
         }[activeKmuBlock];
