@@ -406,6 +406,7 @@ body.collapsed .topbar{left:76px}
                 <h2>KMU past papers</h2>
                 <span style="font-size:0.88rem; color:var(--text-muted);">Khyber Medical University</span>
             </div>
+            <div class="module-tabs" id="kmuBlockTabs" role="tablist" aria-label="KMU paper block"></div>
             <div class="kmu-cols" id="kmuCols"></div>
         </section>
 
@@ -1193,21 +1194,32 @@ body.collapsed .topbar{left:76px}
     };
     window.closeFullPaperModal = () => $('fullPaperModal').classList.add('hidden');
 
-    function renderDashboard() { renderLibrary(); renderTabs(); renderSubjects(); renderCollegePapers(); renderStats(); }
+    let activeKmuBlock = 'A';
+    function renderKmuPapers() {
+        const blocks = ['A', 'B', 'C'];
+        $('kmuBlockTabs').innerHTML = blocks.map(block =>
+            `<button class="module-tab ${activeKmuBlock === block ? 'active' : ''}" role="tab" aria-selected="${activeKmuBlock === block}" data-kmu-block="${block}">Block ${block}</button>`).join('');
+        $('kmuBlockTabs').querySelectorAll('[data-kmu-block]').forEach(tab => tab.onclick = () => {
+            activeKmuBlock = tab.dataset.kmuBlock;
+            renderKmuPapers();
+        });
+        const availablePapers = {
+            A: [
+                { year: '2020', id: 'kmu-2020-block-a' },
+                { year: '2022', id: 'kmu-2022-block-a' }
+            ],
+            B: [],
+            C: []
+        }[activeKmuBlock];
+        $('kmuCols').innerHTML = availablePapers.length ? availablePapers.map(paper => `
+            <div class="kmu-col">
+                <h3>Block ${activeKmuBlock} · ${paper.year}</h3>
+                <p>KMU solved MCQs with explanations · 120 questions</p>
+                <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('${paper.id}')"><i class="fa-solid fa-play"></i> Start quiz</button>
+            </div>`).join('') : `<div class="kmu-col"><h3>Block ${activeKmuBlock}</h3><p>Papers not added yet</p></div>`;
+    }
 
-    // ---------- KMU Past Papers section ----------
-    $('kmuCols').innerHTML = `
-        <div class="kmu-col">
-            <h3>Block A · 2020</h3>
-            <p>KMU solved MCQs with explanations · 120 questions</p>
-            <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('kmu-2020-block-a')"><i class="fa-solid fa-play"></i> Start quiz</button>
-        </div>
-        <div class="kmu-col">
-            <h3>Block A · 2022</h3>
-            <p>KMU solved MCQs with explanations · 120 questions</p>
-            <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('kmu-2022-block-a')"><i class="fa-solid fa-play"></i> Start quiz</button>
-        </div>` + MODULES.map(m => `
-        <div class="kmu-col"><h3>${m.name}</h3><p>${m.desc}</p><p>Papers not added yet</p></div>`).join('');
+    function renderDashboard() { renderLibrary(); renderTabs(); renderSubjects(); renderCollegePapers(); renderKmuPapers(); renderStats(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'quiz', 'results'];
     window.showView = function (v) {
