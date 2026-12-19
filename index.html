@@ -227,6 +227,23 @@ body.collapsed .topbar{left:76px}
 .subject-card h3{font-size:1.08rem}
 .subject-meta{font-size:.84rem;color:var(--text-muted)}
 .subject-card .progress-track{grid-column:1/-1}
+.subject-filters{display:flex;gap:.35rem;overflow-x:auto;margin:.2rem 0 .8rem;padding:0 .25rem;border-bottom:1px solid var(--border-color)}
+.subject-filter{flex:0 0 auto;padding:.72rem 1rem;border:0;border-bottom:3px solid transparent;background:none;color:var(--text-muted);font:600 .9rem var(--body);cursor:pointer}
+.subject-filter.active{color:var(--primary);border-color:var(--primary)}
+.subject-group{display:block;grid-column:1/-1;padding:0;overflow:hidden}
+.subject-group-head{display:flex;align-items:center;gap:.85rem;width:100%;padding:1rem 1.1rem;border:0;background:none;text-align:left;cursor:pointer}
+.subject-group-head>span:nth-child(2){flex:1;min-width:0}
+.subject-group-head h3{margin:0}
+.subject-chevron{color:var(--text-muted);transition:transform .18s}
+.subject-group.expanded .subject-chevron{transform:rotate(90deg)}
+.subject-topics{padding:.6rem 1rem 1rem;background:var(--bg-main);border-top:1px solid var(--border-color)}
+.subject-topics-header{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.45rem .2rem .65rem}
+.subject-topics-header h4{font:700 1rem var(--body)}
+.subject-topic{display:flex;align-items:center;gap:.7rem;width:100%;padding:.72rem .35rem;border:0;border-bottom:1px solid var(--border-color);background:none;text-align:left;color:var(--text-primary);cursor:pointer}
+.subject-topic:last-child{border-bottom:0}
+.subject-topic-name{flex:1}
+.subject-topic-count{color:var(--text-muted);font-size:.82rem}
+.subject-topic-chevron{color:var(--text-muted)}
 .progress-track{width:100%;height:5px;background:var(--bg-hover);border-radius:99px;overflow:hidden}
 .progress-fill{height:100%;background:var(--primary)}
 .empty-state{grid-column:1/-1;padding:1.5rem;color:var(--text-muted)}
@@ -569,6 +586,7 @@ body.collapsed .topbar{left:76px}
                 <span class="section-note" id="subjectCountLabel"></span>
             </div>
             <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Modules"></div>
+            <div class="subject-filters" id="subjectFilters" role="tablist" aria-label="Filter subjects"></div>
             <p class="module-desc" id="moduleDesc"></p>
             <div class="subject-grid" id="subjectGrid"></div>
         </section>
@@ -1307,6 +1325,8 @@ body.collapsed .topbar{left:76px}
     let activeModule = MODULES[0].id;
 
     let searchTerm = '';
+    let activeSubjectFilter = 'all';
+    let expandedSubjectId = null;
     let cfgScope = 'ALL', cfgMode = 'tutor';
     let quiz = null, timerId = null;
 
@@ -1448,6 +1468,8 @@ body.collapsed .topbar{left:76px}
         $('moduleOverviewGrid').querySelectorAll('[data-overview-module]').forEach(card => {
             const open = () => {
                 activeModule = card.dataset.overviewModule;
+                activeSubjectFilter = 'all';
+                expandedSubjectId = null;
                 searchTerm = '';
                 $('subjectSearch').value = '';
                 renderDashboard();
@@ -1464,7 +1486,7 @@ body.collapsed .topbar{left:76px}
                 ${m.name} <span class="tab-count">${m.subjects.length}</span>
             </button>`).join('');
         $('moduleTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
-            activeModule = b.dataset.module; searchTerm = '';
+            activeModule = b.dataset.module; activeSubjectFilter = 'all'; expandedSubjectId = null; searchTerm = '';
             $('subjectSearch').value = '';
             renderDashboard();
         });
@@ -1472,29 +1494,44 @@ body.collapsed .topbar{left:76px}
 
     function renderSubjects() {
         const mod = MODULES.find(m => m.id === activeModule);
-        let list;
-        if (searchTerm) {
-            list = BLOCK_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm));
-            $('moduleDesc').textContent = 'Search results across all blocks';
-        } else {
-            list = BLOCK_SUBJECTS.filter(s => s.moduleId === mod.id);
-            $('moduleDesc').textContent = mod.desc;
-        }
+        let list = searchTerm
+            ? BLOCK_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm))
+            : BLOCK_SUBJECTS.filter(s => s.moduleId === mod.id);
+        const disciplines = [...new Set(list.map(subject => subject.name))];
+        if (!searchTerm && activeSubjectFilter !== 'all' && !disciplines.includes(activeSubjectFilter)) activeSubjectFilter = 'all';
+        $('subjectFilters').innerHTML = `<button class="subject-filter ${activeSubjectFilter === 'all' ? 'active' : ''}" role="tab" aria-selected="${activeSubjectFilter === 'all'}" data-discipline="all">All</button>` + disciplines.map(name => `<button class="subject-filter ${activeSubjectFilter === name ? 'active' : ''}" role="tab" aria-selected="${activeSubjectFilter === name}" data-discipline="${name}">${name}</button>`).join('');
+        $('subjectFilters').classList.toggle('hidden', !disciplines.length);
+        $('subjectFilters').querySelectorAll('[data-discipline]').forEach(button => button.onclick = () => { activeSubjectFilter = button.dataset.discipline; expandedSubjectId = null; renderSubjects(); });
+        if (!searchTerm && activeSubjectFilter !== 'all') list = list.filter(subject => subject.name === activeSubjectFilter);
+        $('moduleDesc').textContent = searchTerm ? 'Search results across all blocks' : mod.desc;
         $('subjectCountLabel').textContent = list.length + (list.length === 1 ? ' Subject' : ' Subjects');
-        $('subjectGrid').innerHTML = list.length ? list.map(s => {
-            const done = store.progress[s.id] || 0;
-            const pct = Math.round(done / s.questions.length * 100);
-            return `
-            <div class="subject-card" tabindex="0" role="button" data-subject="${s.id}">
-                <div class="subject-icon"><i class="fa-solid ${s.icon}"></i></div>
-                <div><h3>${s.name}</h3><p class="subject-meta">${s.questions.length} MCQs, ${done} done${searchTerm ? ', ' + s.moduleName : ''}</p></div>
-                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
-            </div>`;
+        $('subjectGrid').innerHTML = list.length ? list.map(subject => {
+            const done = store.progress[subject.id] || 0;
+            const pct = subject.questions.length ? Math.round(done / subject.questions.length * 100) : 0;
+            const topics = [...new Set(subject.questions.map(question => question.chapter || 'General Questions'))];
+            const expanded = expandedSubjectId === subject.id;
+            const topicRows = topics.map((topic, index) => {
+                const count = subject.questions.filter(question => (question.chapter || 'General Questions') === topic).length;
+                return `<button class="subject-topic" type="button" data-topic-index="${index}" data-topic-subject="${subject.id}"><span class="subject-topic-name">${topic}</span><span class="subject-topic-count">${count} ${count === 1 ? 'Question' : 'Questions'}</span><i class="fa-solid fa-chevron-right subject-topic-chevron" aria-hidden="true"></i></button>`;
+            }).join('');
+            return `<article class="subject-card subject-group ${expanded ? 'expanded' : ''}">
+                <button class="subject-group-head" type="button" data-expand-subject="${subject.id}" aria-expanded="${expanded}">
+                    <span class="subject-icon"><i class="fa-solid ${subject.icon}"></i></span>
+                    <span><h3>${subject.name}${searchTerm ? ' · ' + subject.moduleName : ''}</h3><span class="subject-meta">${topics.length} ${topics.length === 1 ? 'Topic' : 'Topics'} · ${subject.questions.length} Questions</span></span>
+                    <span class="subject-meta">${done}/${subject.questions.length}</span><i class="fa-solid fa-chevron-right subject-chevron" aria-hidden="true"></i>
+                </button>
+                ${expanded ? `<div class="subject-topics"><div class="subject-topics-header"><h4>${subject.name}</h4><button class="btn btn-outline btn-sm" type="button" data-practice-all="${subject.id}"><i class="fa-solid fa-play"></i> Practice all</button></div>${topicRows}</div>` : ''}
+                <div class="progress-track" style="margin:0 1rem 1rem"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </article>`;
         }).join('') : '<div class="empty-state">No subjects match your search.</div>';
-        $('subjectGrid').querySelectorAll('.subject-card').forEach(c => {
-            const open = () => openConfigModal(c.dataset.subject);
-            c.onclick = open;
-            c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+        $('subjectGrid').querySelectorAll('[data-expand-subject]').forEach(button => button.onclick = () => { expandedSubjectId = expandedSubjectId === button.dataset.expandSubject ? null : button.dataset.expandSubject; renderSubjects(); });
+        $('subjectGrid').querySelectorAll('[data-practice-all]').forEach(button => button.onclick = () => openConfigModal(button.dataset.practiceAll));
+        $('subjectGrid').querySelectorAll('[data-topic-subject]').forEach(button => button.onclick = () => {
+            const subject = ALL_SUBJECTS.find(item => item.id === button.dataset.topicSubject);
+            if (!subject) return;
+            const topic = [...new Set(subject.questions.map(question => question.chapter || 'General Questions'))][+button.dataset.topicIndex];
+            const pool = subject.questions.map((question, index) => Object.assign({ subjectId: subject.id, subject: subject.name, id: qid(subject.id, index) }, question)).filter(question => (question.chapter || 'General Questions') === topic);
+            if (pool.length) beginQuiz(pool.sort(() => Math.random() - .5), 'tutor');
         });
     }
 
