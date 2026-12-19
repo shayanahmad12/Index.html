@@ -1001,6 +1001,8 @@ body.collapsed .topbar{left:76px}
 <script src="rmc-2023-block-b.js"></script>
 <script src="smc-2023-block-b.js"></script>
 <script src="gmc-2024-block-b.js"></script>
+<script src="kgmc-preprof-block-b.js"></script>
+<script src="nwsm-7th-block-b.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
@@ -1166,12 +1168,18 @@ body.collapsed .topbar{left:76px}
             }))
         )
     );
+    ALL_COLLEGE_PAPERS.push(
+        { id: 'cp-preprof-bB-kgmc', name: 'KGMC · Block B Preprof', displayName: 'KGMC · Block B Preprof', icon: 'fa-bone', year: 'Preprof · KGMC', yearKey: 'Preprof', collegeId: 'kgmc', collegeName: 'KGMC', moduleId: 'cp-preprof-kgmc', moduleName: 'KGMC Preprof', questions: [] },
+        { id: 'cp-7th-bB-nwsm', name: 'NWSM · Block II MSK-I · Batch 7', displayName: 'NWSM · Block II MSK-I · Batch 7', icon: 'fa-bone', year: 'Batch 7 · NWSM', yearKey: 'Batch 7', collegeId: 'nwsm', collegeName: 'NWSM', moduleId: 'cp-batch-7-nwsm', moduleName: 'NWSM Batch 7', questions: [] }
+    );
     // Real papers, keyed by paper id
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
         'cp-2025-bB-bkmc': BKMC_2025_B,
         'cp-2023-bB-gmc': GMC_2023_B,
         'cp-2024-bB-gmc': GMC_2024_B,
+        'cp-preprof-bB-kgmc': KGMC_PREPROF_B,
+        'cp-7th-bB-nwsm': NWSM_7TH_BLOCK_B,
         'cp-2023-bB-rmc': RMC_2023_B,
         'cp-2023-bB-smc': SMC_2023_B,
         'cp-2024-bA-kmc': KMC_2024_A,
@@ -1186,7 +1194,7 @@ body.collapsed .topbar{left:76px}
         'cp-2024-bA-gmc': GMC_2024_A
     };
     ALL_COLLEGE_PAPERS.forEach(p => {
-        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · ' + (p.id.includes('-bB-') ? 'Block B' : 'Block A') + ' paper'; p.real = true; }
+        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.displayName || (p.collegeName + ' · ' + (p.id.includes('-bB-') ? 'Block B' : 'Block A') + ' paper'); p.real = true; }
     });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
     // Which study-year tab each subject appears under
