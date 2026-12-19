@@ -107,6 +107,31 @@ body.collapsed .topbar{left:76px}
 .week-dot{width:28px;height:28px;border-radius:50%;border:2px solid var(--border-color);background:var(--bg-card);display:grid;place-items:center}
 .week-day.done .week-dot{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
 .week-day.today .week-dot{box-shadow:0 0 0 3px var(--primary-soft)}
+.home-metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin:1.2rem 0}
+.home-metric-card{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem;min-height:240px;padding:1.35rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);box-shadow:var(--shadow-md)}
+.home-metric-icon,.shortcut-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:var(--primary-soft);color:var(--primary);font-size:1.15rem;margin-bottom:.45rem}
+.home-metric-card .home-eyebrow{margin:0}
+.home-metric-card>strong{font:800 2.2rem var(--display);line-height:1.15}
+.home-metric-note{color:var(--text-secondary);min-height:1.5em}
+.home-metric-card label{font-size:.86rem;font-weight:700;color:var(--text-muted);margin-top:auto}
+.home-metric-card input[type=date]{width:min(100%,220px);padding:.6rem .7rem;border:1px solid var(--border-color);border-radius:12px;background:var(--bg-main);color:var(--text-primary);font:inherit}
+.home-community-banner{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.25rem;margin:1.4rem 0;border:2px solid rgba(27,164,97,.48);border-radius:var(--radius-lg);background:rgba(35,180,112,.08)}
+.community-icon{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:16px;background:var(--bg-card);color:#20a467;font-size:1.65rem;border:1px solid rgba(27,164,97,.24)}
+.home-community-banner>div{flex:1;min-width:0}
+.home-community-banner h3{font-size:1.12rem}
+.home-community-banner p{color:var(--text-secondary)}
+.community-join{padding:.55rem 1.2rem;border:0;border-radius:99px;background:#188754;color:#fff;font:700 1rem var(--body)}
+.community-join:disabled{opacity:.75;cursor:not-allowed}
+.home-shortcuts-heading{margin:1.5rem 0 .75rem}
+.home-shortcuts-heading h2{font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
+.home-shortcuts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-bottom:1.5rem}
+.home-shortcut{display:flex;align-items:center;gap:.85rem;min-height:96px;padding:1rem 1.15rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:var(--shadow-md)}
+.home-shortcut:hover:not(:disabled){border-color:var(--primary);transform:translateY(-1px)}
+.home-shortcut:disabled{cursor:not-allowed;opacity:.82}
+.home-shortcut .shortcut-icon{flex:0 0 48px;margin:0}
+.home-shortcut>span:last-child{display:grid;gap:.12rem}
+.home-shortcut strong{font:700 1.08rem var(--display)}
+.home-shortcut small{font-size:.86rem;color:var(--text-secondary)}
 .sheet{background:var(--bg-card);color:var(--text-primary);border-radius:var(--radius-md);padding:1.3rem;box-shadow:var(--shadow-lg)}
 .sheet h2{font:700 1rem/1.55 var(--body);letter-spacing:0;margin-bottom:.9rem}
 .try-opt{display:flex;align-items:center;gap:.75rem;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--border-color);padding:.6rem .2rem;cursor:pointer;font-size:.97rem}
@@ -306,6 +331,11 @@ body.collapsed .topbar{left:76px}
  .home-welcome-row{align-items:flex-start;flex-direction:column}
  .home-welcome-row h2{font-size:1.65rem}
  .home-goal-card{align-items:flex-start;gap:1rem;padding:1.2rem;}
+ .home-metrics-grid,.home-shortcuts-grid{grid-template-columns:1fr}
+ .home-metric-card{min-height:0}
+ .home-community-banner{align-items:flex-start;flex-wrap:wrap}
+ .home-community-banner>div{flex:1 1 calc(100% - 80px)}
+ .community-join{margin-left:74px}
  .goal-ring{width:92px;height:92px;flex-basis:92px}
  .goal-ring::before{inset:8px}
  .goal-ring strong{font-size:1.55rem}
@@ -405,6 +435,41 @@ body.collapsed .topbar{left:76px}
                 <div class="goal-ring" id="todayGoalRing" role="img" aria-label="Today's question goal progress"><div><strong id="todayGoalCount">0</strong><span>of 30</span></div></div>
                 <div class="goal-info"><p class="home-eyebrow">TODAY</p><h2>Start today’s goal</h2><p>Answer 30 questions today. Five is enough to get going.</p><div class="week-goal" id="weekGoal" aria-label="Practice activity this week"></div></div>
             </article>
+            <div class="home-metrics-grid">
+                <article class="home-metric-card">
+                    <span class="home-metric-icon"><i class="fa-regular fa-calendar"></i></span>
+                    <p class="home-eyebrow">DAYS TO EXAM</p>
+                    <strong id="daysToExamValue">—</strong>
+                    <p class="home-metric-note" id="daysToExamHint">Set your exam date</p>
+                    <label for="examDateInput">Set your exam date</label>
+                    <input type="date" id="examDateInput" aria-label="Exam date">
+                </article>
+                <article class="home-metric-card">
+                    <span class="home-metric-icon"><i class="fa-solid fa-check"></i></span>
+                    <p class="home-eyebrow">ACCURACY</p>
+                    <strong id="homeAccuracyValue">—</strong>
+                    <p class="home-metric-note" id="homeAccuracyHint">Answer a few questions to see this</p>
+                </article>
+                <article class="home-metric-card">
+                    <span class="home-metric-icon"><i class="fa-solid fa-rotate"></i></span>
+                    <p class="home-eyebrow">TO REVISIT</p>
+                    <strong id="homeRevisitValue">—</strong>
+                    <p class="home-metric-note" id="homeRevisitHint">Nothing waiting</p>
+                    <button class="btn btn-outline btn-sm hidden" id="reviewBookmarksBtn" onclick="startBookmarksQuiz()">Review bookmarks</button>
+                </article>
+            </div>
+            <div class="home-community-banner">
+                <span class="community-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                <div><h3>Study with the community</h3><p>WhatsApp community invite link will be added here when available.</p></div>
+                <button class="community-join" type="button" disabled title="Community invite link not configured">Join</button>
+            </div>
+            <div class="section-header home-shortcuts-heading"><h2>Shortcuts</h2></div>
+            <div class="home-shortcuts-grid">
+                <button class="home-shortcut" onclick="startQuickFive()"><span class="shortcut-icon"><i class="fa-solid fa-bolt"></i></span><span><strong>Quick 5</strong><small>Five questions from across the available subjects.</small></span></button>
+                <button class="home-shortcut" onclick="showView('leaderboard')"><span class="shortcut-icon"><i class="fa-solid fa-trophy"></i></span><span><strong>Leaderboard</strong><small>See where you rank.</small></span></button>
+                <button class="home-shortcut" type="button" disabled><span class="shortcut-icon"><i class="fa-solid fa-sparkles"></i></span><span><strong>Flashcards</strong><small>Spaced review by subject · coming soon</small></span></button>
+                <button class="home-shortcut" onclick="showView('progress')"><span class="shortcut-icon"><i class="fa-solid fa-wave-square"></i></span><span><strong>Study Signal</strong><small>Review your accuracy and practice progress.</small></span></button>
+            </div>
         </section>
 
         <!-- VIEW 2: SUBJECTS -->
@@ -1082,7 +1147,7 @@ body.collapsed .topbar{left:76px}
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
     const KEY = 'medprep_state_v2';
-    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [], dailyAttempts: {} }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+    const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [], dailyAttempts: {}, examDate: '' }, JSON.parse(localStorage.getItem(KEY) || '{}'));
     store.dailyAttempts = store.dailyAttempts || {};
     const save = () => localStorage.setItem(KEY, JSON.stringify(store));
     const $ = id => document.getElementById(id);
@@ -1309,6 +1374,24 @@ body.collapsed .topbar{left:76px}
         $('todayGoalCount').textContent = todayCount;
         $('todayGoalRing').style.setProperty('--goal-pct', Math.min(100, Math.round(todayCount / goal * 100)) + '%');
         $('todayGoalRing').setAttribute('aria-label', `${todayCount} of ${goal} questions completed today`);
+        const examInput = $('examDateInput');
+        examInput.value = store.examDate || '';
+        examInput.onchange = () => { store.examDate = examInput.value; save(); renderHomeSection(); };
+        if (store.examDate) {
+            const examDate = new Date(store.examDate + 'T00:00:00');
+            const todayDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+            const daysLeft = Math.round((examDate - todayDate) / 86400000);
+            $('daysToExamValue').textContent = daysLeft < 0 ? '—' : daysLeft.toString();
+            $('daysToExamHint').textContent = daysLeft < 0 ? 'Exam date passed' : daysLeft === 0 ? 'Your exam is today' : `${daysLeft === 1 ? 'day' : 'days'} remaining`;
+        } else {
+            $('daysToExamValue').textContent = '—';
+            $('daysToExamHint').textContent = 'Set your exam date';
+        }
+        $('homeAccuracyValue').textContent = store.attempted ? Math.round(store.correct / store.attempted * 100) + '%' : '—';
+        $('homeAccuracyHint').textContent = store.attempted ? `${store.correct} correct of ${store.attempted} answered` : 'Answer a few questions to see this';
+        $('homeRevisitValue').textContent = store.bookmarks.length ? store.bookmarks.length : '—';
+        $('homeRevisitHint').textContent = store.bookmarks.length ? 'Bookmarked questions to review' : 'Nothing waiting';
+        $('reviewBookmarksBtn').classList.toggle('hidden', !store.bookmarks.length);
         let streak = 0;
         const checkDate = new Date(now);
         while (store.days.includes(checkDate.toDateString())) { streak++; checkDate.setDate(checkDate.getDate() - 1); }
@@ -1342,6 +1425,10 @@ body.collapsed .topbar{left:76px}
         const s = ALL_SUBJECTS.find(x => x.id === scope);
         $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
         $('configModal').classList.remove('hidden');
+    };
+    window.startQuickFive = function () {
+        $('configCount').value = '5';
+        openConfigModal('ALL');
     };
     window.closeConfigModal = () => $('configModal').classList.add('hidden');
     window.selectMode = function (m) {
