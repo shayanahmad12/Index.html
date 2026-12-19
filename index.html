@@ -903,11 +903,16 @@ body.collapsed .topbar{left:76px}
 
             <div class="form-group">
                 <label for="configCount">Number of Questions</label>
-                <select id="configCount">
+                <select id="configCount" onchange="toggleCustomQuestionCount()">
                     <option value="5">5 Questions</option>
                     <option value="10" selected>10 Questions</option>
                     <option value="all">All Available</option>
+                    <option value="custom">Custom number…</option>
                 </select>
+            </div>
+            <div class="form-group hidden" id="customQuestionCountGroup">
+                <label for="customQuestionCount">Custom number of questions</label>
+                <input id="customQuestionCount" type="number" min="1" step="1" value="20" inputmode="numeric" placeholder="Enter question count">
             </div>
 
             <div class="form-group hidden" id="chapterFilterGroup">
@@ -1649,10 +1654,14 @@ body.collapsed .topbar{left:76px}
         cfgScope = scope;
         const s = ALL_SUBJECTS.find(x => x.id === scope);
         $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
-        const chapterFilter = scope === 'physiology';
+        const chapterFilter = Boolean(s && s.questions.some(question => question.chapter));
         $('chapterFilterGroup').classList.toggle('hidden', !chapterFilter);
         if (chapterFilter) $('configChapter').value = 'all';
+        toggleCustomQuestionCount();
         $('configModal').classList.remove('hidden');
+    };
+    window.toggleCustomQuestionCount = function () {
+        $('customQuestionCountGroup').classList.toggle('hidden', $('configCount').value !== 'custom');
     };
     window.startQuickFive = function () {
         $('configCount').value = '5';
@@ -1664,7 +1673,12 @@ body.collapsed .topbar{left:76px}
         document.querySelectorAll('.mode-option').forEach(o => o.classList.toggle('active', o.dataset.mode === m));
     };
     window.startQuizFromConfig = function () {
-        const diff = $('configDifficulty').value, count = $('configCount').value;
+        const diff = $('configDifficulty').value, countChoice = $('configCount').value;
+        const customCount = Number($('customQuestionCount').value);
+        if (countChoice === 'custom' && (!Number.isInteger(customCount) || customCount < 1)) {
+            alert('Enter a valid whole number of questions (at least 1).');
+            return;
+        }
         let pool = [];
         (cfgScope === 'ALL' ? RANDOM_POOL : ALL_SUBJECTS.filter(s => s.id === cfgScope)).forEach(s =>
             s.questions.forEach((x, i) => pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x))));
@@ -1674,7 +1688,10 @@ body.collapsed .topbar{left:76px}
         if (diff !== 'ALL') pool = pool.filter(x => x.difficulty === diff);
         if (!pool.length) { alert('No questions match this difficulty. Try another filter.'); return; }
         pool.sort(() => Math.random() - 0.5);
-        if (count !== 'all') pool = pool.slice(0, +count);
+        if (countChoice !== 'all') {
+            const requestedCount = countChoice === 'custom' ? customCount : Number(countChoice);
+            pool = pool.slice(0, requestedCount);
+        }
         closeConfigModal();
         beginQuiz(pool, cfgMode);
     };
