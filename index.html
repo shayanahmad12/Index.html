@@ -195,11 +195,19 @@ body.collapsed .topbar{left:76px}
 .resource-card-info{display:grid;gap:.3rem;padding:.9rem 1rem 1rem}
 .resource-card-title{font:700 1.02rem var(--display);color:#edf0f6}
 .resource-card-meta{font-size:.82rem;color:#969dad}
-.resource-reader{margin-top:1.3rem;padding:1rem;border:1px solid #292f3c;border-radius:18px;background:#191c25}
-.resource-reader-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
-.resource-reader-header h3{font-size:1.1rem;color:#f1f3f8}
-.resource-close{width:38px;height:38px;border:1px solid #394151;border-radius:50%;background:#222733;color:#e7eaf2;cursor:pointer}
-.resource-reader iframe{width:100%;height:min(78vh,1000px);min-height:520px;border:0;border-radius:10px;background:#fff}
+.resource-reader{position:fixed;inset:0;z-index:2100;display:flex;flex-direction:column;background:#11141b;color:#e7eaf2}
+.pdf-reader-toolbar{height:62px;flex:0 0 62px;display:flex;align-items:center;gap:1.1rem;padding:0 1.25rem;background:#191d26;border-bottom:1px solid #2a2f3b}
+.pdf-reader-toolbar>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.95rem;color:#e2e6ee}
+.pdf-reader-back{display:flex;align-items:center;gap:.55rem;padding:.55rem .75rem;border:0;border-radius:8px;background:transparent;color:#d6dbe5;font:600 .92rem var(--body);cursor:pointer}
+.pdf-reader-back:hover{background:#292e39}
+.pdf-reader-controls{display:flex;align-items:center;gap:.45rem}
+.pdf-reader-controls button{width:34px;height:34px;border:1px solid #343a47;border-radius:8px;background:#222733;color:#f2f4f8;font-size:1.25rem;cursor:pointer}
+.pdf-reader-controls button:hover{background:#303746}
+#notesPageStatus{min-width:76px;text-align:center;color:#aab1bf;font-size:.84rem}
+.pdf-reader-pages{flex:1;min-height:0;overflow:auto;padding:18px;background:#20242e;overscroll-behavior:contain}
+.pdf-rendered-page{width:max-content;max-width:none;margin:0 auto 18px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.pdf-rendered-page canvas{display:block}
+.pdf-reader-message{min-height:45vh;display:grid;place-items:center;color:#b9bfcb;text-align:center;padding:2rem}
 .subject-icon{width:44px;height:44px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
 .subject-card h3{font-size:1.08rem}
 .subject-meta{font-size:.84rem;color:var(--text-muted)}
@@ -337,7 +345,13 @@ body.collapsed .topbar{left:76px}
  .resource-filter{padding:.58rem .85rem;font-size:.85rem}
  .resources-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.7rem}
  .resource-cover{height:190px}
- .resource-reader iframe{min-height:65vh}
+ .pdf-reader-toolbar{height:56px;flex-basis:56px;gap:.4rem;padding:0 .55rem}
+ .pdf-reader-back{padding:.5rem;font-size:.84rem}
+ .pdf-reader-toolbar>span{font-size:.8rem}
+ .pdf-reader-controls{gap:.25rem}
+ .pdf-reader-controls button{width:30px;height:30px}
+ #notesPageStatus{min-width:58px;font-size:.72rem}
+ .pdf-reader-pages{padding:10px 6px}
  body{padding-left:0}
  .sidebar{width:270px;transform:translateX(-100%);box-shadow:var(--shadow-md)}
  .sidebar.open{transform:none}
@@ -581,8 +595,12 @@ body.collapsed .topbar{left:76px}
                 <p class="resources-count" id="notesBlockDesc"></p>
                 <div class="resources-grid" id="notesSubjectsGrid"></div>
                 <section class="resource-reader hidden" id="notesReader" aria-label="Notes reader">
-                    <div class="resource-reader-header"><h3 id="notesReaderTitle">Reading notes</h3><button type="button" class="resource-close" id="closeNotesReader" aria-label="Close notes reader"><i class="fa-solid fa-xmark"></i></button></div>
-                    <iframe id="notesReaderFrame" title="Read-only notes viewer" loading="lazy"></iframe>
+                    <div class="pdf-reader-toolbar">
+                        <button type="button" class="pdf-reader-back" id="closeNotesReader"><i class="fa-solid fa-arrow-left"></i><span>Back</span></button>
+                        <span id="notesReaderTitle">Reading notes</span>
+                        <div class="pdf-reader-controls"><button type="button" id="notesZoomOut" aria-label="Zoom out">−</button><button type="button" id="notesZoomIn" aria-label="Zoom in">+</button><span id="notesPageStatus">Page 0 / 0</span></div>
+                    </div>
+                    <div id="notesPdfPages" class="pdf-reader-pages"><div class="pdf-reader-message">Choose a resource to read.</div></div>
                 </section>
             </div>
         </section>
@@ -975,6 +993,7 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-2020-block-a.js"></script>
 <script src="kmu-2022-block-a.js"></script>
 <script src="kmu-2023-block-a.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -1240,6 +1259,64 @@ body.collapsed .topbar{left:76px}
         $('trySheet').querySelector('.try-foot button').onclick = () => { tryAt++; renderTry(); };
     }
     let activeNotesCategory = 'all';
+    let notesPdfDocument = null, notesPdfZoom = 1, notesPdfRenderToken = 0;
+    if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+    function updateNotesPageStatus() {
+        if (!notesPdfDocument) return;
+        const pages = $('notesPdfPages').querySelectorAll('.pdf-rendered-page');
+        const top = $('notesPdfPages').getBoundingClientRect().top + 24;
+        let activePage = 1;
+        for (const page of pages) {
+            if (page.getBoundingClientRect().bottom > top) { activePage = Number(page.dataset.page); break; }
+        }
+        $('notesPageStatus').textContent = `Page ${activePage} / ${notesPdfDocument.numPages}`;
+    }
+
+    async function renderNotesPdf() {
+        if (!notesPdfDocument) return;
+        const token = ++notesPdfRenderToken;
+        const box = $('notesPdfPages');
+        box.innerHTML = '';
+        for (let pageNumber = 1; pageNumber <= notesPdfDocument.numPages; pageNumber++) {
+            const page = await notesPdfDocument.getPage(pageNumber);
+            if (token !== notesPdfRenderToken) return;
+            const baseViewport = page.getViewport({ scale: 1 });
+            const fit = Math.min((box.clientWidth - 32) / baseViewport.width, 1.5);
+            const viewport = page.getViewport({ scale: Math.max(.5, fit) * notesPdfZoom });
+            const wrapper = document.createElement('div');
+            wrapper.className = 'pdf-rendered-page';
+            wrapper.dataset.page = pageNumber;
+            const canvas = document.createElement('canvas');
+            canvas.width = viewport.width;
+            canvas.height = viewport.height;
+            wrapper.appendChild(canvas);
+            box.appendChild(wrapper);
+            await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+            if (token !== notesPdfRenderToken) return;
+        }
+        updateNotesPageStatus();
+    }
+
+    async function openNotesPdf(resource) {
+        $('notesReaderTitle').textContent = resource.title;
+        $('notesReader').classList.remove('hidden');
+        $('notesPdfPages').innerHTML = '<div class="pdf-reader-message">Loading notes…</div>';
+        $('notesPageStatus').textContent = 'Loading';
+        $('notesReader').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try {
+            if (!window.pdfjsLib) throw new Error('PDF viewer library did not load');
+            notesPdfZoom = 1;
+            notesPdfDocument = await pdfjsLib.getDocument(resource.src).promise;
+            $('notesPageStatus').textContent = `Page 1 / ${notesPdfDocument.numPages}`;
+            await renderNotesPdf();
+        } catch (error) {
+            notesPdfDocument = null;
+            $('notesPageStatus').textContent = '';
+            $('notesPdfPages').innerHTML = '<div class="pdf-reader-message">Could not load this PDF. Please try again.</div>';
+        }
+    }
+
     function renderNotesSection() {
         const resources = [
             { id: 'minor', title: 'Block A Minors Review Notes', category: 'Minor Notes', block: 'Minor', src: 'assets/block-a-minors-review-notes.pdf', preview: 'assets/previews/block-a-minors-review-notes.jpg' },
@@ -1268,15 +1345,19 @@ body.collapsed .topbar{left:76px}
             </button>`).join('') : '<div class="resources-empty">No notes have been added to this section yet.</div>';
         $('notesSubjectsGrid').querySelectorAll('[data-note-resource]').forEach(button => button.onclick = () => {
             const resource = resources.find(item => item.id === button.dataset.noteResource);
-            $('notesReaderTitle').textContent = resource.title;
-            $('notesReaderFrame').src = resource.src + '#toolbar=0&navpanes=0';
-            $('notesReader').classList.remove('hidden');
-            $('notesReader').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            openNotesPdf(resource);
         });
         $('closeNotesReader').onclick = () => {
+            notesPdfRenderToken++;
+            notesPdfDocument = null;
             $('notesReader').classList.add('hidden');
-            $('notesReaderFrame').src = 'about:blank';
+            $('notesPdfPages').innerHTML = '<div class="pdf-reader-message">Choose a resource to read.</div>';
+            $('notesPageStatus').textContent = 'Page 0 / 0';
         };
+        $('notesZoomIn').onclick = () => { if (notesPdfDocument) { notesPdfZoom = Math.min(notesPdfZoom + .2, 2); renderNotesPdf(); } };
+        $('notesZoomOut').onclick = () => { if (notesPdfDocument) { notesPdfZoom = Math.max(notesPdfZoom - .2, .65); renderNotesPdf(); } };
+        $('notesPdfPages').onscroll = updateNotesPageStatus;
+        window.onresize = () => { if (notesPdfDocument && !$('notesReader').classList.contains('hidden')) renderNotesPdf(); };
     }
 
     function renderModuleOverview() {
