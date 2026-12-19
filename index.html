@@ -397,15 +397,16 @@ body.collapsed .topbar{left:76px}
                 <h2>Past papers</h2>
                 <span style="font-size:0.88rem; color:var(--text-muted);" id="collegeCountLabel"></span>
             </div>
-            <div class="module-tabs" id="paperSourceTabs" role="tablist" aria-label="Past paper source"></div>
             <div id="collegePaperView">
                 <div class="college-pills" id="collegeTabs" role="tablist" aria-label="College"></div>
                 <div class="module-tabs" id="collegeBlockTabs" role="tablist" aria-label="Block"></div>
                 <div id="collegePapersByCollege"></div>
             </div>
-            <div id="kmuPaperView" class="hidden">
-                <div class="kmu-cols" id="kmuCols"></div>
+            <div class="section-header" style="margin-top:2.5rem;">
+                <h2>KMU past papers</h2>
+                <span style="font-size:0.88rem; color:var(--text-muted);">Khyber Medical University</span>
             </div>
+            <div class="kmu-cols" id="kmuCols"></div>
         </section>
 
         <!-- VIEW 4: PROGRESS -->
@@ -1129,16 +1130,9 @@ body.collapsed .topbar{left:76px}
         $('continueSessionBtn').classList.toggle('hidden', !store.last);
     }
 
-    let activePaperSource = 'college';
     let activeCollege = COLLEGES[0].id;
     let activeCollegeBlock = 'bA';
     function renderCollegePapers() {
-        $('paperSourceTabs').innerHTML = [['college', 'College'], ['kmu', 'KMU']].map(([id, label]) =>
-            `<button class="module-tab ${activePaperSource === id ? 'active' : ''}" role="tab" aria-selected="${activePaperSource === id}" data-source="${id}">${label}</button>`).join('');
-        $('collegePaperView').classList.toggle('hidden', activePaperSource !== 'college');
-        $('kmuPaperView').classList.toggle('hidden', activePaperSource !== 'kmu');
-        $('paperSourceTabs').querySelectorAll('[data-source]').forEach(tab => tab.onclick = () => { activePaperSource = tab.dataset.source; renderCollegePapers(); });
-
         $('collegeTabs').innerHTML = COLLEGES.map(col =>
             `<button class="college-pill ${activeCollege === col.id ? 'active' : ''}" role="tab" aria-selected="${activeCollege === col.id}" title="${col.full}" data-college="${col.id}">${col.name}</button>`).join('');
         $('collegeTabs').querySelectorAll('[data-college]').forEach(tab => tab.onclick = () => { activeCollege = tab.dataset.college; renderCollegePapers(); });
