@@ -993,6 +993,9 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-2020-block-a.js"></script>
 <script src="kmu-2022-block-a.js"></script>
 <script src="kmu-2023-block-a.js"></script>
+<script src="kmu-2019-block-b.js"></script>
+<script src="kmu-2022-block-b.js"></script>
+<script src="bkmc-2025-block-b.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
@@ -1160,6 +1163,7 @@ body.collapsed .topbar{left:76px}
     // Real papers, keyed by paper id
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
+        'cp-2025-bB-bkmc': BKMC_2025_B,
         'cp-2024-bA-kmc': KMC_2024_A,
         'cp-2023-bA-kmc': KMC_2023_A,
         'cp-2025-bA-kmc': KMC_2025_A,
@@ -1172,7 +1176,7 @@ body.collapsed .topbar{left:76px}
         'cp-2024-bA-gmc': GMC_2024_A
     };
     ALL_COLLEGE_PAPERS.forEach(p => {
-        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · Block A paper'; p.real = true; }
+        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.collegeName + ' · ' + (p.id.includes('-bB-') ? 'Block B' : 'Block A') + ' paper'; p.real = true; }
     });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
     // Which study-year tab each subject appears under
@@ -1193,6 +1197,8 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.push({ id: 'kmu-2020-block-a', name: 'KMU Block A · 2020', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2020_A });
     ALL_SUBJECTS.push({ id: 'kmu-2022-block-a', name: 'KMU Block A · 2022', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2022_A });
     ALL_SUBJECTS.push({ id: 'kmu-2023-block-a', name: 'KMU Block A · 2023', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2023_A });
+    ALL_SUBJECTS.push({ id: 'kmu-2019-block-b', name: 'KMU Block B · 2019', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2019_B });
+    ALL_SUBJECTS.push({ id: 'kmu-2022-block-b', name: 'KMU Block B · 2022', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2022_B });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1501,17 +1507,20 @@ body.collapsed .topbar{left:76px}
         });
         const availablePapers = {
             A: [
-                { year: '2020', id: 'kmu-2020-block-a' },
-                { year: '2022', id: 'kmu-2022-block-a' },
-                { year: '2023', id: 'kmu-2023-block-a' }
+                { year: '2020', id: 'kmu-2020-block-a', count: 120 },
+                { year: '2022', id: 'kmu-2022-block-a', count: 120 },
+                { year: '2023', id: 'kmu-2023-block-a', count: 120 }
             ],
-            B: [],
+            B: [
+                { year: '2019', id: 'kmu-2019-block-b', count: 108 },
+                { year: '2022', id: 'kmu-2022-block-b', count: 120 }
+            ],
             C: []
         }[activeKmuBlock];
         $('kmuCols').innerHTML = availablePapers.length ? availablePapers.map(paper => `
             <div class="kmu-col">
                 <h3>Block ${activeKmuBlock} · ${paper.year}</h3>
-                <p>KMU solved MCQs with explanations · 120 questions</p>
+                <p>KMU solved MCQs with answer key · ${paper.count} questions</p>
                 <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('${paper.id}')"><i class="fa-solid fa-play"></i> Start quiz</button>
             </div>`).join('') : `<div class="kmu-col"><h3>Block ${activeKmuBlock}</h3><p>Papers not added yet</p></div>`;
     }
