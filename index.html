@@ -406,12 +406,6 @@ body.collapsed .topbar{left:76px}
                 <h2>KMU past papers</h2>
                 <span style="font-size:0.88rem; color:var(--text-muted);">Khyber Medical University</span>
             </div>
-            <div class="subject-grid" style="margin-bottom:1rem;">
-                <a class="subject-card" href="assets/kmu-block-a-2020.pdf" target="_blank" rel="noopener" aria-label="Open KMU Block A 2020 solved MCQs PDF">
-                    <div class="subject-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                    <div><h3>Block A · 2020</h3><p class="subject-meta">Solved MCQs with explanations · PDF</p></div>
-                </a>
-            </div>
             <div class="kmu-cols" id="kmuCols"></div>
         </section>
 
@@ -825,6 +819,7 @@ body.collapsed .topbar{left:76px}
 <script src="gmc-2025-block-a.js"></script>
 <script src="gmc-2023-block-a.js"></script>
 <script src="gmc-2024-block-a.js"></script>
+<script src="kmu-2020-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -1020,6 +1015,7 @@ body.collapsed .topbar{left:76px}
     }));
     const BLOCK_SUBJECTS = ALL_SUBJECTS.filter(s => !s.yearKey);
     ALL_SUBJECTS.unshift(...LIBRARY);
+    ALL_SUBJECTS.push({ id: 'kmu-2020-block-a', name: 'KMU Block A · 2020', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2020_A });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1198,7 +1194,12 @@ body.collapsed .topbar{left:76px}
     function renderDashboard() { renderLibrary(); renderTabs(); renderSubjects(); renderCollegePapers(); renderStats(); }
 
     // ---------- KMU Past Papers section ----------
-    $('kmuCols').innerHTML = MODULES.map(m => `
+    $('kmuCols').innerHTML = `
+        <div class="kmu-col">
+            <h3>Block A · 2020</h3>
+            <p>KMU solved MCQs with explanations · 120 questions</p>
+            <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('kmu-2020-block-a')"><i class="fa-solid fa-play"></i> Start quiz</button>
+        </div>` + MODULES.map(m => `
         <div class="kmu-col"><h3>${m.name}</h3><p>${m.desc}</p><p>Papers not added yet</p></div>`).join('');
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'quiz', 'results'];
