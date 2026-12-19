@@ -820,6 +820,7 @@ body.collapsed .topbar{left:76px}
 <script src="gmc-2023-block-a.js"></script>
 <script src="gmc-2024-block-a.js"></script>
 <script src="kmu-2020-block-a.js"></script>
+<script src="kmu-2022-block-a.js"></script>
 <script>
 (function () {
     const q = (stem, options, answer, explanation, difficulty) => ({ stem, options, answer, explanation, difficulty: difficulty || 'Medium' });
@@ -1016,6 +1017,7 @@ body.collapsed .topbar{left:76px}
     const BLOCK_SUBJECTS = ALL_SUBJECTS.filter(s => !s.yearKey);
     ALL_SUBJECTS.unshift(...LIBRARY);
     ALL_SUBJECTS.push({ id: 'kmu-2020-block-a', name: 'KMU Block A · 2020', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2020_A });
+    ALL_SUBJECTS.push({ id: 'kmu-2022-block-a', name: 'KMU Block A · 2022', icon: 'fa-file-circle-question', year: 'Block A', questions: KMU_2022_A });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1199,6 +1201,11 @@ body.collapsed .topbar{left:76px}
             <h3>Block A · 2020</h3>
             <p>KMU solved MCQs with explanations · 120 questions</p>
             <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('kmu-2020-block-a')"><i class="fa-solid fa-play"></i> Start quiz</button>
+        </div>
+        <div class="kmu-col">
+            <h3>Block A · 2022</h3>
+            <p>KMU solved MCQs with explanations · 120 questions</p>
+            <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('kmu-2022-block-a')"><i class="fa-solid fa-play"></i> Start quiz</button>
         </div>` + MODULES.map(m => `
         <div class="kmu-col"><h3>${m.name}</h3><p>${m.desc}</p><p>Papers not added yet</p></div>`).join('');
 
