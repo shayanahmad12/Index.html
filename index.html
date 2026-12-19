@@ -1002,6 +1002,9 @@ body.collapsed .topbar{left:76px}
 <script src="rmc-2023-block-b.js"></script>
 <script src="smc-2023-block-b.js"></script>
 <script src="gmc-2024-block-b.js"></script>
+<script src="kmu-2023-block-c.js"></script>
+<script src="kmu-2024-block-c.js"></script>
+<script src="bkmc-2025-block-c.js"></script>
 <script src="kgmc-preprof-block-b.js"></script>
 <script src="nwsm-7th-block-b.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -1177,6 +1180,7 @@ body.collapsed .topbar{left:76px}
     const REAL_PAPERS = {
         'cp-2025-bA-bkmc': BKMC_2025_A,
         'cp-2025-bB-bkmc': BKMC_2025_B,
+        'cp-2025-bC-bkmc': BKMC_2025_C,
         'cp-2023-bB-gmc': GMC_2023_B,
         'cp-2024-bB-gmc': GMC_2024_B,
         'cp-preprof-bB-kgmc': KGMC_PREPROF_B,
@@ -1195,7 +1199,7 @@ body.collapsed .topbar{left:76px}
         'cp-2024-bA-gmc': GMC_2024_A
     };
     ALL_COLLEGE_PAPERS.forEach(p => {
-        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.displayName || (p.collegeName + ' · ' + (p.id.includes('-bB-') ? 'Block B' : 'Block A') + ' paper'); p.real = true; }
+        if (REAL_PAPERS[p.id]) { p.questions = REAL_PAPERS[p.id]; p.name = p.displayName || (p.collegeName + ' · ' + (p.id.includes('-bB-') ? 'Block B' : p.id.includes('-bC-') ? 'Block C' : 'Block A') + ' paper'); p.real = true; }
     });
     const ALL_SUBJECTS = MODULES.flatMap(m => m.subjects.map(s => Object.assign({ moduleId: m.id, moduleName: m.name }, s))).concat(ALL_COLLEGE_PAPERS);
     // Which study-year tab each subject appears under
@@ -1220,6 +1224,8 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.push({ id: 'kmu-2022-block-b', name: 'KMU Block B · 2022', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2022_B });
     ALL_SUBJECTS.push({ id: 'kmu-2023-block-b', name: 'KMU Block B · 2023', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2023_B });
     ALL_SUBJECTS.push({ id: 'kmu-2024-block-b', name: 'KMU Block B · 2024', icon: 'fa-file-circle-question', year: 'Block B', questions: KMU_2024_B });
+    ALL_SUBJECTS.push({ id: 'kmu-2023-block-c', name: 'KMU Block C · 2023', icon: 'fa-file-circle-question', year: 'Block C', questions: KMU_2023_C });
+    ALL_SUBJECTS.push({ id: 'kmu-2024-block-c', name: 'KMU Block C · 2024', icon: 'fa-file-circle-question', year: 'Block C', questions: KMU_2024_C });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
     let activeLibYear = LIB_YEARS[0];
@@ -1538,7 +1544,10 @@ body.collapsed .topbar{left:76px}
                 { year: '2023', id: 'kmu-2023-block-b', count: 120 },
                 { year: '2024', id: 'kmu-2024-block-b', count: 120 }
             ],
-            C: []
+            C: [
+                { year: '2023', id: 'kmu-2023-block-c', count: 120 },
+                { year: '2024', id: 'kmu-2024-block-c', count: 120 }
+            ]
         }[activeKmuBlock];
         $('kmuCols').innerHTML = availablePapers.length ? availablePapers.map(paper => `
             <div class="kmu-col">
