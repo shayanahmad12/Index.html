@@ -1147,15 +1147,20 @@ body.collapsed .topbar{left:76px}
             `<button class="module-tab ${activeCollegeBlock === id ? 'active' : ''}" role="tab" aria-selected="${activeCollegeBlock === id}" data-block="${id}">${label}</button>`).join('');
         $('collegeBlockTabs').querySelectorAll('[data-block]').forEach(tab => tab.onclick = () => { activeCollegeBlock = tab.dataset.block; renderCollegePapers(); });
 
-        const papers = ALL_COLLEGE_PAPERS.filter(p => p.collegeId === activeCollege && p.id.includes(`-${activeCollegeBlock}-`))
+        // Show every paper that has actually been uploaded for this college and block.
+        // Do not expose year grouping in the interface; each card opens its own paper data.
+        const papers = ALL_COLLEGE_PAPERS.filter(p => p.collegeId === activeCollege && p.id.includes(`-${activeCollegeBlock}-`) && p.real)
             .sort((a, b) => b.yearKey.localeCompare(a.yearKey));
-        // Present a single block paper without year-based grouping; use the newest available paper for that block.
-        const p = papers[0];
-        $('collegeCountLabel').textContent = p ? `${COLLEGES.find(c => c.id === activeCollege).name} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]}` : '';
-        $('collegePapersByCollege').innerHTML = p ? `<div class="subject-grid"><div class="subject-card" tabindex="0" role="button" data-paper="${p.id}">
-            <div class="subject-icon"><i class="fa-solid ${p.icon}"></i></div>
-            <div><h3>${p.collegeName} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]} paper</h3><p class="subject-meta">${p.questions.length} MCQs</p></div>
-        </div></div>` : '<div class="placeholder-card">No paper available for this block yet.</div>';
+        $('collegeCountLabel').textContent = `${COLLEGES.find(c => c.id === activeCollege).name} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]} · ${papers.length} uploaded`;
+        $('collegePapersByCollege').innerHTML = papers.length ? `<div class="subject-grid">${papers.map(p => {
+            const done = store.progress[p.id] || 0;
+            const pct = Math.round(done / p.questions.length * 100);
+            return `<div class="subject-card" tabindex="0" role="button" data-paper="${p.id}">
+                <div class="subject-icon"><i class="fa-solid ${p.icon}"></i></div>
+                <div><h3>${p.collegeName} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]} paper</h3><p class="subject-meta">Uploaded paper · ${p.questions.length} MCQs, ${done} done</p></div>
+                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }).join('')}</div>` : '<div class="placeholder-card">No uploaded paper for this college and block yet.</div>';
         $('collegePapersByCollege').querySelectorAll('.subject-card').forEach(c => {
             const open = () => openConfigModal(c.dataset.paper);
             c.onclick = open;
