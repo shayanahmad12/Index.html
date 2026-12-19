@@ -1230,11 +1230,22 @@ body.collapsed .topbar{left:76px}
         }
         const module = MODULES.find(m => m.id === activeNotesBlock) || MODULES[0];
         $('notesBlockDesc').textContent = `${module.desc} · ${module.subjects.length} subjects`;
-        $('notesSubjectsGrid').innerHTML = module.subjects.map(subject => `
-            <article class="subject-card notes-subject-card">
-                <div class="subject-icon"><i class="fa-solid ${subject.icon || 'fa-note-sticky'}"></i></div>
-                <div><h3>${subject.name}</h3><p class="subject-meta">No notes uploaded yet</p></div>
-            </article>`).join('');
+        const notePdfs = {
+            histology: { title: 'Histology Review Notes', src: 'assets/block-a-histology-review-notes.pdf' },
+            physiology: { title: 'Physiology Review Notes', src: 'assets/block-a-physiology-review-notes.pdf' }
+        };
+        $('notesSubjectsGrid').innerHTML = module.subjects.map(subject => {
+            const note = notePdfs[subject.id];
+            return note ? `
+                <article class="notes-pdf-section">
+                    <div class="notes-pdf-heading"><span class="subject-icon"><i class="fa-solid ${subject.icon || 'fa-file-pdf'}"></i></span><div><h3>${subject.name}</h3><p class="subject-meta">${note.title} · Clear Edition · Read-only view</p></div></div>
+                    <iframe class="notes-pdf-frame" src="${note.src}#toolbar=0&navpanes=0" title="${subject.name} Review Notes — read-only PDF viewer" loading="lazy"></iframe>
+                </article>` : `
+                <article class="subject-card notes-subject-card">
+                    <div class="subject-icon"><i class="fa-solid ${subject.icon || 'fa-note-sticky'}"></i></div>
+                    <div><h3>${subject.name}</h3><p class="subject-meta">No notes uploaded yet</p></div>
+                </article>`;
+        }).join('');
     }
 
     function renderModuleOverview() {
