@@ -516,13 +516,6 @@ body.collapsed .topbar{left:76px}
 
         <!-- VIEW 2: SUBJECTS -->
         <section id="subjectsView" class="hidden">
-            <div class="section-header">
-                <h2>Subjects</h2>
-                <span class="section-note" id="libCountLabel"></span>
-            </div>
-            <div class="module-tabs" id="libTabs" aria-label="Study year"></div>
-            <div class="subject-grid" id="libGrid"></div>
-
             <!-- Module overview -->
             <div class="section-header">
                 <h2>Modules</h2>
@@ -1261,7 +1254,6 @@ body.collapsed .topbar{left:76px}
     ALL_SUBJECTS.push({ id: 'kmu-2024-block-c', name: 'KMU Block C · 2024', icon: 'fa-file-circle-question', year: 'Block C', questions: KMU_2024_C });
     // Random quizzes skip college papers, which reuse block questions
     const RANDOM_POOL = LIBRARY.concat(BLOCK_SUBJECTS);
-    let activeLibYear = LIB_YEARS[0];
     const KEY = 'medprep_state_v2';
     const store = Object.assign({ attempted: 0, correct: 0, bookmarks: [], progress: {}, last: null, days: [], dailyAttempts: {}, examDate: '' }, JSON.parse(localStorage.getItem(KEY) || '{}'));
     store.dailyAttempts = store.dailyAttempts || {};
@@ -1276,35 +1268,6 @@ body.collapsed .topbar{left:76px}
     let quiz = null, timerId = null;
 
     // ---------- Dashboard ----------
-    function bindCards(grid, attr) {
-        grid.querySelectorAll('.subject-card').forEach(c => {
-            const open = () => openConfigModal(c.dataset[attr]);
-            c.onclick = open;
-            c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
-        });
-    }
-    function renderLibrary() {
-        const years = LIB_YEARS;
-        $('libTabs').innerHTML = years.map(y => `<button class="module-tab ${y === activeLibYear && !searchTerm ? 'active' : ''}" data-y="${y}">${y}</button>`).join('');
-        $('libTabs').querySelectorAll('button').forEach(b => b.onclick = () => {
-            activeLibYear = b.dataset.y; searchTerm = '';
-            $('subjectSearch').value = '';
-            renderDashboard();
-        });
-        const list = LIBRARY.filter(s => searchTerm
-            ? (s.name + ' ' + s.year + ' ' + s.topics.join(' ')).toLowerCase().includes(searchTerm)
-            : s.years.includes(activeLibYear));
-        $('libCountLabel').textContent = list.reduce((n, s) => n + s.questions.length, 0) + ' questions';
-        $('libGrid').innerHTML = list.length ? list.map(s => {
-            const done = store.progress[s.id] || 0;
-            return `<div class="subject-card" tabindex="0" role="button" data-subject="${s.id}">
-                <div class="subject-icon"><i class="fa-solid ${s.icon}"></i></div>
-                <div><h3>${s.name}</h3><p class="subject-meta">${s.questions.length} MCQs, ${done} done</p></div>
-                <div class="progress-track"><div class="progress-fill" style="width:${Math.round(done / s.questions.length * 100)}%"></div></div>
-            </div>`;
-        }).join('') : '<p class="empty-state">No subject matches. Try another word.</p>';
-        bindCards($('libGrid'), 'subject');
-    }
 
     // Try-a-question panel on the home page
     let tryAt = Math.floor(Math.random() * QUESTIONS.length);
@@ -1637,7 +1600,7 @@ body.collapsed .topbar{left:76px}
         }).join('');
     }
 
-    function renderDashboard() { renderLibrary(); renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
+    function renderDashboard() { renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
     window.showView = function (v) {
@@ -1854,7 +1817,7 @@ body.collapsed .topbar{left:76px}
     const onSearch = e => {
         searchTerm = e.target.value.trim().toLowerCase();
         $('subjectSearch').value = e.target.value;
-        renderLibrary(); renderTabs(); renderSubjects();
+        renderTabs(); renderSubjects();
         // typing in the search bar takes you to the Subjects page
         if (searchTerm) {
             const cur = MAIN_VIEWS.find(n => !$(n + 'View').classList.contains('hidden'));
