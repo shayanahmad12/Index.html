@@ -55,6 +55,7 @@ body.collapsed .side-foot{align-items:center}
 .side-link i{width:20px;font-size:1rem;text-align:center;flex-shrink:0}
 .side-link:hover{background:var(--primary-soft);color:var(--primary)}
 .side-link.active{background:var(--primary-soft);color:var(--primary)}
+.mobile-nav{display:none}
 .side-foot{margin-top:auto;display:flex;flex-direction:column;gap:.7rem;padding:.9rem}
 .account-card{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.7rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-main)}
 .account-card .auth-user{flex:1;min-width:0}
@@ -341,6 +342,13 @@ body.collapsed .topbar{left:76px}
 }
 @media(max-width:768px){
  .form-row{grid-template-columns:1fr}
+ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ .mobile-nav{position:fixed;z-index:1001;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:stretch;height:76px;padding:0 4px env(safe-area-inset-bottom);background:var(--bg-card);border-top:1px solid var(--border-color);box-shadow:0 -4px 18px rgba(12,63,59,.08)}
+ .mobile-nav button{position:relative;display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px 1px 5px;border:0;background:none;color:var(--text-muted);font:600 .68rem/1.1 var(--body);cursor:pointer;text-align:center}
+ .mobile-nav button i{font-size:1.35rem;line-height:1}
+ .mobile-nav button.active{color:var(--primary);font-weight:700}
+ .mobile-nav button.active::before{content:"";position:absolute;top:0;left:50%;width:42px;height:4px;transform:translateX(-50%);border-radius:0 0 5px 5px;background:var(--primary)}
+ .mobile-nav button:active{background:var(--primary-soft)}
  .resources-shell{padding:.9rem;border-radius:16px}
  .resource-filter{padding:.58rem .85rem;font-size:.85rem}
  .resources-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.7rem}
@@ -440,6 +448,17 @@ body.collapsed .topbar{left:76px}
         </div>
     </aside>
     <div class="side-backdrop" id="sideBackdrop"></div>
+
+    <!-- Compact, fixed mobile navigation -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile main navigation">
+        <button type="button" data-view="home" onclick="showView('home')"><i class="fa-solid fa-house"></i><span>Home</span></button>
+        <button type="button" data-view="subjects" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i><span>Subjects</span></button>
+        <button type="button" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span></button>
+        <button type="button" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span></button>
+        <button type="button" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span></button>
+        <button type="button" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
+        <button type="button" data-view="leaderboard" onclick="showView('leaderboard')"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span></button>
+    </nav>
 
     <!-- Slim top bar -->
     <header class="topbar" id="topbar">
@@ -1607,7 +1626,7 @@ body.collapsed .topbar{left:76px}
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
         if (!['quiz', 'results'].includes(v)) { stopTimer(); renderDashboard(); }
-        document.querySelectorAll('.side-link').forEach(b => b.classList.toggle('active', b.dataset.view === v));
+        document.querySelectorAll('.side-link, .mobile-nav button').forEach(b => b.classList.toggle('active', b.dataset.view === v));
         if (window.innerWidth <= 768) { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); }
         window.scrollTo({ top: 0 });
     };
