@@ -381,7 +381,14 @@ body.collapsed .topbar{left:76px}
             <div class="module-tabs" id="libTabs" aria-label="Study year"></div>
             <div class="subject-grid" id="libGrid"></div>
 
-            <!-- Modules > Subjects -->
+            <!-- Module overview -->
+            <div class="section-header">
+                <h2>Modules</h2>
+                <span class="section-note">Choose a block to browse its MCQs</span>
+            </div>
+            <div class="subject-grid" id="moduleOverviewGrid"></div>
+
+            <!-- Block-specific MCQ list -->
             <div class="section-header">
                 <h2>Block practice</h2>
                 <span class="section-note" id="subjectCountLabel"></span>
@@ -1083,6 +1090,26 @@ body.collapsed .topbar{left:76px}
         });
         $('trySheet').querySelector('.try-foot button').onclick = () => { tryAt++; renderTry(); };
     }
+    function renderModuleOverview() {
+        const icons = { bA: 'fa-droplet', bB: 'fa-bone', bC: 'fa-heart-pulse' };
+        $('moduleOverviewGrid').innerHTML = MODULES.map(m => `
+            <div class="subject-card" tabindex="0" role="button" data-overview-module="${m.id}" aria-label="Browse ${m.name} MCQs">
+                <div class="subject-icon"><i class="fa-solid ${icons[m.id] || 'fa-book-open'}"></i></div>
+                <div><h3>${m.name}</h3><p class="subject-meta">${m.desc}</p><p class="subject-meta">${m.subjects.length} MCQ subjects · Browse questions</p></div>
+            </div>`).join('');
+        $('moduleOverviewGrid').querySelectorAll('[data-overview-module]').forEach(card => {
+            const open = () => {
+                activeModule = card.dataset.overviewModule;
+                searchTerm = '';
+                $('subjectSearch').value = '';
+                renderDashboard();
+                $('subjectGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            };
+            card.onclick = open;
+            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+        });
+    }
+
     function renderTabs() {
         $('moduleTabs').innerHTML = MODULES.map(m => `
             <button class="module-tab ${m.id === activeModule && !searchTerm ? 'active' : ''}" role="tab" aria-selected="${m.id === activeModule}" data-module="${m.id}">
@@ -1219,7 +1246,7 @@ body.collapsed .topbar{left:76px}
             </div>`).join('') : `<div class="kmu-col"><h3>Block ${activeKmuBlock}</h3><p>Papers not added yet</p></div>`;
     }
 
-    function renderDashboard() { renderLibrary(); renderTabs(); renderSubjects(); renderCollegePapers(); renderKmuPapers(); renderStats(); }
+    function renderDashboard() { renderLibrary(); renderModuleOverview(); renderTabs(); renderSubjects(); renderCollegePapers(); renderKmuPapers(); renderStats(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'quiz', 'results'];
     window.showView = function (v) {
