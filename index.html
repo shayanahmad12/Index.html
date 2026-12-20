@@ -256,8 +256,20 @@ body.collapsed .topbar{left:76px}
 .pdf-reader-controls button:hover{background:#303746}
 #notesPageStatus{min-width:76px;text-align:center;color:#aab1bf;font-size:.84rem}
 .pdf-reader-pages{flex:1;min-height:0;overflow:auto;padding:18px;background:#20242e;overscroll-behavior:contain}
-.pdf-rendered-page{width:max-content;max-width:none;margin:0 auto 18px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.35)}
-.pdf-rendered-page canvas{display:block}
+.pdf-rendered-page{position:relative;width:max-content;max-width:none;margin:0 auto 18px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.pdf-rendered-page>canvas{display:block}
+.pdf-annotation-canvas{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;touch-action:none}
+.pdf-annotation-canvas.drawing{pointer-events:auto;cursor:crosshair}
+.pdf-annotation-toolbar{display:flex;align-items:center;gap:.45rem;min-height:52px;flex:0 0 auto;padding:.45rem .8rem;background:#202630;border-bottom:1px solid #343a47;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap}
+.annotation-label{padding:0 .35rem;color:#d9deea;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.annotation-tool{display:inline-flex;align-items:center;gap:.38rem;padding:.48rem .65rem;border:1px solid #3a4351;border-radius:9px;background:#2b3340;color:#e9edf4;font:600 .82rem var(--body);cursor:pointer}
+.annotation-tool:hover{background:#374252}
+.annotation-tool.active{border-color:#63cbbb;background:#144d47;color:#bdf5e9}
+.annotation-control{display:flex;align-items:center;gap:.35rem;padding:0 .45rem;color:#c3cad6;font-size:.78rem}
+.annotation-control select{max-width:90px;padding:.36rem .4rem;border:1px solid #3a4351;border-radius:7px;background:#2b3340;color:#f0f3f8;font:inherit}
+.annotation-width input{width:82px;accent-color:#63cbbb}
+.annotation-width output{min-width:1.2em;color:#f0f3f8;text-align:center}
+.annotation-clear{padding-inline:.55rem}
 .pdf-reader-message{min-height:45vh;display:grid;place-items:center;color:#b9bfcb;text-align:center;padding:2rem}
 .subject-icon{width:44px;height:44px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
 .subject-card h3{font-size:1.08rem}
@@ -423,6 +435,11 @@ body.collapsed .topbar{left:76px}
  .pdf-reader-toolbar{height:56px;flex-basis:56px;gap:.4rem;padding:0 .55rem}
  .pdf-reader-back{padding:.5rem;font-size:.84rem}
  .pdf-reader-toolbar>span{font-size:.8rem}
+ .pdf-annotation-toolbar{min-height:48px;padding:.4rem .5rem;gap:.35rem}
+ .annotation-tool{padding:.42rem .55rem;font-size:.76rem}
+ .annotation-label{display:none}
+ .annotation-control{font-size:.74rem;padding:0 .2rem}
+ .annotation-width input{width:58px}
  .pdf-reader-controls{gap:.25rem}
  .pdf-reader-controls button{width:30px;height:30px}
  #notesPageStatus{min-width:58px;font-size:.72rem}
@@ -716,6 +733,16 @@ body.collapsed .topbar{left:76px}
                         <button type="button" class="pdf-reader-back" id="closeNotesReader"><i class="fa-solid fa-arrow-left"></i><span>Back</span></button>
                         <span id="notesReaderTitle">Reading notes</span>
                         <div class="pdf-reader-controls"><button type="button" id="notesZoomOut" aria-label="Zoom out">−</button><button type="button" id="notesZoomIn" aria-label="Zoom in">+</button><span id="notesPageStatus">Page 0 / 0</span></div>
+                    </div>
+                    <div class="pdf-annotation-toolbar" role="toolbar" aria-label="PDF pen and highlighter tools">
+                        <span class="annotation-label">Markup</span>
+                        <button type="button" class="annotation-tool active" data-note-tool="none" aria-pressed="true"><i class="fa-solid fa-hand"></i> Pan</button>
+                        <button type="button" class="annotation-tool" data-note-tool="pen" aria-pressed="false"><i class="fa-solid fa-pen"></i> Pen</button>
+                        <button type="button" class="annotation-tool" data-note-tool="highlighter" aria-pressed="false"><i class="fa-solid fa-highlighter"></i> Highlight</button>
+                        <label class="annotation-control">Color <select id="notesInkColor" aria-label="Pen or highlighter color"><option value="#e53935">Red</option><option value="#1e88e5">Blue</option><option value="#202124">Black</option><option value="#26a269">Green</option><option value="#ffcf33" selected>Yellow</option><option value="#c35be8">Purple</option></select></label>
+                        <label class="annotation-control annotation-width">Width <input id="notesInkWidth" type="range" min="2" max="24" value="4" aria-label="Pen or highlighter width"><output id="notesInkWidthValue">4</output></label>
+                        <button type="button" class="annotation-tool annotation-clear" id="notesUndoMark"><i class="fa-solid fa-rotate-left"></i> Undo</button>
+                        <button type="button" class="annotation-tool annotation-clear" id="notesClearMarks"><i class="fa-solid fa-eraser"></i> Clear</button>
                     </div>
                     <div id="notesPdfPages" class="pdf-reader-pages"><div class="pdf-reader-message">Choose a resource to read.</div></div>
                 </section>
@@ -1418,6 +1445,7 @@ body.collapsed .topbar{left:76px}
     }
     let activeNotesCategory = 'all';
     let notesPdfDocument = null, notesPdfZoom = 1, notesPdfRenderToken = 0;
+    let activeNotesId = '', notesMarks = {}, notesInkTool = 'none', notesInkColor = '#ffcf33', notesInkWidth = 4;
     if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
     function updateNotesPageStatus() {
@@ -1428,7 +1456,64 @@ body.collapsed .topbar{left:76px}
         for (const page of pages) {
             if (page.getBoundingClientRect().bottom > top) { activePage = Number(page.dataset.page); break; }
         }
+        currentNotesPage = activePage;
         $('notesPageStatus').textContent = `Page ${activePage} / ${notesPdfDocument.numPages}`;
+    }
+
+    let currentNotesPage = 1;
+    function saveNotesMarks() {
+        if (!activeNotesId) return;
+        try { localStorage.setItem('medprep_notes_marks_' + activeNotesId, JSON.stringify(notesMarks)); } catch (_) { /* Ignore storage quota errors; annotations remain available until the reader closes. */ }
+    }
+    function paintNotesMarks(canvas, pageNumber) {
+        const ctx = canvas.getContext('2d'), rect = canvas.getBoundingClientRect();
+        const scale = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(scale, 0, 0, scale, 0, 0);
+        ctx.clearRect(0, 0, rect.width, rect.height);
+        (notesMarks[pageNumber] || []).forEach(stroke => {
+            if (!stroke.points || !stroke.points.length) return;
+            ctx.save();
+            ctx.globalAlpha = stroke.tool === 'highlighter' ? .32 : 1;
+            ctx.strokeStyle = stroke.color;
+            ctx.fillStyle = stroke.color;
+            ctx.lineWidth = Math.max(1, stroke.width * rect.width);
+            ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+            if (stroke.points.length === 1) {
+                ctx.beginPath(); ctx.arc(stroke.points[0].x * rect.width, stroke.points[0].y * rect.height, ctx.lineWidth / 2, 0, Math.PI * 2); ctx.fill();
+            } else {
+                ctx.beginPath();
+                ctx.moveTo(stroke.points[0].x * rect.width, stroke.points[0].y * rect.height);
+                stroke.points.slice(1).forEach(point => ctx.lineTo(point.x * rect.width, point.y * rect.height));
+                ctx.stroke();
+            }
+            ctx.restore();
+        });
+        canvas.classList.toggle('drawing', notesInkTool !== 'none');
+    }
+    function attachNotesInk(canvas, pageNumber) {
+        let activeStroke = null;
+        const pointFrom = event => {
+            const rect = canvas.getBoundingClientRect();
+            return { x: Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width)), y: Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height)) };
+        };
+        canvas.onpointerdown = event => {
+            if (notesInkTool === 'none') return;
+            event.preventDefault(); canvas.setPointerCapture(event.pointerId);
+            const lineWidth = Number($('notesInkWidth').value || notesInkWidth);
+            activeStroke = { tool: notesInkTool, color: $('notesInkColor').value || notesInkColor, width: lineWidth / canvas.clientWidth, points: [pointFrom(event)] };
+            (notesMarks[pageNumber] = notesMarks[pageNumber] || []).push(activeStroke);
+            paintNotesMarks(canvas, pageNumber);
+        };
+        canvas.onpointermove = event => {
+            if (!activeStroke) return;
+            event.preventDefault(); activeStroke.points.push(pointFrom(event)); paintNotesMarks(canvas, pageNumber);
+        };
+        const finishStroke = () => { if (activeStroke) { saveNotesMarks(); activeStroke = null; } };
+        canvas.onpointerup = finishStroke; canvas.onpointercancel = finishStroke;
+        paintNotesMarks(canvas, pageNumber);
+    }
+    function refreshNotesInkCanvases() {
+        document.querySelectorAll('.pdf-annotation-canvas').forEach(canvas => paintNotesMarks(canvas, Number(canvas.dataset.page)));
     }
 
     async function renderNotesPdf() {
@@ -1440,23 +1525,38 @@ body.collapsed .topbar{left:76px}
             const page = await notesPdfDocument.getPage(pageNumber);
             if (token !== notesPdfRenderToken) return;
             const baseViewport = page.getViewport({ scale: 1 });
-            const fit = Math.min((box.clientWidth - 32) / baseViewport.width, 1.5);
+            const fit = Math.min((box.clientWidth - 32) / baseViewport.width, 2);
             const viewport = page.getViewport({ scale: Math.max(.5, fit) * notesPdfZoom });
+            const outputScale = Math.min(window.devicePixelRatio || 1, 2);
             const wrapper = document.createElement('div');
             wrapper.className = 'pdf-rendered-page';
             wrapper.dataset.page = pageNumber;
+            wrapper.style.width = `${viewport.width}px`;
+            wrapper.style.height = `${viewport.height}px`;
             const canvas = document.createElement('canvas');
-            canvas.width = viewport.width;
-            canvas.height = viewport.height;
+            canvas.width = Math.ceil(viewport.width * outputScale);
+            canvas.height = Math.ceil(viewport.height * outputScale);
+            canvas.style.width = `${viewport.width}px`;
+            canvas.style.height = `${viewport.height}px`;
             wrapper.appendChild(canvas);
             box.appendChild(wrapper);
-            await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+            await page.render({ canvasContext: canvas.getContext('2d'), viewport, transform: outputScale === 1 ? null : [outputScale, 0, 0, outputScale, 0, 0] }).promise;
             if (token !== notesPdfRenderToken) return;
+            const ink = document.createElement('canvas');
+            ink.className = 'pdf-annotation-canvas';
+            ink.dataset.page = pageNumber;
+            ink.width = canvas.width; ink.height = canvas.height;
+            ink.style.width = `${viewport.width}px`; ink.style.height = `${viewport.height}px`;
+            wrapper.appendChild(ink);
+            attachNotesInk(ink, pageNumber);
         }
         updateNotesPageStatus();
     }
 
     async function openNotesPdf(resource) {
+        activeNotesId = resource.id;
+        try { notesMarks = JSON.parse(localStorage.getItem('medprep_notes_marks_' + activeNotesId) || '{}'); } catch (_) { notesMarks = {}; }
+        currentNotesPage = 1;
         $('notesReaderTitle').textContent = resource.title;
         $('notesReader').classList.remove('hidden');
         $('notesPdfPages').innerHTML = '<div class="pdf-reader-message">Loading notes…</div>';
@@ -1520,6 +1620,28 @@ body.collapsed .topbar{left:76px}
         };
         $('notesZoomIn').onclick = () => { if (notesPdfDocument) { notesPdfZoom = Math.min(notesPdfZoom + .2, 2); renderNotesPdf(); } };
         $('notesZoomOut').onclick = () => { if (notesPdfDocument) { notesPdfZoom = Math.max(notesPdfZoom - .2, .65); renderNotesPdf(); } };
+        document.querySelectorAll('[data-note-tool]').forEach(button => button.onclick = () => {
+            notesInkTool = button.dataset.noteTool;
+            if (notesInkTool === 'pen' && $('notesInkColor').value === '#ffcf33') $('notesInkColor').value = notesInkColor = '#202124';
+            if (notesInkTool === 'highlighter' && $('notesInkColor').value === '#202124') $('notesInkColor').value = notesInkColor = '#ffcf33';
+            document.querySelectorAll('[data-note-tool]').forEach(toolButton => {
+                const selected = toolButton === button;
+                toolButton.classList.toggle('active', selected);
+                toolButton.setAttribute('aria-pressed', String(selected));
+            });
+            refreshNotesInkCanvases();
+        });
+        $('notesInkColor').onchange = event => { notesInkColor = event.target.value; };
+        $('notesInkWidth').oninput = event => { notesInkWidth = Number(event.target.value); $('notesInkWidthValue').textContent = notesInkWidth; };
+        $('notesUndoMark').onclick = () => {
+            const strokes = notesMarks[currentNotesPage] || [];
+            strokes.pop();
+            if (!strokes.length) delete notesMarks[currentNotesPage];
+            saveNotesMarks(); refreshNotesInkCanvases();
+        };
+        $('notesClearMarks').onclick = () => {
+            delete notesMarks[currentNotesPage]; saveNotesMarks(); refreshNotesInkCanvases();
+        };
         $('notesPdfPages').onscroll = updateNotesPageStatus;
         window.onresize = () => { if (notesPdfDocument && !$('notesReader').classList.contains('hidden')) renderNotesPdf(); };
     }
