@@ -89,6 +89,42 @@ body.collapsed .topbar{left:76px}
 .hero .btn-primary{background:var(--marigold);color:#2A1B00}
 .hero .btn-outline,.hero .btn-warning{background:transparent;color:var(--band-text);border-color:rgba(241,248,246,.35)}
 .hero .btn-outline:hover,.hero .btn-warning:hover{border-color:var(--band-text);color:var(--band-text)}
+.home-landing-hero{position:relative;isolation:isolate;overflow:hidden;min-height:390px;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);background:radial-gradient(ellipse at 83% 8%,rgba(82,194,178,.23),transparent 34%),linear-gradient(125deg,#0b302e,#0c3f3b 62%,#145a51);}
+.home-landing-hero .home-hero-copy{position:relative;z-index:1}
+.home-hero-kicker{display:inline-flex;align-items:center;gap:.55rem;padding:.48rem .75rem;border:1px solid rgba(180,211,205,.3);border-radius:99px;color:#c1e0d9;font-size:.76rem;font-weight:700;letter-spacing:.09em}
+.home-landing-hero h1{font-size:clamp(2.35rem,5vw,4.1rem);max-width:12ch;margin:1rem 0;line-height:1.02}
+.home-landing-hero h1 span{color:#83d9ca}
+.home-landing-hero p{max-width:52ch}
+.home-landing-hero .quick-actions{gap:.65rem}
+.home-landing-hero .btn-primary{background:#70d3c3;color:#07312c}
+.home-landing-hero .btn-primary:hover{background:#91e5d7}
+.home-landing-hero .btn-outline{background:rgba(255,255,255,.07);color:#f1f8f6;border-color:rgba(241,248,246,.3)}
+.home-landing-hero .btn-outline:hover{background:rgba(255,255,255,.14);border-color:#f1f8f6;color:#fff}
+.home-hero-trust{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;margin-top:1.3rem;color:#c8e1dc;font-size:.86rem;font-weight:600}
+.home-hero-trust i{color:#83d9ca;margin-right:.25rem}
+.home-hero-sheet{position:relative;z-index:1;background:rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.5);box-shadow:0 18px 48px rgba(0,0,0,.16)}
+.home-hero-decoration{position:absolute;right:34%;bottom:-100px;z-index:-1;font-size:21rem;line-height:1;color:rgba(255,255,255,.035);transform:rotate(-12deg);pointer-events:none}
+.home-platform-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0 2rem}
+.home-platform-stat{display:flex;align-items:center;gap:.9rem;padding:1rem 1.15rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-card)}
+.home-platform-stat>span{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;background:var(--primary-soft);color:var(--primary);font-size:1.1rem}
+.home-platform-stat strong{display:block;font:800 1.32rem/1.2 var(--display)}
+.home-platform-stat small{color:var(--text-muted);font-size:.8rem}
+.home-block-section,.home-features-section{margin:2rem 0}
+.home-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:.85rem}
+.home-section-heading h2{font-size:1.5rem}
+.home-section-heading .home-eyebrow{margin-bottom:.3rem}
+.home-block-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.home-block-card{position:relative;display:flex;align-items:center;gap:.9rem;min-height:112px;padding:1rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:var(--shadow-md);transition:transform .16s,border-color .16s}
+.home-block-card:hover{transform:translateY(-2px);border-color:var(--primary)}
+.home-block-icon{width:52px;height:52px;flex:0 0 52px;display:grid;place-items:center;border-radius:16px;background:var(--primary-soft);color:var(--primary);font-size:1.3rem}
+.home-block-card h3{font-size:1.06rem}
+.home-block-card p{margin-top:.25rem;color:var(--text-muted);font-size:.83rem}
+.home-block-arrow{margin-left:auto;color:var(--primary)}
+.home-features-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.home-feature-card{padding:1.1rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-card)}
+.home-feature-card>span{width:40px;height:40px;display:grid;place-items:center;margin-bottom:.8rem;border-radius:12px;background:var(--primary-soft);color:var(--primary)}
+.home-feature-card h3{font-size:.98rem;margin-bottom:.3rem}
+.home-feature-card p{color:var(--text-muted);font-size:.85rem;line-height:1.5}
 .home-welcome-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:2rem 0 1rem}
 .home-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--text-muted);margin-bottom:.25rem}
 .home-welcome-row h2{font-size:2rem}
@@ -409,6 +445,19 @@ body.collapsed .topbar{left:76px}
  .stat-card:nth-child(3){border-left:0}
  .stat-card:nth-child(n+3){border-top:1px solid var(--border-color)}
  .kmu-cols{grid-template-columns:1fr}
+ .home-landing-hero{min-height:0;gap:1.2rem;padding:1.35rem}
+ .home-landing-hero h1{font-size:clamp(2.2rem,10vw,3.2rem)}
+ .home-hero-sheet{width:100%}
+ .home-hero-decoration{font-size:13rem;right:8%;bottom:22%}
+ .home-platform-stats{gap:.45rem;margin: .75rem 0 1.5rem}
+ .home-platform-stat{flex-direction:column;align-items:flex-start;gap:.45rem;padding:.75rem .65rem}
+ .home-platform-stat>span{width:34px;height:34px;flex-basis:34px;font-size:.95rem}
+ .home-platform-stat strong{font-size:1.05rem}
+ .home-platform-stat small{font-size:.68rem}
+ .home-block-grid{grid-template-columns:1fr}
+ .home-features-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-section-heading{align-items:flex-start}
+ .home-section-heading h2{font-size:1.25rem}
  .home-welcome-row{align-items:flex-start;flex-direction:column}
  .home-welcome-row h2{font-size:1.65rem}
  .home-goal-card{align-items:flex-start;gap:1rem;padding:1.2rem;}
@@ -514,18 +563,26 @@ body.collapsed .topbar{left:76px}
                 <div><p class="home-eyebrow" id="homeGreeting">GOOD DAY</p><h2>Hi, future doctor!</h2></div>
                 <div class="home-streak"><span class="streak-flame"><i class="fa-solid fa-fire-flame-curved"></i></span><span id="homeStreakText">Practise today to start a streak</span></div>
             </div>
-            <div class="hero">
-                <div>
-                    <h1>Practise MBBS MCQs until they feel easy</h1>
-                    <p>Pick a subject or block, answer clinical questions and read why each answer is right.</p>
+            <div class="hero home-landing-hero">
+                <div class="home-hero-copy">
+                    <span class="home-hero-kicker"><i class="fa-solid fa-stethoscope"></i> YOUR MBBS STUDY COMPANION</span>
+                    <h1>Prepare smarter.<br><span>Practise with purpose.</span></h1>
+                    <p>Build confidence one question at a time with topic-wise MBBS MCQs, clear explanations, past papers and progress tracking.</p>
                     <div class="quick-actions">
-                        <button class="btn btn-primary" onclick="openConfigModal('ALL')"><i class="fa-solid fa-shuffle"></i> Start random quiz</button>
+                        <button class="btn btn-primary" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i> Explore subjects</button>
+                        <button class="btn btn-outline" onclick="openConfigModal('ALL')"><i class="fa-solid fa-play"></i> Start a quick quiz</button>
                         <button class="btn btn-outline hidden" id="continueSessionBtn" onclick="continueLastSession()"><i class="fa-solid fa-rotate-right"></i> Repeat last quiz</button>
-                        <button class="btn btn-warning" onclick="startBookmarksQuiz()"><i class="fa-solid fa-bookmark"></i> Bookmarks</button>
                     </div>
+                    <div class="home-hero-trust"><span><i class="fa-solid fa-circle-check"></i> Topic-wise practice</span><span><i class="fa-solid fa-circle-check"></i> Learn from every answer</span></div>
                 </div>
-                <div class="sheet" id="trySheet"></div>
+                <div class="sheet home-hero-sheet" id="trySheet"></div>
+                <div class="home-hero-decoration" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></div>
             </div>
+            <div class="home-platform-stats" id="homePlatformStats" aria-label="MedPrep Pro question bank statistics"></div>
+            <section class="home-block-section" aria-labelledby="homeBlocksTitle">
+                <div class="home-section-heading"><div><p class="home-eyebrow">FIND YOUR FOCUS</p><h2 id="homeBlocksTitle">Choose your study block</h2></div><button class="recent-view-all" type="button" onclick="showView('subjects')">View all subjects <i class="fa-solid fa-arrow-right"></i></button></div>
+                <div class="home-block-grid" id="homeBlockCards"></div>
+            </section>
             <article class="home-goal-card">
                 <div class="goal-ring" id="todayGoalRing" role="img" aria-label="Today's question goal progress"><div><strong id="todayGoalCount">0</strong><span>of 30</span></div></div>
                 <div class="goal-info"><p class="home-eyebrow">TODAY</p><h2>Start today’s goal</h2><p>Answer 30 questions today. Five is enough to get going.</p><div class="week-goal" id="weekGoal" aria-label="Practice activity this week"></div></div>
@@ -557,6 +614,15 @@ body.collapsed .topbar{left:76px}
                     <button class="btn btn-outline btn-sm hidden" id="reviewBookmarksBtn" onclick="startBookmarksQuiz()">Review bookmarks</button>
                 </article>
             </div>
+            <section class="home-features-section" aria-labelledby="homeFeaturesTitle">
+                <div class="home-section-heading"><div><p class="home-eyebrow">MADE FOR MEDICAL STUDENTS</p><h2 id="homeFeaturesTitle">Everything you need to study with confidence</h2></div></div>
+                <div class="home-features-grid">
+                    <article class="home-feature-card"><span><i class="fa-solid fa-layer-group"></i></span><h3>Topic-wise MCQs</h3><p>Focus your practice on the exact topics you want to strengthen.</p></article>
+                    <article class="home-feature-card"><span><i class="fa-solid fa-lightbulb"></i></span><h3>Clear explanations</h3><p>Understand the reasoning behind each answer as you practise.</p></article>
+                    <article class="home-feature-card"><span><i class="fa-solid fa-file-lines"></i></span><h3>Past papers & notes</h3><p>Find block papers and review resources in one place.</p></article>
+                    <article class="home-feature-card"><span><i class="fa-solid fa-chart-line"></i></span><h3>Progress that matters</h3><p>Track your attempts, accuracy, streaks and bookmarked questions.</p></article>
+                </div>
+            </section>
             <div class="home-community-banner">
                 <span class="community-icon"><i class="fa-brands fa-whatsapp"></i></span>
                 <div><h3>Study with the community</h3><p>WhatsApp community invite link will be added here when available.</p></div>
@@ -1672,6 +1738,25 @@ body.collapsed .topbar{left:76px}
         const checkDate = new Date(now);
         while (store.days.includes(checkDate.toDateString())) { streak++; checkDate.setDate(checkDate.getDate() - 1); }
         $('homeStreakText').textContent = streak ? `${streak}-day streak — keep it going` : 'Practise today to start a streak';
+        const totalMcqs = MODULES.reduce((sum, module) => sum + module.subjects.reduce((count, subject) => count + subject.questions.length, 0), 0);
+        const topicKeys = new Set(MODULES.flatMap(module => module.subjects.flatMap(subject => subject.questions.map(question => question.chapter || `${module.id}:${subject.id}`))));
+        const paperCount = ALL_COLLEGE_PAPERS.filter(paper => paper.real).length + ALL_SUBJECTS.filter(subject => /^kmu-\d{4}-block/.test(subject.id)).length;
+        $('homePlatformStats').innerHTML = [
+            ['fa-circle-question', totalMcqs.toLocaleString(), 'Practice questions'],
+            ['fa-layer-group', topicKeys.size.toLocaleString(), 'Study topics'],
+            ['fa-file-lines', paperCount.toLocaleString(), 'Past papers']
+        ].map(([icon, value, label]) => `<article class="home-platform-stat"><span><i class="fa-solid ${icon}"></i></span><div><strong>${value}</strong><small>${label}</small></div></article>`).join('');
+        const moduleIcons = { bA: 'fa-droplet', bB: 'fa-bone', bC: 'fa-heart-pulse' };
+        $('homeBlockCards').innerHTML = MODULES.map(module => {
+            const count = module.subjects.reduce((sum, subject) => sum + subject.questions.length, 0);
+            return `<button class="home-block-card" type="button" data-home-module="${module.id}"><span class="home-block-icon"><i class="fa-solid ${moduleIcons[module.id] || 'fa-book-open'}"></i></span><span><h3>${module.name}</h3><p>${module.subjects.length} subjects · ${count.toLocaleString()} questions</p></span><i class="fa-solid fa-arrow-right home-block-arrow"></i></button>`;
+        }).join('');
+        $('homeBlockCards').querySelectorAll('[data-home-module]').forEach(button => button.onclick = () => {
+            activeModule = button.dataset.homeModule;
+            activeSubjectFilter = 'all'; expandedSubjectId = null; searchTerm = '';
+            $('subjectSearch').value = '';
+            showView('subjects');
+        });
         $('weekGoal').innerHTML = Array.from({ length: 7 }, (_, index) => {
             const day = new Date(now);
             day.setDate(now.getDate() - (6 - index));
