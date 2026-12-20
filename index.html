@@ -1138,6 +1138,7 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-foundation-block-a-mcqs.js"></script>
 <script src="kmu-foundation-block-a-mcqs-set2.js"></script>
 <script src="kmu-foundation-block-a-mcqs-set3.js"></script>
+<script src="kmu-blood-module-block-a-mcqs.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
 <script src="kmc-2024-block-a.js"></script>
 <script src="kmc-2023-block-a.js"></script>
@@ -1181,14 +1182,14 @@ body.collapsed .topbar{left:76px}
             { id: 'histology', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.histology.concat([
                 q('Which epithelium lines the urinary bladder?', ['Simple squamous', 'Transitional', 'Stratified columnar', 'Pseudostratified'], 1, 'Transitional epithelium (urothelium) stretches as the bladder fills.', 'Easy'),
                 q('Which cells secrete HCl in the stomach?', ['Chief cells', 'Parietal cells', 'Mucous neck cells', 'G cells'], 1, 'Parietal cells secrete HCl and intrinsic factor.', 'Easy'),
-                q('Hassall corpuscles are found in the:', ['Spleen', 'Thymus', 'Lymph node', 'Tonsil'], 1, 'They are whorled epithelial structures in the thymic medulla.', 'Medium') ]).concat(KMU_FOUNDATION_BLOCK_A_SET2.histology, KMU_FOUNDATION_BLOCK_A_SET3.histology), chapter: 'General Histology' },
-            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block A', questions: KMU_FOUNDATION_PHYSIOLOGY_200.concat(KMU_BLOOD_PHYSIOLOGY_100, KMU_FOUNDATION_BLOCK_A.physiology, KMU_FOUNDATION_BLOCK_A_SET2.physiology, KMU_FOUNDATION_BLOCK_A_SET3.physiology) },
+                q('Hassall corpuscles are found in the:', ['Spleen', 'Thymus', 'Lymph node', 'Tonsil'], 1, 'They are whorled epithelial structures in the thymic medulla.', 'Medium') ]).concat(KMU_FOUNDATION_BLOCK_A_SET2.histology, KMU_FOUNDATION_BLOCK_A_SET3.histology, KMU_BLOOD_MODULE_BLOCK_A.histology), chapter: 'General Histology' },
+            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block A', questions: KMU_FOUNDATION_PHYSIOLOGY_200.concat(KMU_BLOOD_PHYSIOLOGY_100, KMU_FOUNDATION_BLOCK_A.physiology, KMU_FOUNDATION_BLOCK_A_SET2.physiology, KMU_FOUNDATION_BLOCK_A_SET3.physiology, KMU_BLOOD_MODULE_BLOCK_A.physiology) },
             { id: 'embryo', name: 'Embryology', icon: 'fa-egg', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.embryology.concat([
                 q('The neural tube closes during which week of development?', ['2nd', '4th', '6th', '8th'], 1, 'Cranial and caudal neuropores close in the 4th week.', 'Medium'),
                 q('Meckel diverticulum is a remnant of the:', ['Urachus', 'Vitelline duct', 'Allantois', 'Cloaca'], 1, 'It results from persistence of the vitelline duct.', 'Easy'),
                 q('The notochord induces formation of the:', ['Neural plate', 'Heart tube', 'Limb bud', 'Lens only'], 0, 'Notochord signalling induces the overlying ectoderm to form the neural plate.', 'Medium') ]).concat(KMU_FOUNDATION_BLOCK_A_SET2.embryology, KMU_FOUNDATION_BLOCK_A_SET3.embryology), chapter: 'General Embryology' },
             { id: 'anatomy', name: 'General Anatomy', icon: 'fa-bone', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.anatomy.concat(KMU_FOUNDATION_BLOCK_A_SET2.anatomy, KMU_FOUNDATION_BLOCK_A_SET3.anatomy) },
-            { id: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.biochemistry.concat(KMU_FOUNDATION_BLOCK_A_SET2.biochemistry) },
+            { id: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.biochemistry.concat(KMU_FOUNDATION_BLOCK_A_SET2.biochemistry, KMU_BLOOD_MODULE_BLOCK_A.biochemistry) },
             { id: 'ophthal', name: 'Ophthalmology', icon: 'fa-eye', year: 'Block A', questions: [
                 q('Most common cause of treatable blindness worldwide is:', ['Glaucoma', 'Cataract', 'Trachoma', 'Diabetic retinopathy'], 1, 'Cataract is the leading cause of treatable blindness.', 'Easy'),
                 q('Cherry-red spot at the macula is seen in:', ['CRVO', 'CRAO', 'Retinal detachment', 'Papilloedema'], 1, 'Central retinal artery occlusion pales the retina around the fovea.', 'Medium'),
