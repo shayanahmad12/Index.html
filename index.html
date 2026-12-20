@@ -1141,6 +1141,7 @@ body.collapsed .topbar{left:76px}
 <script src="kmu-blood-module-block-a-mcqs.js"></script>
 <script src="kmu-foundation-block-a-mcqs-set4.js"></script>
 <script src="kmu-block-b-gross-anatomy-200.js"></script>
+<script src="kmu-block-b-msk-subjects.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
 <script src="kmc-2024-block-a.js"></script>
 <script src="kmc-2023-block-a.js"></script>
@@ -1210,7 +1211,11 @@ body.collapsed .topbar{left:76px}
                 q('Investigation of choice for acute intracranial haemorrhage is:', ['MRI brain', 'Non-contrast CT head', 'Ultrasound', 'PET scan'], 1, 'Non-contrast CT is fast and highly sensitive for acute blood.', 'Easy'),
                 q('Air under the diaphragm on erect chest X-ray suggests:', ['Pneumonia', 'Perforated viscus', 'Pleural effusion', 'Cardiomegaly'], 1, 'Free gas indicates hollow viscus perforation.', 'Easy'),
                 q('Modality of choice for evaluating the soft-tissue knee is:', ['X-ray', 'CT', 'MRI', 'Bone scan'], 2, 'MRI best shows ligaments, menisci and cartilage.', 'Medium') ] },
-            { id: 'gross-anatomy-b', name: 'Gross Anatomy', icon: 'fa-bone', year: 'Block B', questions: KMU_BLOCK_B_GROSS_ANATOMY_200 }
+            { id: 'gross-anatomy-b', name: 'Gross Anatomy', icon: 'fa-bone', year: 'Block B', questions: KMU_BLOCK_B_GROSS_ANATOMY_200.concat(KMU_BLOCK_B_MSK.grossAnatomy) },
+            { id: 'biochemistry-b', name: 'Biochemistry', icon: 'fa-flask', year: 'Block B', questions: KMU_BLOCK_B_MSK.biochemistry },
+            { id: 'physiology-b', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block B', questions: KMU_BLOCK_B_MSK.physiology },
+            { id: 'embryology-b', name: 'Embryology', icon: 'fa-egg', year: 'Block B', questions: KMU_BLOCK_B_MSK.embryology },
+            { id: 'histology-b', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block B', questions: KMU_BLOCK_B_MSK.histology }
         ] },
         { id: 'bC', name: 'Block C', desc: 'Respiratory and cardiovascular system', subjects: [
             { id: 'psych', name: 'Psychiatry', icon: 'fa-brain', year: 'Block C', questions: [
