@@ -1,0 +1,1413 @@
+// KMU Foundation Module MCQs for Block A, grouped by subject with syllabus section chapters.
+const KMU_FOUNDATION_BLOCK_A = {
+  "biochemistry": [
+    {
+      "stem": "A newborn has hypotonia, seizures, hepatomegaly, and elevated very-long-chain fatty acids (VLCFAs) due to Zellweger syndrome. Which organelle is absent or defective?",
+      "options": [
+        "Mitochondrion",
+        "Peroxisome",
+        "Rough ER",
+        "Golgi apparatus",
+        "Proteasome"
+      ],
+      "answer": 1,
+      "explanation": "Zellweger syndrome is a peroxisomal biogenesis disorder leading to accumulation of VLCFAs.",
+      "difficulty": "Medium",
+      "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
+    },
+    {
+      "stem": "In I-cell disease (mucolipidosis II), lysosomal enzymes are secreted into plasma instead of entering lysosomes because the Golgi apparatus fails to attach:",
+      "options": [
+        "Sialic acid",
+        "Mannose-6-phosphate tag",
+        "Ubiquitin",
+        "Cholesterol ester",
+        "Phosphatidylcholine"
+      ],
+      "answer": 1,
+      "explanation": "Mannose-6-phosphate serves as the sorting signal directing acid hydrolases from the Golgi to lysosomes.",
+      "difficulty": "Medium",
+      "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
+    },
+    {
+      "stem": "Which subcellular compartment contains the enzymes of glycolysis and the pentose phosphate pathway?",
+      "options": [
+        "Mitochondrial matrix",
+        "Cytosol",
+        "Lysosomal lumen",
+        "Nuclear matrix",
+        "Peroxisome"
+      ],
+      "answer": 1,
+      "explanation": "Glycolysis and the HMP shunt occur in the cytosol; the Krebs cycle and β-oxidation occur in the mitochondrial matrix. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 1 of 5",
+      "difficulty": "Medium",
+      "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
+    },
+    {
+      "stem": "Which marker enzyme is classically used in differential centrifugation to identify the plasma membrane fraction?",
+      "options": [
+        "Succinate dehydrogenase",
+        "Na+-K+ ATPase (or 5′-nucleotidase)",
+        "Acid phosphatase",
+        "Catalase",
+        "DNA polymerase"
+      ],
+      "answer": 1,
+      "explanation": "Acid phosphatase marks lysosomes, catalase marks peroxisomes, and succinate dehydrogenase marks mitochondria.",
+      "difficulty": "Medium",
+      "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
+    },
+    {
+      "stem": "Which pair of monosaccharides are C-4 epimers of each other?",
+      "options": [
+        "D-glucose and D-mannose",
+        "D-glucose and D-galactose",
+        "D-glucose and D-fructose",
+        "D-ribose and D-deoxyribose",
+        "D-mannose and D-fructose"
+      ],
+      "answer": 1,
+      "explanation": "Glucose and galactose differ only at C-4; glucose and mannose are C-2 epimers.",
+      "difficulty": "Medium",
+      "chapter": "CARBOHYDRATES"
+    },
+    {
+      "stem": "Which disaccharide is a NON-REDUCING sugar and therefore gives a negative Benedict's test?",
+      "options": [
+        "Maltose",
+        "Lactose",
+        "Sucrose",
+        "Cellobiose",
+        "Isomaltose"
+      ],
+      "answer": 2,
+      "explanation": "In sucrose (α1→β2 glycosidic bond), both anomeric carbons are tied up in the linkage, preventing ring opening.",
+      "difficulty": "Medium",
+      "chapter": "CARBOHYDRATES"
+    },
+    {
+      "stem": "A patient with lactose intolerance develops bloating and osmotic diarrhea after drinking milk. Which glycosidic bond fails to be cleaved?",
+      "options": [
+        "α(1→4)",
+        "α(1→6)",
+        "β(1→4) between galactose and glucose",
+        "β(1→2)",
+        "α(1→1)"
+      ],
+      "answer": 2,
+      "explanation": "Lactase hydrolyzes the β(1→4) bond of lactose into galactose and glucose. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 2 of 5",
+      "difficulty": "Medium",
+      "chapter": "CARBOHYDRATES"
+    },
+    {
+      "stem": "Which glycosaminoglycan (mucopolysaccharide) serves as a potent endogenous anticoagulant by activating antithrombin III?",
+      "options": [
+        "Hyaluronic acid",
+        "Heparin",
+        "Chondroitin sulfate",
+        "Keratan sulfate",
+        "Dermatan sulfate"
+      ],
+      "answer": 1,
+      "explanation": "Heparin is heavily sulfated and negatively charged, potentiating antithrombin III inhibition of thrombin and factor Xa.",
+      "difficulty": "Medium",
+      "chapter": "CARBOHYDRATES"
+    },
+    {
+      "stem": "Glycogen is stored in liver and skeletal muscle as a highly branched homopolysaccharide of D-glucose. Its branch points are formed by:",
+      "options": [
+        "α(1→4) bonds",
+        "α(1→6) bonds",
+        "β(1→4) bonds",
+        "β(1→6) bonds",
+        "α(1→2) bonds"
+      ],
+      "answer": 1,
+      "explanation": "Linear chains use α(1→4) bonds; branching every 8–12 residues uses α(1→6) bonds for rapid mobilization.",
+      "difficulty": "Medium",
+      "chapter": "CARBOHYDRATES"
+    },
+    {
+      "stem": "According to Chargaff's rules, in double-stranded DNA if adenine (A) makes up 20% of the bases, what percentage is cytosine (C)?",
+      "options": [
+        "20%",
+        "30%",
+        "40%",
+        "60%",
+        "80%"
+      ],
+      "answer": 1,
+      "explanation": "A = T = 20% (total 40%); remaining 60% is split equally between G and C (30% each).",
+      "difficulty": "Medium",
+      "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
+    },
+    {
+      "stem": "A DNA sample with high guanine–cytosine (G–C) content exhibits a higher melting temperature (Tm) because:",
+      "options": [
+        "G–C pairs form 3 hydrogen bonds versus 2 for A–T pairs",
+        "G–C pairs lack phosphodiester bonds",
+        "A–T pairs have covalent links",
+        "Cytosine is a purine",
+        "G–C DNA is single-stranded"
+      ],
+      "answer": 0,
+      "explanation": "Three hydrogen bonds and stronger base-stacking interactions make G–C-rich regions more resistant to thermal denaturation. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 3 of 5",
+      "difficulty": "Medium",
+      "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
+    },
+    {
+      "stem": "Which nitrogenous base is found in RNA but NOT in DNA?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Cytosine",
+        "Uracil",
+        "Thymine"
+      ],
+      "answer": 3,
+      "explanation": "RNA contains uracil instead of thymine (5-methyluracil).",
+      "difficulty": "Medium",
+      "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
+    },
+    {
+      "stem": "Which class of RNA carries activated amino acids to the ribosome during protein synthesis and has a classic cloverleaf secondary structure?",
+      "options": [
+        "mRNA",
+        "rRNA",
+        "tRNA",
+        "snRNA",
+        "miRNA"
+      ],
+      "answer": 2,
+      "explanation": "Transfer RNA (tRNA) possesses an anticodon loop and a 3′-CCA amino acid attachment arm.",
+      "difficulty": "Medium",
+      "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
+    },
+    {
+      "stem": "A patient with acute gout presents with a swollen great toe. Uric acid is the end product of which metabolic pathway in humans?",
+      "options": [
+        "Pyrimidine catabolism",
+        "Purine catabolism",
+        "Urea cycle",
+        "Heme degradation",
+        "Glycolysis"
+      ],
+      "answer": 1,
+      "explanation": "Xanthine oxidase converts hypoxanthine → xanthine → uric acid; allopurinol inhibits this enzyme.",
+      "difficulty": "Medium",
+      "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
+    },
+    {
+      "stem": "Using the Henderson–Hasselbalch equation, a buffer exerts its MAXIMUM buffering capacity when:",
+      "options": [
+        "pH = 7.4 always",
+        "pH = pKa ([A−] = [HA])",
+        "[HA] = 0",
+        "pH = 1.0",
+        "Temperature is 0°C"
+      ],
+      "answer": 1,
+      "explanation": "Buffering power is maximal within ±1 pH unit of the buffer's pKa. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 4 of 5",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    },
+    {
+      "stem": "Which is the most important extracellular buffer system in human blood?",
+      "options": [
+        "Phosphate buffer",
+        "Bicarbonate–carbonic acid (HCO3 −/H2CO3) buffer",
+        "Protein buffer inside RBCs only",
+        "Ammonia buffer",
+        "Sulfate buffer"
+      ],
+      "answer": 1,
+      "explanation": "Although its pKa is 6.1, the bicarbonate system is an \"open\" buffer continuously regulated by lungs (CO2) and kidneys (HCO3 −).",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    },
+    {
+      "stem": "A patient with diabetic ketoacidosis presents with pH 7.22, HCO3 − 12 mEq/L, and pCO2 28 mmHg. Which primary acid–base disorder is present?",
+      "options": [
+        "Metabolic acidosis with respiratory compensation",
+        "Metabolic alkalosis",
+        "Respiratory acidosis",
+        "Respiratory alkalosis",
+        "Normal acid–base status"
+      ],
+      "answer": 0,
+      "explanation": "Low pH and low HCO3 − indicate metabolic acidosis; hyperventilation (Kussmaul breathing) lowers pCO2 as compensation.",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    },
+    {
+      "stem": "Which equation calculates the expected normal serum anion gap?",
+      "options": [
+        "[Na+] − ([Cl−] + [HCO3 −]) (normal ~8–12 mEq/L)",
+        "[K+] + [Cl−]",
+        "[Na+] × [HCO3 −]",
+        "[Cl−] − [Na+]",
+        "[HCO3 −] ÷ [CO2]"
+      ],
+      "answer": 0,
+      "explanation": "Anion gap helps differentiate high-AG metabolic acidosis (DKA, lactic acidosis, uremia) from normal- AG acidosis (diarrhea).",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    },
+    {
+      "stem": "In a clinical biochemistry lab, serum protein electrophoresis separates albumin and globulins primarily on the basis of:",
+      "options": [
+        "Melting point",
+        "Net electrical charge and molecular size in an electric field",
+        "Solubility in ether",
+        "Color alone",
+        "Radioactivity"
+      ],
+      "answer": 1,
+      "explanation": "At pH 8.6, plasma proteins carry negative charges and migrate toward the anode; albumin migrates fastest.",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    },
+    {
+      "stem": "Which analytical technique separates proteins strictly according to molecular weight (after denaturing with an anionic detergent)?",
+      "options": [
+        "Colorimetry",
+        "SDS-PAGE (polyacrylamide gel electrophoresis)",
+        "Benedict's test",
+        "pH metry",
+        "Flame photometry"
+      ],
+      "answer": 1,
+      "explanation": "SDS coats proteins uniformly with negative charge so migration speed depends solely on molecular mass. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 5 of 5",
+      "difficulty": "Medium",
+      "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
+    }
+  ],
+  "embryology": [
+    {
+      "stem": "A primary oocyte remains arrested in diplotene of prophase I from fetal life until ovulation. Which factor maintains this prolonged meiotic arrest?",
+      "options": [
+        "Luteinizing hormone (LH) surge",
+        "Oocyte maturation inhibitor (OMI) secreted by follicular cells",
+        "Human chorionic gonadotropin (hCG)",
+        "Acrosomal hyaluronidase",
+        "Estrogen withdrawal"
+      ],
+      "answer": 1,
+      "explanation": "OMI arrests primary oocytes in prophase I; the preovulatory LH surge resumes meiosis I, arresting the secondary oocyte in metaphase II until fertilization.",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "During spermatogenesis, a single primary spermatocyte undergoes meiosis to produce:",
+      "options": [
+        "1 mature spermatozoon and 3 polar bodies",
+        "2 secondary spermatocytes and 2 polar bodies",
+        "4 equal haploid spermatids",
+        "8 diploid spermatogonia",
+        "2 haploid spermatids"
+      ],
+      "answer": 2,
+      "explanation": "One primary spermatocyte (2n) yields 4 spermatids (n), which undergo spermiogenesis to form 4 mature spermatozoa.",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "In vitro fertilization specialists note that freshly ejaculated sperm cannot fertilize an oocyte immediately. Which physiological process occurring in the female reproductive tract removes the glycoprotein coat and seminal plasma proteins from the acrosome?",
+      "options": [
+        "Cortical reaction",
+        "Capacitation",
+        "Cleavage",
+        "Compaction",
+        "Implantation"
+      ],
+      "answer": 1,
+      "explanation": "Capacitation lasts ~7 hours in the uterus and uterine tubes and enables the acrosome reaction upon binding the zona pellucida. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 1 of 5",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "Where does fertilization normally take place?",
+      "options": [
+        "Isthmus of the uterine tube",
+        "Ampulla of the uterine tube",
+        "Intramural part of the uterine tube",
+        "Posterior wall of the uterus",
+        "Cervix"
+      ],
+      "answer": 1,
+      "explanation": "The ampulla is the widest portion of the fallopian tube and the most common site of fertilization.",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "Which structure prevents polyspermy by hardening the zona pellucida after sperm entry?",
+      "options": [
+        "Release of cortical granules (zona reaction)",
+        "Secretion of hCG",
+        "Formation of the primitive streak",
+        "Shedding of the corona radiata only",
+        "Trophoblast invasion"
+      ],
+      "answer": 0,
+      "explanation": "Lysosomal enzymes released from cortical granules alter sperm receptor sites (ZP3) in the zona pellucida to block additional sperm.",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "Around day 6 post-fertilization, the blastocyst attaches to the endometrium. Which layer differentiates into the embryo proper?",
+      "options": [
+        "Outer cell mass (trophoblast)",
+        "Inner cell mass (embryoblast)",
+        "Zona pellucida",
+        "Syncytiotrophoblast",
+        "Extraembryonic reticulum"
+      ],
+      "answer": 1,
+      "explanation": "The embryoblast gives rise to the embryo proper, while the trophoblast forms the fetal contribution to the placenta.",
+      "difficulty": "Medium",
+      "chapter": "GAMETOGENESIS & FIRST WEEK"
+    },
+    {
+      "stem": "A 25-year-old woman has a positive urine pregnancy test 12 days after ovulation. Which embryonic layer secretes hCG to maintain the corpus luteum?",
+      "options": [
+        "Cytotrophoblast",
+        "Syncytiotrophoblast",
+        "Epiblast",
+        "Hypoblast",
+        "Amnioblasts"
+      ],
+      "answer": 1,
+      "explanation": "The multinucleated syncytiotrophoblast erodes maternal endometrium and secretes hCG starting in the second week. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 2 of 5",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "The second week of human development is classically remembered as the \"week of twos.\" Which pair correctly belongs to this stage?",
+      "options": [
+        "Epiblast and hypoblast",
+        "Notochord and neural crest",
+        "Somites and intermediate mesoderm",
+        "Endoderm and mesoderm only",
+        "Heart tube and septum transversum"
+      ],
+      "answer": 0,
+      "explanation": "In week 2, the embryoblast forms 2 layers (epiblast & hypoblast), trophoblast forms 2 layers, and 2 cavities form (amniotic cavity & yolk sac).",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "A newborn presents with a large sacrococcygeal teratoma containing hair, teeth, and cartilage. Failure of regression of which embryonic structure causes this tumor?",
+      "options": [
+        "Notochord",
+        "Primitive streak",
+        "Allantois",
+        "Vitelline duct",
+        "Umbilical vein"
+      ],
+      "answer": 1,
+      "explanation": "Remnants of pluripotent cells from the primitive streak give rise to sacrococcygeal teratoma, the most common tumor in newborns.",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "During gastrulation in the third week, which cell layer gives rise to ALL three definitive germ layers (ectoderm, mesoderm, and endoderm)?",
+      "options": [
+        "Hypoblast",
+        "Epiblast",
+        "Trophoblast",
+        "Syncytiotrophoblast",
+        "Extraembryonic somatic mesoderm"
+      ],
+      "answer": 1,
+      "explanation": "Epiblast cells migrate through the primitive streak; the first displace hypoblast to form endoderm, middle form mesoderm, and remaining form ectoderm.",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "What is the only remnant of the notochord present in a normal adult?",
+      "options": [
+        "Annulus fibrosus",
+        "Nucleus pulposus of the intervertebral disc",
+        "Ligamentum flavum",
+        "Anterior longitudinal ligament",
+        "Spinal cord central canal"
+      ],
+      "answer": 1,
+      "explanation": "The notochord defines the primordial axis, induces neurulation, and persists in adults only as the nucleus pulposus. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 3 of 5",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "A malignant chordoma develops at the clivus or sacrococcygeal region in an adult. From which embryonic structure does this tumor arise?",
+      "options": [
+        "Neural crest",
+        "Notochord remnants",
+        "Somatopleure",
+        "Primitive streak",
+        "Prechordal plate"
+      ],
+      "answer": 1,
+      "explanation": "Chordomas are rare tumors arising from remnants of the notochord, most commonly at the cranial base or sacrum.",
+      "difficulty": "Medium",
+      "chapter": "SECOND WEEK & THIRD WEEK"
+    },
+    {
+      "stem": "Which division of the intraembryonic mesoderm segments into somites (sclerotome, myotome, dermatome)?",
+      "options": [
+        "Paraxial mesoderm",
+        "Intermediate mesoderm",
+        "Lateral plate mesoderm",
+        "Extraembryonic mesoderm",
+        "Prechordal mesoderm"
+      ],
+      "answer": 0,
+      "explanation": "Paraxial mesoderm forms somites; intermediate mesoderm forms the urogenital system; lateral plate mesoderm forms body wall and serous membranes.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "Dorsal root ganglia, adrenal medulla, melanocytes, and enteric ganglia are all derived from:",
+      "options": [
+        "Surface ectoderm",
+        "Neural crest cells",
+        "Neuroectoderm of the neural tube",
+        "Endoderm",
+        "Lateral plate mesoderm"
+      ],
+      "answer": 1,
+      "explanation": "Neural crest cells migrate extensively from the lateral edges of the neural folds to give rise to diverse craniofacial, PNS, and endocrine structures.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "Failure of the anterior (cranial) neuropore to close around day 25 of development results in:",
+      "options": [
+        "Spina bifida occulta",
+        "Anencephaly",
+        "Omphalocele",
+        "Gastroschisis",
+        "DiGeorge syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Cranial neuropore closure occurs on day 25 (failure = anencephaly); caudal neuropore closure occurs on day 28 (failure = spina bifida). KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 4 of 5",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "Which developmental period is the MOST sensitive to teratogens causing major structural malformations (organogenesis)?",
+      "options": [
+        "Weeks 1–2 (all-or-none period)",
+        "Weeks 3–8 (embryonic period)",
+        "Months 4–6",
+        "Months 7–9",
+        "Postnatal period"
+      ],
+      "answer": 1,
+      "explanation": "Organogenesis peaks during weeks 3–8; insults during weeks 1–2 typically cause either embryonic death or complete recovery.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "A pregnant woman has an elevated maternal serum alpha-fetoprotein (MSAFP) level at 16 weeks' gestation. Which fetal anomaly is MOST commonly associated with elevated AFP?",
+      "options": [
+        "Down syndrome (trisomy 21)",
+        "Open neural tube defects (e.g., anencephaly, spina bifida) and ventral wall defects",
+        "Edwards syndrome (trisomy 18)",
+        "Normal twin pregnancy only",
+        "Patau syndrome (trisomy 13)"
+      ],
+      "answer": 1,
+      "explanation": "Elevated AFP occurs in open NTDs, omphalocele, and gastroschisis; decreased AFP is associated with trisomy 21 and trisomy 18.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "A neonate presents with bilateral renal agenesis, pulmonary hypoplasia, and flattened facial features (Potter sequence). Which amniotic fluid abnormality directly causes these findings?",
+      "options": [
+        "Polyhydramnios",
+        "Oligohydramnios",
+        "Hydrops fetalis",
+        "Normal amniotic fluid volume",
+        "Meconium aspiration only"
+      ],
+      "answer": 1,
+      "explanation": "Fetal urine maintains amniotic fluid volume in late gestation; renal agenesis leads to oligohydramnios and mechanical compression of the fetus.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "Which prenatal diagnostic procedure can be performed earliest (10–12 weeks' gestation) to obtain fetal tissue for karyotyping, though it carries a slightly higher risk of limb reduction defects if done before 10 weeks?",
+      "options": [
+        "Amniocentesis",
+        "Chorionic villus sampling (CVS)",
+        "Percutaneous umbilical blood sampling (cordocentesis)",
+        "Maternal serum triple screen",
+        "Anomaly scan at 20 weeks"
+      ],
+      "answer": 1,
+      "explanation": "CVS is done at 10–12 weeks; amniocentesis is typically performed at 15–20 weeks.",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    },
+    {
+      "stem": "Supplementation with which vitamin BEFORE conception and during early pregnancy significantly reduces the incidence of neural tube defects?",
+      "options": [
+        "Vitamin A (retinoic acid)",
+        "Folic acid (vitamin B9)",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "answer": 1,
+      "explanation": "Daily folic acid supplementation prevents up to 70% of neural tube defects; excess vitamin A is teratogenic. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 5 of 5",
+      "difficulty": "Medium",
+      "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
+    }
+  ],
+  "anatomy": [
+    {
+      "stem": "A surgeon makes a longitudinal incision that divides the body into equal right and left halves. Which anatomical plane is this?",
+      "options": [
+        "Coronal (frontal) plane",
+        "Transverse (horizontal) plane",
+        "Median (midsagittal) plane",
+        "Parasagittal plane",
+        "Oblique plane"
+      ],
+      "answer": 2,
+      "explanation": "The median plane passes vertically through the midline dividing the body into equal right and left halves.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & SKELETON"
+    },
+    {
+      "stem": "A 10-year-old boy falls on an outstretched hand and sustains a fracture involving the radiolucent cartilage zone between the epiphysis and metaphysis of the distal radius. Why is this injury clinically critical?",
+      "options": [
+        "It destroys the nutrient foramen of the diaphysis",
+        "It may impair longitudinal bone growth via the epiphyseal plate",
+        "It severs the periosteal nerve supply permanently",
+        "It converts cancellous bone into compact bone",
+        "It eliminates articular hyaline cartilage"
+      ],
+      "answer": 1,
+      "explanation": "The epiphyseal (growth) plate is responsible for lengthwise growth of long bones; damage can cause growth arrest or angular deformity.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & SKELETON"
+    },
+    {
+      "stem": "A patient develops severe osteomyelitis affecting the distal metaphysis of the femur. Why is the metaphysis the most common site for hematogenous bone infection in children?",
+      "options": [
+        "It lacks blood supply entirely",
+        "Hairpin loops of nutrient arteries slow blood flow, allowing bacterial lodging",
+        "It is composed solely of yellow marrow",
+        "It contains no periosteum",
+        "It has direct contact with synovial fluid KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 1 of 6"
+      ],
+      "answer": 1,
+      "explanation": "End-arteries in the metaphysis make sharp hairpin loops before draining into venous sinusoids, causing sluggish circulation that traps bacteria.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & SKELETON"
+    },
+    {
+      "stem": "Which bone develops primarily by intramembranous ossification rather than endochondral ossification?",
+      "options": [
+        "Humerus",
+        "Femur",
+        "Clavicle (most of its shaft)",
+        "Tibia",
+        "Vertebral body"
+      ],
+      "answer": 2,
+      "explanation": "The clavicle (first bone to begin ossifying) and flat bones of the skull vault ossify largely in membrane; long bones of limbs use endochondral ossification.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & SKELETON"
+    },
+    {
+      "stem": "The patella is embedded within the tendon of the quadriceps femoris muscle. What is the primary mechanical advantage of this sesamoid bone?",
+      "options": [
+        "It produces red blood cells",
+        "It reduces friction and increases the lever arm of the tendon",
+        "It prevents knee extension",
+        "It acts as a pneumatic sinus",
+        "It replaces the articular capsule"
+      ],
+      "answer": 1,
+      "explanation": "Sesamoid bones alter the direction of pull of a tendon, decrease friction over bony prominences, and improve mechanical leverage.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & SKELETON"
+    },
+    {
+      "stem": "A patient with osteoarthritis experiences severe joint pain when weight-bearing. Which statement explains why the central articular surface lacks pain fibers?",
+      "options": [
+        "Hyaline articular cartilage is avascular and aneural",
+        "Synovial fluid blocks all nerve impulses",
+        "Subchondral bone contains no sensory nerves",
+        "Joint capsules are strictly motor-innervated",
+        "Fibrocartilage replaces all sensory endings"
+      ],
+      "answer": 0,
+      "explanation": "Articular cartilage has no blood vessels or nerves; pain arises from the richly innervated capsule, synovium, ligaments, and subchondral bone.",
+      "difficulty": "Medium",
+      "chapter": "JOINTS & MUSCLES"
+    },
+    {
+      "stem": "According to Hilton's law, a nerve supplying the hip joint also supplies:",
+      "options": [
+        "Only the contralateral limb",
+        "The muscles acting on the hip joint and the skin over their insertions",
+        "Exclusively the autonomic supply of the pelvic viscera",
+        "The articular cartilage directly",
+        "The periosteum of the tibia only"
+      ],
+      "answer": 1,
+      "explanation": "Hilton's law explains referred pain (e.g., hip pathology presenting as knee pain via the obturator nerve). KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 2 of 6",
+      "difficulty": "Medium",
+      "chapter": "JOINTS & MUSCLES"
+    },
+    {
+      "stem": "The sternoclavicular joint and the first carpometacarpal (thumb) joint both permit flexion/extension, abduction/adduction, and circumduction. What type of synovial joint are they?",
+      "options": [
+        "Hinge (ginglymus)",
+        "Pivot (trochoid)",
+        "Saddle (sellar)",
+        "Plane (gliding)",
+        "Ball-and-socket (spheroidal)"
+      ],
+      "answer": 2,
+      "explanation": "Saddle joints have reciprocally concavo-convex articular surfaces allowing biaxial movement plus opposition in the thumb.",
+      "difficulty": "Medium",
+      "chapter": "JOINTS & MUSCLES"
+    },
+    {
+      "stem": "A pennate skeletal muscle (such as the rectus femoris) generates greater force than a parallel-fibered muscle of the same length because:",
+      "options": [
+        "It has fewer muscle fibers per unit volume",
+        "It packs more short fibers obliquely, increasing physiological cross-sectional area",
+        "It lacks tendons",
+        "Its fibers never shorten",
+        "It contracts only involuntarily"
+      ],
+      "answer": 1,
+      "explanation": "Oblique fiber arrangement maximizes physiological cross-sectional area (force), sacrificing total range of shortening.",
+      "difficulty": "Medium",
+      "chapter": "JOINTS & MUSCLES"
+    },
+    {
+      "stem": "When lifting a heavy book off a table, the biceps brachii shortens while developing tension. This type of muscular contraction is:",
+      "options": [
+        "Isometric",
+        "Eccentric isotonic",
+        "Concentric isotonic",
+        "Reflex flaccid",
+        "Tonic postural only"
+      ],
+      "answer": 2,
+      "explanation": "In concentric contraction, the muscle actively shortens as it overcomes resistance; in eccentric contraction, it lengthens under load.",
+      "difficulty": "Medium",
+      "chapter": "JOINTS & MUSCLES"
+    },
+    {
+      "stem": "Which artery is an example of an anatomical end-artery whose occlusion invariably causes tissue infarction?",
+      "options": [
+        "Radial artery",
+        "Central artery of the retina",
+        "Facial artery",
+        "Superior thyroid artery",
+        "Popliteal artery"
+      ],
+      "answer": 1,
+      "explanation": "The central artery of the retina has no functional precapillary anastomoses; occlusion produces sudden, permanent blindness. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 3 of 6",
+      "difficulty": "Medium",
+      "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
+    },
+    {
+      "stem": "A patient develops prolonged immobilization on a long flight and presents with deep vein thrombosis (DVT) of the lower limb. Which anatomical mechanism normally prevents venous stasis in the legs?",
+      "options": [
+        "Elastic recoil of arterioles",
+        "The calf muscle pump (soleal sinuses) working with venous valves",
+        "Absence of valves in deep veins",
+        "Arterial pulsation alone",
+        "Negative pressure inside the ankle joint"
+      ],
+      "answer": 1,
+      "explanation": "Skeletal muscle contraction compresses deep veins and drives blood proximally past one-way valves toward the heart.",
+      "difficulty": "Medium",
+      "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
+    },
+    {
+      "stem": "Which vascular structure contains wide endothelial gaps and a discontinuous basement membrane, making it ideal for passage of blood cells in the liver and spleen?",
+      "options": [
+        "Continuous capillary",
+        "Fenestrated capillary",
+        "Sinusoid",
+        "Muscular artery",
+        "Venae comitantes"
+      ],
+      "answer": 2,
+      "explanation": "Sinusoids have large lumens and discontinuous linings allowing macromolecules and blood cells to move freely between blood and parenchyma.",
+      "difficulty": "Medium",
+      "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
+    },
+    {
+      "stem": "A 58-year-old man with gastric carcinoma develops an enlarged left supraclavicular (Virchow) lymph node. Which lymphatic trunk delivers lymph from the abdomen to this region?",
+      "options": [
+        "Right lymphatic duct",
+        "Thoracic duct",
+        "Bronchomediastinal trunk",
+        "Subclavian trunk directly",
+        "Cisterna chyli only in the thorax"
+      ],
+      "answer": 1,
+      "explanation": "The thoracic duct drains lymph from the entire body below the diaphragm and the left upper half into the left venous angle.",
+      "difficulty": "Medium",
+      "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
+    },
+    {
+      "stem": "Lymphatic capillaries are absent from which of the following tissues?",
+      "options": [
+        "Dermis of skin",
+        "Intestinal villi",
+        "Central nervous system (brain and spinal cord) and cornea",
+        "Skeletal muscle perimysium",
+        "Subcutaneous tissue"
+      ],
+      "answer": 2,
+      "explanation": "Avascular tissues (cornea, epidermis, hyaline cartilage) and the CNS parenchyma lack true lymphatic capillaries. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 4 of 6",
+      "difficulty": "Medium",
+      "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
+    },
+    {
+      "stem": "A patient experiences loss of sensation over the lateral forearm following injury to a peripheral nerve. In a typical spinal nerve, the dorsal root carries:",
+      "options": [
+        "Exclusively motor (efferent) fibers",
+        "Exclusively sensory (afferent) fibers with cell bodies in the dorsal root ganglion",
+        "Preganglionic sympathetic fibers only",
+        "Mixed motor and sensory fibers",
+        "Only parasympathetic fibers"
+      ],
+      "answer": 1,
+      "explanation": "Dorsal roots are purely sensory (afferent); ventral roots are motor (efferent) carrying somatic and autonomic outflow.",
+      "difficulty": "Medium",
+      "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
+    },
+    {
+      "stem": "Which peripheral nerve connective tissue sheath surrounds an individual nerve fiber (axon and Schwann cell) inside a fascicle?",
+      "options": [
+        "Epineurium",
+        "Perineurium",
+        "Endoneurium",
+        "Pia mater",
+        "Deep fascia"
+      ],
+      "answer": 2,
+      "explanation": "Endoneurium invests individual axons, perineurium surrounds fascicles, and epineurium binds the entire nerve trunk.",
+      "difficulty": "Medium",
+      "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
+    },
+    {
+      "stem": "A surgeon closes a skin incision parallel to Langer's lines (cleavage lines). What is the primary clinical benefit?",
+      "options": [
+        "Decreased anesthesia requirement",
+        "Reduced tension across wound edges and a finer cosmetic scar",
+        "Complete elimination of blood supply",
+        "Prevention of hair growth",
+        "Increased lymphatic obstruction"
+      ],
+      "answer": 1,
+      "explanation": "Langer's lines correspond to the orientation of collagen fibers in the dermis; incisions along them minimize gaping and scarring.",
+      "difficulty": "Medium",
+      "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
+    },
+    {
+      "stem": "A deep stab wound of the thigh penetrates the fascia lata. Which anatomical feature explains why deep fascia is absent over the face?",
+      "options": [
+        "Facial skin contains no dermis",
+        "Muscles of facial expression insert directly into the skin to permit movement",
+        "The face has no subcutaneous tissue",
+        "Facial bones lack periosteum",
+        "There are no blood vessels in the face"
+      ],
+      "answer": 1,
+      "explanation": "Absence of deep fascia in the face allows cutaneous muscles of facial expression to move the overlying skin freely. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 5 of 6",
+      "difficulty": "Medium",
+      "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
+    },
+    {
+      "stem": "A patient suffers a severe circumferential crush injury of the leg with swelling trapped inside the tight deep fascia, leading to ischemia (compartment syndrome). Which property of deep fascia causes this emergency?",
+      "options": [
+        "High elasticity and stretchability",
+        "Inelastic, tough fibrous septa forming closed osteofascial compartments",
+        "Rich fat content",
+        "Absence of collagen",
+        "Direct continuity with the epidermis"
+      ],
+      "answer": 1,
+      "explanation": "Because deep fascia is inelastic, edema or hemorrhage inside a compartment raises tissue pressure above capillary perfusion pressure, requiring urgent fasciotomy. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 6 of 6",
+      "difficulty": "Medium",
+      "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
+    }
+  ],
+  "histology": [
+    {
+      "stem": "A histotechnologist uses hematoxylin and eosin (H&E) to stain a tissue section. Which cellular structure binds hematoxylin strongly and stains dark blue-purple (basophilic)?",
+      "options": [
+        "Collagen fibers",
+        "Heterochromatin and rough endoplasmic reticulum (ribosomal RNA)",
+        "Mitochondrial matrix",
+        "Cytoplasmic lipid droplets",
+        "Smooth muscle actin filaments"
+      ],
+      "answer": 1,
+      "explanation": "Hematoxylin is a basic dye that binds negatively charged (acidic) nucleic acids in DNA and RNA.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "Which special stain is specifically used in histology to demonstrate glycogen and neutral mucopolysaccharides (such as in goblet cells and basement membranes) as bright magenta?",
+      "options": [
+        "Masson's trichrome",
+        "Periodic acid–Schiff (PAS) stain",
+        "Orcein stain",
+        "Silver nitrate (reticular) stain",
+        "Sudan black"
+      ],
+      "answer": 1,
+      "explanation": "PAS oxidizes 1,2-glycol groups in carbohydrates to aldehydes, which react with Schiff reagent to produce a magenta color.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "A liver biopsy from a chronic alcoholic shows marked proliferation of smooth endoplasmic reticulum (SER) inside hepatocytes. This adaptation reflects increased:",
+      "options": [
+        "Secretory protein synthesis",
+        "Detoxification via cytochrome P450 enzymes",
+        "Ribosome assembly",
+        "Lysosomal enzyme tagging",
+        "ATP synthesis via oxidative phosphorylation"
+      ],
+      "answer": 1,
+      "explanation": "SER specializes in lipid/steroid synthesis, calcium storage, and enzymatic detoxification of drugs and alcohol. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 1 of 5",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "On electron microscopy, a plasma cell exhibits a prominent perinuclear clear halo (Hof). Which organelle occupies this pale zone?",
+      "options": [
+        "Lysosomes",
+        "Golgi apparatus",
+        "Peroxisomes",
+        "Mitochondria",
+        "Nucleolus"
+      ],
+      "answer": 1,
+      "explanation": "The large juxtanuclear Golgi apparatus appears pale next to the intensely basophilic RER-filled cytoplasm in immunoglobulin-secreting plasma cells.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "Which cytoskeletal filament is used as a tissue-specific marker by pathologists to confirm that a malignant tumor is of epithelial origin (carcinoma)?",
+      "options": [
+        "Vimentin",
+        "Desmin",
+        "Cytokeratin",
+        "Neurofilament",
+        "Glial fibrillary acidic protein (GFAP)"
+      ],
+      "answer": 2,
+      "explanation": "Intermediate filaments are tissue-specific: cytokeratin marks epithelium, vimentin marks mesenchyme, and desmin marks muscle.",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "Which organelle contains hydrolytic enzymes active at acidic pH (~5.0) and digests worn-out organelles during autophagy?",
+      "options": [
+        "Peroxisome",
+        "Lysosome",
+        "Proteasome",
+        "Smooth ER",
+        "Centrosome"
+      ],
+      "answer": 1,
+      "explanation": "Lysosomes house acid hydrolases maintained at low pH by membrane proton pumps (H+ ATPase).",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "A patient with primary ciliary dyskinesia (Kartagener syndrome) has recurrent sinusitis and bronchiectasis. Which ultrastructural defect is seen on TEM of respiratory cilia?",
+      "options": [
+        "Absence of actin core",
+        "Missing dynein arms on peripheral microtubule doublets",
+        "Loss of basal body",
+        "Excessive desmosomes",
+        "Absent nuclear pores"
+      ],
+      "answer": 1,
+      "explanation": "Cilia have a 9+2 microtubule axoneme; dynein arms drive sliding between adjacent doublets to produce beating motion. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 2 of 5",
+      "difficulty": "Medium",
+      "chapter": "INTRODUCTION & THE CELL"
+    },
+    {
+      "stem": "A biopsy of the urinary bladder shows dome-shaped superficial (umbrella) cells covering multiple layers of epithelial cells. Which epithelium is this?",
+      "options": [
+        "Stratified squamous keratinized",
+        "Pseudostratified ciliated columnar",
+        "Transitional epithelium (urothelium)",
+        "Simple cuboidal",
+        "Simple columnar with microvilli"
+      ],
+      "answer": 2,
+      "explanation": "Urothelium lines the urinary tract and features specialized apical plaques (uroplakins) that protect against hypertonic urine and allow distension.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "Which epithelial junction directly prevents paracellular leakage of luminal fluid between adjacent intestinal absorptive cells?",
+      "options": [
+        "Macula adherens (desmosome)",
+        "Zonula occludens (tight junction)",
+        "Gap junction (nexus)",
+        "Hemidesmosome",
+        "Focal adhesion"
+      ],
+      "answer": 1,
+      "explanation": "Tight junctions form a circumferential belt sealing apical intercellular spaces via claudins and occludins.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "Long, non-motile apical projections with an actin core found on the epithelial lining of the epididymis and vas deferens are called:",
+      "options": [
+        "Kinocilia",
+        "Stereocilia",
+        "Flagella",
+        "Basal infoldings",
+        "Desmosomes"
+      ],
+      "answer": 1,
+      "explanation": "Stereocilia are unusually long microvilli that increase absorptive surface area in the male reproductive tract and act in mechanosensation in the inner ear.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "Which surface epithelium lines the blood vessels and heart chambers?",
+      "options": [
+        "Mesothelium (simple squamous)",
+        "Endothelium (simple squamous)",
+        "Simple cuboidal",
+        "Stratified cuboidal",
+        "Pseudostratified columnar"
+      ],
+      "answer": 1,
+      "explanation": "Simple squamous epithelium lining vessels is endothelium; lining serous body cavities is mesothelium. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 3 of 5",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "Sebaceous glands release their oily sebum product by complete disintegration of the secretory cell itself. What mode of secretion is this?",
+      "options": [
+        "Merocrine (eccrine)",
+        "Apocrine",
+        "Holocrine",
+        "Endocrine",
+        "Paracrine"
+      ],
+      "answer": 2,
+      "explanation": "In holocrine secretion, the entire cell fills with product and ruptures; merocrine uses exocytosis; apocrine pinches off apical cytoplasm.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "On histological examination of the submandibular gland, serous cells form crescent- shaped caps over pale-staining mucous acini. These structures are:",
+      "options": [
+        "Hassall's corpuscles",
+        "Serous demilunes (of Giannuzzi)",
+        "Peyer's patches",
+        "Islets of Langerhans",
+        "Brunner's glands"
+      ],
+      "answer": 1,
+      "explanation": "Serous demilunes are characteristic of mixed (seromucous) salivary glands such as the submandibular and sublingual glands.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "Which cell type wraps around the basal surface of salivary and sweat gland acini to contract and expel secretions into the ducts?",
+      "options": [
+        "Fibroblast",
+        "Myoepithelial cell",
+        "Mast cell",
+        "Goblet cell",
+        "Macrophage"
+      ],
+      "answer": 1,
+      "explanation": "Myoepithelial cells are contractile epithelial-derived cells containing actin and myosin located between secretory cells and the basement membrane.",
+      "difficulty": "Medium",
+      "chapter": "EPITHELIUM & GLANDS"
+    },
+    {
+      "stem": "A patient with Ehlers-Danlos syndrome has hyperextensible skin and fragile joints due to a defect in collagen synthesis. Which collagen type is most abundant in dermis, bone, and tendons?",
+      "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Type IV",
+        "Type V"
+      ],
+      "answer": 0,
+      "explanation": "Type I collagen forms thick tensile fibers in bone, tendon, fascia, and dermis; Type II is in cartilage; Type III is reticular; Type IV is basement membrane. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 4 of 5",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    },
+    {
+      "stem": "Which vitamin deficiency impairs hydroxylation of proline and lysine during collagen synthesis, causing scurvy with bleeding gums and poor wound healing?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C (ascorbic acid)",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin K"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin C is an essential cofactor for prolyl and lysyl hydroxylases required to stabilize the collagen triple helix.",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    },
+    {
+      "stem": "A patient develops acute anaphylaxis after a bee sting. Which connective tissue resident cell releases preformed histamine and heparin granules via IgE receptor cross-linking?",
+      "options": [
+        "Fibroblast",
+        "Mast cell",
+        "Adipocyte",
+        "Chondrocyte",
+        "Osteocyte"
+      ],
+      "answer": 1,
+      "explanation": "Mast cells contain metachromatic cytoplasmic granules rich in histamine, heparin, and proteases involved in Type I hypersensitivity.",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    },
+    {
+      "stem": "Which connective tissue fiber forms a delicate branching 3D meshwork supporting lymphoid organs (lymph nodes, spleen) and stains black with silver impregnation?",
+      "options": [
+        "Elastic fiber",
+        "Reticular fiber (Type III collagen)",
+        "Type I collagen fiber",
+        "Fibrin fiber",
+        "Myofibril"
+      ],
+      "answer": 1,
+      "explanation": "Argyrophilic (silver-staining) reticular fibers are composed of Type III collagen and provide structural scaffolding in hematopoietic and lymphoid tissues.",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    },
+    {
+      "stem": "A newborn infant generates non-shivering thermogenesis via brown adipose tissue. Which histological feature distinguishes brown adipocytes from white adipocytes?",
+      "options": [
+        "Single large lipid droplet and flattened peripheral nucleus",
+        "Multilocular lipid droplets, central nucleus, and abundant mitochondria (UCP-1)",
+        "Complete absence of cytoplasm",
+        "Multinucleated syncytium",
+        "Absence of blood capillaries"
+      ],
+      "answer": 1,
+      "explanation": "Brown fat is richly vascularized and packed with mitochondria expressing thermogenin (UCP-1), which uncouples oxidative phosphorylation to produce heat.",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    },
+    {
+      "stem": "A section of Achilles tendon shows tightly packed, parallel bundles of eosinophilic collagen fibers with flattened fibroblast nuclei squeezed between them. How is this tissue classified?",
+      "options": [
+        "Loose areolar connective tissue",
+        "Dense regular connective tissue",
+        "Dense irregular connective tissue",
+        "Mucous connective tissue",
+        "Reticular connective tissue"
+      ],
+      "answer": 1,
+      "explanation": "Dense regular connective tissue (tendons, ligaments, aponeuroses) resists high tensile forces directed along one axis. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 5 of 5",
+      "difficulty": "Medium",
+      "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
+    }
+  ],
+  "physiology": [
+    {
+      "stem": "A negative feedback system restores a disturbed arterial pressure from 50 mmHg (without control) to 94 mmHg (with control), where the normal set point is 100 mmHg. How is the \"gain\" of a control system defined?",
+      "options": [
+        "Error ÷ Correction",
+        "Correction ÷ Error",
+        "Set point × Error",
+        "Correction + Error",
+        "Final value ÷ Initial value"
+      ],
+      "answer": 1,
+      "explanation": "Gain = Correction / Residual Error. A larger negative gain indicates greater effectiveness in correcting disturbances.",
+      "difficulty": "Medium",
+      "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
+    },
+    {
+      "stem": "During acute massive hemorrhage, falling cardiac output reduces coronary blood flow, weakening the heart and further dropping blood pressure. This lethal vicious cycle exemplifies:",
+      "options": [
+        "Negative feedback",
+        "Feed-forward control",
+        "Positive feedback",
+        "Adaptive control",
+        "Antagonistic hormonal control"
+      ],
+      "answer": 2,
+      "explanation": "Uncontrolled positive feedback amplifies the initial disturbance rather than opposing it.",
+      "difficulty": "Medium",
+      "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
+    },
+    {
+      "stem": "Which ion has a MUCH higher concentration in extracellular fluid (ECF) than inside the cell?",
+      "options": [
+        "Potassium (K+)",
+        "Magnesium (Mg2+)",
+        "Phosphate (PO4 3−)",
+        "Sodium (Na+)",
+        "Intracellular proteins KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 1 of 6"
+      ],
+      "answer": 3,
+      "explanation": "ECF is rich in Na+ (~142 mEq/L), Cl− (~103 mEq/L), and HCO3 −; ICF is rich in K+ (~140 mEq/L).",
+      "difficulty": "Medium",
+      "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
+    },
+    {
+      "stem": "A sprinter's heart rate and ventilation rise before the starting gun fires. This anticipatory adjustment is an example of:",
+      "options": [
+        "Negative feedback",
+        "Positive feedback",
+        "Feed-forward control",
+        "Delayed reflex",
+        "Osmotic regulation"
+      ],
+      "answer": 2,
+      "explanation": "Feed-forward control initiates corrective responses before the actual physiological variable deviates.",
+      "difficulty": "Medium",
+      "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
+    },
+    {
+      "stem": "Why does the renal-body fluid mechanism for long-term arterial pressure regulation possess virtually \"infinite\" gain?",
+      "options": [
+        "It responds within 1 second",
+        "It eventually returns pressure exactly to the set point with zero residual error",
+        "It uses positive feedback",
+        "It bypasses the kidneys",
+        "It requires no hormones"
+      ],
+      "answer": 1,
+      "explanation": "Dividing correction by zero residual error yields an infinite theoretical gain.",
+      "difficulty": "Medium",
+      "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
+    },
+    {
+      "stem": "Which plasma membrane component regulates membrane fluidity across physiological temperatures by packing between phospholipid fatty acid chains?",
+      "options": [
+        "Glycocalyx",
+        "Cholesterol",
+        "Spectrin",
+        "Actin",
+        "Claudin"
+      ],
+      "answer": 1,
+      "explanation": "Cholesterol acts as a fluidity buffer in the lipid bilayer, preventing excessive rigidity or fluidity.",
+      "difficulty": "Medium",
+      "chapter": "THE CELL & ITS FUNCTIONS"
+    },
+    {
+      "stem": "A patient has familial hypercholesterolemia due to defective LDL receptors on hepatocytes. Which cellular process is directly impaired?",
+      "options": [
+        "Simple diffusion of cholesterol",
+        "Clathrin-mediated (receptor-mediated) endocytosis",
+        "Pinocytosis of water",
+        "Exocytosis of bile acids",
+        "Primary active transport"
+      ],
+      "answer": 1,
+      "explanation": "LDL particles normally bind cell-surface LDL receptors and enter via clathrin-coated pits. KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 2 of 6",
+      "difficulty": "Medium",
+      "chapter": "THE CELL & ITS FUNCTIONS"
+    },
+    {
+      "stem": "Which organelle contains oxidases that produce hydrogen peroxide (H2O2) and catalase to break it down during very-long-chain fatty acid oxidation?",
+      "options": [
+        "Lysosome",
+        "Peroxisome",
+        "Golgi apparatus",
+        "Rough ER",
+        "Nucleolus"
+      ],
+      "answer": 1,
+      "explanation": "Peroxisomes perform β-oxidation of very-long-chain fatty acids and neutralize H2O2 via catalase.",
+      "difficulty": "Medium",
+      "chapter": "THE CELL & ITS FUNCTIONS"
+    },
+    {
+      "stem": "Which statement accurately distinguishes phagocytosis from pinocytosis?",
+      "options": [
+        "Phagocytosis occurs in all human cells",
+        "Pinocytosis ingests large bacteria; phagocytosis ingests fluid droplets",
+        "Phagocytosis ingests large particulate matter and is performed mainly by neutrophils and macrophages",
+        "Pinocytosis requires no ATP",
+        "Neither involves the plasma membrane"
+      ],
+      "answer": 2,
+      "explanation": "Pinocytosis (\"cell drinking\") takes in extracellular fluid continuously; phagocytosis (\"cell eating\") engulfs bacteria and debris.",
+      "difficulty": "Medium",
+      "chapter": "THE CELL & ITS FUNCTIONS"
+    },
+    {
+      "stem": "Which molecular motor drives fast anterograde axonal transport (from soma toward axon terminal) along microtubules?",
+      "options": [
+        "Dynein",
+        "Kinesin",
+        "Myosin II",
+        "Tropomyosin",
+        "Integrin"
+      ],
+      "answer": 1,
+      "explanation": "Kinesin moves cargo toward the (+) end (anterograde); dynein moves cargo toward the (−) end (retrograde).",
+      "difficulty": "Medium",
+      "chapter": "THE CELL & ITS FUNCTIONS"
+    },
+    {
+      "stem": "Which feature differentiates facilitated diffusion from simple diffusion?",
+      "options": [
+        "Facilitated diffusion requires ATP directly",
+        "Facilitated diffusion exhibits saturation kinetics (Vmax)",
+        "Simple diffusion requires carrier proteins",
+        "Facilitated diffusion moves solutes against their gradient",
+        "Simple diffusion plateaus at high concentrations"
+      ],
+      "answer": 1,
+      "explanation": "Carrier-mediated facilitated diffusion plateaus when all binding sites on the carrier protein become saturated. KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 3 of 6",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE TRANSPORT"
+    },
+    {
+      "stem": "A patient with severe secretory diarrhea from cholera is given oral rehydration solution (ORS) containing Na+ and glucose. Which intestinal transporter remains intact and mediates water recovery?",
+      "options": [
+        "CFTR Cl− channel",
+        "SGLT1 (Na+-glucose cotransporter)",
+        "H+-K+ ATPase",
+        "Aquaporin-2",
+        "Voltage-gated Na+ channel"
+      ],
+      "answer": 1,
+      "explanation": "SGLT1 uses secondary active symport to absorb Na+ and glucose, creating an osmotic gradient that pulls water back into enterocytes.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE TRANSPORT"
+    },
+    {
+      "stem": "Digoxin strengthens cardiac contraction in heart failure by directly inhibiting:",
+      "options": [
+        "SERCA pump",
+        "Na+-K+ ATPase pump",
+        "L-type Ca2+ channel",
+        "Ryanodine receptor",
+        "Voltage-gated K+ channel"
+      ],
+      "answer": 1,
+      "explanation": "Inhibiting Na+-K+ ATPase raises intracellular Na+, slowing the Na+-Ca2+ exchanger and increasing SR Ca2+ stores.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE TRANSPORT"
+    },
+    {
+      "stem": "Why is the Na+-K+ ATPase pump described as electrogenic?",
+      "options": [
+        "It is opened by voltage",
+        "It pumps 3 Na+ out for every 2 K+ in, leaving a net negative charge inside",
+        "It pumps Cl− out with Na+",
+        "It generates action potentials",
+        "It operates without ATP"
+      ],
+      "answer": 1,
+      "explanation": "Unequal positive ion transport directly contributes about −4 mV to the resting membrane potential.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE TRANSPORT"
+    },
+    {
+      "stem": "Red blood cells placed in 300 mOsm/L urea (a membrane-permeable solute) will:",
+      "options": [
+        "Shrink (crenate)",
+        "Remain unchanged",
+        "Swell and lyse (hemolyze)",
+        "Become impermeable to water",
+        "Pump urea out actively"
+      ],
+      "answer": 2,
+      "explanation": "Urea enters the RBC freely, making the solution effectively hypotonic (reflection coefficient ≈ 0), driving water inward until lysis. KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 4 of 6",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE TRANSPORT"
+    },
+    {
+      "stem": "What is the approximate Nernst equilibrium potential for K+ (EK) in a large myelinated nerve fiber?",
+      "options": [
+        "+61 mV",
+        "0 mV",
+        "−40 mV",
+        "−94 mV",
+        "−140 mV"
+      ],
+      "answer": 3,
+      "explanation": "Resting membrane potential (~−90 mV) lies close to EK (−94 mV) because resting K+ permeability greatly exceeds Na+ permeability.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE & ACTION POTENTIALS"
+    },
+    {
+      "stem": "A patient with severe hyperkalemia (serum K+ = 7.5 mEq/L) has a resting membrane potential that is:",
+      "options": [
+        "Hyperpolarized (more negative)",
+        "Depolarized (less negative, closer to threshold)",
+        "Unchanged",
+        "Reversed to +60 mV",
+        "Unaffected by the Nernst equation"
+      ],
+      "answer": 1,
+      "explanation": "Raising extracellular K+ reduces the outward K+ concentration gradient, depolarizing the resting membrane potential.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE & ACTION POTENTIALS"
+    },
+    {
+      "stem": "What causes the absolute refractory period of a neuronal action potential?",
+      "options": [
+        "Complete depletion of intracellular ATP",
+        "Inactivation (h) gates of voltage-gated Na+ channels remain closed until repolarization",
+        "Persistent opening of Cl− channels",
+        "Breakdown of the myelin sheath",
+        "Failure of the Na+-K+ pump"
+      ],
+      "answer": 1,
+      "explanation": "No stimulus, regardless of strength, can initiate another action potential while Na+ channels are inactivated.",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE & ACTION POTENTIALS"
+    },
+    {
+      "stem": "A patient with severe hypocalcemia develops carpopedal spasm and tetany. Why does low extracellular Ca2+ increase nerve excitability?",
+      "options": [
+        "It hyperpolarizes the resting membrane potential",
+        "It lowers the threshold for opening voltage-gated Na+ channels",
+        "It blocks acetylcholinesterase",
+        "It increases K+ permeability",
+        "It destroys Schwann cells"
+      ],
+      "answer": 1,
+      "explanation": "Reduced surface charge screening by Ca2+ allows Na+ channels to open with minimal depolarization, causing spontaneous firing. KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 5 of 6",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE & ACTION POTENTIALS"
+    },
+    {
+      "stem": "In multiple sclerosis, demyelination slows or blocks action potential propagation primarily because:",
+      "options": [
+        "Transverse membrane resistance decreases, allowing current to leak between nodes of Ranvier",
+        "Axon diameter doubles",
+        "Nodes of Ranvier disappear",
+        "Na+ channels invert polarity",
+        "K+ leak stops completely"
+      ],
+      "answer": 0,
+      "explanation": "Loss of myelin decreases membrane resistance and increases capacitance, disrupting saltatory conduction. KMU 1st Year MBBS Foundation Module • Physiology (20 High-Yield MCQs) Page 6 of 6",
+      "difficulty": "Medium",
+      "chapter": "MEMBRANE & ACTION POTENTIALS"
+    }
+  ]
+};
