@@ -1308,14 +1308,23 @@ body.collapsed .topbar{left:76px}
     BASIC_QUESTIONS.bA.physiology.push(...KMU_FOUNDATION_PHYSIOLOGY_200);
 
     MODULES.forEach(m => {
-        const existing = {};
-        m.subjects.forEach(s => { existing[s.id] = s; });
+        const originalSubjects = m.subjects.slice();
+        const aliases = {
+            anatomy: ['anatomy', 'gross-anatomy-b'],
+            physiology: ['physiology', 'physiology-b'],
+            biochemistry: ['biochemistry', 'biochemistry-b'],
+            histology: ['histology', 'histology-b'],
+            embryology: ['embryology', 'embryology-b', 'embryo']
+        };
+        const used = new Set();
         const basics = BASIC_META.map(meta => {
-            const old = existing[meta.key === 'embryology' ? 'embryo' : meta.key];
-            if (old) { old.name = meta.name; return old; }
+            const old = (aliases[meta.key] || [meta.key]).map(id => originalSubjects.find(subject => subject.id === id)).find(Boolean);
+            if (old) { old.name = meta.name; used.add(old); return old; }
             return { id: m.id + '-' + meta.key, name: meta.name, icon: meta.icon, year: m.name, questions: BASIC_QUESTIONS[m.id][meta.key] };
         });
-        m.subjects = basics;
+        // Keep added module subjects (for example OBGYN, orthopaedics and radiology in Block B)
+        // instead of replacing them when the common five subject categories are assembled.
+        m.subjects = basics.concat(originalSubjects.filter(subject => !used.has(subject)));
     });
 
     const COLLEGES = [
