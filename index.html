@@ -1061,14 +1061,7 @@ body.collapsed .topbar{left:76px}
 
             <div class="form-group hidden" id="chapterFilterGroup">
                 <label for="configChapter">Chapter</label>
-                <select id="configChapter">
-                    <option value="all">All Chapters</option>
-                    <option value="Homeostasis, Control Systems &amp; Body Fluid Compartments">1 · Homeostasis, Control Systems &amp; Body Fluid Compartments (40)</option>
-                    <option value="Cell Physiology, Membrane Transport &amp; Osmolarity">2 · Cell Physiology, Membrane Transport &amp; Osmolarity (45)</option>
-                    <option value="Resting Membrane Potential &amp; Action Potentials">3 · Resting Membrane Potential &amp; Action Potentials (40)</option>
-                    <option value="Neuromuscular Junction &amp; Excitation–Contraction Coupling">4 · Neuromuscular Junction &amp; Excitation–Contraction Coupling (40)</option>
-                    <option value="Skeletal &amp; Smooth Muscle Mechanics &amp; Clinical Correlations">5 · Skeletal &amp; Smooth Muscle Mechanics &amp; Clinical Correlations (35)</option>
-                </select>
+                <select id="configChapter"><option value="all">All Chapters</option></select>
             </div>
 
             <div class="form-group">
@@ -1142,6 +1135,8 @@ body.collapsed .topbar{left:76px}
 <script src="questions.js"></script>
 <script src="kmu-foundation-physiology-200.js"></script>
 <script src="kmu-blood-physiology-100.js"></script>
+<script src="kmu-foundation-block-a-mcqs.js"></script>
+<script src="kmu-foundation-block-a-mcqs.js"></script>
 <script src="bkmc-2025-block-a.js"></script>
 <script src="kmc-2024-block-a.js"></script>
 <script src="kmc-2023-block-a.js"></script>
@@ -1182,15 +1177,17 @@ body.collapsed .topbar{left:76px}
 
     const MODULES = [
         { id: 'bA', name: 'Block A', desc: 'Foundation and blood', subjects: [
-            { id: 'histology', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block A', questions: [
+            { id: 'histology', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.histology.concat([
                 q('Which epithelium lines the urinary bladder?', ['Simple squamous', 'Transitional', 'Stratified columnar', 'Pseudostratified'], 1, 'Transitional epithelium (urothelium) stretches as the bladder fills.', 'Easy'),
                 q('Which cells secrete HCl in the stomach?', ['Chief cells', 'Parietal cells', 'Mucous neck cells', 'G cells'], 1, 'Parietal cells secrete HCl and intrinsic factor.', 'Easy'),
-                q('Hassall corpuscles are found in the:', ['Spleen', 'Thymus', 'Lymph node', 'Tonsil'], 1, 'They are whorled epithelial structures in the thymic medulla.', 'Medium') ] },
-            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block A', questions: KMU_FOUNDATION_PHYSIOLOGY_200.concat(KMU_BLOOD_PHYSIOLOGY_100) },
-            { id: 'embryo', name: 'Embryology', icon: 'fa-egg', year: 'Block A', questions: [
+                q('Hassall corpuscles are found in the:', ['Spleen', 'Thymus', 'Lymph node', 'Tonsil'], 1, 'They are whorled epithelial structures in the thymic medulla.', 'Medium') ]), chapter: 'General Histology' },
+            { id: 'physiology', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block A', questions: KMU_FOUNDATION_PHYSIOLOGY_200.concat(KMU_BLOOD_PHYSIOLOGY_100, KMU_FOUNDATION_BLOCK_A.physiology) },
+            { id: 'embryo', name: 'Embryology', icon: 'fa-egg', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.embryology.concat([
                 q('The neural tube closes during which week of development?', ['2nd', '4th', '6th', '8th'], 1, 'Cranial and caudal neuropores close in the 4th week.', 'Medium'),
                 q('Meckel diverticulum is a remnant of the:', ['Urachus', 'Vitelline duct', 'Allantois', 'Cloaca'], 1, 'It results from persistence of the vitelline duct.', 'Easy'),
-                q('The notochord induces formation of the:', ['Neural plate', 'Heart tube', 'Limb bud', 'Lens only'], 0, 'Notochord signalling induces the overlying ectoderm to form the neural plate.', 'Medium') ] },
+                q('The notochord induces formation of the:', ['Neural plate', 'Heart tube', 'Limb bud', 'Lens only'], 0, 'Notochord signalling induces the overlying ectoderm to form the neural plate.', 'Medium') ]), chapter: 'General Embryology' },
+            { id: 'anatomy', name: 'General Anatomy', icon: 'fa-bone', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.anatomy },
+            { id: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.biochemistry },
             { id: 'ophthal', name: 'Ophthalmology', icon: 'fa-eye', year: 'Block A', questions: [
                 q('Most common cause of treatable blindness worldwide is:', ['Glaucoma', 'Cataract', 'Trachoma', 'Diabetic retinopathy'], 1, 'Cataract is the leading cause of treatable blindness.', 'Easy'),
                 q('Cherry-red spot at the macula is seen in:', ['CRVO', 'CRAO', 'Retinal detachment', 'Papilloedema'], 1, 'Central retinal artery occlusion pales the retina around the fovea.', 'Medium'),
@@ -1225,6 +1222,9 @@ body.collapsed .topbar{left:76px}
                 q('Antidote for benzodiazepine overdose is:', ['Naloxone', 'Flumazenil', 'Neostigmine', 'Atropine'], 1, 'Flumazenil is a competitive GABA-A antagonist.', 'Easy') ] }
         ] }
     ];
+    MODULES.find(module => module.id === 'bA').subjects.forEach(subject => {
+        subject.questions = subject.questions.map(question => question.chapter ? question : Object.assign({}, question, { chapter: subject.chapter || `General ${subject.name}` }));
+    });
 
     const BASIC_META = [
         { key: 'anatomy', name: 'Anatomy', icon: 'fa-bone' },
@@ -1924,7 +1924,15 @@ body.collapsed .topbar{left:76px}
         $('modalTitle').textContent = s ? s.name + ' Quiz' : 'Random Quiz (All Modules)';
         const chapterFilter = Boolean(s && s.questions.some(question => question.chapter));
         $('chapterFilterGroup').classList.toggle('hidden', !chapterFilter);
-        if (chapterFilter) $('configChapter').value = 'all';
+        const chapterSelect = $('configChapter');
+        chapterSelect.replaceChildren(new Option('All Chapters', 'all'));
+        if (chapterFilter) {
+            const chapters = [...new Set(s.questions.map(question => question.chapter).filter(Boolean))];
+            chapters.forEach((chapter, index) => {
+                const count = s.questions.filter(question => question.chapter === chapter).length;
+                chapterSelect.add(new Option(`${index + 1} · ${chapter} (${count})`, chapter));
+            });
+        }
         toggleCustomQuestionCount();
         $('configModal').classList.remove('hidden');
     };
@@ -1950,7 +1958,7 @@ body.collapsed .topbar{left:76px}
         let pool = [];
         (cfgScope === 'ALL' ? RANDOM_POOL : ALL_SUBJECTS.filter(s => s.id === cfgScope)).forEach(s =>
             s.questions.forEach((x, i) => pool.push(Object.assign({ subjectId: s.id, subject: s.name, id: qid(s.id, i) }, x))));
-        if (cfgScope === 'physiology' && $('configChapter').value !== 'all') {
+        if (cfgScope !== 'ALL' && $('configChapter').value !== 'all') {
             pool = pool.filter(x => x.chapter === $('configChapter').value);
         }
         if (diff !== 'ALL') pool = pool.filter(x => x.difficulty === diff);
