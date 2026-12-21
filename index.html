@@ -2385,6 +2385,15 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
     };
     let gated = false;
     window.closeAuth = () => { if (!gated) $('authModal').classList.add('hidden'); };
+    // Trial landing page (trial.html) hands off here with #trial: once signed in, land in the MCQ section
+    let trialEntry = location.hash === '#trial';
+    function enterTrialSection() {
+        if (!trialEntry) return;
+        trialEntry = false;
+        try { if (location.hash === '#trial') history.replaceState(null, '', location.pathname + location.search); } catch (_) { /* file:// or restricted context */ }
+        showView('subjects');
+        setTimeout(() => { try { openConfigModal('ALL'); } catch (_) { /* config modal unavailable */ } }, 350);
+    }
     // Require an account: cover the site and lock everything behind it until the user is signed in
     function setGate(on) {
         gated = on;
@@ -2408,6 +2417,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         $('authUser').classList.toggle('hidden', !user);
         $('authUser').textContent = user ? (name || user.email) : '';
         if (sb) setGate(!user);
+        if (user) enterTrialSection();
     }
     const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = on ? 'Please wait...' : label; };
 
@@ -2453,7 +2463,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         if (!$('quizView').classList.contains('hidden')) { persistActiveQuiz(); showView('home'); }
     });
     renderDashboard();
-    if (!sb) hideSplash();
+    if (!sb) { hideSplash(); enterTrialSection(); }
 })();
 </script>
 </body>
