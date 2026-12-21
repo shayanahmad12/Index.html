@@ -1193,45 +1193,16 @@ body.collapsed .topbar{left:76px}
                 q('Meckel diverticulum is a remnant of the:', ['Urachus', 'Vitelline duct', 'Allantois', 'Cloaca'], 1, 'It results from persistence of the vitelline duct.', 'Easy'),
                 q('The notochord induces formation of the:', ['Neural plate', 'Heart tube', 'Limb bud', 'Lens only'], 0, 'Notochord signalling induces the overlying ectoderm to form the neural plate.', 'Medium') ]).concat(KMU_FOUNDATION_BLOCK_A_SET2.embryology, KMU_FOUNDATION_BLOCK_A_SET3.embryology, KMU_FOUNDATION_BLOCK_A_SET4.embryology), chapter: 'General Embryology' },
             { id: 'anatomy', name: 'General Anatomy', icon: 'fa-bone', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.anatomy.concat(KMU_FOUNDATION_BLOCK_A_SET2.anatomy, KMU_FOUNDATION_BLOCK_A_SET3.anatomy, KMU_FOUNDATION_BLOCK_A_SET4.anatomy) },
-            { id: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.biochemistry.concat(KMU_FOUNDATION_BLOCK_A_SET2.biochemistry, KMU_BLOOD_MODULE_BLOCK_A.biochemistry, KMU_FOUNDATION_BLOCK_A_SET4.biochemistry) },
-            { id: 'ophthal', name: 'Ophthalmology', icon: 'fa-eye', year: 'Block A', questions: [
-                q('Most common cause of treatable blindness worldwide is:', ['Glaucoma', 'Cataract', 'Trachoma', 'Diabetic retinopathy'], 1, 'Cataract is the leading cause of treatable blindness.', 'Easy'),
-                q('Cherry-red spot at the macula is seen in:', ['CRVO', 'CRAO', 'Retinal detachment', 'Papilloedema'], 1, 'Central retinal artery occlusion pales the retina around the fovea.', 'Medium'),
-                q('Initial drug in acute angle-closure glaucoma is:', ['Atropine', 'IV mannitol', 'Phenylephrine', 'Cyclopentolate'], 1, 'Osmotic agents lower IOP before definitive iridotomy.', 'Hard') ] }
+            { id: 'biochemistry', name: 'Biochemistry', icon: 'fa-flask', year: 'Block A', questions: KMU_FOUNDATION_BLOCK_A.biochemistry.concat(KMU_FOUNDATION_BLOCK_A_SET2.biochemistry, KMU_BLOOD_MODULE_BLOCK_A.biochemistry, KMU_FOUNDATION_BLOCK_A_SET4.biochemistry) }
         ] },
         { id: 'bB', name: 'Block B', desc: 'Musculoskeletal system', subjects: [
-            { id: 'obgyn', name: 'Obstetrics & Gynaecology', icon: 'fa-person-pregnant', year: 'Block B', questions: [
-                q('Drug of choice for eclamptic seizures is:', ['Diazepam', 'Magnesium sulphate', 'Phenytoin', 'Labetalol'], 1, 'MgSO4 reduces recurrence better than diazepam or phenytoin.', 'Easy'),
-                q('Most common site of ectopic pregnancy is the:', ['Ampulla', 'Isthmus', 'Ovary', 'Cervix'], 0, 'About 70% occur in the ampulla of the fallopian tube.', 'Easy'),
-                q('Hormone detected in pregnancy tests is:', ['LH', 'hCG', 'FSH', 'Prolactin'], 1, 'hCG is produced by the syncytiotrophoblast.', 'Easy') ] },
-            { id: 'ortho', name: 'Orthopaedics', icon: 'fa-bone', year: 'Block B', questions: [
-                q('Colles fracture involves the:', ['Distal radius', 'Scaphoid', 'Neck of femur', 'Clavicle'], 0, 'Dorsally displaced distal radius after a fall on an outstretched hand.', 'Easy'),
-                q('Most commonly fractured carpal bone is the:', ['Lunate', 'Scaphoid', 'Hamate', 'Capitate'], 1, 'Scaphoid fractures risk avascular necrosis of the proximal pole.', 'Easy'),
-                q('Volkmann ischaemic contracture follows fracture of the:', ['Supracondylar humerus', 'Clavicle', 'Tibial shaft', 'Pelvis'], 0, 'Brachial artery compromise causes forearm compartment ischaemia.', 'Medium') ] },
-            { id: 'radiology', name: 'Radiology', icon: 'fa-x-ray', year: 'Block B', questions: [
-                q('Investigation of choice for acute intracranial haemorrhage is:', ['MRI brain', 'Non-contrast CT head', 'Ultrasound', 'PET scan'], 1, 'Non-contrast CT is fast and highly sensitive for acute blood.', 'Easy'),
-                q('Air under the diaphragm on erect chest X-ray suggests:', ['Pneumonia', 'Perforated viscus', 'Pleural effusion', 'Cardiomegaly'], 1, 'Free gas indicates hollow viscus perforation.', 'Easy'),
-                q('Modality of choice for evaluating the soft-tissue knee is:', ['X-ray', 'CT', 'MRI', 'Bone scan'], 2, 'MRI best shows ligaments, menisci and cartilage.', 'Medium') ] },
             { id: 'gross-anatomy-b', name: 'Gross Anatomy', icon: 'fa-bone', year: 'Block B', questions: KMU_BLOCK_B_GROSS_ANATOMY_200.concat(KMU_BLOCK_B_MSK.grossAnatomy) },
             { id: 'biochemistry-b', name: 'Biochemistry', icon: 'fa-flask', year: 'Block B', questions: KMU_BLOCK_B_MSK.biochemistry },
             { id: 'physiology-b', name: 'Physiology', icon: 'fa-heart-pulse', year: 'Block B', questions: KMU_BLOCK_B_MSK.physiology.concat(KMU_BLOCK_B_MSK_PHYSIOLOGY_C2C3) },
             { id: 'embryology-b', name: 'Embryology', icon: 'fa-egg', year: 'Block B', questions: KMU_BLOCK_B_MSK.embryology },
             { id: 'histology-b', name: 'Histology', icon: 'fa-magnifying-glass', year: 'Block B', questions: KMU_BLOCK_B_MSK.histology }
         ] },
-        { id: 'bC', name: 'Block C', desc: 'Respiratory and cardiovascular system', subjects: [
-            { id: 'psych', name: 'Psychiatry', icon: 'fa-brain', year: 'Block C', questions: [
-                q('First-line drugs for major depression are:', ['SSRIs', 'MAO inhibitors', 'Tricyclics', 'Benzodiazepines'], 0, 'SSRIs are preferred for efficacy and tolerability.', 'Easy'),
-                q('Hallucinations and delusions are what type of symptoms of schizophrenia?', ['Positive', 'Negative', 'Cognitive', 'Residual'], 0, 'They are additional experiences, hence positive symptoms.', 'Easy'),
-                q('Drug of choice for acute alcohol withdrawal is:', ['Haloperidol', 'Chlordiazepoxide', 'Fluoxetine', 'Lithium'], 1, 'Long-acting benzodiazepines prevent seizures and delirium tremens.', 'Medium') ] },
-            { id: 'derm', name: 'Dermatology', icon: 'fa-hand-dots', year: 'Block C', questions: [
-                q('Auspitz sign is seen in:', ['Psoriasis', 'Lichen planus', 'Pemphigus', 'Eczema'], 0, 'Pinpoint bleeding on scale removal is characteristic of psoriasis.', 'Medium'),
-                q('Wickham striae are seen in:', ['Lichen planus', 'Psoriasis', 'Scabies', 'Vitiligo'], 0, 'White lacy streaks over papules of lichen planus.', 'Medium'),
-                q('Causative agent of scabies is:', ['Sarcoptes scabiei', 'Pediculus humanus', 'Demodex', 'Tinea'], 0, 'Burrows with intense nocturnal itching are typical.', 'Easy') ] },
-            { id: 'anaes', name: 'Anaesthesia', icon: 'fa-syringe', year: 'Block C', questions: [
-                q('Induction agent of choice in haemodynamically unstable patients is:', ['Propofol', 'Ketamine', 'Thiopentone', 'Etomidate only'], 1, 'Ketamine maintains blood pressure through sympathetic stimulation.', 'Medium'),
-                q('Depolarising muscle relaxant is:', ['Rocuronium', 'Succinylcholine', 'Vecuronium', 'Atracurium'], 1, 'Succinylcholine acts at the nicotinic receptor causing fasciculations.', 'Easy'),
-                q('Antidote for benzodiazepine overdose is:', ['Naloxone', 'Flumazenil', 'Neostigmine', 'Atropine'], 1, 'Flumazenil is a competitive GABA-A antagonist.', 'Easy') ] }
-        ] }
+        { id: 'bC', name: 'Block C', desc: 'Respiratory and cardiovascular system', subjects: [] }
     ];
     MODULES.find(module => module.id === 'bA').subjects.forEach(subject => {
         subject.questions = subject.questions.map(question => question.chapter ? question : Object.assign({}, question, { chapter: subject.chapter || `General ${subject.name}` }));
@@ -1323,8 +1294,9 @@ body.collapsed .topbar{left:76px}
             if (old) { old.name = meta.name; used.add(old); return old; }
             return { id: m.id + '-' + meta.key, name: meta.name, icon: meta.icon, year: m.name, questions: BASIC_QUESTIONS[m.id][meta.key] };
         });
-        // Keep added module subjects (for example OBGYN, orthopaedics and radiology in Block B)
-        // instead of replacing them when the common five subject categories are assembled.
+        // Keep any extra module subjects instead of replacing them when the
+        // common five subject categories (Anatomy, Physiology, Biochemistry,
+        // Histology, Embryology) are assembled.
         m.subjects = basics.concat(originalSubjects.filter(subject => !used.has(subject)));
     });
 
