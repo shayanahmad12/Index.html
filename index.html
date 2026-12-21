@@ -3,7 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedPrep Pro | MBBS MCQs & Exam Preparation</title>
+    <title>MedPrep Pro — MBBS MCQs & Exam Preparation</title>
+    <meta name="description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking. A free study platform for medical students.">
+    <meta name="theme-color" content="#0C3F3B">
+    <link rel="canonical" href="https://indexhtml-ten-psi-29.vercel.app/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C3F3B'/%3E%3Cpath d='M5 16h6l3-6 4 12 3-6h6' fill='none' stroke='%2370D3C3' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MedPrep Pro">
+    <meta property="og:title" content="MedPrep Pro — MBBS MCQs & Exam Preparation">
+    <meta property="og:description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking.">
+    <meta property="og:url" content="https://indexhtml-ten-psi-29.vercel.app/">
+    <meta property="og:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MedPrep Pro — MBBS MCQs & Exam Preparation">
+    <meta name="twitter:description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking.">
+    <meta name="twitter:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
     <!-- FontAwesome 6 CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Google Fonts: Inter & Plus Jakarta Sans -->
@@ -419,6 +433,12 @@ body.collapsed .topbar{left:76px}
  .topbar{padding:0 1rem;gap:.7rem}
  .topbar .search-bar{max-width:320px}
 }
+/* Tablet polish (769px–1100px) */
+@media(min-width:769px) and (max-width:1100px){
+ .home-block-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-features-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media(max-width:768px){
  .form-row{grid-template-columns:1fr}
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
@@ -492,7 +512,76 @@ body.collapsed .topbar{left:76px}
  .week-goal{gap:.3rem;justify-content:space-between}
  .quiz-footer small{display:none}
 }
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* ---------- Refined dashboard styling ---------- */
+.home-welcome-row h2{letter-spacing:-.02em}
+.home-eyebrow{color:var(--primary);opacity:.85}
+.home-block-card,.home-metric-card,.home-feature-card,.recent-card,.home-platform-stat,.home-shortcut,.subject-card,.home-goal-card,.stat-card{transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.home-block-card:hover,.home-metric-card:hover,.home-feature-card:hover,.recent-card:hover,.home-shortcut:hover:not(:disabled),.subject-card:hover,.home-platform-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.home-goal-card:hover{box-shadow:var(--shadow-lg)}
+.home-metric-card strong,.home-platform-stat strong{font-variant-numeric:tabular-nums}
+.home-feature-card>span,.home-metric-icon,.shortcut-icon,.home-block-icon{transition:transform .22s ease,background .22s ease}
+.home-feature-card:hover>span,.home-metric-card:hover .home-metric-icon,.home-shortcut:hover:not(:disabled) .shortcut-icon,.home-block-card:hover .home-block-icon{transform:scale(1.08)}
+.progress-fill{transition:width .6s cubic-bezier(.2,.7,.3,1)}
+.recent-ring,.goal-ring{transition:background .6s ease}
+
+/* ---------- Refined MCQ interface ---------- */
+.question-card{box-shadow:var(--shadow-md)}
+.q-stem{font-size:1.2rem;letter-spacing:-.005em}
+.option-btn{transition:border-color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease}
+.option-btn:hover:not(:disabled){transform:translateX(4px);box-shadow:var(--shadow-md)}
+.option-btn:active:not(:disabled){transform:translateX(4px) scale(.99)}
+.option-letter{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease}
+.option-btn:hover:not(:disabled) .option-letter{transform:scale(1.08)}
+.option-btn.correct{animation:answer-correct .45s ease}
+.option-btn.incorrect{animation:answer-wrong .4s ease}
+@keyframes answer-correct{0%{transform:scale(1)}35%{transform:scale(1.02)}100%{transform:scale(1)}}
+@keyframes answer-wrong{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
+.explanation-box{animation:slide-up .35s cubic-bezier(.2,.7,.3,1);border-left:4px solid var(--primary)}
+.palette-num{transition:transform .16s ease,background .16s ease,border-color .16s ease}
+.palette-num:hover{transform:scale(1.12);border-color:var(--primary)}
+.strike-btn{transition:color .16s ease,border-color .16s ease,background .16s ease}
+.strike-btn:hover{background:var(--error-soft)}
+.timer-pill.urgent{animation:timer-pulse 1.4s ease-in-out infinite}
+@keyframes timer-pulse{0%,100%{box-shadow:0 0 0 0 rgba(188,59,55,.35)}50%{box-shadow:0 0 0 6px rgba(188,59,55,0)}}
+.score-circle{animation:score-grow .7s cubic-bezier(.2,.7,.3,1)}
+@keyframes score-grow{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* ---------- Modern buttons & chrome ---------- */
+.btn{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn:active:not(:disabled){transform:translateY(0) scale(.98);box-shadow:none}
+.btn-primary:hover:not(:disabled){box-shadow:0 8px 20px rgba(14,107,98,.28)}
+.icon-btn{transition:border-color .18s ease,color .18s ease,transform .18s ease,background .18s ease}
+.icon-btn:hover{transform:translateY(-1px)}
+.side-link{transition:background .18s ease,color .18s ease,transform .18s ease}
+.side-link:hover{transform:translateX(3px)}
+.module-tab,.college-pill,.subject-filter{transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.module-tab:hover,.college-pill:hover{transform:translateY(-1px)}
+.badge{transition:transform .18s ease}
+.sheet{transition:box-shadow .25s ease,transform .25s ease}
+.sheet:hover{box-shadow:0 24px 56px rgba(4,30,28,.32)}
+
+/* ---------- View transitions & entrance animations ---------- */
+@keyframes slide-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
+.modal-overlay:not(.hidden) .modal-box{animation:slide-up .3s cubic-bezier(.2,.7,.3,1)}
+.modal-overlay:not(.hidden){animation:fade-in .25s ease}
+.subject-group.expanded .subject-topics{animation:slide-up .3s ease}
+.home-landing-hero .home-hero-copy>*{animation:slide-up .55s cubic-bezier(.2,.7,.3,1) backwards}
+.home-landing-hero .home-hero-copy>*:nth-child(2){animation-delay:.08s}
+.home-landing-hero .home-hero-copy>*:nth-child(3){animation-delay:.16s}
+.home-landing-hero .home-hero-copy>*:nth-child(4){animation-delay:.24s}
+.home-landing-hero .home-hero-copy>*:nth-child(5){animation-delay:.32s}
+.home-hero-sheet{animation:slide-up .6s cubic-bezier(.2,.7,.3,1) .2s backwards}
+
+/* ---------- Reduced-motion accessibility ---------- */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+  .btn:hover:not(:disabled),.side-link:hover,.module-tab:hover,.college-pill:hover,.icon-btn:hover,.home-block-card:hover,.home-metric-card:hover,.home-feature-card:hover,.recent-card:hover,.home-shortcut:hover:not(:disabled),.subject-card:hover,.home-platform-stat:hover,.option-btn:hover:not(:disabled),.palette-num:hover{transform:none!important}
+  .home-feature-card:hover>span,.home-metric-card:hover .home-metric-icon,.home-shortcut:hover:not(:disabled) .shortcut-icon,.home-block-card:hover .home-block-icon,.option-btn:hover:not(:disabled) .option-letter{transform:none!important}
+  .sheet:hover{transform:none!important}
+}
     </style>
 </head>
 <body>
@@ -1553,7 +1642,7 @@ body.collapsed .topbar{left:76px}
         $('notesReader').classList.remove('hidden');
         $('notesPdfPages').innerHTML = '<div class="pdf-reader-message">Loading notes…</div>';
         $('notesPageStatus').textContent = 'Loading';
-        $('notesReader').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        $('notesReader').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
         try {
             if (!window.pdfjsLib) throw new Error('PDF viewer library did not load');
             notesPdfZoom = 1;
@@ -1653,7 +1742,7 @@ body.collapsed .topbar{left:76px}
                 searchTerm = '';
                 $('subjectSearch').value = '';
                 renderDashboard();
-                $('subjectGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                $('subjectGrid').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
             };
             card.onclick = open;
             card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };

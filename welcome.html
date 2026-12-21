@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedPrep Pro — Free MBBS MCQ Practice, Past Papers & Exam Preparation</title>
+    <meta name="description" content="Practise 1,700+ MBBS MCQs across Anatomy, Physiology, Biochemistry, Histology and Embryology. Instant explanations, past papers, review notes and progress tracking — free for medical students.">
+    <meta name="theme-color" content="#0C3F3B">
+    <link rel="canonical" href="https://indexhtml-ten-psi-29.vercel.app/welcome.html">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C3F3B'/%3E%3Cpath d='M5 16h6l3-6 4 12 3-6h6' fill='none' stroke='%2370D3C3' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MedPrep Pro">
+    <meta property="og:title" content="MedPrep Pro — Free MBBS MCQ Practice & Exam Preparation">
+    <meta property="og:description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking.">
+    <meta property="og:url" content="https://indexhtml-ten-psi-29.vercel.app/welcome.html">
+    <meta property="og:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MedPrep Pro — Free MBBS MCQ Practice & Exam Preparation">
+    <meta name="twitter:description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking.">
+    <meta name="twitter:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+:root{
+ --bg-main:#F2F6F5;--bg-card:#FFFFFF;--bg-hover:#E7EFED;
+ --text-primary:#12262B;--text-secondary:#3F575C;--text-muted:#5C7176;--border-color:#D5E2DF;
+ --primary:#0E6B62;--primary-hover:#0A534C;--primary-soft:rgba(14,107,98,.1);--on-primary:#fff;
+ --success:#1C7F52;--success-soft:rgba(28,127,82,.12);
+ --band:#0C3F3B;--band-text:#F1F8F6;--band-soft:#B4D3CD;
+ --shadow-md:0 6px 20px rgba(12,63,59,.1);--shadow-lg:0 20px 48px rgba(4,30,28,.28);
+ --radius-sm:10px;--radius-md:14px;--radius-lg:22px;
+ --marigold:#E9A23B;
+ --display:'Bricolage Grotesque','Segoe UI',sans-serif;--body:'Atkinson Hyperlegible','Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg-main);color:var(--text-primary);line-height:1.6}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;line-height:1.2}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.container{width:92%;max-width:1160px;margin:0 auto;padding:0 0 3rem}
+
+/* ---------- Buttons ---------- */
+.btn{padding:.75rem 1.5rem;border-radius:99px;font-weight:700;font-size:.97rem;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn-primary{background:var(--primary);color:var(--on-primary)}
+.btn-primary:hover{background:var(--primary-hover);box-shadow:0 8px 20px rgba(14,107,98,.28)}
+.btn-outline{background:var(--bg-card);border-color:var(--border-color);color:var(--text-primary)}
+.btn-outline:hover{border-color:var(--primary);color:var(--primary)}
+.btn-ghost-light{background:rgba(255,255,255,.08);color:#f1f8f6;border-color:rgba(241,248,246,.35)}
+.btn-ghost-light:hover{background:rgba(255,255,255,.16);border-color:#f1f8f6;color:#fff}
+.btn-lg{padding:.95rem 1.9rem;font-size:1.04rem}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(242,246,245,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border-color)}
+.header-inner{width:92%;max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.2rem var(--display);text-decoration:none;color:var(--text-primary)}
+.logo .logo-mark{width:38px;height:38px;border-radius:11px;background:var(--band);color:#70d3c3;display:grid;place-items:center;font-size:1.05rem}
+.logo small{display:block;font:700 .6rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);line-height:1.1}
+.main-nav{display:flex;align-items:center;gap:1.6rem}
+.main-nav a{font-weight:700;font-size:.93rem;color:var(--text-secondary);text-decoration:none;transition:color .18s ease}
+.main-nav a:hover{color:var(--primary)}
+.header-cta{display:flex;gap:.6rem;align-items:center}
+.hamburger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--border-color);background:var(--bg-card);cursor:pointer;font-size:1.1rem}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 83% 8%,rgba(82,194,178,.23),transparent 34%),linear-gradient(125deg,#0b302e,#0c3f3b 62%,#145a51);color:var(--band-text);padding:clamp(3rem,7vw,6rem) 0 clamp(3.5rem,8vw,6.5rem)}
+.hero::after{content:"";position:absolute;right:-6%;bottom:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(112,211,195,.14),transparent 65%);z-index:-1;pointer-events:none}
+.hero-inner{width:92%;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem .85rem;border:1px solid rgba(180,211,205,.3);border-radius:99px;color:#c1e0d9;font-size:.78rem;font-weight:700;letter-spacing:.09em}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.2rem);font-weight:800;letter-spacing:-.025em;line-height:1.03;margin:1.1rem 0}
+.hero h1 span{color:#83d9ca}
+.hero-sub{color:var(--band-soft);font-size:1.12rem;max-width:52ch;margin-bottom:1.9rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-trust{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;margin-top:1.7rem;color:#c8e1dc;font-size:.88rem;font-weight:600}
+.hero-trust i{color:#83d9ca;margin-right:.35rem}
+
+/* Hero preview card */
+.preview-card{background:rgba(255,255,255,.97);color:var(--text-primary);border:1px solid rgba(255,255,255,.5);border-radius:var(--radius-lg);padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.28);transform:rotate(1.2deg)}
+.preview-meta{display:flex;gap:.5rem;align-items:center;margin-bottom:.9rem;flex-wrap:wrap}
+.preview-badge{font-size:.72rem;font-weight:700;padding:.22rem .7rem;border-radius:99px;background:var(--primary-soft);color:var(--primary)}
+.preview-badge.gold{background:rgba(233,162,59,.18);color:#8F5D0C}
+.preview-q{font:700 1rem/1.55 var(--body);margin-bottom:1rem}
+.preview-opt{display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--border-color);padding:.6rem .2rem;font-size:.93rem;font-family:var(--body);color:var(--text-primary);cursor:default}
+.preview-opt .letter{width:28px;height:28px;flex:0 0 28px;border-radius:50%;border:2px solid var(--border-color);display:grid;place-items:center;font-weight:700;font-size:.78rem;transition:all .2s ease}
+.preview-opt.correct .letter{background:var(--success);border-color:var(--success);color:#fff}
+.preview-opt.correct{color:var(--success);font-weight:700}
+.preview-note{margin-top:.9rem;font-size:.86rem;color:var(--text-secondary);background:var(--primary-soft);border-left:3px solid var(--primary);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:.6rem .8rem}
+
+/* ---------- Stats band ---------- */
+.stats-band{background:var(--bg-card);border-bottom:1px solid var(--border-color)}
+.stats-inner{width:92%;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:1.9rem 0}
+.stat{display:flex;align-items:center;gap:1rem}
+.stat i{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:var(--primary-soft);color:var(--primary);font-size:1.2rem}
+.stat strong{display:block;font:800 1.7rem/1.15 var(--display);font-variant-numeric:tabular-nums}
+.stat span{color:var(--text-muted);font-size:.86rem;font-weight:600}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(3rem,6vw,5rem) 0 0}
+.section-head{text-align:center;max-width:640px;margin:0 auto 2.6rem}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.11em;color:var(--primary);margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.02em;margin-bottom:.7rem}
+.section-head p{color:var(--text-muted);font-size:1.03rem}
+
+/* Features */
+.features-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.feature-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.5rem;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.feature-icon{width:50px;height:50px;display:grid;place-items:center;border-radius:15px;background:var(--primary-soft);color:var(--primary);font-size:1.25rem;margin-bottom:1rem;transition:transform .22s ease}
+.feature-card:hover .feature-icon{transform:scale(1.1) rotate(-4deg)}
+.feature-card h3{font-size:1.08rem;margin-bottom:.45rem}
+.feature-card p{color:var(--text-muted);font-size:.92rem;line-height:1.55}
+
+/* How it works */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;counter-reset:step}
+.step{position:relative;background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.6rem 1.4rem 1.4rem;counter-increment:step;transition:transform .22s ease,box-shadow .22s ease}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.step::before{content:counter(step);position:absolute;top:-18px;left:1.4rem;width:40px;height:40px;border-radius:50%;background:var(--band);color:#83d9ca;font:800 1.05rem/40px var(--display);text-align:center;box-shadow:var(--shadow-md)}
+.step h3{font-size:1.04rem;margin:.4rem 0 .45rem}
+.step p{color:var(--text-muted);font-size:.92rem}
+
+/* Blocks & subjects */
+.blocks-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.block-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.6rem;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.block-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.block-card .block-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:var(--primary-soft);color:var(--primary);font-size:1.4rem;margin-bottom:1rem}
+.block-card h3{font-size:1.15rem;margin-bottom:.3rem}
+.block-card>p{color:var(--text-muted);font-size:.9rem;margin-bottom:1rem}
+.subject-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{font-size:.78rem;font-weight:700;padding:.3rem .75rem;border-radius:99px;background:var(--bg-hover);color:var(--text-secondary);border:1px solid var(--border-color)}
+.subjects-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.6rem}
+.subject-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:99px;padding:.6rem 1.2rem;font-weight:700;font-size:.93rem;transition:transform .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
+.subject-pill i{color:var(--primary)}
+.subject-pill:hover{transform:translateY(-2px);border-color:var(--primary);color:var(--primary);box-shadow:var(--shadow-md)}
+
+/* Resources preview */
+.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.resource-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.4rem;display:flex;gap:1rem;align-items:flex-start;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.resource-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--primary)}
+.resource-card i{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:13px;background:var(--primary-soft);color:var(--primary);font-size:1.15rem}
+.resource-card h3{font-size:1rem;margin-bottom:.3rem}
+.resource-card p{color:var(--text-muted);font-size:.88rem}
+
+/* CTA */
+.cta-band{margin-top:clamp(3rem,6vw,5rem);background:radial-gradient(ellipse at 15% 20%,rgba(82,194,178,.2),transparent 40%),linear-gradient(120deg,#0b302e,#0c3f3b 70%);color:var(--band-text);border-radius:var(--radius-lg);padding:clamp(2.4rem,5vw,4rem) clamp(1.5rem,5vw,4rem);text-align:center;position:relative;overflow:hidden}
+.cta-band h2{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.02em;margin-bottom:.7rem}
+.cta-band p{color:var(--band-soft);max-width:52ch;margin:0 auto 1.8rem;font-size:1.05rem}
+.cta-band .hero-actions{justify-content:center}
+.cta-note{margin-top:1.1rem;font-size:.85rem;color:#a9ccc5}
+
+/* Footer */
+.site-footer{margin-top:clamp(3rem,6vw,4.5rem);background:var(--band);color:var(--band-soft);padding:2.6rem 0 2rem}
+.footer-inner{width:92%;max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.6rem;align-items:flex-start}
+.footer-brand{display:flex;align-items:center;gap:.6rem;font:800 1.1rem var(--display);color:var(--band-text)}
+.footer-brand .logo-mark{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.1);color:#70d3c3;display:grid;place-items:center}
+.footer-copy{font-size:.85rem;max-width:34ch;margin-top:.5rem}
+.footer-links{display:flex;gap:1.6rem;flex-wrap:wrap}
+.footer-links a{color:var(--band-soft);text-decoration:none;font-size:.9rem;font-weight:600;transition:color .18s ease}
+.footer-links a:hover{color:#83d9ca}
+.footer-bottom{width:92%;max-width:1160px;margin:1.8rem auto 0;padding-top:1.2rem;border-top:1px solid rgba(180,211,205,.18);font-size:.8rem;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;color:#8fb3ac}
+
+/* ---------- Entrance animations (scoped to .js so content shows without JS) ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
+.js .reveal.visible{opacity:1;transform:none}
+.hero .kicker{animation:rise .55s cubic-bezier(.2,.7,.3,1) backwards}
+.hero h1{animation:rise .55s cubic-bezier(.2,.7,.3,1) .08s backwards}
+.hero-sub{animation:rise .55s cubic-bezier(.2,.7,.3,1) .16s backwards}
+.hero-actions{animation:rise .55s cubic-bezier(.2,.7,.3,1) .24s backwards}
+.hero-trust{animation:rise .55s cubic-bezier(.2,.7,.3,1) .32s backwards}
+.preview-card{animation:rise-rot .65s cubic-bezier(.2,.7,.3,1) .25s backwards}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes rise-rot{from{opacity:0;transform:translateY(24px) rotate(0deg)}to{opacity:1;transform:translateY(0) rotate(1.2deg)}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+
+/* ---------- Responsive ---------- */
+@media(max-width:960px){
+ .hero-inner{grid-template-columns:1fr}
+ .preview-card{transform:none;max-width:560px;animation-name:rise}
+ .features-grid,.steps,.blocks-grid,.resources{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps .step:last-child,.blocks-grid .block-card:last-child,.resources .resource-card:last-child,.features-grid .feature-card:last-child{grid-column:1/-1}
+}
+@media(max-width:768px){
+ .main-nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg-card);border-bottom:1px solid var(--border-color);box-shadow:var(--shadow-md);padding:.5rem 4%;display:none}
+ .main-nav.open{display:flex;animation:fade-in .2s ease}
+ .main-nav a{padding:.85rem .4rem;border-bottom:1px solid var(--border-color)}
+ .main-nav a:last-child{border-bottom:0}
+ .hamburger{display:grid;place-items:center}
+ .header-cta .btn-outline{display:none}
+ .stats-inner{grid-template-columns:1fr;gap:1.2rem;padding:1.5rem 0}
+ .features-grid,.steps,.blocks-grid,.resources{grid-template-columns:1fr}
+ .steps .step:last-child,.blocks-grid .block-card:last-child,.resources .resource-card:last-child,.features-grid .feature-card:last-child{grid-column:auto}
+ .footer-inner{flex-direction:column}
+}
+@media(max-width:480px){
+ .hero h1{font-size:clamp(2.1rem,9vw,2.8rem)}
+ .hero-actions .btn{width:100%}
+ .preview-card{padding:1.15rem}
+ .stat strong{font-size:1.45rem}
+}
+
+/* ---------- Reduced motion ---------- */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .btn:hover,.feature-card:hover,.step:hover,.block-card:hover,.resource-card:hover,.subject-pill:hover,.preview-card{transform:none!important}
+  .feature-card:hover .feature-icon{transform:none!important}
+}
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="welcome.html" aria-label="MedPrep Pro home">
+                <span class="logo-mark"><i class="fa-solid fa-stethoscope"></i></span>
+                <span>MedPrep Pro<small>MBBS MCQ practice</small></span>
+            </a>
+            <nav class="main-nav" id="mainNav" aria-label="Primary">
+                <a href="#features">Features</a>
+                <a href="#how">How it works</a>
+                <a href="#blocks">Blocks</a>
+                <a href="#resources">Resources</a>
+            </nav>
+            <div class="header-cta">
+                <a class="btn btn-outline" href="index.html">Log in</a>
+                <a class="btn btn-primary" href="index.html">Start practising</a>
+                <button class="hamburger" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div>
+                <span class="kicker"><i class="fa-solid fa-stethoscope"></i> YOUR MBBS STUDY COMPANION</span>
+                <h1>Prepare smarter.<br><span>Practise with purpose.</span></h1>
+                <p class="hero-sub">Build confidence one question at a time with topic-wise MBBS MCQs, clear explanations, past papers and progress tracking — everything you need for block exams in one place.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary btn-lg" href="index.html"><i class="fa-solid fa-play"></i> Start a free quiz</a>
+                    <a class="btn btn-ghost-light btn-lg" href="#how"><i class="fa-solid fa-arrow-down"></i> See how it works</a>
+                </div>
+                <div class="hero-trust">
+                    <span><i class="fa-solid fa-circle-check"></i> Topic-wise practice</span>
+                    <span><i class="fa-solid fa-circle-check"></i> Learn from every answer</span>
+                    <span><i class="fa-solid fa-circle-check"></i> Tutor &amp; exam modes</span>
+                </div>
+            </div>
+            <div class="preview-card" aria-hidden="true">
+                <div class="preview-meta">
+                    <span class="preview-badge">Physiology</span>
+                    <span class="preview-badge gold">Medium</span>
+                </div>
+                <p class="preview-q">Which ion triggers neurotransmitter release at the nerve terminal?</p>
+                <div class="preview-opt"><span class="letter">A</span> Na<sup>+</sup></div>
+                <div class="preview-opt"><span class="letter">B</span> K<sup>+</sup></div>
+                <div class="preview-opt correct"><span class="letter">C</span> Ca<sup>2+</sup> ✓</div>
+                <div class="preview-opt"><span class="letter">D</span> Cl<sup>−</sup></div>
+                <p class="preview-note">Calcium influx triggers vesicle fusion with the presynaptic membrane.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-band">
+        <div class="stats-inner">
+            <div class="stat"><i class="fa-solid fa-circle-question"></i><div><strong>1,771+</strong><span>Practice questions</span></div></div>
+            <div class="stat"><i class="fa-solid fa-layer-group"></i><div><strong>70+</strong><span>Study topics</span></div></div>
+            <div class="stat"><i class="fa-solid fa-file-lines"></i><div><strong>34</strong><span>Past papers</span></div></div>
+        </div>
+    </div>
+
+    <main class="container">
+
+        <section class="section" id="features">
+            <div class="section-head reveal">
+                <p class="eyebrow">MADE FOR MEDICAL STUDENTS</p>
+                <h2>Everything you need to study with confidence</h2>
+                <p>From first-time revision to final exam sprint — MedPrep Pro keeps your practice focused and your progress visible.</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-layer-group"></i></span><h3>Topic-wise MCQs</h3><p>Focus your practice on the exact topics you want to strengthen, organised by block and subject.</p></article>
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-lightbulb"></i></span><h3>Clear explanations</h3><p>Understand the reasoning behind every answer with concise, exam-focused explanations.</p></article>
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-graduation-cap"></i></span><h3>Tutor &amp; exam modes</h3><p>Learn with instant feedback or simulate real exam pressure with timed quizzes.</p></article>
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-file-lines"></i></span><h3>Past papers</h3><p>Practise real block papers from multiple medical colleges, year after year.</p></article>
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-note-sticky"></i></span><h3>Review notes</h3><p>Read subject-wise review notes with highlights and annotations, right in your browser.</p></article>
+                <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-chart-line"></i></span><h3>Progress that matters</h3><p>Track accuracy, streaks, bookmarks and daily goals so you always know what to revise next.</p></article>
+            </div>
+        </section>
+
+        <section class="section" id="how">
+            <div class="section-head reveal">
+                <p class="eyebrow">HOW IT WORKS</p>
+                <h2>Three steps to smarter revision</h2>
+                <p>No setup, no clutter — open, practise, improve.</p>
+            </div>
+            <div class="steps">
+                <article class="step reveal"><h3>Pick your block &amp; topic</h3><p>Choose Block A, B or C, then narrow down to the subject and chapter you want to work on.</p></article>
+                <article class="step reveal"><h3>Answer with instant feedback</h3><p>Get every answer explained the moment you pick it, in tutor mode or under exam timing.</p></article>
+                <article class="step reveal"><h3>Track &amp; revisit</h3><p>Watch your accuracy grow, bookmark weak spots and revisit them until they stick.</p></article>
+            </div>
+        </section>
+
+        <section class="section" id="blocks">
+            <div class="section-head reveal">
+                <p class="eyebrow">FIND YOUR FOCUS</p>
+                <h2>Structured around your curriculum</h2>
+                <p>Every block covers the five core preclinical subjects with thousands of curated questions.</p>
+            </div>
+            <div class="blocks-grid">
+                <article class="block-card reveal"><span class="block-icon"><i class="fa-solid fa-droplet"></i></span><h3>Block A</h3><p>Foundation and blood</p><div class="subject-chips"><span class="chip">Anatomy</span><span class="chip">Physiology</span><span class="chip">Biochemistry</span><span class="chip">Histology</span><span class="chip">Embryology</span></div></article>
+                <article class="block-card reveal"><span class="block-icon"><i class="fa-solid fa-bone"></i></span><h3>Block B</h3><p>Musculoskeletal system</p><div class="subject-chips"><span class="chip">Anatomy</span><span class="chip">Physiology</span><span class="chip">Biochemistry</span><span class="chip">Histology</span><span class="chip">Embryology</span></div></article>
+                <article class="block-card reveal"><span class="block-icon"><i class="fa-solid fa-heart-pulse"></i></span><h3>Block C</h3><p>Respiratory and cardiovascular system</p><div class="subject-chips"><span class="chip">Anatomy</span><span class="chip">Physiology</span><span class="chip">Biochemistry</span><span class="chip">Histology</span><span class="chip">Embryology</span></div></article>
+            </div>
+            <div class="subjects-strip reveal">
+                <span class="subject-pill"><i class="fa-solid fa-bone"></i> Anatomy</span>
+                <span class="subject-pill"><i class="fa-solid fa-heart-pulse"></i> Physiology</span>
+                <span class="subject-pill"><i class="fa-solid fa-flask"></i> Biochemistry</span>
+                <span class="subject-pill"><i class="fa-solid fa-magnifying-glass"></i> Histology</span>
+                <span class="subject-pill"><i class="fa-solid fa-egg"></i> Embryology</span>
+            </div>
+        </section>
+
+        <section class="section" id="resources">
+            <div class="section-head reveal">
+                <p class="eyebrow">PAST PAPERS &amp; NOTES</p>
+                <h2>Resources beyond MCQs</h2>
+                <p>Real college papers and review notes, organised and searchable.</p>
+            </div>
+            <div class="resources">
+                <article class="resource-card reveal"><i class="fa-solid fa-file-lines"></i><div><h3>College past papers</h3><p>Block papers from KMC, KGMC, GMC, BKMC and more — 34 papers and counting.</p></div></article>
+                <article class="resource-card reveal"><i class="fa-solid fa-book-bookmark"></i><div><h3>Reference books</h3><p>A curated reading list of the standard textbooks for every preclinical subject.</p></div></article>
+                <article class="resource-card reveal"><i class="fa-solid fa-highlighter"></i><div><h3>Annotated notes</h3><p>Review PDF notes with pen and highlighter tools built into the reader.</p></div></article>
+            </div>
+        </section>
+
+        <section class="cta-band reveal">
+            <h2>Ready to ace your next block?</h2>
+            <p>Join the platform built by medical students, for medical students. Free, fast and focused on what actually appears in your exams.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="index.html"><i class="fa-solid fa-bolt"></i> Open MedPrep Pro</a>
+            </div>
+            <p class="cta-note">No credit card · Works on mobile &amp; desktop · Your progress saves automatically</p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand"><span class="logo-mark"><i class="fa-solid fa-stethoscope"></i></span> MedPrep Pro</div>
+                <p class="footer-copy">MBBS MCQ practice, past papers and progress tracking for medical students.</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="#features">Features</a>
+                <a href="#how">How it works</a>
+                <a href="#blocks">Blocks</a>
+                <a href="index.html">Open dashboard</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> MedPrep Pro. Built for MBBS students.</span>
+            <span>Anatomy · Physiology · Biochemistry · Histology · Embryology</span>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile nav
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', () => {
+            const open = mainNav.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', open);
+            navToggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+        });
+        mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            mainNav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        }));
+
+        // Scroll-reveal animations (skipped for reduced-motion users)
+        const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const reveals = document.querySelectorAll('.reveal');
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+            reveals.forEach(el => el.classList.add('visible'));
+        } else {
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+            reveals.forEach(el => io.observe(el));
+        }
+    </script>
+</body>
+</html>
