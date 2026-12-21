@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take a Trial — Smarter MCQ Practice | MedPrep Pro</title>
+    <meta name="description" content="Take a free trial of MedPrep Pro: 10 MCQs with instant justifications, performance analytics, strength & weakness insights and more. Log in to enter the MCQ section.">
+    <meta name="theme-color" content="#0C3F3B">
+    <link rel="canonical" href="https://indexhtml-ten-psi-29.vercel.app/trial.html">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C3F3B'/%3E%3Cpath d='M5 16h6l3-6 4 12 3-6h6' fill='none' stroke='%2370D3C3' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MedPrep Pro">
+    <meta property="og:title" content="Take a Trial — Smarter MCQ Practice | MedPrep Pro">
+    <meta property="og:description" content="Start with our Trial MCQs and discover how instant explanations and progress insights can boost your performance.">
+    <meta property="og:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Take a Trial — Smarter MCQ Practice | MedPrep Pro">
+    <meta name="twitter:description" content="Start with our Trial MCQs and discover how instant explanations and progress insights can boost your performance.">
+    <meta name="twitter:image" content="https://indexhtml-ten-psi-29.vercel.app/assets/og-image.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <style>
+:root{
+ --bg-main:#F2F6F5;--bg-card:#FFFFFF;--bg-hover:#E7EFED;
+ --text-primary:#12262B;--text-secondary:#3F575C;--text-muted:#5C7176;--border-color:#D5E2DF;
+ --primary:#0E6B62;--primary-hover:#0A534C;--primary-soft:rgba(14,107,98,.1);--on-primary:#fff;
+ --success:#1C7F52;--success-soft:rgba(28,127,82,.12);--error:#BC3B37;--error-soft:rgba(188,59,55,.11);
+ --warning:#8F5D0C;--warning-soft:rgba(233,162,59,.18);--marigold:#E9A23B;
+ --band:#0C3F3B;--band-text:#F1F8F6;--band-soft:#B4D3CD;
+ --shadow-md:0 6px 20px rgba(12,63,59,.1);--shadow-lg:0 20px 48px rgba(4,30,28,.28);
+ --radius-sm:10px;--radius-md:14px;--radius-lg:22px;
+ --display:'Bricolage Grotesque','Segoe UI',sans-serif;--body:'Atkinson Hyperlegible','Segoe UI',sans-serif;
+ --grad-teal:linear-gradient(96deg,#0C3F3B 0%,#0E6B62 38%,#179684 72%,#3FC2AE 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg-main);color:var(--text-primary);line-height:1.6}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;line-height:1.2}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font-family:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.hidden{display:none!important}
+.container{width:92%;max-width:1160px;margin:0 auto}
+
+/* ---------- Buttons ---------- */
+.btn{padding:.7rem 1.4rem;border-radius:99px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn-primary{background:var(--primary);color:var(--on-primary)}
+.btn-primary:hover{background:var(--primary-hover);box-shadow:0 8px 20px rgba(14,107,98,.28)}
+.btn-outline{background:var(--bg-card);border-color:var(--border-color);color:var(--text-primary)}
+.btn-outline:hover{border-color:var(--primary);color:var(--primary)}
+.btn-sm{padding:.5rem 1.1rem;font-size:.88rem}
+.icon-btn{width:40px;height:40px;flex-shrink:0;border-radius:50%;border:1px solid var(--border-color);background:var(--bg-card);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary)}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(242,246,245,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border-color)}
+.header-inner{width:92%;max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.2rem var(--display);text-decoration:none;color:var(--text-primary)}
+.logo .logo-mark{width:38px;height:38px;border-radius:11px;background:var(--band);color:#70d3c3;display:grid;place-items:center;font-size:1.05rem}
+.logo small{display:block;font:700 .6rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);line-height:1.1}
+.main-nav{display:flex;align-items:center;gap:1.6rem}
+.main-nav a{font-weight:700;font-size:.93rem;color:var(--text-secondary);text-decoration:none;transition:color .18s ease}
+.main-nav a:hover{color:var(--primary)}
+.header-cta{display:flex;gap:.6rem;align-items:center}
+
+/* ---------- Hero ---------- */
+.trial-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(2.2rem,5vw,3.6rem) 0 clamp(7.5rem,12vw,10.5rem);
+ background:radial-gradient(ellipse at 92% -5%,rgba(82,194,178,.16),transparent 42%),radial-gradient(ellipse at -5% 108%,rgba(233,162,59,.10),transparent 38%),var(--bg-main)}
+.trial-inner{width:92%;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.18fr);gap:clamp(1.6rem,3.4vw,3rem);align-items:start}
+
+/* Left column */
+.kicker{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem .95rem;border:1.6px dashed rgba(14,107,98,.4);border-radius:99px;background:var(--bg-card);color:var(--primary);font-size:.82rem;font-weight:700;letter-spacing:.02em;box-shadow:var(--shadow-md)}
+.kicker i{color:var(--marigold)}
+.trial-copy h1{font-size:clamp(2.3rem,4.4vw,3.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:1.15rem 0 1rem}
+.trial-copy h1 .grad{background:var(--grad-teal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.trial-lead{color:var(--text-secondary);font-size:1.06rem;max-width:44ch}
+.trial-features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;margin-top:1.9rem;max-width:560px}
+.tf-item{text-align:center}
+.tf-icon{width:54px;height:54px;margin:0 auto .6rem;display:grid;place-items:center;border-radius:16px;font-size:1.25rem;transition:transform .2s ease}
+.tf-item:hover .tf-icon{transform:translateY(-3px) scale(1.06)}
+.tf-icon.i1{background:rgba(14,107,98,.12);color:#0E6B62}
+.tf-icon.i2{background:rgba(47,111,208,.12);color:#2F6FD0}
+.tf-icon.i3{background:rgba(28,127,82,.13);color:#1C7F52}
+.tf-icon.i4{background:rgba(226,86,143,.12);color:#C2477F}
+.tf-item h3{font-size:.95rem;line-height:1.3}
+.tf-item p{font-size:.8rem;color:var(--text-muted);line-height:1.45;margin-top:.3rem}
+
+/* CTA */
+.cta-wrap{position:relative;margin-top:2.2rem;max-width:430px}
+.trial-cta{display:flex;align-items:center;gap:1rem;width:100%;padding:.55rem .6rem .55rem 1.6rem;border:0;border-radius:20px;background:var(--grad-teal);color:#fff;text-align:left;cursor:pointer;box-shadow:0 16px 34px -14px rgba(14,107,98,.55);transition:transform .18s ease,box-shadow .18s ease}
+.trial-cta:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(14,107,98,.6)}
+.trial-cta:active{transform:translateY(0) scale(.99)}
+.trial-cta .cta-text{flex:1;display:grid;line-height:1.25}
+.trial-cta .cta-text strong{font:800 1.16rem var(--display);letter-spacing:-.01em}
+.trial-cta .cta-text small{font-size:.8rem;opacity:.85}
+.trial-cta .cta-arrow{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.55);display:grid;place-items:center;font-size:1.05rem;transition:transform .18s ease,background .18s ease}
+.trial-cta:hover .cta-arrow{transform:translateX(4px);background:rgba(255,255,255,.3)}
+.hand-note{position:absolute;left:1.2rem;top:calc(100% + .55rem);display:flex;align-items:flex-end;gap:.35rem;color:var(--primary);transform:rotate(-3deg)}
+.hand-note span{font:600 1.18rem 'Caveat',cursive;color:#0A534C}
+.hand-note svg{width:52px;height:44px;overflow:visible}
+
+/* Right column */
+.trial-preview{min-width:0}
+.advantage-title{text-align:center;font-size:clamp(1.05rem,1.7vw,1.35rem);font-weight:800;letter-spacing:-.01em;margin-bottom:.9rem;background:var(--grad-teal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.advantage-title .sp{color:var(--marigold);-webkit-text-fill-color:var(--marigold)}
+.adv-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:1.1rem}
+.adv-pill{display:inline-flex;align-items:center;gap:.5rem;padding:.42rem .8rem .42rem .45rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:99px;font-size:.76rem;font-weight:700;color:var(--text-secondary);box-shadow:0 3px 10px rgba(12,63,59,.06);transition:transform .16s ease,border-color .16s ease}
+.adv-pill:hover{transform:translateY(-2px);border-color:var(--primary)}
+.adv-pill i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;color:#fff}
+.adv-pill .p-green i{background:#22A06B}
+.adv-pill .p-blue i{background:#2F6FD0}
+.adv-pill .p-amber i{background:#E9A23B}
+.adv-pill .p-violet i{background:#7C5CD6}
+.adv-pill .p-rose i{background:#D6567F}
+.adv-pill .p-teal i{background:#0E6B62}
+
+/* Mock card */
+.mock-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);overflow:hidden}
+.mock-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.85rem 1.15rem;border-bottom:1px solid var(--border-color)}
+.mock-head strong{font:700 1rem var(--body)}
+.mock-count{display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;font-weight:700;color:var(--primary);background:var(--primary-soft);padding:.32rem .75rem;border-radius:99px}
+.mock-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px}
+.mock-main{padding:1.15rem;border-right:1px solid var(--border-color)}
+.mock-q{font-size:.93rem;line-height:1.6;color:var(--text-primary);margin-bottom:.9rem}
+.mock-q b{color:var(--primary);margin-right:.3rem}
+.mock-opt{display:flex;align-items:center;gap:.7rem;width:100%;padding:.6rem .8rem;margin-bottom:.5rem;border:1px solid var(--border-color);border-radius:12px;background:var(--bg-card);font-size:.88rem;text-align:left;transition:border-color .15s ease,background .15s ease}
+.mock-opt .letter{width:26px;height:26px;flex:0 0 26px;border-radius:50%;border:1.6px solid var(--border-color);display:grid;place-items:center;font-weight:700;font-size:.76rem}
+.mock-opt.correct{background:var(--success-soft);border-color:rgba(28,127,82,.45);color:var(--success);font-weight:700}
+.mock-opt.correct .letter{background:var(--success);border-color:var(--success);color:#fff}
+.mock-opt .tick{margin-left:auto;color:var(--success);font-size:.95rem}
+.mock-justify{margin-top:.85rem;padding:.9rem 1rem;border:1px solid rgba(28,127,82,.3);border-radius:12px;background:rgba(28,127,82,.06)}
+.mock-justify strong{display:block;font:700 .88rem var(--body);color:var(--success);margin-bottom:.35rem}
+.mock-justify p{font-size:.84rem;line-height:1.55;color:var(--text-secondary)}
+.mock-justify .explain-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:.7rem;padding:.45rem .95rem;border:1.4px solid var(--border-color);border-radius:99px;background:var(--bg-card);font:700 .8rem var(--body);color:var(--text-primary);cursor:pointer;transition:border-color .15s ease,color .15s ease}
+.mock-justify .explain-link:hover{border-color:var(--primary);color:var(--primary)}
+.mock-side{padding:1.05rem;display:flex;flex-direction:column;gap:.8rem;background:linear-gradient(180deg,rgba(14,107,98,.035),transparent 30%)}
+.side-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:14px;padding:.85rem .9rem}
+.side-card h4{font-size:.88rem;margin-bottom:.6rem;color:var(--text-primary)}
+.side-card h4.teal{color:var(--primary)}
+.side-card h4.violet{color:#7C5CD6}
+.perf-top{display:flex;align-items:center;gap:.85rem}
+.donut{--pct:80;width:96px;height:96px;flex:0 0 96px;border-radius:50%;background:conic-gradient(var(--primary) calc(var(--pct)*1%),var(--bg-hover) 0);display:grid;place-items:center;position:relative}
+.donut::before{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--bg-card)}
+.donut div{position:relative;z-index:1;text-align:center;line-height:1.1}
+.donut strong{display:block;font:800 1.25rem var(--display)}
+.donut small{font-size:.62rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em}
+.perf-stats{flex:1;display:grid;gap:.4rem;min-width:0}
+.perf-stat{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--text-secondary)}
+.perf-stat i{width:22px;height:22px;flex:0 0 22px;border-radius:7px;display:grid;place-items:center;font-size:.68rem;color:#fff}
+.perf-stat .ok{background:var(--success)}
+.perf-stat .bad{background:var(--error)}
+.perf-stat .all{background:#8FA3A8}
+.perf-stat b{color:var(--text-primary);font-size:.92rem;margin-right:.1rem}
+.time-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.time-big{display:flex;align-items:center;gap:.5rem;font:800 1.35rem var(--display);font-variant-numeric:tabular-nums}
+.time-big i{color:var(--primary);font-size:1rem}
+.time-avg{text-align:right}
+.time-avg small{display:block;font-size:.66rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em}
+.time-avg b{font-size:.98rem;font-variant-numeric:tabular-nums}
+.sw-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--text-muted);margin:.15rem 0 .35rem}
+.topic-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.42rem .6rem;border-radius:9px;font-size:.8rem;font-weight:700;margin-bottom:.55rem;position:relative;overflow:hidden}
+.topic-bar span,.topic-bar b{position:relative;z-index:1}
+.topic-bar .fill{position:absolute;inset:0 auto 0 0;z-index:0;border-radius:9px}
+.topic-bar.strong{background:rgba(28,127,82,.1);color:var(--success)}
+.topic-bar.strong .fill{width:85%;background:linear-gradient(90deg,rgba(28,127,82,.22),rgba(28,127,82,.12))}
+.topic-bar.weak{background:rgba(188,59,55,.09);color:var(--error)}
+.topic-bar.weak .fill{width:40%;background:linear-gradient(90deg,rgba(188,59,55,.2),rgba(188,59,55,.1))}
+
+/* Decorations — sit above the hero background but behind all content */
+.hero-deco{position:absolute;bottom:-46px;z-index:-1;pointer-events:none;user-select:none;filter:drop-shadow(0 18px 24px rgba(12,63,59,.18))}
+.hero-deco img{width:100%}
+.hero-deco-books{left:max(1vw,8px);width:clamp(125px,14vw,190px);transform:rotate(-4deg)}
+.hero-deco-clip{right:max(.5vw,4px);bottom:-56px;width:clamp(140px,16vw,225px);transform:rotate(6deg)}
+.hero-dots{position:absolute;left:24%;bottom:52px;z-index:-1;width:180px;height:70px;background-image:radial-gradient(rgba(14,107,98,.28) 1.6px,transparent 1.6px);background-size:13px 13px;opacity:.5;mask-image:linear-gradient(90deg,#000,transparent);-webkit-mask-image:linear-gradient(90deg,#000,transparent);pointer-events:none}
+
+/* ---------- Bottom band ---------- */
+.trial-bottom{padding:0 0 clamp(2.5rem,5vw,4rem)}
+.trial-bottom-inner{width:92%;max-width:1100px;margin:0 auto;text-align:center}
+.trial-bottom h2{font-size:clamp(1.25rem,2.4vw,1.7rem);letter-spacing:-.015em;margin-bottom:1.3rem}
+.trial-bottom h2 span{background:var(--grad-teal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bottom-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 2.2rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.15rem 1.6rem;box-shadow:var(--shadow-md)}
+.bottom-item{display:flex;align-items:center;gap:.7rem;text-align:left}
+.bottom-item i{width:40px;height:40px;flex:0 0 40px;border-radius:12px;display:grid;place-items:center;font-size:1rem}
+.bottom-item .bi1{background:rgba(14,107,98,.12);color:#0E6B62}
+.bottom-item .bi2{background:rgba(47,111,208,.12);color:#2F6FD0}
+.bottom-item .bi3{background:rgba(233,162,59,.16);color:#8F5D0C}
+.bottom-item .bi4{background:rgba(214,86,127,.12);color:#C2477F}
+.bottom-item strong{display:block;font:700 .92rem/1.25 var(--display)}
+.bottom-item small{font-size:.76rem;color:var(--text-muted)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--band);color:var(--band-soft);padding:2.4rem 0 1.8rem}
+.footer-inner{width:92%;max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.4rem;align-items:flex-start}
+.footer-brand{display:flex;align-items:center;gap:.6rem;font:800 1.1rem var(--display);color:var(--band-text)}
+.footer-brand .logo-mark{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.1);color:#70d3c3;display:grid;place-items:center}
+.footer-copy{font-size:.85rem;max-width:36ch;margin-top:.5rem}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.footer-links a,.footer-links button{color:var(--band-soft);text-decoration:none;font-size:.9rem;font-weight:600;background:none;border:0;cursor:pointer;transition:color .18s ease;padding:0}
+.footer-links a:hover,.footer-links button:hover{color:#83d9ca}
+.footer-bottom{width:92%;max-width:1160px;margin:1.6rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(180,211,205,.18);font-size:.8rem;color:#8fb3ac;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+
+/* ---------- Login menu (modal) ---------- */
+.modal-overlay{position:fixed;inset:0;background:rgba(4,24,23,.65);display:flex;align-items:center;justify-content:center;z-index:2000;padding:1rem;animation:fade-in .25s ease}
+.modal-box{background:var(--bg-card);border-radius:var(--radius-lg);width:100%;max-width:460px;max-height:92vh;overflow-y:auto;padding:1.6rem;box-shadow:var(--shadow-lg);animation:slide-up .3s cubic-bezier(.2,.7,.3,1)}
+.modal-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.4rem}
+.modal-header h3{font-size:1.3rem}
+.gate-tagline{color:var(--text-secondary);font-size:.92rem;margin:.3rem 0 1rem}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;background:var(--bg-hover);padding:.3rem;border-radius:99px;margin-bottom:1.1rem}
+.auth-tab{border:0;background:none;padding:.5rem;border-radius:99px;font-weight:700;cursor:pointer;transition:background .15s ease,color .15s ease}
+.auth-tab.active{background:var(--bg-card);color:var(--primary);box-shadow:var(--shadow-md)}
+.form-group{margin-bottom:1rem}
+.form-group label{display:block;font-size:.9rem;font-weight:700;margin-bottom:.4rem}
+.form-group input,.form-group select{width:100%;padding:.7rem;border-radius:var(--radius-sm);border:1px solid var(--border-color);background:var(--bg-main);font-size:1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.form-hint{font-size:.82rem;color:var(--text-muted);margin-top:.3rem}
+.auth-msg{font-size:.92rem;margin-top:.9rem;padding:.7rem .9rem;border-radius:var(--radius-sm)}
+.auth-msg.error{background:var(--error-soft);color:var(--error)}
+.auth-msg.ok{background:var(--success-soft);color:var(--success)}
+.auth-foot{margin-top:1rem;font-size:.84rem;color:var(--text-muted);text-align:center}
+.auth-foot button{background:none;border:0;color:var(--primary);font-weight:700;cursor:pointer;font-size:inherit;text-decoration:underline;padding:0}
+
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@keyframes slide-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes rise-rot{from{opacity:0;transform:translateY(24px) rotate(0)}to{opacity:1;transform:none}}
+
+/* Entrance animations */
+.kicker{animation:rise .5s cubic-bezier(.2,.7,.3,1) backwards}
+.trial-copy h1{animation:rise .5s cubic-bezier(.2,.7,.3,1) .07s backwards}
+.trial-lead{animation:rise .5s cubic-bezier(.2,.7,.3,1) .14s backwards}
+.trial-features{animation:rise .5s cubic-bezier(.2,.7,.3,1) .21s backwards}
+.cta-wrap{animation:rise .5s cubic-bezier(.2,.7,.3,1) .28s backwards}
+.advantage-title{animation:rise .5s cubic-bezier(.2,.7,.3,1) .1s backwards}
+.adv-pills{animation:rise .5s cubic-bezier(.2,.7,.3,1) .18s backwards}
+.mock-card{animation:rise-rot .6s cubic-bezier(.2,.7,.3,1) .24s backwards}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1080px){
+ .trial-inner{grid-template-columns:1fr;max-width:760px}
+ .trial-features{max-width:none}
+ .trial-preview{margin-top:1rem}
+ .main-nav{display:none}
+}
+@media(max-width:720px){
+ .mock-grid{grid-template-columns:1fr}
+ .mock-main{border-right:0;border-bottom:1px solid var(--border-color)}
+ .trial-features{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+ .header-cta .btn-outline{display:none}
+ .hero-deco-books{width:120px;bottom:-24px}
+ .hero-deco-clip{width:125px;bottom:-30px}
+ .hero-dots{display:none}
+ .bottom-bar{gap:1rem 1.4rem;padding:1.1rem 1.2rem}
+ .bottom-item{width:calc(50% - .7rem)}
+}
+@media(max-width:480px){
+ .trial-copy h1{font-size:clamp(2rem,9vw,2.6rem)}
+ .trial-cta{padding-left:1.1rem}
+ .trial-cta .cta-text strong{font-size:1.02rem}
+ .adv-pill{font-size:.72rem}
+ .bottom-item{width:100%}
+ .hero-deco{opacity:.55}
+ .hand-note span{font-size:1.05rem}
+ .form-row{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ html{scroll-behavior:auto}
+}
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="welcome.html" aria-label="MedPrep Pro home">
+                <span class="logo-mark"><i class="fa-solid fa-stethoscope"></i></span>
+                <span>MedPrep Pro<small>MBBS MCQ practice</small></span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="welcome.html#features">Features</a>
+                <a href="welcome.html#how">How it works</a>
+                <a href="welcome.html#blocks">Blocks</a>
+                <a href="welcome.html#resources">Resources</a>
+            </nav>
+            <div class="header-cta">
+                <button class="btn btn-outline btn-sm" id="headerLoginBtn" onclick="openLogin('login')">Log in</button>
+                <button class="btn btn-primary btn-sm" id="headerTrialBtn" onclick="startTrial()">Start Your Trial</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ Trial hero ============ -->
+        <section class="trial-hero">
+            <div class="hero-dots" aria-hidden="true"></div>
+            <div class="hero-deco hero-deco-books" aria-hidden="true"><img src="assets/trial-books.png" alt=""></div>
+            <div class="hero-deco hero-deco-clip" aria-hidden="true"><img src="assets/trial-clipboard.png" alt=""></div>
+
+            <div class="trial-inner">
+                <!-- Left: pitch + CTA -->
+                <div class="trial-copy">
+                    <span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i> Practice. Analyze. Improve. Succeed.</span>
+                    <h1>Take a Trial.<br><span class="grad">Experience Smarter MCQ Practice.</span></h1>
+                    <p class="trial-lead">Start with our Trial MCQs and discover how instant explanations and progress insights can boost your performance.</p>
+
+                    <div class="trial-features">
+                        <div class="tf-item">
+                            <div class="tf-icon i1"><i class="fa-solid fa-bullseye"></i></div>
+                            <h3>Exam-Focused MCQs</h3>
+                            <p>High-yield questions curated by experts</p>
+                        </div>
+                        <div class="tf-item">
+                            <div class="tf-icon i2"><i class="fa-solid fa-bolt"></i></div>
+                            <h3>Instant Feedback</h3>
+                            <p>Get explanations and key insights right away</p>
+                        </div>
+                        <div class="tf-item">
+                            <div class="tf-icon i3"><i class="fa-solid fa-brain"></i></div>
+                            <h3>Deep Explanations</h3>
+                            <p>Mnemonics, key facts, clinical pearls and more</p>
+                        </div>
+                        <div class="tf-item">
+                            <div class="tf-icon i4"><i class="fa-solid fa-chart-simple"></i></div>
+                            <h3>Performance Analytics</h3>
+                            <p>Track your strength, weakness and progress</p>
+                        </div>
+                    </div>
+
+                    <div class="cta-wrap">
+                        <button class="trial-cta" onclick="startTrial()">
+                            <span class="cta-text">
+                                <strong>Start Your Trial Now</strong>
+                                <small>No commitment. Just better preparation.</small>
+                            </span>
+                            <span class="cta-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </button>
+                        <div class="hand-note" aria-hidden="true">
+                            <svg viewBox="0 0 52 44" fill="none">
+                                <path d="M46 4C40 14 30 22 16 24" stroke="#0A534C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 0"/>
+                                <path d="M16 24l9-3M16 24l4 8" stroke="#0A534C" stroke-width="2.4" stroke-linecap="round"/>
+                            </svg>
+                            <span>No credit card required!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: product preview -->
+                <div class="trial-preview">
+                    <h2 class="advantage-title"><span class="sp">✦</span> Experience the Full Learning Advantage <span class="sp">✦</span></h2>
+
+                    <div class="adv-pills">
+                        <span class="adv-pill p-green"><i class="fa-solid fa-pen-to-square"></i>Detailed Explanations</span>
+                        <span class="adv-pill p-green"><i class="fa-solid fa-star"></i>Mnemonics</span>
+                        <span class="adv-pill p-blue"><i class="fa-solid fa-star"></i>Key Facts / High Yield Points</span>
+                        <span class="adv-pill p-amber"><i class="fa-solid fa-gem"></i>Clinical Pearls</span>
+                        <span class="adv-pill p-violet"><i class="fa-solid fa-shield-halved"></i>Guidelines</span>
+                        <span class="adv-pill p-rose"><i class="fa-solid fa-bullseye"></i>Learning Objectives</span>
+                    </div>
+
+                    <div class="mock-card">
+                        <div class="mock-head">
+                            <strong>Trial MCQ</strong>
+                            <span class="mock-count"><i class="fa-regular fa-clipboard"></i> 10 Questions</span>
+                        </div>
+                        <div class="mock-grid">
+                            <!-- Question side -->
+                            <div class="mock-main">
+                                <p class="mock-q"><b>Q.</b> A 62-year-old man with congestive heart failure is started on digoxin. Which of the following best describes the drug's mechanism of action?</p>
+
+                                <div class="mock-opt correct">
+                                    <span class="letter">A</span> Inhibits the Na⁺/K⁺-ATPase pump
+                                    <i class="fa-solid fa-circle-check tick"></i>
+                                </div>
+                                <div class="mock-opt">
+                                    <span class="letter">B</span> Activates the Na⁺/K⁺-ATPase pump
+                                </div>
+                                <div class="mock-opt">
+                                    <span class="letter">C</span> Blocks voltage-gated sodium channels
+                                </div>
+                                <div class="mock-opt">
+                                    <span class="letter">D</span> Inhibits angiotensin-converting enzyme
+                                </div>
+
+                                <div class="mock-justify">
+                                    <strong>Correct Answer Justification:</strong>
+                                    <p>Digoxin inhibits the Na⁺/K⁺-ATPase pump, raising intracellular Na⁺. The Na⁺/Ca²⁺ exchanger then works less, so intracellular Ca²⁺ rises and cardiac contractility increases — the positive inotropic effect used in heart failure.</p>
+                                    <button class="explain-link" onclick="startTrial()">View Full Explanation <i class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Stats side -->
+                            <aside class="mock-side">
+                                <div class="side-card">
+                                    <h4 class="teal">Your Performance</h4>
+                                    <div class="perf-top">
+                                        <div class="donut" role="img" aria-label="80 percent score">
+                                            <div><strong>80%</strong><small>Score</small></div>
+                                        </div>
+                                        <div class="perf-stats">
+                                            <span class="perf-stat"><i class="fa-solid fa-check ok"></i><b>8</b> Correct</span>
+                                            <span class="perf-stat"><i class="fa-solid fa-xmark bad"></i><b>2</b> Incorrect</span>
+                                            <span class="perf-stat"><i class="fa-solid fa-list all"></i><b>10</b> Total</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="side-card">
+                                    <h4>Time Taken</h4>
+                                    <div class="time-row">
+                                        <span class="time-big"><i class="fa-regular fa-clock"></i> 06:45</span>
+                                        <span class="time-avg"><small>Avg. Time / Q</small><b>00:40</b></span>
+                                    </div>
+                                </div>
+
+                                <div class="side-card">
+                                    <h4 class="violet">Strength &amp; Weakness</h4>
+                                    <p class="sw-label">Strong Topics</p>
+                                    <div class="topic-bar strong"><span class="fill"></span><span>Physiology</span><b>85%</b></div>
+                                    <p class="sw-label">Needs Improvement</p>
+                                    <div class="topic-bar weak"><span class="fill"></span><span>Embryology</span><b>40%</b></div>
+                                </div>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Bottom promise band ============ -->
+        <section class="trial-bottom">
+            <div class="trial-bottom-inner">
+                <h2>A smarter way to practice. <span>A better way to score.</span></h2>
+                <div class="bottom-bar">
+                    <div class="bottom-item">
+                        <i class="fa-solid fa-file-lines bi1"></i>
+                        <span><strong>Real Exam Experience</strong><small>Tutor &amp; exam modes</small></span>
+                    </div>
+                    <div class="bottom-item">
+                        <i class="fa-solid fa-shield-halved bi2"></i>
+                        <span><strong>Build Confidence</strong><small>with Every Attempt</small></span>
+                    </div>
+                    <div class="bottom-item">
+                        <i class="fa-regular fa-lightbulb bi3"></i>
+                        <span><strong>Learn from</strong><small>Every Question</small></span>
+                    </div>
+                    <div class="bottom-item">
+                        <i class="fa-solid fa-rocket bi4"></i>
+                        <span><strong>Improve Faster</strong><small>with Progress Insights</small></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand">
+                    <span class="logo-mark"><i class="fa-solid fa-stethoscope"></i></span>
+                    <span>MedPrep Pro</span>
+                </div>
+                <p class="footer-copy">Free MBBS MCQ practice with instant explanations, past papers, review notes and progress tracking.</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="welcome.html">Home</a>
+                <a href="welcome.html#features">Features</a>
+                <button type="button" onclick="openLogin('login')">Log in</button>
+                <button type="button" onclick="startTrial()">Open dashboard</button>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 MedPrep Pro. Built for MBBS students.</span>
+            <span>Practice. Analyze. Improve. Succeed.</span>
+        </div>
+    </footer>
+
+    <!-- ============ Login menu ============ -->
+    <div class="modal-overlay hidden" id="loginModal">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <div class="modal-header">
+                <h3 id="loginTitle">Welcome back</h3>
+                <button class="icon-btn" id="loginClose" onclick="closeLogin()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="gate-tagline" id="loginTagline">Log in to enter the MCQ section and start your trial. New here? Use the Sign up tab.</p>
+
+            <div class="auth-tabs" role="tablist">
+                <button type="button" class="auth-tab active" id="tabLogin" onclick="openLogin('login')">Log in</button>
+                <button type="button" class="auth-tab" id="tabSignup" onclick="openLogin('signup')">Sign up</button>
+            </div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group"><label for="liEmail">Email</label><input id="liEmail" type="email" autocomplete="email" required></div>
+                <div class="form-group"><label for="liPass">Password</label><input id="liPass" type="password" autocomplete="current-password" required></div>
+                <button class="btn btn-primary" style="width:100%" type="submit" id="liBtn">Log in &amp; start trial</button>
+            </form>
+
+            <form id="signupForm" class="hidden" novalidate>
+                <div class="form-group"><label for="suName">Full name</label><input id="suName" autocomplete="name" required></div>
+                <div class="form-group"><label for="suEmail">Email</label><input id="suEmail" type="email" autocomplete="email" required></div>
+                <div class="form-group"><label for="suPass">Password</label><input id="suPass" type="password" minlength="8" autocomplete="new-password" required><p class="form-hint">At least 8 characters.</p></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="suYear">MBBS year</label>
+                        <select id="suYear" required><option value="">Choose</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Final Year</option></select></div>
+                    <div class="form-group"><label for="suCollege">College</label>
+                        <select id="suCollege" required><option value="">Choose</option><option>KMC</option><option>KGMC</option><option>NWSM</option><option>GMC</option><option>BKMC</option><option>Other</option></select></div>
+                </div>
+                <div class="form-group"><label for="suWa">WhatsApp number</label><input id="suWa" type="tel" inputmode="tel" autocomplete="tel" placeholder="+92 300 1234567" required></div>
+                <button class="btn btn-primary" style="width:100%" type="submit" id="suBtn">Create account &amp; start trial</button>
+            </form>
+
+            <p class="auth-msg hidden" id="authMsg" role="alert"></p>
+            <p class="auth-foot">Already have an account? <button type="button" onclick="openLogin('login')">Log in</button></p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script>
+    (function () {
+        const $ = id => document.getElementById(id);
+        const sb = (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+        let signedIn = false;
+
+        const msg = (text, kind) => {
+            const m = $('authMsg');
+            m.textContent = text || '';
+            m.className = 'auth-msg ' + (kind || '') + (text ? '' : ' hidden');
+        };
+
+        // Enter the MCQ section of the main app after authentication
+        const enterMcqSection = () => { window.location.href = 'index.html#trial'; };
+
+        window.openLogin = function (mode) {
+            if (signedIn) return enterMcqSection();
+            const signup = mode === 'signup';
+            $('loginTitle').textContent = signup ? 'Create your account' : 'Welcome back';
+            $('loginForm').classList.toggle('hidden', signup);
+            $('signupForm').classList.toggle('hidden', !signup);
+            $('tabLogin').classList.toggle('active', !signup);
+            $('tabSignup').classList.toggle('active', signup);
+            $('loginTagline').textContent = signup
+                ? 'Sign up free to practise MBBS MCQs with explanations — then your trial starts right away.'
+                : 'Log in to enter the MCQ section and start your trial. New here? Use the Sign up tab.';
+            msg(sb ? '' : 'Accounts are not switched on yet. The site owner still needs to add the Supabase keys.', sb ? '' : 'error');
+            $('loginModal').classList.remove('hidden');
+            setTimeout(() => $(signup ? 'suName' : 'liEmail').focus(), 0);
+        };
+        window.closeLogin = () => $('loginModal').classList.add('hidden');
+        window.startTrial = () => signedIn ? enterMcqSection() : openLogin('login');
+
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLogin(); });
+        $('loginModal').onclick = e => { if (e.target === $('loginModal')) closeLogin(); };
+
+        function showUser(user) {
+            signedIn = Boolean(user);
+            const name = user && user.user_metadata && user.user_metadata.full_name;
+            $('headerLoginBtn').textContent = signedIn ? (name ? name.split(' ')[0] : 'Account') : 'Log in';
+            $('headerTrialBtn').innerHTML = signedIn
+                ? 'Enter MCQs <i class="fa-solid fa-arrow-right"></i>'
+                : 'Start Your Trial';
+            if (signedIn) closeLogin();
+        }
+
+        const busy = (btn, on, label) => { btn.disabled = on; btn.textContent = on ? 'Please wait...' : label; };
+
+        $('loginForm').onsubmit = async e => {
+            e.preventDefault();
+            if (!sb) return openLogin('login');
+            busy($('liBtn'), true, 'Log in & start trial'); msg('');
+            const { data, error } = await sb.auth.signInWithPassword({ email: $('liEmail').value.trim(), password: $('liPass').value });
+            busy($('liBtn'), false, 'Log in & start trial');
+            if (error) return msg(error.message, 'error');
+            showUser(data.user);
+            enterMcqSection();
+        };
+
+        $('signupForm').onsubmit = async e => {
+            e.preventDefault();
+            if (!sb) return openLogin('signup');
+            const v = id => $(id).value.trim();
+            const wa = v('suWa').replace(/[\s-]/g, '');
+            if (!v('suName') || !v('suEmail') || !v('suYear') || !v('suCollege')) return msg('Fill in every field.', 'error');
+            if ($('suPass').value.length < 8) return msg('Use a password with at least 8 characters.', 'error');
+            if (!/^\+?\d{10,15}$/.test(wa)) return msg('Enter a WhatsApp number with 10 to 15 digits, for example +923001234567.', 'error');
+            busy($('suBtn'), true, 'Create account & start trial'); msg('');
+            const { data, error } = await sb.auth.signUp({
+                email: v('suEmail'), password: $('suPass').value,
+                options: { data: { full_name: v('suName'), mbbs_year: v('suYear'), college: v('suCollege'), whatsapp: wa } }
+            });
+            busy($('suBtn'), false, 'Create account & start trial');
+            if (error) return msg(error.message, 'error');
+            if (data.session) { showUser(data.user); enterMcqSection(); }
+            else msg('Account created. Open the email we sent you and confirm your address, then log in.', 'ok');
+        };
+
+        // If a session already exists, skip the menu and go straight to the MCQ section
+        if (sb) {
+            sb.auth.getSession().then(({ data }) => showUser(data.session && data.session.user)).catch(() => {});
+            sb.auth.onAuthStateChange((_e, s) => showUser(s && s.user));
+        }
+    })();
+    </script>
+</body>
+</html>
