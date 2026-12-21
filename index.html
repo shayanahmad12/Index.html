@@ -575,6 +575,91 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
 .home-landing-hero .home-hero-copy>*:nth-child(5){animation-delay:.32s}
 .home-hero-sheet{animation:slide-up .6s cubic-bezier(.2,.7,.3,1) .2s backwards}
 
+/* ---------- Homepage dashboard (screenshot layout) ---------- */
+#homeView{--d-card:#FFFFFF;--d-border:#E4E9F3;--d-ink:#0F172A;--d-muted:#64748B;--d-soft:#94A3B8;--d-accent:#3B5BFE;--d-accent-deep:#2C46D8;--d-accent-soft:#E9EDFF;--d-green:#22C55E;--d-track:#E8EDF6;--d-hover:#F1F5FC;--d-shadow:0 1px 2px rgba(15,23,42,.04),0 14px 30px -20px rgba(15,23,42,.22)}
+html[data-theme="dark"] #homeView{--d-card:var(--bg-card);--d-border:var(--border-color);--d-ink:var(--text-primary);--d-muted:var(--text-muted);--d-soft:var(--text-muted);--d-accent:#7C93FF;--d-accent-deep:#93A6FF;--d-accent-soft:rgba(124,147,255,.16);--d-green:#4ADE80;--d-track:var(--bg-hover);--d-hover:var(--bg-hover);--d-shadow:none}
+body.home-active{background:#EDF1F8}
+html[data-theme="dark"] body.home-active{background:var(--bg-main)}
+body.home-active .topbar{background:rgba(237,241,248,.88)}
+html[data-theme="dark"] body.home-active .topbar{background:var(--bg-glass)}
+.dash-row{display:grid;gap:1.15rem;margin-bottom:1.15rem;align-items:stretch}
+.dash-row-top{grid-template-columns:1.4fr 1fr .9fr}
+.dash-row-bottom{grid-template-columns:1fr 1.15fr .95fr}
+.dash-card{background:var(--d-card);border:1px solid var(--d-border);border-radius:22px;padding:1.5rem 1.6rem;box-shadow:var(--d-shadow);display:flex;flex-direction:column;min-width:0}
+.dash-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:.45rem;background:var(--d-accent-soft);color:var(--d-accent);font-size:.74rem;font-weight:800;letter-spacing:.1em;padding:.42rem .8rem;border-radius:999px;margin-bottom:1.1rem}
+.dash-label{display:flex;align-items:center;gap:.5rem;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--d-muted);margin-bottom:.9rem}
+.dash-label i{color:var(--d-accent);font-size:.8rem}
+.dash-label i.dash-ico-green{color:var(--d-green)}
+.dash-label-accent{color:var(--d-accent)}
+.dash-title{font-family:var(--font-display);font-size:1.75rem;font-weight:800;line-height:1.15;color:var(--d-ink);margin-bottom:.55rem}
+.dash-subtitle{font-family:var(--font-display);font-size:1.2rem;font-weight:800;color:var(--d-ink);margin-bottom:.85rem}
+.dash-desc{color:var(--d-muted);font-size:.95rem;line-height:1.55;margin-bottom:1.25rem;max-width:36ch}
+.dash-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--d-accent);color:#fff;border:none;border-radius:13px;font-family:inherit;font-weight:700;font-size:.97rem;padding:.92rem 1.3rem;cursor:pointer;align-self:flex-start;box-shadow:0 10px 22px -12px rgba(59,91,254,.6);transition:background var(--speed-fast) var(--ease),transform var(--speed-fast) var(--ease)}
+.dash-btn i{transition:transform var(--speed-fast) var(--ease)}
+.dash-btn:hover{background:var(--d-accent-deep);transform:translateY(-1px)}
+.dash-btn:hover i{transform:translateX(3px)}
+.dash-btn:focus-visible{outline:2px solid var(--d-accent);outline-offset:3px}
+.dash-quick-meta{display:flex;flex-wrap:wrap;gap:1.1rem;margin-top:auto;padding-top:1.3rem;color:var(--d-muted);font-size:.83rem;font-weight:600}
+.dash-quick-meta span{display:inline-flex;align-items:center;gap:.45rem}
+.dash-quick-meta i{color:var(--d-accent);font-size:.5rem}
+.dash-quick-meta strong{color:var(--d-ink);font-weight:800}
+.dash-bank-body{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex:1}
+.dash-big{font-family:var(--font-display);font-size:2.55rem;font-weight:800;line-height:1.05;color:var(--d-ink);letter-spacing:-.02em}
+.dash-big small{font-size:.95rem;font-weight:700;color:var(--d-muted);letter-spacing:0}
+.dash-sub{color:var(--d-muted);font-size:.9rem;margin-top:.5rem}
+.dash-sub strong{color:var(--d-ink);font-weight:800}
+.dash-streak{gap:1.35rem}
+.dash-ring{position:relative;border-radius:50%;flex-shrink:0;display:grid;place-items:center;background:conic-gradient(var(--d-green) calc(var(--pct,0) * 1%),var(--d-track) 0)}
+.dash-ring::before{content:"";position:absolute;inset:10px;background:var(--d-card);border-radius:50%}
+.dash-ring>*{position:relative;z-index:1}
+#bankRing{width:104px;height:104px}
+#bankRing>span{font-weight:800;font-size:.95rem;color:var(--d-ink)}
+.dash-ring-blue{background:conic-gradient(var(--d-accent) calc(var(--pct,0) * 1%),var(--d-track) 0)}
+.dash-ring-lg{width:196px;height:196px}
+.dash-ring-lg::before{inset:15px}
+.dash-ring-center{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.1}
+.dash-ring-center strong{font-family:var(--font-display);font-size:2.5rem;font-weight:800;color:var(--d-ink);letter-spacing:-.02em}
+.dash-ring-center span{font-size:.92rem;color:var(--d-muted);font-weight:600;margin-top:.1rem}
+.dash-ring-center small{font-size:.78rem;color:var(--d-soft);margin-top:.3rem}
+.dash-bar{height:8px;background:var(--d-track);border-radius:999px;overflow:hidden;flex:1;min-width:0}
+.dash-bar-fill{height:100%;background:var(--d-accent);border-radius:999px;transition:width .5s var(--ease)}
+.dash-date-field{display:flex;align-items:center;gap:.55rem;margin-top:.7rem;font-size:.72rem;font-weight:700;color:var(--d-soft);text-transform:uppercase;letter-spacing:.08em}
+.dash-date-field input{flex:1;min-width:0;font:inherit;font-size:.84rem;letter-spacing:0;text-transform:none;color:var(--d-ink);background:var(--bg-hover);border:1px solid var(--d-border);border-radius:10px;padding:.45rem .6rem}
+.dash-date-field input:focus{outline:2px solid var(--d-accent);outline-offset:1px}
+.dash-insights-stage{flex:1;display:grid;place-items:center;border:1px solid var(--d-border);border-radius:16px;padding:1.4rem 1rem;background:linear-gradient(180deg,rgba(59,91,254,.04),rgba(59,91,254,0) 65%)}
+html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,rgba(124,147,255,.07),rgba(124,147,255,0) 65%)}
+.dash-list{display:flex;flex-direction:column;gap:.3rem;flex:1}
+.dash-hist{padding:.7rem .6rem;border-radius:14px;transition:background var(--speed-fast) var(--ease)}
+.dash-hist:hover{background:var(--d-hover)}
+.dash-hist-top{display:flex;justify-content:space-between;gap:.8rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--d-muted)}
+.dash-hist-count{font-weight:600;letter-spacing:0}
+.dash-hist-title{font-weight:700;color:var(--d-ink);font-size:.95rem;margin:.3rem 0 .55rem}
+.dash-hist-row{display:flex;align-items:center;gap:.8rem}
+.dash-link{display:inline-flex;align-items:center;gap:.4rem;background:none;border:none;font-family:inherit;color:var(--d-accent);font-weight:700;font-size:.85rem;cursor:pointer;padding:.2rem 0;white-space:nowrap}
+.dash-link i{transition:transform var(--speed-fast) var(--ease)}
+.dash-link:hover i{transform:translateX(3px)}
+.dash-link:focus-visible{outline:2px solid var(--d-accent);outline-offset:2px;border-radius:4px}
+.dash-lib{display:flex;align-items:center;gap:.85rem;width:100%;text-align:left;background:none;border:none;border-radius:14px;padding:.72rem .6rem;cursor:pointer;font-family:inherit;transition:background var(--speed-fast) var(--ease)}
+.dash-lib:hover{background:var(--d-hover)}
+.dash-lib:focus-visible{outline:2px solid var(--d-accent);outline-offset:-2px}
+.dash-lib>i{color:var(--d-accent);font-size:1.02rem;width:1.2rem;text-align:center;flex-shrink:0}
+.dash-lib-copy{display:flex;flex-direction:column;gap:.12rem;min-width:0}
+.dash-lib-copy strong{color:var(--d-ink);font-size:.95rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dash-lib-copy small{color:var(--d-soft);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.dash-empty{color:var(--d-soft);font-size:.88rem;line-height:1.5;padding:.6rem .2rem}
+@media (max-width:1180px){
+    .dash-row-top,.dash-row-bottom{grid-template-columns:1fr 1fr}
+    .dash-quick,.dash-library{grid-column:1/-1}
+}
+@media (max-width:768px){
+    .dash-row-top,.dash-row-bottom{grid-template-columns:1fr}
+    .dash-quick,.dash-library{grid-column:auto}
+    .dash-card{padding:1.3rem 1.15rem}
+    .dash-title{font-size:1.5rem}
+    .dash-desc{max-width:none}
+    .dash-ring-lg{width:172px;height:172px}
+    .dash-big{font-size:2.2rem}
+}
 /* ---------- Reduced-motion accessibility ---------- */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
@@ -584,7 +669,7 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
 }
     </style>
 </head>
-<body>
+<body class="home-active">
 
     <!-- Loading screen -->
     <div id="splash" role="status" aria-live="polite">
@@ -665,75 +750,66 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
 
         <!-- VIEW 1: HOME -->
         <section id="homeView">
-            <div class="home-welcome-row">
-                <div><p class="home-eyebrow" id="homeGreeting">GOOD DAY</p><h2>Hi, future doctor!</h2></div>
-                <div class="home-streak"><span class="streak-flame"><i class="fa-solid fa-fire-flame-curved"></i></span><span id="homeStreakText">Practise today to start a streak</span></div>
-            </div>
-            <div class="hero home-landing-hero">
-                <div class="home-hero-copy">
-                    <span class="home-hero-kicker"><i class="fa-solid fa-stethoscope"></i> YOUR MBBS STUDY COMPANION</span>
-                    <h1>Prepare smarter.<br><span>Practise with purpose.</span></h1>
-                    <p>Build confidence one question at a time with topic-wise MBBS MCQs, clear explanations, past papers and progress tracking.</p>
-                    <div class="quick-actions">
-                        <button class="btn btn-primary" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i> Explore subjects</button>
-                        <button class="btn btn-outline" onclick="openConfigModal('ALL')"><i class="fa-solid fa-play"></i> Start a quick quiz</button>
-                        <button class="btn btn-outline hidden" id="continueSessionBtn" onclick="continueLastSession()"><i class="fa-solid fa-rotate-right"></i> Repeat last quiz</button>
+            <!-- Dashboard row 1: Quick start · Bank progress · Streak & exam -->
+            <div class="dash-row dash-row-top">
+                <article class="dash-card dash-quick">
+                    <span class="dash-badge"><i class="fa-solid fa-bolt"></i> QUICK START</span>
+                    <h2 class="dash-title">Ready to practice?</h2>
+                    <p class="dash-desc">Jump straight into a new question session to test your knowledge and build your streak.</p>
+                    <button class="dash-btn" type="button" onclick="openConfigModal('ALL')">Start New Session <i class="fa-solid fa-arrow-right"></i></button>
+                    <div class="dash-quick-meta"><span><i class="fa-solid fa-circle"></i> <strong id="qsTotal">0</strong> questions</span><span><i class="fa-solid fa-circle"></i> Tutor &amp; exam modes</span></div>
+                </article>
+                <article class="dash-card dash-bank">
+                    <p class="dash-label"><i class="fa-solid fa-bullseye dash-ico-green"></i> BANK PROGRESS</p>
+                    <div class="dash-bank-body">
+                        <div>
+                            <p class="dash-big"><span id="bankDone">0</span><small> questions</small></p>
+                            <p class="dash-sub"><strong id="bankPct">0%</strong> complete • <span id="bankTotal">0</span> total</p>
+                        </div>
+                        <div class="dash-ring dash-ring-green" id="bankRing" role="img" aria-label="Question bank completion" style="--pct:0"><span id="bankRingPct">0%</span></div>
                     </div>
-                    <div class="home-hero-trust"><span><i class="fa-solid fa-circle-check"></i> Topic-wise practice</span><span><i class="fa-solid fa-circle-check"></i> Learn from every answer</span></div>
-                </div>
-                <div class="sheet home-hero-sheet" id="trySheet"></div>
-                <div class="home-hero-decoration" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></div>
+                </article>
+                <article class="dash-card dash-streak">
+                    <div class="dash-streak-block">
+                        <p class="dash-label">CURRENT STREAK</p>
+                        <p class="dash-big"><span id="streakDays">0</span><small> days</small></p>
+                        <p class="dash-sub" id="streakHint">Practise today to start a streak</p>
+                    </div>
+                    <div class="dash-streak-block">
+                        <p class="dash-label">EXAM COUNTDOWN</p>
+                        <p class="dash-big"><span id="examDays">—</span><small> days</small></p>
+                        <p class="dash-sub" id="examDateText">Set your exam date</p>
+                        <div class="dash-bar" role="img" aria-label="Today's question goal"><div class="dash-bar-fill" id="goalBar" style="width:0%"></div></div>
+                        <label class="dash-date-field"><span>Exam date</span><input type="date" id="examDateInput" aria-label="Exam date"></label>
+                    </div>
+                </article>
             </div>
-            <div class="home-platform-stats" id="homePlatformStats" aria-label="MedPrep Pro question bank statistics"></div>
+            <!-- Dashboard row 2: Insights · History · Library -->
+            <div class="dash-row dash-row-bottom">
+                <article class="dash-card dash-insights">
+                    <p class="dash-label dash-label-accent"><i class="fa-solid fa-wand-magic-sparkles"></i> PERFORMANCE INSIGHTS</p>
+                    <h3 class="dash-subtitle">Your study analysis</h3>
+                    <div class="dash-insights-stage">
+                        <div class="dash-ring dash-ring-blue dash-ring-lg" id="accRing" role="img" aria-label="Accuracy" style="--pct:0">
+                            <div class="dash-ring-center"><strong id="accPct">0%</strong><span>accuracy</span><small id="accCount">0 questions</small></div>
+                        </div>
+                    </div>
+                </article>
+                <article class="dash-card dash-history">
+                    <p class="dash-label"><i class="fa-solid fa-clock-rotate-left"></i> HISTORY</p>
+                    <h3 class="dash-subtitle">Recent study sessions</h3>
+                    <div class="dash-list" id="historyList"></div>
+                </article>
+                <article class="dash-card dash-library">
+                    <p class="dash-label"><i class="fa-solid fa-book-open"></i> LIBRARY</p>
+                    <h3 class="dash-subtitle">Recently bookmarked</h3>
+                    <div class="dash-list" id="libraryList"></div>
+                </article>
+            </div>
             <section class="home-block-section" aria-labelledby="homeBlocksTitle">
                 <div class="home-section-heading"><div><p class="home-eyebrow">FIND YOUR FOCUS</p><h2 id="homeBlocksTitle">Choose your study block</h2></div><button class="recent-view-all" type="button" onclick="showView('subjects')">View all subjects <i class="fa-solid fa-arrow-right"></i></button></div>
                 <div class="home-block-grid" id="homeBlockCards"></div>
             </section>
-            <article class="home-goal-card">
-                <div class="goal-ring" id="todayGoalRing" role="img" aria-label="Today's question goal progress"><div><strong id="todayGoalCount">0</strong><span>of 30</span></div></div>
-                <div class="goal-info"><p class="home-eyebrow">TODAY</p><h2>Start today’s goal</h2><p>Answer 30 questions today. Five is enough to get going.</p><div class="week-goal" id="weekGoal" aria-label="Practice activity this week"></div></div>
-            </article>
-            <section class="recent-section" aria-labelledby="recentHeading">
-                <div class="recent-heading"><h2 id="recentHeading">Continue Where You Left Off</h2><button class="recent-view-all" type="button" onclick="showView('subjects')">View All</button></div>
-                <div class="recent-grid" id="recentGrid"></div>
-            </section>
-            <div class="home-metrics-grid">
-                <article class="home-metric-card">
-                    <span class="home-metric-icon"><i class="fa-regular fa-calendar"></i></span>
-                    <p class="home-eyebrow">DAYS TO EXAM</p>
-                    <strong id="daysToExamValue">—</strong>
-                    <p class="home-metric-note" id="daysToExamHint">Set your exam date</p>
-                    <label for="examDateInput">Set your exam date</label>
-                    <input type="date" id="examDateInput" aria-label="Exam date">
-                </article>
-                <article class="home-metric-card">
-                    <span class="home-metric-icon"><i class="fa-solid fa-check"></i></span>
-                    <p class="home-eyebrow">ACCURACY</p>
-                    <strong id="homeAccuracyValue">—</strong>
-                    <p class="home-metric-note" id="homeAccuracyHint">Answer a few questions to see this</p>
-                </article>
-                <article class="home-metric-card">
-                    <span class="home-metric-icon"><i class="fa-solid fa-rotate"></i></span>
-                    <p class="home-eyebrow">TO REVISIT</p>
-                    <strong id="homeRevisitValue">—</strong>
-                    <p class="home-metric-note" id="homeRevisitHint">Nothing waiting</p>
-                    <button class="btn btn-outline btn-sm hidden" id="reviewBookmarksBtn" onclick="startBookmarksQuiz()">Review bookmarks</button>
-                </article>
-            </div>
-            <section class="home-features-section" aria-labelledby="homeFeaturesTitle">
-                <div class="home-section-heading"><div><p class="home-eyebrow">MADE FOR MEDICAL STUDENTS</p><h2 id="homeFeaturesTitle">Everything you need to study with confidence</h2></div></div>
-                <div class="home-features-grid">
-                    <article class="home-feature-card"><span><i class="fa-solid fa-layer-group"></i></span><h3>Topic-wise MCQs</h3><p>Focus your practice on the exact topics you want to strengthen.</p></article>
-                    <article class="home-feature-card"><span><i class="fa-solid fa-lightbulb"></i></span><h3>Clear explanations</h3><p>Understand the reasoning behind each answer as you practise.</p></article>
-                    <article class="home-feature-card"><span><i class="fa-solid fa-file-lines"></i></span><h3>Past papers & notes</h3><p>Find block papers and review resources in one place.</p></article>
-                    <article class="home-feature-card"><span><i class="fa-solid fa-chart-line"></i></span><h3>Progress that matters</h3><p>Track your attempts, accuracy, streaks and bookmarked questions.</p></article>
-                </div>
-            </section>
-            <div class="home-community-banner">
-                <span class="community-icon"><i class="fa-brands fa-whatsapp"></i></span>
-                <div><h3>Study with the community</h3><p>WhatsApp community invite link will be added here when available.</p></div>
-                <button class="community-join" type="button" disabled title="Community invite link not configured">Join</button>
-            </div>
             <div class="section-header home-shortcuts-heading"><h2>Shortcuts</h2></div>
             <div class="home-shortcuts-grid">
                 <button class="home-shortcut" onclick="startQuickFive()"><span class="shortcut-icon"><i class="fa-solid fa-bolt"></i></span><span><strong>Quick 5</strong><small>Five questions from across the available subjects.</small></span></button>
@@ -1506,24 +1582,6 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
 
     // ---------- Dashboard ----------
 
-    // Try-a-question panel on the home page
-    let tryAt = Math.floor(Math.random() * QUESTIONS.length);
-    function renderTry() {
-        const x = QUESTIONS.filter(i => !i.image)[tryAt % QUESTIONS.filter(i => !i.image).length];
-        $('trySheet').innerHTML = `<h2>${x.stem}</h2>
-            ${x.options.map((o, k) => `<button class="try-opt" data-k="${k}"><span class="option-letter">${'ABCDE'[k]}</span><span>${o}</span></button>`).join('')}
-            <p class="try-note" aria-live="polite"></p>
-            <div class="try-foot"><span>${SUBJECTS.find(s => s.id === x.subject).name}</span><button class="btn btn-outline btn-sm">Another question</button></div>`;
-        const opts = $('trySheet').querySelectorAll('.try-opt');
-        opts.forEach(b => b.onclick = () => {
-            const k = +b.dataset.k;
-            opts.forEach(o => o.disabled = true);
-            opts[x.answer].classList.add('correct');
-            if (k !== x.answer) b.classList.add('incorrect');
-            $('trySheet').querySelector('.try-note').textContent = (k === x.answer ? 'Correct. ' : 'Not quite. ') + x.explanation;
-        });
-        $('trySheet').querySelector('.try-foot button').onclick = () => { tryAt++; renderTry(); };
-    }
     let activeNotesCategory = 'all';
     let notesPdfDocument = null, notesPdfZoom = 1, notesPdfRenderToken = 0;
     let activeNotesId = '', notesMarks = {}, notesInkTool = 'none', notesInkColor = '#ffcf33', notesInkWidth = 4;
@@ -1812,7 +1870,6 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
         let streak = 0; const d = new Date();
         while (store.days.includes(d.toDateString())) { streak++; d.setDate(d.getDate() - 1); }
         $('statStreak').textContent = streak + (streak === 1 ? ' Day' : ' Days');
-        $('continueSessionBtn').classList.toggle('hidden', !store.last);
     }
 
     let activeCollege = COLLEGES[0].id;
@@ -1911,14 +1968,26 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
 
     function renderHomeSection() {
         const now = new Date();
-        const hour = now.getHours();
-        $('homeGreeting').textContent = hour < 12 ? 'GOOD MORNING' : hour < 17 ? 'GOOD AFTERNOON' : 'GOOD EVENING';
         const todayKey = now.toDateString();
-        const todayCount = store.dailyAttempts[todayKey] || 0;
-        const goal = 30;
-        $('todayGoalCount').textContent = todayCount;
-        $('todayGoalRing').style.setProperty('--goal-pct', Math.min(100, Math.round(todayCount / goal * 100)) + '%');
-        $('todayGoalRing').setAttribute('aria-label', `${todayCount} of ${goal} questions completed today`);
+        const fmtCount = n => n.toLocaleString();
+        // Current streak
+        let streak = 0; const checkDate = new Date(now);
+        while (store.days.includes(checkDate.toDateString())) { streak++; checkDate.setDate(checkDate.getDate() - 1); }
+        $('streakDays').textContent = streak;
+        $('streakHint').textContent = streak ? `${streak}-day streak — keep it going` : 'Practise today to start a streak';
+        // Question bank progress
+        const totalMcqs = MODULES.reduce((sum, module) => sum + module.subjects.reduce((count, subject) => count + subject.questions.length, 0), 0);
+        let bankDone = 0;
+        MODULES.forEach(module => module.subjects.forEach(subject => { bankDone += Math.min(store.progress[subject.id] || 0, subject.questions.length); }));
+        const bankPct = totalMcqs ? Math.round(bankDone / totalMcqs * 100) : 0;
+        $('bankDone').textContent = fmtCount(bankDone);
+        $('bankPct').textContent = bankPct + '%';
+        $('bankTotal').textContent = fmtCount(totalMcqs);
+        $('bankRing').style.setProperty('--pct', bankPct);
+        $('bankRing').setAttribute('aria-label', bankPct + '% of the question bank completed');
+        $('bankRingPct').textContent = bankPct + '%';
+        $('qsTotal').textContent = fmtCount(totalMcqs);
+        // Exam countdown + today's goal bar
         const examInput = $('examDateInput');
         examInput.value = store.examDate || '';
         examInput.onchange = () => { store.examDate = examInput.value; save(); renderHomeSection(); };
@@ -1926,33 +1995,72 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
             const examDate = new Date(store.examDate + 'T00:00:00');
             const todayDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
             const daysLeft = Math.round((examDate - todayDate) / 86400000);
-            $('daysToExamValue').textContent = daysLeft < 0 ? '—' : daysLeft.toString();
-            $('daysToExamHint').textContent = daysLeft < 0 ? 'Exam date passed' : daysLeft === 0 ? 'Your exam is today' : `${daysLeft === 1 ? 'day' : 'days'} remaining`;
+            $('examDays').textContent = daysLeft < 0 ? '\u2014' : String(daysLeft);
+            $('examDateText').textContent = daysLeft < 0 ? 'Exam date passed' : examDate.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
         } else {
-            $('daysToExamValue').textContent = '—';
-            $('daysToExamHint').textContent = 'Set your exam date';
+            $('examDays').textContent = '\u2014';
+            $('examDateText').textContent = 'Set your exam date';
         }
-        $('homeAccuracyValue').textContent = store.attempted ? Math.round(store.correct / store.attempted * 100) + '%' : '—';
-        $('homeAccuracyHint').textContent = store.attempted ? `${store.correct} correct of ${store.attempted} answered` : 'Answer a few questions to see this';
-        $('homeRevisitValue').textContent = store.bookmarks.length ? store.bookmarks.length : '—';
-        $('homeRevisitHint').textContent = store.bookmarks.length ? 'Bookmarked questions to review' : 'Nothing waiting';
-        $('reviewBookmarksBtn').classList.toggle('hidden', !store.bookmarks.length);
-        let streak = 0;
-        const checkDate = new Date(now);
-        while (store.days.includes(checkDate.toDateString())) { streak++; checkDate.setDate(checkDate.getDate() - 1); }
-        $('homeStreakText').textContent = streak ? `${streak}-day streak — keep it going` : 'Practise today to start a streak';
-        const totalMcqs = MODULES.reduce((sum, module) => sum + module.subjects.reduce((count, subject) => count + subject.questions.length, 0), 0);
-        const topicKeys = new Set(MODULES.flatMap(module => module.subjects.flatMap(subject => subject.questions.map(question => question.chapter || `${module.id}:${subject.id}`))));
-        const paperCount = ALL_COLLEGE_PAPERS.filter(paper => paper.real).length + ALL_SUBJECTS.filter(subject => /^kmu-\d{4}-block/.test(subject.id)).length;
-        $('homePlatformStats').innerHTML = [
-            ['fa-circle-question', totalMcqs.toLocaleString(), 'Practice questions'],
-            ['fa-layer-group', topicKeys.size.toLocaleString(), 'Study topics'],
-            ['fa-file-lines', paperCount.toLocaleString(), 'Past papers']
-        ].map(([icon, value, label]) => `<article class="home-platform-stat"><span><i class="fa-solid ${icon}"></i></span><div><strong>${value}</strong><small>${label}</small></div></article>`).join('');
+        const todayCount = store.dailyAttempts[todayKey] || 0;
+        const goalPct = Math.min(100, Math.round(todayCount / 30 * 100));
+        $('goalBar').style.width = goalPct + '%';
+        $('goalBar').parentElement.setAttribute('aria-label', `${todayCount} of 30 questions completed today`);
+        // Performance insights (accuracy ring)
+        const acc = store.attempted ? Math.round(store.correct / store.attempted * 100) : 0;
+        $('accPct').textContent = acc + '%';
+        $('accCount').textContent = `${fmtCount(store.attempted)} questions`;
+        $('accRing').style.setProperty('--pct', acc);
+        $('accRing').setAttribute('aria-label', `${acc}% accuracy across ${store.attempted} questions`);
+        // History — recent sessions (paused quiz first)
+        const recent = store.recentSubjects.map(item => ({ item, subject: ALL_SUBJECTS.find(subject => subject.id === item.id) })).filter(entry => entry.subject);
+        const active = store.activeQuiz && store.activeQuiz.ids && store.activeQuiz.ids.length ? store.activeQuiz : null;
+        const fmtStamp = ts => {
+            const d = new Date(ts);
+            return `${String(d.getDate()).padStart(2, '0')} ${d.toLocaleDateString('en-GB', { month: 'short' }).toUpperCase()}, ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+        };
+        const fmtDay = ts => new Date(ts).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+        let historyHtml = '';
+        if (active) {
+            const answered = Object.keys(active.answers || {}).length;
+            const pctA = active.ids.length ? Math.round(answered / active.ids.length * 100) : 0;
+            const activeLabel = active.ids.length > 1 ? 'Practice session' : (ALL_SUBJECTS.find(subject => subject.id === active.ids[0].split(':')[0])?.name || 'Practice session');
+            historyHtml += `<div class="dash-hist"><div class="dash-hist-top"><span class="dash-hist-time">${active.endedAt ? 'PAUSED' : 'IN PROGRESS'}</span><span class="dash-hist-count">${answered} / ${active.ids.length} questions</span></div><p class="dash-hist-title">${activeLabel}</p><div class="dash-hist-row"><div class="dash-bar"><div class="dash-bar-fill" style="width:${pctA}%"></div></div><button class="dash-link" type="button" data-history-resume>Resume <i class="fa-solid fa-arrow-right"></i></button></div></div>`;
+        }
+        historyHtml += recent.slice(0, active ? 3 : 4).map(({ item, subject }) => {
+            const total = subject.questions.length;
+            const done = Math.min(store.progress[subject.id] || 0, total);
+            const pct = total ? Math.round(done / total * 100) : 0;
+            return `<div class="dash-hist"><div class="dash-hist-top"><span class="dash-hist-time">${fmtStamp(item.updatedAt)}</span><span class="dash-hist-count">${done} / ${total} questions</span></div><p class="dash-hist-title">${subject.name} &bull; ${fmtDay(item.updatedAt)}</p><div class="dash-hist-row"><div class="dash-bar"><div class="dash-bar-fill" style="width:${pct}%"></div></div><button class="dash-link" type="button" data-history-subject="${subject.id}">Review <i class="fa-solid fa-arrow-right"></i></button></div></div>`;
+        }).join('');
+        if (!historyHtml) historyHtml = '<p class="dash-empty">No sessions yet \u2014 start your first quiz to see it here.</p>';
+        $('historyList').innerHTML = historyHtml;
+        $('historyList').querySelectorAll('[data-history-subject]').forEach(button => button.onclick = () => openConfigModal(button.dataset.historySubject));
+        const resumeBtn = $('historyList').querySelector('[data-history-resume]');
+        if (resumeBtn) resumeBtn.onclick = () => resumeActiveQuiz();
+        // Library — recently bookmarked questions
+        const seenTopics = new Set();
+        const libraryItems = [];
+        for (let i = store.bookmarks.length - 1; i >= 0 && libraryItems.length < 6; i--) {
+            const bookmarkId = store.bookmarks[i];
+            const sep = bookmarkId.lastIndexOf(':');
+            if (sep < 1) continue;
+            const subject = ALL_SUBJECTS.find(s => s.id === bookmarkId.slice(0, sep));
+            const question = subject && subject.questions[+bookmarkId.slice(sep + 1)];
+            if (!question) continue;
+            const topic = question.chapter || subject.name;
+            if (seenTopics.has(topic)) continue;
+            seenTopics.add(topic);
+            libraryItems.push({ topic, category: subject.name });
+        }
+        $('libraryList').innerHTML = libraryItems.length
+            ? libraryItems.map(item => `<button class="dash-lib" type="button" data-library-review><i class="fa-regular fa-bookmark"></i><span class="dash-lib-copy"><strong>${item.topic}</strong><small>${item.category}</small></span></button>`).join('')
+            : '<p class="dash-empty">Bookmark questions during a quiz and they will show up here.</p>';
+        $('libraryList').querySelectorAll('[data-library-review]').forEach(button => button.onclick = () => startBookmarksQuiz());
+        // Block cards
         const moduleIcons = { bA: 'fa-droplet', bB: 'fa-bone', bC: 'fa-heart-pulse' };
         $('homeBlockCards').innerHTML = MODULES.map(module => {
             const count = module.subjects.reduce((sum, subject) => sum + subject.questions.length, 0);
-            return `<button class="home-block-card" type="button" data-home-module="${module.id}"><span class="home-block-icon"><i class="fa-solid ${moduleIcons[module.id] || 'fa-book-open'}"></i></span><span><h3>${module.name}</h3><p>${module.subjects.length} subjects · ${count.toLocaleString()} questions</p></span><i class="fa-solid fa-arrow-right home-block-arrow"></i></button>`;
+            return `<button class="home-block-card" type="button" data-home-module="${module.id}"><span class="home-block-icon"><i class="fa-solid ${moduleIcons[module.id] || 'fa-book-open'}"></i></span><span><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span><i class="fa-solid fa-arrow-right home-block-arrow"></i></button>`;
         }).join('');
         $('homeBlockCards').querySelectorAll('[data-home-module]').forEach(button => button.onclick = () => {
             activeModule = button.dataset.homeModule;
@@ -1960,30 +2068,6 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
             $('subjectSearch').value = '';
             showView('subjects');
         });
-        $('weekGoal').innerHTML = Array.from({ length: 7 }, (_, index) => {
-            const day = new Date(now);
-            day.setDate(now.getDate() - (6 - index));
-            const key = day.toDateString();
-            const isToday = key === todayKey;
-            const done = (store.dailyAttempts[key] || 0) > 0 || store.days.includes(key);
-            const label = day.toLocaleDateString(undefined, { weekday: 'short' });
-            return `<div class="week-day ${done ? 'done' : ''} ${isToday ? 'today' : ''}" aria-label="${label}${isToday ? ', today' : ''}${done ? ', practiced' : ', no practice yet'}"><span class="week-dot">${done ? '<i class="fa-solid fa-check"></i>' : ''}</span><span>${label.slice(0, 1)}</span></div>`;
-        }).join('');
-        const recent = store.recentSubjects.map(item => ({ item, subject: ALL_SUBJECTS.find(subject => subject.id === item.id) })).filter(entry => entry.subject);
-        const active = store.activeQuiz && store.activeQuiz.ids && store.activeQuiz.ids.length ? store.activeQuiz : null;
-        const activeAnswered = active ? Object.keys(active.answers || {}).length : 0;
-        const activeLabel = active ? (active.ids.length > 1 ? 'Practice session' : (() => { const [sid] = active.ids[0].split(':'); return ALL_SUBJECTS.find(subject => subject.id === sid)?.name || 'Practice session'; })()) : '';
-        const activeCard = active ? `<article class="recent-card"><div class="recent-card-copy"><h3>${activeLabel}</h3><p class="recent-card-meta">${active.endedAt ? 'Paused quiz' : 'Quiz in progress'}</p><button class="recent-continue" type="button" onclick="resumeActiveQuiz()">Continue</button></div><div class="recent-ring" style="--recent-pct:${Math.round(activeAnswered / active.ids.length * 100)}%" role="img" aria-label="${activeAnswered} of ${active.ids.length} questions answered"><span>${activeAnswered}/${active.ids.length}</span></div></article>` : '';
-        $('recentGrid').innerHTML = activeCard + (recent.length ? recent.map(({ item, subject }) => {
-            const total = subject.questions.length;
-            const done = Math.min(store.progress[subject.id] || 0, total);
-            const age = Math.max(0, Date.now() - item.updatedAt);
-            const daysAgo = Math.floor(age / 86400000);
-            const when = daysAgo < 1 ? 'Today' : daysAgo === 1 ? '1 day ago' : daysAgo < 30 ? `${daysAgo} days ago` : `${Math.floor(daysAgo / 30)} month${Math.floor(daysAgo / 30) === 1 ? '' : 's'} ago`;
-            const pct = total ? Math.round(done / total * 100) : 0;
-            return `<article class="recent-card"><div class="recent-card-copy"><h3>${subject.name}</h3><p class="recent-card-meta">${when}</p><button class="recent-continue" type="button" data-resume-subject="${subject.id}">Continue</button></div><div class="recent-ring" style="--recent-pct:${pct}%" role="img" aria-label="${done} of ${total} questions completed"><span>${done}/${total}</span></div></article>`;
-        }).join('') : active ? '' : '<p class="recent-empty">Your recently practiced subjects will appear here.</p>');
-        $('recentGrid').querySelectorAll('[data-resume-subject]').forEach(button => button.onclick = () => openConfigModal(button.dataset.resumeSubject));
     }
 
     function renderDashboard() { renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
@@ -1992,6 +2076,7 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
     window.showView = function (v) {
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
+        document.body.classList.toggle('home-active', v === 'home');
         if (!['quiz', 'results'].includes(v)) { stopTimer(); renderDashboard(); }
         document.querySelectorAll('.side-link, .mobile-nav button').forEach(b => b.classList.toggle('active', b.dataset.view === v));
         if (window.innerWidth <= 768) { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); }
@@ -2367,7 +2452,6 @@ main>section:not(.hidden){animation:slide-up .4s cubic-bezier(.2,.7,.3,1)}
     window.addEventListener('popstate', () => {
         if (!$('quizView').classList.contains('hidden')) { persistActiveQuiz(); showView('home'); }
     });
-    renderTry();
     renderDashboard();
     if (!sb) hideSplash();
 })();
