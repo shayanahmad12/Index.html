@@ -1,4 +1,5 @@
-// KMU Block A, First Professional MBBS Annual Exam 2023: 120 solved MCQs with explanations.
+// KMU Block A, First Professional MBBS Annual Exam 2023: 120 solved MCQs.
+// Explanations give option-by-option notes and a key concept, from the KMU Block A Complete Guide 2023.
 const KMU_2023_A = [
   {
     "stem": "Which type of transport process is involved in the transport of glucose into skeletal muscle and adipose cells?",
@@ -10,7 +11,7 @@ const KMU_2023_A = [
       "Simple diffusion"
     ],
     "answer": 0,
-    "explanation": "Insulin-dependent GLUT-4 transporters move glucose into skeletal muscle and adipose tissue down its concentration gradient via facilitated diffusion.",
+    "explanation": "A) Correct: Insulin-regulated GLUT4 carriers move glucose down its concentration gradient into muscle and fat without spending ATP.\nB) Wrong: Osmosis is the movement of water across a semipermeable membrane.\nC) Wrong: Primary active transport directly hydrolyzes ATP to pump solutes uphill.\nD) Wrong: Secondary active transport (SGLT) occurs in intestinal and renal tubular epithelium, not muscle/adipose.\nE) Wrong: Simple diffusion requires no carrier; glucose is too large and polar to cross the lipid bilayer freely.\nKey concept: Muscle and adipose cells take up glucose via GLUT4 facilitated diffusion, stimulated by insulin.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -24,7 +25,7 @@ const KMU_2023_A = [
       "Nicotinic"
     ],
     "answer": 4,
-    "explanation": "All preganglionic autonomic fibers (sympathetic and parasympathetic) release acetylcholine onto nicotinic (NN) receptors on postganglionic neurons.",
+    "explanation": "A) Wrong: Alpha-1 receptors are adrenergic receptors on smooth muscle (vessels, iris radial muscle, sphincters).\nB) Wrong: Alpha-2 receptors are presynaptic adrenergic autoreceptors that inhibit norepinephrine release.\nC) Wrong: Beta-1 receptors are adrenergic receptors on the heart and renal JG cells.\nD) Wrong: Muscarinic receptors are cholinergic receptors on parasympathetic target organs (and sweat glands).\nE) Correct: Nicotinic (NN) cholinergic receptors mediate fast transmission in both sympathetic and parasympathetic ganglia.\nKey concept: Every preganglionic autonomic fiber releases ACh onto nicotinic (NN) receptors on the postganglionic neuron.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -38,7 +39,7 @@ const KMU_2023_A = [
       "Permeability"
     ],
     "answer": 4,
-    "explanation": "The Nernst equation uses only the ion's valence, temperature constant (−61 mV at 37 °C), and intracellular/extracellular concentrations. Permeability is used in the Goldman-Hodgkin-Katz equation.",
+    "explanation": "A) Wrong: Intracellular ion concentration is inside the log ratio.\nB) Wrong: Extracellular ion concentration is inside the log ratio.\nC) Wrong: The constant (−61 mV at 37°C for monovalent ions) is the prefactor of the Nernst equation.\nD) Wrong: The logarithm of the concentration gradient is central to the Nernst formula.\nE) Correct: Permeability is used in the Goldman–Hodgkin–Katz equation for total membrane potential, not in a single ion’s Nernst potential.\nKey concept: Nernst = single ion (concentration ratio only); Goldman = multiple ions (concentrations + permeabilities).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -52,7 +53,7 @@ const KMU_2023_A = [
       "Voltage-gated Na+ and K+ channels"
     ],
     "answer": 2,
-    "explanation": "By pumping out 3 Na+ for every 2 K+ pumped in, the Na+/K+-ATPase removes net solute from the cell, preventing osmotic swelling and lysis. Khyber Medical University — Block-A 2023 Solved MCQs Page 1 of 23",
+    "explanation": "A) Wrong: Na+-glucose cotransport absorbs glucose in gut/kidney.\nB) Wrong: Na+-Ca2+ exchanger regulates intracellular calcium, not primary cell volume.\nC) Correct: Pumping 3 Na+ out and 2 K+ in removes net solute particles, preventing osmotic water entry and cell swelling.\nD) Wrong: Aquaporins allow passive water flow; they do not prevent swelling on their own.\nE) Wrong: Voltage-gated channels generate action potentials, not resting cell volume control.\nKey concept: The Na+-K+ pump exports 3 positive ions for every 2 imported, keeping intracellular osmolarity balanced.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -66,7 +67,7 @@ const KMU_2023_A = [
       "Minimal stimulus produces minimal response"
     ],
     "answer": 0,
-    "explanation": "In a single excitable cell/fiber, any stimulus reaching threshold evokes a maximal action potential; stronger stimuli do not increase its amplitude.",
+    "explanation": "A) Correct: Once threshold is reached in a single nerve or muscle fiber, the action potential fires at full, fixed amplitude.\nB) Wrong: Applies to a single fiber, not “all neurons or no neuron.”\nC) Wrong: Stronger stimuli increase firing frequency, not action potential amplitude.\nD) Wrong: A whole nerve trunk contains many fibers with different thresholds, so it gives a graded compound response.\nE) Wrong: A subthreshold stimulus gives no action potential; a threshold stimulus gives a full one.\nKey concept: All-or-none applies to an individual excitable fiber’s action potential—never a whole nerve trunk.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -80,7 +81,7 @@ const KMU_2023_A = [
       "+90 mV"
     ],
     "answer": 2,
-    "explanation": "Fast voltage-gated Na+ activation gates open upon depolarization from resting potential (~−90 mV) and drive the spike up to +35 mV (note: inactivation begins near the peak).",
+    "explanation": "A) Wrong: +35 mV is the peak where inactivation gates close.\nB) Wrong: +35 mV to −90 mV is the repolarization phase.\nC) Correct (intended Guyton phrasing): Voltage-gated Na+ activation gates open abruptly as voltage rises from −90 mV past threshold toward +35 mV.\nD) Wrong: At −90 mV (rest), activation gates are closed.\nE) Wrong: +90 mV exceeds the normal action potential peak.\nKey concept: Resting = −90 mV (Na+ closed) → depolarizes past threshold → rapid Na+ opening → peak +35 mV.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -94,7 +95,7 @@ const KMU_2023_A = [
       "Size of K+ channels is greater"
     ],
     "answer": 0,
-    "explanation": "Although unhydrated K+ is larger than Na+, Na+ has a higher charge density and holds a larger hydration shell, making hydrated K+ smaller and more permeable through K+ leak channels.",
+    "explanation": "A) Correct: Although unhydrated Na+ is smaller, it attracts a larger water shell; hydrated K+ is smaller and passes more easily.\nB) Wrong: Charge alone does not explain selectivity between two +1 cations.\nC) Wrong: Larger unhydrated size does not make K+ faster through a pore.\nD) Wrong: Both K+ and Na+ are monovalent cations (+1).\nE) Wrong: Selectivity filters fit the exact dehydrated/hydrated geometry of K+, not simply a wider hole.\nKey concept: High charge density on tiny Na+ traps a bigger water coat, making hydrated Na+ bulkier than hydrated K+.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -108,7 +109,7 @@ const KMU_2023_A = [
       "Sphincter relaxation"
     ],
     "answer": 3,
-    "explanation": "Acute fear triggers sympathetic activation: pupil dilation (mydriasis), tachycardia, bronchodilation, decreased gut motility, and sphincter contraction.",
+    "explanation": "A) Wrong: Sympathetic surge increases heart rate.\nB) Wrong: Sympathetic surge increases respiratory rate.\nC) Wrong: Sympathetic surge decreases gut motility.\nD) Correct: Acute fear activates sympathetic fight-or-flight, causing pupillary dilation (mydriasis).\nE) Wrong: Sympathetic stimulation contracts sphincters rather than relaxing them.\nKey concept: Nightmare = sympathetic surge = dilated pupils, fast heart, fast breathing, paused gut.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -122,7 +123,7 @@ const KMU_2023_A = [
       "Lipoproteins"
     ],
     "answer": 3,
-    "explanation": "SER synthesizes phospholipids, cholesterol, and steroid hormones, and detoxifies drugs in hepatocytes. Khyber Medical University — Block-A 2023 Solved MCQs Page 2 of 23",
+    "explanation": "A) Wrong: Nucleic acids are synthesized in the nucleus and mitochondria.\nB) Wrong: Carbohydrates are mostly processed/modified in the Golgi (though SER handles glycogenolysis enzymes).\nC) Wrong: Proteins are synthesized on ribosomes and rough ER.\nD) Correct: Smooth ER synthesizes phospholipids, cholesterol, and steroid hormones.\nE) Wrong: Lipoprotein assembly combines lipids with apoproteins made on rough ER.\nKey concept: Rough ER = proteins; Smooth ER = lipids, steroids, and drug detoxification.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -136,7 +137,7 @@ const KMU_2023_A = [
       "None of the above"
     ],
     "answer": 1,
-    "explanation": "Longer fatty acid tails have greater surface area for hydrophobic van der Waals interactions, making the membrane tighter and less fluid.",
+    "explanation": "A) Wrong: Shorter chains increase fluidity.\nB) Correct: Longer chains have more van der Waals interactions between tails, packing tightly and reducing fluidity.\nC) Wrong: Chain length directly alters membrane packing.\nD) Wrong: Fatty acid tails are dynamic and mobile.\nE) Wrong: Option b is accurate.\nKey concept: Longer + saturated = stiffer membrane; shorter + unsaturated = more fluid membrane.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -150,7 +151,7 @@ const KMU_2023_A = [
       "Reticulocyte"
     ],
     "answer": 1,
-    "explanation": "Hemoglobin synthesis starts in the proerythroblast/basophil erythroblast and continues through the reticulocyte until reaching maximal concentration (~34%) in the mature erythrocyte.",
+    "explanation": "A) Wrong: Basophilic erythroblasts have abundant ribosomes (blue cytoplasm) and minimal hemoglobin.\nB) Correct: Mature erythrocytes accumulate hemoglobin up to ~34 g/dL (maximum concentration).\nC) Wrong: Polychromatophilic erythroblasts contain a mix of ribosomes and partial hemoglobin.\nD) Wrong: Proerythroblasts are the earliest precursor with negligible hemoglobin.\nE) Wrong: Reticulocytes still contain residual RNA and have not finished final compaction.\nKey concept: Hemoglobin steadily rises from proerythroblast to peak concentration in mature RBCs.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -164,7 +165,7 @@ const KMU_2023_A = [
       "36% (g/dL)"
     ],
     "answer": 3,
-    "explanation": "MCHC = (Hb ÷ Hct) × 100 = (17 ÷ 50) × 100 = 34 g/dL (34%).",
+    "explanation": "A) Wrong: 27 g/dL is low (hypochromic).\nB) Wrong: 29 g/dL is low.\nC) Wrong: 32 g/dL is the lower end of normal.\nD) Correct: MCHC = (Hb ÷ Hct) × 100 = (17 ÷ 50) × 100 = 34 g/dL (%).\nE) Wrong: 36 g/dL is slightly elevated (e.g., spherocytosis).\nKey concept: Normal MCHC is 32–36 g/dL; divide Hb by Hct (as a decimal).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -178,7 +179,7 @@ const KMU_2023_A = [
       "Thrombosthenin"
     ],
     "answer": 3,
-    "explanation": "Thromboxane A2 (TXA2) released by activated platelets causes both vasoconstriction and platelet aggregation.",
+    "explanation": "A) Wrong: Bradykinin is a potent vasodilator.\nB) Wrong: Histamine dilates arterioles and increases capillary permeability.\nC) Wrong: Prostacyclin (PGI2) is a vasodilator that inhibits platelet aggregation.\nD) Correct: Thromboxane A2 (TXA2) released by platelets causes local vasoconstriction and platelet aggregation.\nE) Wrong: Thrombosthenin is a contractile protein inside platelets for clot retraction.\nKey concept: TXA2 = constrict & clump; PGI2 = dilate & disperse.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -192,7 +193,7 @@ const KMU_2023_A = [
       "Factors IV, VIII, XI, XII"
     ],
     "answer": 2,
-    "explanation": "Remember \"1972\": Vitamin K is required for γ-carboxylation of Factors II, VII, IX, and X (plus Proteins C and S). Khyber Medical University — Block-A 2023 Solved MCQs Page 3 of 23",
+    "explanation": "A) Wrong: Factors I and XII are not vitamin K-dependent.\nB) Wrong: Factors I and XI are not vitamin K-dependent.\nC) Correct: Vitamin K is required for hepatic γ-carboxylation of Factors II, VII, IX, and X.\nD) Wrong: Factors III, VIII, XI, XII are not vitamin K-dependent.\nE) Wrong: Factor IV is calcium; VIII, XI, XII are not vitamin K-dependent. Memory trick: Vitamin K = 1972 (Factors 10, 9, 7, 2).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -206,7 +207,7 @@ const KMU_2023_A = [
       "von Willebrand factor"
     ],
     "answer": 1,
-    "explanation": "Prostacyclin (PGI2) produced by intact endothelial cells is a potent vasodilator and inhibitor of platelet aggregation.",
+    "explanation": "A) Wrong: ADP strongly promotes platelet aggregation.\nB) Correct: Endothelial prostacyclin (PGI2) raises platelet cAMP and inhibits aggregation.\nC) Wrong: Thrombin is a potent platelet activator.\nD) Wrong: Thromboxane A2 promotes aggregation.\nE) Wrong: vWF mediates platelet adhesion and bridging.\nKey concept: Healthy endothelium secretes PGI2 and NO to keep platelets from sticking needlessly.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -220,7 +221,7 @@ const KMU_2023_A = [
       "Thrombomodulin"
     ],
     "answer": 2,
-    "explanation": "Negatively charged platelet phospholipids (PF3) exposed on activated platelets promote coagulation by serving as a scaffold for clotting complexes.",
+    "explanation": "A) Wrong: Antithrombin III (OCR: “II”) inhibits thrombin and Factor Xa.\nB) Wrong: Heparin potentiates antithrombin III.\nC) Correct: Exposed platelet phospholipids (PF3) provide the negatively charged surface that promotes clotting.\nD) Wrong: TFPI blocks the extrinsic tissue factor pathway.\nE) Wrong: Thrombomodulin binds thrombin to activate Protein C (anticoagulant).\nKey concept: Activated platelets catalyze clot formation rather than preventing it.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -234,7 +235,7 @@ const KMU_2023_A = [
       "It stimulates heparin"
     ],
     "answer": 1,
-    "explanation": "Plasmin is a serine protease that cleaves cross-linked fibrin clots into soluble fibrin degradation products (fibrinolysis).",
+    "explanation": "A) Wrong: Antithrombin III acts as anti-thrombin.\nB) Correct: Plasmin is a proteolytic enzyme that breaks down fibrin clots (fibrinolysis).\nC) Wrong: Prostacyclin/NO inhibit platelets.\nD) Wrong: Citrate/oxalate remove calcium in vitro.\nE) Wrong: Plasmin does not stimulate heparin.\nKey concept: Plasminogen → (tPA) → Plasmin → dissolves fibrin into FDPs/D-dimers.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -248,7 +249,7 @@ const KMU_2023_A = [
       "Suppressor T lymphocytes"
     ],
     "answer": 0,
-    "explanation": "Endogenous intracellular antigens are displayed on MHC class I to activate CD8+ cytotoxic T cells.",
+    "explanation": "A) Correct: CD8+ cytotoxic T cells recognize endogenous peptides on MHC-I.\nB) Wrong: Dendritic cells are APCs that display MHC-I and MHC-II.\nC) Wrong: Helper T cells (CD4+) recognize MHC-II.\nD) Wrong: Macrophages are APCs.\nE) Wrong: Suppressor/regulatory T cells are typically CD4+.\nKey concept: Rule of 8: CD8 × MHC-1 = 8.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -262,7 +263,7 @@ const KMU_2023_A = [
       "Suppressor T cell is also called killer cell"
     ],
     "answer": 1,
-    "explanation": "Per Guyton & Hall, CD4+ helper T cells make up more than 75% (three-quarters) of the T-lymphocyte population. Khyber Medical University — Block-A 2023 Solved MCQs Page 4 of 23",
+    "explanation": "A) Wrong: Cytotoxic T cells are a smaller subset than helper T cells.\nB) Correct: Classic Guyton teaching states helper T cells make up >75% of all T lymphocytes.\nC) Wrong: Cytotoxic T cells, not helper T cells, are called killer cells.\nD) Wrong: Suppressor T cells are a minor population.\nE) Wrong: Cytotoxic T cells are killer cells.\nKey concept: Helper T cells are the most numerous T-cell subset and orchestrate immunity.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -276,7 +277,7 @@ const KMU_2023_A = [
       "Most antibodies contain at least two antigen-binding sites"
     ],
     "answer": 4,
-    "explanation": "Immunoglobulins are γ-globulins (~20% of plasma proteins); monomers (IgG, IgD, IgE) have 2 binding sites, dimeric IgA has 4, and pentameric IgM has 10.",
+    "explanation": "A) Wrong: Antibodies (γ-globulins) make up ~20% of plasma proteins, not 50%.\nB) Wrong: They belong to the globulin (gamma-globulin) fraction, not albumin.\nC) Wrong: Antigen-binding sites lie in the variable (Fab) portion.\nD) Wrong: IgM dominates the primary response; IgG dominates the secondary response.\nE) Correct: A basic Y-shaped antibody monomer (e.g., IgG) has two Fab antigen-binding sites.\nKey concept: Y-shaped monomer = 2 binding sites; IgA dimer = 4; IgM pentamer = 10.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -290,7 +291,7 @@ const KMU_2023_A = [
       "Rh antigens on other tissues also"
     ],
     "answer": 1,
-    "explanation": "Anti-A and anti-B IgM antibodies occur naturally without prior transfusion exposure, whereas Rh antibodies require sensitization.",
+    "explanation": "A) Wrong: A and B antigens are also expressed on endothelial cells and secretions (in secretors).\nB) Correct: Anti-A and anti-B IgM antibodies develop naturally in early infancy without prior transfusion.\nC) Wrong: A and B alleles are codominant Mendelian traits.\nD) Wrong: Rh antibodies (anti-D IgG) require sensitization/exposure; they are not natural.\nE) Wrong: Rh antigens are restricted to red blood cells.\nKey concept: ABO = natural IgM antibodies; Rh = acquired IgG antibodies after exposure.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -304,7 +305,7 @@ const KMU_2023_A = [
       "Chemotaxis"
     ],
     "answer": 1,
-    "explanation": "IL-2 acts as an autocrine/paracrine growth factor driving clonal expansion of activated helper and cytotoxic T lymphocytes.",
+    "explanation": "A) Wrong: MHC molecules bind and present antigens.\nB) Correct: IL-2 is the primary T-cell growth factor driving clonal expansion of helper T cells (also stimulates CD8+).\nC) Wrong: Cytotoxic T cells/NK cells kill virus-infected cells.\nD) Wrong: IL-7 supports early pre-B/pre-T development.\nE) Note: Option e also reflects IL-2 activity; b is the classic primary textbook emphasis.\nKey concept: IL-2 = T-cell growth factor (autocrine proliferation).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -318,7 +319,7 @@ const KMU_2023_A = [
       "Chemotaxis"
     ],
     "answer": 1,
-    "explanation": "Neutrophils and macrophages clear bacteria and necrotic debris from localized abscesses via phagocytosis.",
+    "explanation": "A) Wrong: Endocytosis is the broad term for cell uptake.\nB) Correct: Neutrophils and macrophages phagocytose bacteria and dead debris, clearing the boil.\nC) Wrong: Autolysis is self-digestion of dead cells.\nD) Wrong: Docking is vesicle attachment.\nE) Wrong: Chemotaxis attracts cells rather than clearing pus itself.\nKey concept: Phagocytosis cleans up acute suppurative lesions so healing can finish.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -332,7 +333,7 @@ const KMU_2023_A = [
       "Stretching of receptors"
     ],
     "answer": 0,
-    "explanation": "Increased vascular permeability causes protein-rich fluid exudation into the interstitial space, producing edema (swelling). Khyber Medical University — Block-A 2023 Solved MCQs Page 5 of 23",
+    "explanation": "A) Correct: Increased capillary permeability leaks protein-rich exudate into tissue spaces, causing swelling (tumor).\nB) Wrong: Heat radiation relates to warmth (calor).\nC) Wrong: Increased blood flow drives redness (rubor) and warmth.\nD) Wrong: Redness is a sign, not the mechanism of swelling.\nE) Wrong: Stretching receptors causes pain (dolor).\nKey concept: Cardinal signs: Rubor (blood flow), Calor (blood flow), Tumor (exudation), Dolor (mediators/stretch).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -346,7 +347,7 @@ const KMU_2023_A = [
       "Liver"
     ],
     "answer": 4,
-    "explanation": "The liver is the primary site of fetal erythropoiesis during the middle trimester.",
+    "explanation": "A) Wrong: Lymph nodes produce lymphocytes.\nB) Wrong: Spleen is a secondary/minor contributor compared to liver.\nC) Wrong: Yolk sac dominates the first trimester (embryonic weeks).\nD) Wrong: Bone marrow dominates the third trimester and postnatal life.\nE) Correct: Liver is the chief hematopoietic organ of the middle trimester.\nKey concept: Trimester 1 = yolk sac; Trimester 2 = liver; Trimester 3+ = bone marrow.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -360,7 +361,7 @@ const KMU_2023_A = [
       "Thrombocytopenic purpura"
     ],
     "answer": 1,
-    "explanation": "Absent factor VIII activity with isolated prolonged APTT and normal platelet count defines Hemophilia A.",
+    "explanation": "A) Wrong: DIC lowers platelets and prolongs both PT and aPTT.\nB) Correct: Isolated elevated aPTT + normal platelets + absent Factor VIII = Hemophilia A.\nC) Wrong: Leukemia presents with abnormal WBC blasts/cytopenias.\nD) Wrong: Lymphoma presents with lymphadenopathy.\nE) Wrong: Thrombocytopenic purpura has low platelets.\nKey concept: Normal platelets + high aPTT + zero Factor VIII = Hemophilia A.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -374,7 +375,7 @@ const KMU_2023_A = [
       "Hereditary spherocytosis"
     ],
     "answer": 1,
-    "explanation": "Pancytopenia (low Hb, low WBC, low platelets) with a very low reticulocyte count indicates bone marrow failure (aplastic anemia).",
+    "explanation": "A) Wrong: Blood-loss anemia elevates reticulocytes.\nB) Correct: Pancytopenia (low Hb, low WBC, very low platelets) + near-zero reticulocytes = marrow failure (aplastic anemia).\nC) Wrong: Sickle cell shows high reticulocytes and sickled cells.\nD) Wrong: Infectious mononucleosis presents with atypical lymphocytosis, not 0.1% retics and 14k platelets.\nE) Wrong: Hereditary spherocytosis has high reticulocytes (hemolysis).\nKey concept: Pancytopenia + low reticulocyte count = aplastic anemia.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -388,7 +389,7 @@ const KMU_2023_A = [
       "Father must be Rh-negative"
     ],
     "answer": 3,
-    "explanation": "For an Rh-negative mother to carry an Rh-positive fetus, the baby must inherit the Rh(D) allele from an Rh-positive father.",
+    "explanation": "A) Wrong: Occurs when an Rh-negative mother carries an Rh-positive fetus.\nB) Wrong: Prevented by anti-D immunoglobulin (RhoGAM), not a maternal blood transfusion.\nC) Wrong: Transfusing the baby treats severe anemia, not maternal sensitization.\nD) Correct: For an Rh-negative mother to have an Rh-positive baby, the father must be Rh-positive.\nE) Wrong: Two Rh-negative parents cannot produce an Rh-positive child.\nKey concept: Classic Rh incompatibility = Rh(−) mother + Rh(+) father → Rh(+) fetus.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -402,7 +403,7 @@ const KMU_2023_A = [
       "Thalassemia"
     ],
     "answer": 3,
-    "explanation": "Severe anemia with markedly elevated MCV (126 fL > 100 fL) is classic for megaloblastic anemia (B12/folate deficiency). Khyber Medical University — Block-A 2023 Solved MCQs Page 6 of 23",
+    "explanation": "A) Wrong: Hemophilia is a coagulation disorder.\nB) Wrong: Iron deficiency is microcytic (MCV < 80 fL).\nC) Wrong: Leukemia typically alters WBC count markedly.\nD) Correct: Very high MCV (126 fL) with severe anemia indicates megaloblastic anemia (B12 or folate deficiency).\nE) Wrong: Thalassemia is microcytic.\nKey concept: MCV > 110–120 fL strongly points to megaloblastic anemia.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -416,7 +417,7 @@ const KMU_2023_A = [
       "Somatic hypermutation"
     ],
     "answer": 3,
-    "explanation": "Self-tolerance prevents autoimmune attack against the body's own tissues.",
+    "explanation": "A) Wrong: Clonal selection picks antigen-specific clones to expand.\nB) Wrong: Not the standard term for self-unresponsiveness.\nC) Wrong: Expansion multiplies lymphocytes.\nD) Correct: Immune tolerance prevents autoimmunity by deleting or anergizing self-reactive clones.\nE) Wrong: Somatic hypermutation refines B-cell antibody affinity.\nKey concept: Central + peripheral tolerance protect your own tissues from immune attack.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -430,7 +431,7 @@ const KMU_2023_A = [
       "Leukemic reaction"
     ],
     "answer": 1,
-    "explanation": "Hypoxia-driven, EPO-mediated erythrocytosis is secondary polycythemia.",
+    "explanation": "A) Wrong: Primary polycythemia is autonomous marrow proliferation (polycythemia vera).\nB) Correct: Hypoxia elevates renal erythropoietin, causing secondary (physiological) polycythemia.\nC) Wrong: Polycythemia vera is a JAK2-mutant neoplasm with low EPO.\nD) Wrong: Leukemia is WBC malignancy.\nE) Wrong: Leukemic reaction is a benign WBC spike.\nKey concept: High EPO = secondary polycythemia; Low EPO = polycythemia vera.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -444,7 +445,7 @@ const KMU_2023_A = [
       "Eosinophils"
     ],
     "answer": 0,
-    "explanation": "Type IV hypersensitivity is strictly cell-mediated via sensitized T lymphocytes and macrophages (no antibodies involved).",
+    "explanation": "A) Correct: Type IV hypersensitivity is strictly cell-mediated by T lymphocytes (no antibodies).\nB) Wrong: NK cells are innate killers.\nC) Wrong: Dendritic cells present antigen initially.\nD) Wrong: B lymphocytes mediate antibody-dependent Types I–III.\nE) Wrong: Eosinophils act in Type I allergy/parasites.\nKey concept: Type IV = T cells (e.g., TB skin test/PPD, contact dermatitis).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -458,7 +459,7 @@ const KMU_2023_A = [
       "Smooth endoplasmic reticulum"
     ],
     "answer": 4,
-    "explanation": "Cytochrome P450 monooxygenases in hepatic smooth ER metabolize and detoxify drugs.",
+    "explanation": "A) Wrong: Golgi packages/modifies proteins.\nB) Wrong: Mitochondria make ATP.\nC) Wrong: Microtubules are cytoskeletal tracks.\nD) Wrong: Rough ER synthesizes proteins.\nE) Correct: Cytochrome P450 enzymes in hepatocyte smooth ER detoxify drugs.\nKey concept: Smooth ER = drug detox.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -472,7 +473,7 @@ const KMU_2023_A = [
       "Increase in unsaturated fatty acids in the membrane"
     ],
     "answer": 4,
-    "explanation": "Cis double bonds in unsaturated fatty acids introduce kinks that prevent tight packing, increasing membrane fluidity.",
+    "explanation": "A) Wrong: Glycolipids stabilize the outer leaflet.\nB) Wrong: Integral proteins restrict lipid motion.\nC) Wrong: Total phospholipid amount alone does not define fluidity.\nD) Wrong: Saturated fatty acids pack tightly and decrease fluidity.\nE) Correct: Cis double bonds create kinks in unsaturated tails, preventing tight packing and raising fluidity.\nKey concept: Kinks = space = fluidity.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -486,7 +487,7 @@ const KMU_2023_A = [
       "Small core proteins"
     ],
     "answer": 0,
-    "explanation": "Missing lysosomal hydrolases prevent GAG breakdown, causing toxic intracellular accumulation. Khyber Medical University — Block-A 2023 Solved MCQs Page 7 of 23",
+    "explanation": "A) Correct: Missing lysosomal hydrolases cause GAGs to accumulate inside cells.\nB) Wrong: Enzyme targeting defect causes I-cell disease.\nC) Wrong: Synthesis is not increased.\nD) Wrong: Proteolytic enzymes degrade proteins, not GAGs.\nE) Wrong: Core protein synthesis is normal.\nKey concept: Broken recycling enzyme → lysosomal storage disease.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -500,7 +501,7 @@ const KMU_2023_A = [
       "Penultimate carbon"
     ],
     "answer": 0,
-    "explanation": "Ring closure converts the carbonyl carbon into the anomeric carbon, generating α and β anomers.",
+    "explanation": "A) Correct: Cyclization creates the anomeric carbon (α or β).\nB) Wrong: Epimers differ at a pre-existing chiral carbon.\nC) Wrong: Non-specific term.\nD) Wrong: General term for any asymmetric carbon.\nE) Wrong: Penultimate carbon determines D/L configuration.\nKey concept: Anomeric carbon = C1 in aldoses, C2 in ketoses.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -514,7 +515,7 @@ const KMU_2023_A = [
       "Heparin"
     ],
     "answer": 2,
-    "explanation": "Keratan sulfate contains galactose and N-acetylglucosamine—it is the only GAG lacking a uronic acid.",
+    "explanation": "A) Wrong: Contains iduronic acid.\nB) Wrong: Contains glucuronic acid.\nC) Correct: Keratan sulfate contains galactose instead of uronic acid.\nD) Wrong: Contains glucuronic/iduronic acid.\nE) Wrong: Contains iduronic/glucuronic acid.\nKey concept: Only keratan sulfate lacks uronic acid (uses galactose + GlcNAc).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -528,7 +529,7 @@ const KMU_2023_A = [
       "2,4-dioxy pyrimidine"
     ],
     "answer": 0,
-    "explanation": "Guanine is a purine with an amino group at position 2 and a keto/oxy group at position 6.",
+    "explanation": "A) Correct: Purine ring with amino at C2 and oxy/keto at C6.\nB) Wrong: 6-aminopurine is adenine.\nC) Wrong: Cytosine.\nD) Wrong: Thymine.\nE) Wrong: Uracil.\nKey concept: Purines (A, G) = two rings.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -542,7 +543,7 @@ const KMU_2023_A = [
       "C5"
     ],
     "answer": 4,
-    "explanation": "Standard nucleotides have the phosphate group esterified to the 5′-carbon of the pentose sugar.",
+    "explanation": "A) Wrong: C1 binds the nitrogenous base (N-glycosidic bond).\nB) Wrong: C2 carries −OH (RNA) or −H (DNA).\nC) Wrong: C3 carries the free −OH for chain elongation.\nD) Wrong: C4 closes the ring.\nE) Correct: The 5′ phosphate ester attaches at carbon C5.\nKey concept: C1 = Base; C5 = Phosphate.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -556,7 +557,7 @@ const KMU_2023_A = [
       "snRNA"
     ],
     "answer": 1,
-    "explanation": "Triplet codons are encoded on mRNA and pair with tRNA anticodons during translation.",
+    "explanation": "A) Wrong: DNA has template triplets.\nB) Correct: Messenger RNA holds the 3-base codons translated into amino acids.\nC) Wrong: tRNA holds the anticodon.\nD) Wrong: rRNA builds ribosomes.\nE) Wrong: snRNA splices pre-mRNA.\nKey concept: Codons live on mRNA; anticodons live on tRNA.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -570,7 +571,7 @@ const KMU_2023_A = [
       "Solubility"
     ],
     "answer": 2,
-    "explanation": "Viscosity reflects internal friction opposing fluid flow (strongly influenced in blood by hematocrit). Khyber Medical University — Block-A 2023 Solved MCQs Page 8 of 23",
+    "explanation": "A) Wrong: Density is mass per unit volume.\nB) Wrong: Volume is occupied space.\nC) Correct: Viscosity is internal friction resisting flow (e.g., high hematocrit raises blood viscosity).\nD) Wrong: Surface tension is surface cohesion.\nE) Wrong: Solubility is max dissolved solute.\nKey concept: Polycythemia thickens blood → raises viscosity → strains heart.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -584,7 +585,7 @@ const KMU_2023_A = [
       "Supersaturated solution"
     ],
     "answer": 2,
-    "explanation": "A saturated solution holds the maximum equilibrium amount of dissolved solute at a given temperature.",
+    "explanation": "A) Wrong: Concentrated means relatively high solute, not necessarily at the limit.\nB) Wrong: Unsaturated can dissolve more solute.\nC) Correct: A saturated solution is in equilibrium with maximum dissolved solute.\nD) Wrong: Diluted has very little solute.\nE) Wrong: Supersaturated is an unstable state above equilibrium.\nKey concept: Saturated = full capacity at that temperature.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -598,7 +599,7 @@ const KMU_2023_A = [
       "Acetate/acetic acid"
     ],
     "answer": 0,
-    "explanation": "The HCO3 −/H2CO3 buffer system is the primary buffer of extracellular fluid.",
+    "explanation": "A) Correct: HCO3 −/H2CO3 dominates ECF/plasma buffering.\nB) Wrong: Phosphate buffer works mainly intracellularly and in urine.\nC) Wrong: Plasma proteins contribute secondarily.\nD) Wrong: Organic phosphates act inside cells.\nE) Wrong: Acetate is not a physiological human blood buffer.\nKey concept: ECF = bicarbonate buffer; ICF/urine = phosphate buffer.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -612,7 +613,7 @@ const KMU_2023_A = [
       "It is a polysaccharide"
     ],
     "answer": 2,
-    "explanation": "Both anomeric carbons are tied up in the α(1→2) glycosidic bond, leaving no free reducing group.",
+    "explanation": "A) Wrong: Maltose/lactose are reducing disaccharides.\nB) Wrong: Glucose and fructose are reducing monosaccharides.\nC) Correct: Both anomeric carbons are locked in the α1→β2 glycosidic bond.\nD) Wrong: It does exist in rings.\nE) Wrong: It is a disaccharide.\nKey concept: No free anomeric carbon = non-reducing sugar.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -626,7 +627,7 @@ const KMU_2023_A = [
       "Optical isomers"
     ],
     "answer": 1,
-    "explanation": "Epimers differ in stereochemistry at a single specific carbon (e.g., glucose & galactose at C-4).",
+    "explanation": "A) Wrong: Anomers differ specifically at the newly formed hemiacetal/hemiketal carbon.\nB) Correct: Epimers differ at exactly one chiral carbon (e.g., glucose & galactose at C4).\nC) Wrong: Enantiomers are complete mirror images (all chiral carbons reversed).\nD) Wrong: Diastereomers differ at one or more chiral carbons (broader).\nE) Wrong: Optical isomers is a general term.\nKey concept: One carbon difference = epimer.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -640,7 +641,7 @@ const KMU_2023_A = [
       "C2 and C6"
     ],
     "answer": 1,
-    "explanation": "Glucose cyclizes via hemiacetal formation between C-1 (aldehyde) and C-5 (hydroxyl).",
+    "explanation": "A) Wrong: C1–C4 forms a furanose ring.\nB) Correct: C1 aldehyde + C5 −OH forms the stable 6-membered pyranose ring.\nC) Wrong: Incorrect.\nD) Wrong: C2–C5 is fructofuranose.\nE) Wrong: Incorrect.\nKey concept: Glucopyranose = C1–C5.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -654,7 +655,7 @@ const KMU_2023_A = [
       "Two β and two δ"
     ],
     "answer": 3,
-    "explanation": "Normal adult HbA2 (~2.5% of total Hb) consists of α2δ2 chains. Khyber Medical University — Block-A 2023 Solved MCQs Page 9 of 23",
+    "explanation": "A) Wrong: α2β2 is HbA (HbA1).\nB) Wrong: α2γ2 is HbF.\nC) Wrong: Not a normal hemoglobin.\nD) Correct: HbA2 (~2–3% of adult Hb) is α2δ2.\nE) Wrong: Not a normal hemoglobin.\nKey concept: HbA = α2β2; HbA2 = α2δ2; HbF = α2γ2.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -668,7 +669,7 @@ const KMU_2023_A = [
       "Glutamine"
     ],
     "answer": 0,
-    "explanation": "Replacing polar glutamate with hydrophobic valine causes HbS polymerization under low oxygen.",
+    "explanation": "A) Correct: Glu6Val substitution creates sticky hydrophobic patches on deoxy-HbS.\nB) Wrong: Leucine is incorrect.\nC) Wrong: Lysine causes HbC disease.\nD) Wrong: Tyrosine is incorrect.\nE) Wrong: Glutamine is incorrect.\nKey concept: Glu6Val = HbS; Glu6Lys = HbC.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -682,7 +683,7 @@ const KMU_2023_A = [
       "Double bond"
     ],
     "answer": 0,
-    "explanation": "The phenolic hydroxyl group on the chromanol ring donates a hydrogen atom to neutralize lipid peroxyl free radicals.",
+    "explanation": "A) Correct: The chromanol ring (specifically its −OH group) donates H• to neutralize lipid free radicals.\nB) Wrong: Isoprenoid tail anchors vitamin E in lipid membranes.\nC) Wrong: Methyl groups tune reactivity slightly.\nD) Note: The phenolic −OH attached to the chromanol ring is the exact reactive site.\nE) Wrong: Not the primary free-radical scavenger group here.\nKey concept: Vitamin E protects polyunsaturated membrane lipids from peroxidation.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -696,7 +697,7 @@ const KMU_2023_A = [
       "Vinyl group"
     ],
     "answer": 0,
-    "explanation": "Conjugated double bonds in the porphyrin macrocycle absorb UV light and fluoresce bright red.",
+    "explanation": "A) Correct: Conjugated alternating double bonds absorb UV and emit red light.\nB) Wrong: Acetate side chains affect solubility.\nC) Wrong: Propionate side chains affect polarity.\nD) Wrong: Methyl groups are non-conjugated.\nE) Wrong: Vinyl groups play a minor role.\nKey concept: Conjugated tetrapyrrole rings glow red under UV light.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -710,7 +711,7 @@ const KMU_2023_A = [
       "Methylene bridges"
     ],
     "answer": 2,
-    "explanation": "Functional hemoglobin contains ferrous iron (Fe2+). Oxidized ferric iron (Fe3+) forms non-functional methemoglobin.",
+    "explanation": "A) Wrong: Protoporphyrin IX contains vinyl groups.\nB) Wrong: Protoporphyrin IX contains propionyl groups.\nC) Correct: Normal Hb contains ferrous (Fe2+) iron; ferric (Fe3+) forms methemoglobin.\nD) Wrong: Four pyrrole rings form the porphyrin core.\nE) Wrong: Methene/methylene bridges join pyrrole rings.\nKey concept: Only Fe2+ binds O2 reversibly.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -724,7 +725,7 @@ const KMU_2023_A = [
       "β-chains have decreased negative"
     ],
     "answer": 2,
-    "explanation": "Fetal γ-globin substitutes neutral serine for positively charged histidine (His143) present in adult β-globin, weakening electrostatic binding to negative 2,3-BPG. Khyber Medical University — Block-A 2023 Solved MCQs Page 10 of 23",
+    "explanation": "A) Wrong: More positive charges would bind BPG tighter.\nB) Wrong: Gamma chains replace His143(+) with neutral Ser143, not extra negative charges.\nC) Correct: Replacing positive His143 with uncharged Ser weakens ionic binding to negative 2,3-BPG.\nD) Wrong: HbF has γ chains, not β chains.\nE) Wrong: HbF has γ chains.\nKey concept: Weak BPG binding → left-shifted curve → fetus steals O2 from mom’s blood.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -738,7 +739,7 @@ const KMU_2023_A = [
       "Cu2+"
     ],
     "answer": 3,
-    "explanation": "Lead poisons both ALA dehydratase and ferrochelatase, causing microcytic anemia and basophilic stippling.",
+    "explanation": "A) Wrong: Magnesium does not inhibit ferrochelatase.\nB) Wrong: Cobalt is in vitamin B12.\nC) Wrong: Zinc is an activator of ALA dehydratase.\nD) Correct: Lead poisons both ALA dehydratase and ferrochelatase, causing microcytic anemia.\nE) Wrong: Copper is needed for iron mobilization.\nKey concept: Lead poisoning blocks heme synthesis → high ALA and protoporphyrin.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -752,7 +753,7 @@ const KMU_2023_A = [
       "Protoporphyrin IX"
     ],
     "answer": 2,
-    "explanation": "Four porphobilinogen units condense to form hydroxymethylbilane, which cyclizes into uroporphyrinogen III—the first cyclic tetrapyrrole.",
+    "explanation": "A) Wrong: Porphobilinogen is a single pyrrole ring (monopyrrole), not a porphyrin.\nB) Wrong: Protoporphyrinogen comes later.\nC) Correct: Uroporphyrinogen III is the first cyclic tetrapyrrole (porphyrinogen) formed in the pathway.\nD) Wrong: Coproporphyrinogen III follows uroporphyrinogen III.\nE) Wrong: Protoporphyrin IX is the final intermediate before iron insertion.\nKey concept: Pathway: ALA → PBG → Uroporphyrinogen III → Coproporphyrinogen III → Protoporphyrin IX → Heme.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -766,7 +767,7 @@ const KMU_2023_A = [
       "Two β and two δ"
     ],
     "answer": 3,
-    "explanation": "HbA (~97% of adult hemoglobin) is a tetramer of two α and two β globin subunits.",
+    "explanation": "A) Wrong: HbF.\nB) Wrong: HbA2.\nC) Wrong: Not normal adult Hb.\nD) Correct: HbA (~97% of adult Hb) is α2β2.\nE) Wrong: Not normal adult Hb.\nKey concept: Major adult hemoglobin = α2β2.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -780,7 +781,7 @@ const KMU_2023_A = [
       "Ferrochelatase"
     ],
     "answer": 0,
-    "explanation": "Deficiency of uroporphyrinogen decarboxylase causes accumulation of uroporphyrins in the skin, producing blistering photosensitivity.",
+    "explanation": "A) Correct: Deficient UROD causes uroporphyrin buildup → blistering cutaneous photosensitivity.\nB) Wrong: Congenital erythropoietic porphyria.\nC) Wrong: Hereditary coproporphyria.\nD) Wrong: Variegate porphyria.\nE) Wrong: Erythropoietic protoporphyria.\nKey concept: Most common porphyria = PCT (tea-colored urine + skin blisters).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -794,7 +795,7 @@ const KMU_2023_A = [
       "Thiamine"
     ],
     "answer": 0,
-    "explanation": "Meat contains B vitamins but virtually no vitamin C; diets lacking fresh fruits and vegetables lead to scurvy. Khyber Medical University — Block-A 2023 Solved MCQs Page 11 of 23",
+    "explanation": "A) Correct: Dried meat contains virtually zero vitamin C → risk of scurvy (bleeding gums, poor healing).\nB) Wrong: Meat is rich in vitamin B12 (cobalamin).\nC) Wrong: Pantothenic acid is widespread in meat.\nD) Wrong: Meat is rich in niacin (B3).\nE) Wrong: Meat supplies some thiamine.\nKey concept: Fresh fruits/vegetables = Vitamin C; Meat = Vitamin B12.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -808,7 +809,7 @@ const KMU_2023_A = [
       "Diagnostic for MMR, HBV, varicella"
     ],
     "answer": 2,
-    "explanation": "IgG does cross the placenta actively (via FcRn), making it the only immunoglobulin providing maternal passive immunity to the fetus.",
+    "explanation": "A) Wrong (true): IgG is the most abundant serum immunoglobulin (~75–80%).\nB) Wrong (true): IgG is a single Y-shaped monomer.\nC) Correct (false statement): IgG does actively cross the placenta via FcRn receptors.\nD) Wrong (true): IgG fixes complement.\nE) Wrong (true): IgG titers confirm immunity/past exposure to MMR, HBV, varicella.\nKey concept: IgG is the ONLY antibody that crosses the placenta.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -822,7 +823,7 @@ const KMU_2023_A = [
       "Questions previous work"
     ],
     "answer": 3,
-    "explanation": "A true research question cannot be answered simply by looking it up; it requires systematic empirical investigation.",
+    "explanation": "A) Wrong: Public curiosity alone does not make a research question.\nB) Wrong: Anyone can ask questions; method defines research.\nC) Wrong: Personal curiosity isn’t sufficient.\nD) Correct: A research question requires systematic investigation/data to answer.\nE) Wrong: Not limited to critiquing old papers.\nKey concept: Good research questions follow FINER criteria.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -836,7 +837,7 @@ const KMU_2023_A = [
       "Done in basic departments"
     ],
     "answer": 1,
-    "explanation": "Basic research expands fundamental scientific knowledge and lays the groundwork for future applied/clinical studies.",
+    "explanation": "A) Wrong: All research attempts to base findings on facts.\nB) Correct: Basic research builds core scientific principles on which applied research stands.\nC) Wrong: Not limited to existing medical knowledge.\nD) Wrong: Finding something new applies to all research.\nE) Wrong: Not restricted to basic-science departments.\nKey concept: Basic = foundation; Applied = clinical/practical use.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -850,7 +851,7 @@ const KMU_2023_A = [
       "Lack of topics"
     ],
     "answer": 2,
-    "explanation": "Inadequate funding and limited grant infrastructure are consistently cited as major barriers to health research in developing countries.",
+    "explanation": "A) Wrong: Implementation is downstream after completion.\nB) Wrong: Priority matters, though funding is the classic exam answer.\nC) Correct: Inadequate funding/grants is the most commonly cited primary hurdle.\nD) Wrong: Training is improving with workshops/mandates.\nE) Wrong: Pakistan has abundant clinical research topics.\nKey concept: Research output strongly tracks funding and protected time.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -864,7 +865,7 @@ const KMU_2023_A = [
       "Write a research proposal for approval of the project"
     ],
     "answer": 4,
-    "explanation": "A formal research proposal (synopsis) must be submitted for institutional/ethical review board approval prior to data collection. Khyber Medical University — Block-A 2023 Solved MCQs Page 12 of 23",
+    "explanation": "A) Wrong: Interest surveys are not required protocol steps.\nB) Wrong: Team building is optional/variable.\nC) Wrong: Funding requires an approved proposal first.\nD) Wrong: Papers are written after completing data analysis.\nE) Correct: An IRB/ethics-approved proposal must precede data collection.\nKey concept: Proposal & ethical approval always come before data collection.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -878,7 +879,7 @@ const KMU_2023_A = [
       "Minors"
     ],
     "answer": 0,
-    "explanation": "In life-threatening emergencies where the patient cannot consent and no surrogate is available, doctors may act immediately to save life.",
+    "explanation": "A) Correct: Life-threatening emergencies permit implied consent to save life/limb.\nB) Note: A competent patient may waive detailed disclosure.\nC) Note: Incompetent patients need surrogate consent.\nD) Note: Therapeutic privilege is narrow and rarely invoked.\nE) Note: Minors require parental/guardian permission + assent.\nKey concept: Emergency care never waits for written consent when delay risks life.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -892,7 +893,7 @@ const KMU_2023_A = [
       "Results"
     ],
     "answer": 2,
-    "explanation": "Proposals are written before conducting the study, so they contain objectives, literature review, and Materials & Methods—not results or conclusions.",
+    "explanation": "A) Wrong: Conclusion comes after results.\nB) Wrong: Discussion interprets finished data.\nC) Correct: Proposals describe the planned study design, sample, and methods.\nD) Wrong: Recommendations come at the end of a completed report.\nE) Wrong: Results do not exist yet in a proposal.\nKey concept: Proposals use future tense (will collect, will analyze).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -906,7 +907,7 @@ const KMU_2023_A = [
       "Instruments"
     ],
     "answer": 1,
-    "explanation": "Research methods outline the step-by-step procedures used to collect and evaluate data.",
+    "explanation": "A) Wrong: Equipment is materials/apparatus.\nB) Correct: Method outlines the step-by-step procedure used to conduct the study.\nC) Wrong: Subjects are the study population/sample.\nD) Wrong: Data analysis plan is the statistical section.\nE) Wrong: Instruments are questionnaires/scales.\nKey concept: Methods = how the study is actually carried out.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -920,7 +921,7 @@ const KMU_2023_A = [
       "Moral"
     ],
     "answer": 2,
-    "explanation": "Belief is trust, faith, or confidence placed in a person, idea, or thing.",
+    "explanation": "A) Wrong: Attitude is a favorable/unfavorable evaluation.\nB) Wrong: Behavior is observable action.\nC) Correct: Placing confidence/conviction in someone or something defines belief.\nD) Wrong: Ethics is moral reasoning.\nE) Wrong: Morals are personal standards of right and wrong.\nKey concept: Beliefs shape patient expectations and placebo/adherence responses.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -934,7 +935,7 @@ const KMU_2023_A = [
       "Local"
     ],
     "answer": 1,
-    "explanation": "Parenteral routes bypass the GI tract, most commonly via intravenous, intramuscular, or subcutaneous injections.",
+    "explanation": "A) Wrong: Oral is enteral.\nB) Correct: Parenteral routes (IV, IM, SC, ID) bypass the GI tract via injection.\nC) Wrong: Rectal is enteral.\nD) Wrong: Sublingual is enteral/mucosal.\nE) Wrong: Local/topical acts at the surface.\nKey concept: Parenteral = outside the gut (injections).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -945,10 +946,10 @@ const KMU_2023_A = [
       "Folic acid",
       "Iron dextran (parenteral)",
       "Ferrous sulphate",
-      "Vitamin B6 Khyber Medical University — Block-A 2023 Solved MCQs Page 13 of 23"
+      "Vitamin B6"
     ],
     "answer": 3,
-    "explanation": "Ferrous sulfate is the standard first-line oral iron salt for iron-deficiency anemia.",
+    "explanation": "A) Wrong: B12 treats pernicious/megaloblastic anemia.\nB) Wrong: Folic acid treats megaloblastic anemia.\nC) Wrong: Iron dextran is parenteral (IV/IM).\nD) Correct: Ferrous sulfate (Fe2+) is standard first-line oral iron therapy.\nE) Wrong: Vitamin B6 treats sideroblastic/isoniazid-related deficiency.\nKey concept: Oral iron = ferrous salts (better absorbed than ferric).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -962,7 +963,7 @@ const KMU_2023_A = [
       "RDW"
     ],
     "answer": 2,
-    "explanation": "MCV measures average RBC volume (normal 80–100 fL): <80 = microcytic, 80–100 = normocytic, >100 = macrocytic.",
+    "explanation": "A) Wrong: MCH measures average Hb mass per RBC.\nB) Wrong: MCHC measures Hb concentration (normo- vs hypochromic).\nC) Correct: MCV (80–100 fL normal) defines RBC size.\nD) Wrong: PIGA mutation causes PNH.\nE) Wrong: RDW measures size variation (anisocytosis).\nKey concept: MCV = size; MCHC = color/concentration.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -976,7 +977,7 @@ const KMU_2023_A = [
       "10.5"
     ],
     "answer": 1,
-    "explanation": "WBC/µL = (Cells × Dilution) ÷ (Volume counted) = (100 × 20) ÷ (8 × 0.1 mm3) = 2000 ÷ 0.8 = 2,500/µL = 2.5 × 109/L.",
+    "explanation": "A) Wrong: Off by a factor of 10.\nB) Correct: Volume per large square = 0.1 μL; 8 squares = 0.8 μL. (100 / 0.8) × 20 = 2,500 cells/μL = 2.5×109/L.\nC) Wrong: 5.0×109/L corresponds to counting only 4 squares (one side).\nD) Wrong: Too high.\nE) Wrong: Incorrect.\nKey concept: Always verify how many squares (4 vs 8) were counted in the hemocytometer.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -990,7 +991,7 @@ const KMU_2023_A = [
       "In saline"
     ],
     "answer": 2,
-    "explanation": "Frozen sections require fresh, unfixed tissue (never formalin) so it can be rapidly frozen and sectioned immediately in a cryostat.",
+    "explanation": "A) Wrong: Formalin hardens tissue and prevents proper rapid freezing/cryostat sectioning.\nB) Wrong: Formalin ruins frozen section quality.\nC) Correct: Send fresh, unfixed tissue immediately on dry/wet gauze or cold transport.\nD) Wrong: Carnoy’s is a chemical fixative.\nE) Wrong: Saline immersion is avoided (causes freezing artifacts/swelling).\nKey concept: Frozen section = fresh, unfixed specimen.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1004,7 +1005,7 @@ const KMU_2023_A = [
       "Metaplasia"
     ],
     "answer": 4,
-    "explanation": "Reversible replacement of one mature adult cell type (pseudostratified ciliated columnar) by another (stratified squamous) due to chronic irritation is metaplasia.",
+    "explanation": "A) Wrong: Anaplasia is complete loss of differentiation (malignancy).\nB) Wrong: Aplasia is failure of organ development.\nC) Wrong: Dysplasia is disordered, premalignant growth.\nD) Wrong: Hyperplasia is increased cell number.\nE) Correct: Reversible replacement of ciliated columnar epithelium by tougher stratified squamous epithelium is metaplasia.\nKey concept: Chronic irritation (smoke/acid) → metaplasia (survival adaptation).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1018,7 +1019,7 @@ const KMU_2023_A = [
       "Tuberculosis"
     ],
     "answer": 4,
-    "explanation": "Granulomas with central caseous necrosis are the histological hallmark of tuberculosis. Khyber Medical University — Block-A 2023 Solved MCQs Page 14 of 23",
+    "explanation": "A) Wrong: Cat-scratch disease causes stellate necrotizing granulomas.\nB) Wrong: Leprosy forms non-caseating granulomas.\nC) Wrong: Sarcoidosis forms tight non-caseating granulomas.\nD) Wrong: Syphilis forms gummas.\nE) Correct: TB classically forms cheese-like (caseating) necrotizing granulomas.\nKey concept: Caseating granuloma = think TB first.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1032,7 +1033,7 @@ const KMU_2023_A = [
       "Non-nucleated"
     ],
     "answer": 2,
-    "explanation": "Apoptosis features cell shrinkage, eosinophilic cytoplasm, and chromatin condensation (necrotic cells swell and rupture).",
+    "explanation": "A) Wrong: Apoptotic cytoplasm is intensely eosinophilic (pink), not basophilic.\nB) Wrong: Not typically binucleated.\nC) Correct: Cell shrinkage, chromatin condensation, and intact membrane blebs define apoptosis.\nD) Wrong: Swollen cells indicate necrosis/oncosis.\nE) Wrong: Fragments contain nuclear debris (apoptotic bodies).\nKey concept: Apoptosis = shrink, bleb, clean up (no inflammation).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1046,7 +1047,7 @@ const KMU_2023_A = [
       "5"
     ],
     "answer": 0,
-    "explanation": "Breaking any single link in the chain of infection (agent, reservoir, exit, transmission, entry, susceptible host) stops transmission.",
+    "explanation": "A) Correct: Breaking any single link stops transmission.\nB) Wrong: One broken link is enough.\nC) Wrong: Unnecessary.\nD) Wrong: Unnecessary.\nE) Wrong: Unnecessary.\nKey concept: A chain fails the moment one link breaks.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1060,7 +1061,7 @@ const KMU_2023_A = [
       "None of them"
     ],
     "answer": 1,
-    "explanation": "Live attenuated vaccines replicate weakly inside the host, inducing robust and long-lasting humoral and cellular immunity.",
+    "explanation": "A) Wrong: Inactivated vaccines induce mainly humoral immunity and need boosters.\nB) Correct: Weakened live microbes replicate mildly, eliciting strong humoral AND cellular immunity.\nC) Wrong: Subunit vaccines use purified antigens only.\nD) Wrong: Toxoids neutralize toxins only.\nE) Wrong: Option b is accurate.\nKey concept: Live attenuated = strongest, longest-lasting mimic of infection (avoid in pregnancy/immunocompromised).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1074,7 +1075,7 @@ const KMU_2023_A = [
       "Disease surveillance"
     ],
     "answer": 3,
-    "explanation": "The iceberg phenomenon illustrates the full biological spectrum—from subclinical/unapparent cases below the waterline to clinically obvious cases above.",
+    "explanation": "A) Wrong: Epidemiology is the broader study of distribution/determinants.\nB) Wrong: Epidemiological triad = host, agent, environment.\nC) Wrong: Natural history tracks progression over time.\nD) Correct: The visible tip = clinical cases; the submerged bulk = subclinical/undiagnosed cases.\nE) Wrong: Surveillance is ongoing monitoring.\nKey concept: Most cases of many diseases lie hidden beneath clinical detection.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1088,7 +1089,7 @@ const KMU_2023_A = [
       "Source of blood"
     ],
     "answer": 3,
-    "explanation": "Blood typing/DNA cannot reliably establish a person's race in forensic medicine. Khyber Medical University — Block-A 2023 Solved MCQs Page 15 of 23",
+    "explanation": "A) Wrong: Blood/DNA helps identify individuals.\nB) Wrong: Used in disputed maternity.\nC) Wrong: Used in disputed paternity.\nD) Correct: Routine blood grouping cannot definitively prove racial category.\nE) Wrong: Used to determine source/species of bloodstains.\nKey concept: Blood proves identity/parentage, not race.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1102,7 +1103,7 @@ const KMU_2023_A = [
       "Vault of skull"
     ],
     "answer": 0,
-    "explanation": "The clavicle ossifies primarily by intramembranous ossification (shaft) with secondary endochondral ossification at its sternal/acromial ends.",
+    "explanation": "A) Correct: Clavicle ossifies mainly intramembranously (shaft) with secondary endochondral growth cartilages at ends.\nB) Wrong: Sinuses are air cavities.\nC) Wrong: Metacarpals are purely endochondral.\nD) Wrong: Scapula is mainly endochondral.\nE) Wrong: Vault of skull is intramembranous.\nKey concept: Clavicle = first bone to start ossifying (mixed origin).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1116,7 +1117,7 @@ const KMU_2023_A = [
       "Saddle joint"
     ],
     "answer": 3,
-    "explanation": "The median atlantoaxial joint is a pivot synovial joint allowing head rotation.",
+    "explanation": "A) Wrong: Ball-and-socket is shoulder/hip.\nB) Wrong: Ellipsoid is wrist.\nC) Wrong: Hinge is elbow/knee.\nD) Correct: The dens of C2 pivots inside C1 ring allowing “no” head rotation.\nE) Wrong: Saddle is 1st CMC (thumb).\nKey concept: Atlanto-occipital = “yes”; Atlantoaxial = “no.”",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1130,7 +1131,7 @@ const KMU_2023_A = [
       "Synovial plane"
     ],
     "answer": 0,
-    "explanation": "Cranial sutures are immovable fibrous joints joined by dense fibrous connective tissue.",
+    "explanation": "A) Correct: Immovable fibrous synarthroses.\nB) Wrong: Primary cartilaginous is hyaline growth plate.\nC) Wrong: Secondary cartilaginous is symphysis.\nD) Wrong: Synovial ellipsoid is wrist.\nE) Wrong: Synovial plane is intercarpal/AC joint.\nKey concept: Skull sutures = fibrous joints.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1144,7 +1145,7 @@ const KMU_2023_A = [
       "Perimysium"
     ],
     "answer": 0,
-    "explanation": "Endomysium is the delicate reticular/connective tissue sheath surrounding each individual muscle fiber.",
+    "explanation": "A) Correct: Delicate reticular sheath around each individual fiber.\nB) Wrong: Endosteum lines bone marrow cavity.\nC) Wrong: Epimysium wraps whole muscle.\nD) Wrong: Perichondrium wraps cartilage.\nE) Wrong: Perimysium wraps fascicles.\nKey concept: Endomysium = single fiber.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1158,7 +1159,7 @@ const KMU_2023_A = [
       "Sympathetic"
     ],
     "answer": 0,
-    "explanation": "Spinal nerves carry both sensory (dorsal root) and motor (ventral root) fibers.",
+    "explanation": "A) Correct: Combines motor (ventral root) and sensory (dorsal root) plus autonomic fibers.\nB) Wrong: Contains sensory too.\nC) Wrong: Autonomic is only a component.\nD) Wrong: Contains motor too.\nE) Wrong: Sympathetic is only a component.\nKey concept: All 31 pairs of spinal nerves are mixed.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1172,7 +1173,7 @@ const KMU_2023_A = [
       "Typical long bone"
     ],
     "answer": 0,
-    "explanation": "Metacarpals, metatarsals, and phalanges are classified as miniature (short) long bones with only one epiphysis. Khyber Medical University — Block-A 2023 Solved MCQs Page 16 of 23",
+    "explanation": "A) Correct: Small long bone having only ONE epiphysis (head/base depending on digit).\nB) Wrong: Modified long bone is clavicle.\nC) Wrong: Sesamoid is patella.\nD) Wrong: Short bones are carpals/tarsals.\nE) Wrong: Typical long bones have two epiphyses.\nKey concept: Metacarpals, metatarsals, phalanges = miniature long bones.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1186,7 +1187,7 @@ const KMU_2023_A = [
       "Simple coiled tubular"
     ],
     "answer": 1,
-    "explanation": "Submucosal duodenal Brunner's glands are classically branched/compound tubular mucous glands.",
+    "explanation": "A) Wrong: Compound acinar is exocrine pancreas/parotid.\nB) Correct: Branched ducts + tubular alkaline mucus-secreting ends.\nC) Wrong: Compound tubulo-acinar is submandibular gland.\nD) Wrong: Simple branched tubular is stomach/uterus.\nE) Wrong: Simple coiled tubular is sweat gland.\nKey concept: Duodenal submucosa = Brunner’s glands (neutralize stomach acid).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1200,7 +1201,7 @@ const KMU_2023_A = [
       "Plasma cells"
     ],
     "answer": 4,
-    "explanation": "Plasma cells are wandering/transient cells derived from migrating B lymphocytes.",
+    "explanation": "A) Wrong: Adipocytes are fixed resident cells.\nB) Wrong: Fibroblasts are resident cells.\nC) Wrong: Fixed macrophages reside permanently.\nD) Wrong: Mesenchymal stem cells are resident.\nE) Correct: Plasma cells are transient/wandering immune cells entering CT during inflammation.\nKey concept: Wandering CT cells: plasma cells, neutrophils, eosinophils, lymphocytes.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1214,7 +1215,7 @@ const KMU_2023_A = [
       "Zonula adherens"
     ],
     "answer": 3,
-    "explanation": "Hemidesmosomes use integrins to anchor basal epithelial cells to laminin in the basement membrane.",
+    "explanation": "A) Wrong: Desmosomes use cadherins (desmoglein/desmocollin).\nB) Wrong: Fascia adherens uses cadherins.\nC) Wrong: Tight junctions use claudins/occludin.\nD) Correct: Hemidesmosomes anchor basal cells to the basement membrane via integrins.\nE) Wrong: Zonula adherens uses cadherins.\nKey concept: Cell–cell = cadherins; Cell–basement membrane = integrins.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1228,7 +1229,7 @@ const KMU_2023_A = [
       "Plasma cell"
     ],
     "answer": 1,
-    "explanation": "Fibroblasts produce collagen, elastin, reticular fibers, and ground substance of connective tissue.",
+    "explanation": "A) Wrong: Adipocytes store fat.\nB) Correct: Fibroblasts synthesize collagen, elastin, and ground substance.\nC) Wrong: Mast cells release histamine/heparin.\nD) Wrong: Myofibroblasts mainly contract wounds.\nE) Wrong: Plasma cells secrete antibodies.\nKey concept: Fibroblasts are the builders of connective tissue.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1242,7 +1243,7 @@ const KMU_2023_A = [
       "33–39 days"
     ],
     "answer": 2,
-    "explanation": "Cranial neuropore closes at day 25; caudal neuropore closes around days 27–28 (26–28 days).",
+    "explanation": "A) Wrong: Before neurulation.\nB) Wrong: Cranial neuropore closes around day 25.\nC) Correct: Caudal neuropore closes at days 26–28 (failure → spina bifida).\nD) Wrong: Too late.\nE) Wrong: Too late.\nKey concept: Cranial = day 25; Caudal = day 27–28.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1256,7 +1257,7 @@ const KMU_2023_A = [
       "Wall of yolk sac"
     ],
     "answer": 4,
-    "explanation": "PGCs originate in the epiblast, reside in the wall of the yolk sac, and migrate along the dorsal mesentery to the genital ridges. Khyber Medical University — Block-A 2023 Solved MCQs Page 17 of 23",
+    "explanation": "A) Wrong: Too general.\nB) Wrong: Intermediate mesoderm forms the genital ridge they migrate to.\nC) Wrong: Destination, not origin.\nD) Wrong: Incorrect.\nE) Correct: PGCs originate in the epiblast, move to the yolk sac wall (week 4), and migrate to gonadal ridges.\nKey concept: Yolk sac wall → dorsal mesentery → gonadal ridges.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1270,7 +1271,7 @@ const KMU_2023_A = [
       "Turner syndrome"
     ],
     "answer": 3,
-    "explanation": "Tall stature, gynecomastia, small testes, and infertility are classic features of Klinefelter syndrome.",
+    "explanation": "A) Wrong: Angelman presents with happy puppet/ataxia/seizures.\nB) Wrong: Down syndrome (trisomy 21) is short stature with distinctive facies.\nC) Wrong: Edwards (trisomy 18) is usually lethal in infancy.\nD) Correct: Extra X chromosome gives tall eunuchoid stature, small testes, and gynecomastia.\nE) Wrong: Turner syndrome (45,X) affects phenotypic females.\nKey concept: Tall boy + gynecomastia + hypogonadism = 47,XXY.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1284,7 +1285,7 @@ const KMU_2023_A = [
       "Velamentous insertion"
     ],
     "answer": 3,
-    "explanation": "Placenta previa occurs when the placenta implants in the lower uterine segment, partially or completely covering the internal cervical os.",
+    "explanation": "A) Wrong: Battledore = marginal cord insertion.\nB) Wrong: Accreta = abnormal invasion into myometrium.\nC) Wrong: Percreta = invasion through uterine serosa.\nD) Correct: Placenta covering/adjacent to the internal cervical os is placenta previa.\nE) Wrong: Velamentous = cord inserts in membranes.\nKey concept: Low-lying/covering placenta = previa.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1298,7 +1299,7 @@ const KMU_2023_A = [
       "10th day"
     ],
     "answer": 2,
-    "explanation": "The blastocyst hatches from the zona pellucida and begins implanting around day 6 (days 5–7) post- fertilization.",
+    "explanation": "A) Wrong: 2-cell/4-cell cleavage stage.\nB) Wrong: Morula stage.\nC) Correct: Blastocyst hatches and implants ~day 6 (5–7).\nD) Wrong: Mid-implantation completion.\nE) Wrong: Well after implantation started.\nKey concept: Blastocyst implants at day 6.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1312,7 +1313,7 @@ const KMU_2023_A = [
       "12–18 weeks"
     ],
     "answer": 1,
-    "explanation": "Weeks 3–8 constitute the embryonic period during which major organ systems differentiate (organogenesis).",
+    "explanation": "A) Wrong: Weeks 1–2 are pre-embryonic/bilaminar stages.\nB) Correct: Weeks 3–8 represent organogenesis (embryonic period proper).\nC) Wrong: Includes fetal start.\nD) Wrong: Week 9 to birth is the fetal period.\nE) Wrong: Fetal growth period.\nKey concept: Weeks 3–8 = organs form; Week 9+ = organs grow.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1326,7 +1327,7 @@ const KMU_2023_A = [
       "Zona pellucida"
     ],
     "answer": 1,
-    "explanation": "The cumulus oophorus is the mound of follicular cells anchoring the oocyte inside the mature Graafian follicle. Khyber Medical University — Block-A 2023 Solved MCQs Page 18 of 23",
+    "explanation": "A) Wrong: Surrounds the oocyte inside the follicle, not the whole ovary.\nB) Correct: Granulosa mound cradling the oocyte inside the mature antral follicle.\nC) Wrong: Male gonad.\nD) Wrong: Theca interna lies outside the granulosa layer.\nE) Wrong: Zona pellucida is the immediate glycoprotein shell; cumulus cells sit outside it.\nKey concept: Cumulus oophorus anchors the oocyte inside the follicular fluid.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1340,7 +1341,7 @@ const KMU_2023_A = [
       "Sarcoma"
     ],
     "answer": 3,
-    "explanation": "Pluripotent remnants of the primitive streak form sacrococcygeal teratomas containing tissues from all three germ layers.",
+    "explanation": "A) Wrong: Chordoma arises from notochord remnants.\nB) Wrong: Benign fibrous tumor.\nC) Wrong: Melanocyte malignancy.\nD) Correct: Persistent pluripotent primitive-streak cells form a sacrococcygeal teratoma.\nE) Wrong: Mesenchymal malignancy.\nKey concept: Primitive streak remnant = sacrococcygeal teratoma; Notochord remnant = chordoma.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1354,7 +1355,7 @@ const KMU_2023_A = [
       "Decidua parietalis"
     ],
     "answer": 0,
-    "explanation": "Chorion frondosum = fetal placenta; decidua basalis = maternal placenta.",
+    "explanation": "A) Correct: Villous chorion frondosum forms the fetal placenta.\nB) Wrong: Chorion laeve (OCR: “leave”) is smooth avillous chorion.\nC) Wrong: Decidua basalis is the maternal part.\nD) Wrong: Covers the embryo on the lumen side.\nE) Wrong: Lines the rest of the uterus.\nKey concept: Fetal = Chorion frondosum; Maternal = Decidua basalis.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1368,7 +1369,7 @@ const KMU_2023_A = [
       "Meiosis II anaphase"
     ],
     "answer": 3,
-    "explanation": "The secondary oocyte arrests at metaphase II until fertilization.",
+    "explanation": "A) Wrong: Prophase I arrest occurs from fetal life until ovulation.\nB) Wrong: Incorrect.\nC) Wrong: Transient.\nD) Correct: Arrested in metaphase II until fertilization.\nE) Wrong: Occurs after sperm entry.\nKey concept: Ovulated oocyte = metaphase II.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1382,7 +1383,7 @@ const KMU_2023_A = [
       "Heuser's (exocoelomic) membrane"
     ],
     "answer": 4,
-    "explanation": "Flattened hypoblast cells migrate to form Heuser's membrane, enclosing the primary yolk sac.",
+    "explanation": "A) Wrong: Amnion encloses amniotic fluid.\nB) Wrong: Epiblast forms the embryo proper.\nC) Wrong: Lines the chorionic cavity externally.\nD) Wrong: Outer fetal sac.\nE) Correct: Flattened cells from hypoblast form Heuser’s membrane lining the primary yolk sac.\nKey concept: Hypoblast → Heuser’s membrane → primary yolk sac.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1396,7 +1397,7 @@ const KMU_2023_A = [
       "Endoderm"
     ],
     "answer": 1,
-    "explanation": "Vasculogenesis forms vessels de novo from blood islands/angioblasts; angiogenesis sprouts new vessels from pre-existing ones.",
+    "explanation": "A) Wrong: De novo vessel formation from blood islands is vasculogenesis.\nB) Correct: Angiogenesis sprouts new vessels from pre-existing blood vessels.\nC) Wrong: Neural crest forms cranial/cardiac outflow elements.\nD) Wrong: Ectoderm does not form endothelium directly.\nE) Wrong: Endoderm lines gut/lung.\nKey concept: Vasculogenesis = from scratch; Angiogenesis = sprouting from old vessels.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1410,7 +1411,7 @@ const KMU_2023_A = [
       "Secretory activity"
     ],
     "answer": 2,
-    "explanation": "Microvilli dramatically expand apical surface area to maximize absorption (e.g., enterocytes, renal PCT). Khyber Medical University — Block-A 2023 Solved MCQs Page 19 of 23",
+    "explanation": "A) Wrong: Neurotransmission uses synapses/dendrites.\nB) Wrong: Fibroblasts make collagen.\nC) Correct: Microvilli dramatically expand surface area for absorption (e.g., gut brush border, renal PCT).\nD) Wrong: Endocrine cells make hormones.\nE) Wrong: Mainly absorptive rather than secretory.\nKey concept: Microvilli = absorption (non-motile); Cilia = movement (motile).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1424,7 +1425,7 @@ const KMU_2023_A = [
       "Myoblast"
     ],
     "answer": 3,
-    "explanation": "Neuroblasts derive from neuroectoderm; fibroblasts, osteoblasts, chondroblasts, and myoblasts derive from mesoderm/mesenchyme.",
+    "explanation": "A) Wrong: Mesodermal connective-tissue cell.\nB) Wrong: Mesodermal bone-forming cell.\nC) Wrong: Mesodermal cartilage-forming cell.\nD) Correct: Neuroblasts arise from neuroectoderm, not mesenchyme.\nE) Wrong: Myoblasts are mesodermal muscle precursors.\nKey concept: Mesenchyme = CT, bone, cartilage, muscle; Neuroectoderm = neurons.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1438,7 +1439,7 @@ const KMU_2023_A = [
       "Spermatid"
     ],
     "answer": 4,
-    "explanation": "Spermatids are post-meiosis II haploid (23 chromosomes, 1N DNA) gametes ready to undergo spermiogenesis.",
+    "explanation": "A) Note: First polar body is haploid (1n, 2c).\nB) Note: Secondary oocyte is haploid (1n, 2c).\nC) Wrong: Primary oocyte is diploid (2n, 4c).\nD) Wrong: Primary spermatocyte is diploid (2n, 4c).\nE) Correct: Spermatids are completely post-meiotic haploid (23 single-chromatid chromosomes).\nKey concept: Meiosis I halves chromosome number from 46 to 23.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1452,7 +1453,7 @@ const KMU_2023_A = [
       "Radiographic anatomy"
     ],
     "answer": 3,
-    "explanation": "Clinical/applied anatomy correlates anatomical structures directly with physical examination, pathology, and surgery.",
+    "explanation": "A) Wrong: Histology is microscopic anatomy.\nB) Wrong: Gross anatomy studies visible structures.\nC) Wrong: Embryology studies prenatal development.\nD) Correct: Applied/clinical anatomy links structure directly to bedside diagnosis and procedures.\nE) Wrong: Radiographic anatomy uses imaging (X-ray/CT/MRI).\nKey concept: Clinical anatomy makes textbook diagrams useful on patients.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1466,7 +1467,7 @@ const KMU_2023_A = [
       "Suture joint"
     ],
     "answer": 0,
-    "explanation": "Multiaxial ball-and-socket joints (shoulder, hip) permit movement in all three anatomical planes.",
+    "explanation": "A) Correct: Multiaxial motion in all three planes (e.g., shoulder, hip).\nB) Wrong: Condyloid is biaxial.\nC) Wrong: Hinge is uniaxial.\nD) Wrong: Plane allows only gliding.\nE) Wrong: Suture is immovable.\nKey concept: Greatest mobility = lowest intrinsic stability (shoulder).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1480,7 +1481,7 @@ const KMU_2023_A = [
       "Tubuloalveolar gland"
     ],
     "answer": 1,
-    "explanation": "Simple glands have a single unbranched duct; compound glands have a branching duct system.",
+    "explanation": "A) Wrong: Describes secretory end-piece shape (flask-like).\nB) Correct: Compound glands have repeatedly branched ducts.\nC) Wrong: Simple glands have a single unbranched duct.\nD) Wrong: Describes tube-shaped secretory portion.\nE) Wrong: Describes mixed end-piece shapes.\nKey concept: Simple = 1 duct; Compound = branched ducts.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1491,10 +1492,10 @@ const KMU_2023_A = [
       "Spermiogenesis",
       "Capacitation",
       "Acrosomal reaction",
-      "Cortical reaction Khyber Medical University — Block-A 2023 Solved MCQs Page 20 of 23"
+      "Cortical reaction"
     ],
     "answer": 1,
-    "explanation": "Spermiogenesis transforms round spermatids into flagellated spermatozoa (head, midpiece, tail).",
+    "explanation": "A) Wrong: Spermatogenesis is the entire process from spermatogonia to sperm.\nB) Correct: Spermiogenesis remodels round spermatids into head, acrosome, midpiece, and tail.\nC) Wrong: Capacitation happens in the female tract.\nD) Wrong: Acrosomal reaction releases enzymes at the egg.\nE) Wrong: Cortical reaction prevents polyspermy in the egg.\nKey concept: Spermatogenesis = full factory; Spermiogenesis = final shaping step.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1508,7 +1509,7 @@ const KMU_2023_A = [
       "None"
     ],
     "answer": 1,
-    "explanation": "A syndesmosis is a fibrous joint uniting two bones by an interosseous membrane or ligament.",
+    "explanation": "A) Wrong: Gomphosis is tooth-in-socket.\nB) Correct: A fibrous sheet/membrane uniting parallel shafts is a syndesmosis.\nC) Wrong: Synostosis is bony fusion.\nD) Wrong: Synchondrosis is hyaline cartilage.\nE) Wrong: Option b is exact.\nKey concept: Interosseous membranes = syndesmoses.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1522,7 +1523,7 @@ const KMU_2023_A = [
       "Mimetic"
     ],
     "answer": 0,
-    "explanation": "The acromial (middle) part of the deltoid has multiple internal tendinous septa, giving a multipennate architecture for high force.",
+    "explanation": "A) Correct: Acromial (middle) deltoid fibers are multipennate for maximum abduction force.\nB) Wrong: Bipennate describes rectus femoris.\nC) Wrong: Unipennate describes flexor pollicis longus.\nD) Wrong: Fusiform describes biceps brachii.\nE) Wrong: Mimetic describes facial expression muscles.\nKey concept: More pennation = more packed fibers = higher force.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1536,7 +1537,7 @@ const KMU_2023_A = [
       "Anteriorly"
     ],
     "answer": 3,
-    "explanation": "Inversion turns the sole medially (inward); eversion turns it laterally (outward).",
+    "explanation": "A) Wrong: Lateral facing is eversion.\nB) Wrong: Not backward.\nC) Wrong: Downward is neutral standing.\nD) Correct: Inversion turns the sole inward toward the midline (at the subtalar joint).\nE) Wrong: Not forward.\nKey concept: Inversion = sole In; Eversion = sole out.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1550,7 +1551,7 @@ const KMU_2023_A = [
       "Oblique"
     ],
     "answer": 2,
-    "explanation": "Any vertical plane parallel to the midline dividing the body into right and left sections is sagittal.",
+    "explanation": "A) Wrong: Transverse splits upper/lower.\nB) Wrong: Direction, not a plane.\nC) Correct: Sagittal plane splits right and left.\nD) Wrong: Frontal splits front/back.\nE) Wrong: Angled plane.\nKey concept: Midsagittal = equal right and left halves.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1564,7 +1565,7 @@ const KMU_2023_A = [
       "Simple columnar"
     ],
     "answer": 3,
-    "explanation": "Urothelium (transitional epithelium) stretches to accommodate urine storage and resists hypertonic urine. Khyber Medical University — Block-A 2023 Solved MCQs Page 21 of 23",
+    "explanation": "A) Wrong: Simple squamous lines vessels/alveoli.\nB) Wrong: Stratified squamous lines skin/esophagus.\nC) Wrong: Pseudostratified lines airways.\nD) Correct: Transitional epithelium (urothelium) stretches safely with urine volume.\nE) Wrong: Simple columnar lines GI tract.\nKey concept: Urothelium = stretch + urine barrier.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1578,7 +1579,7 @@ const KMU_2023_A = [
       "Simple cuboidal"
     ],
     "answer": 3,
-    "explanation": "Simple squamous epithelium lining blood/lymphatic vessels and heart chambers is called endothelium.",
+    "explanation": "A) Wrong: Transitional lines urinary tract.\nB) Wrong: Mesothelium lines serous body cavities.\nC) Wrong: Pseudostratified lines airways.\nD) Correct: Simple squamous epithelium lining heart/blood/lymph vessels is endothelium.\nE) Wrong: Simple cuboidal lines kidney tubules/glands.\nKey concept: Vessels = endothelium; Body cavities = mesothelium.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1592,7 +1593,7 @@ const KMU_2023_A = [
       "Killer cells"
     ],
     "answer": 2,
-    "explanation": "Myofibroblasts secrete matrix and express α-smooth muscle actin to contract healing wounds.",
+    "explanation": "A) Wrong: Macrophages are phagocytes.\nB) Wrong: Plasma cells make antibodies.\nC) Correct: Myofibroblasts secrete collagen AND contain actin/myosin to contract healing wounds.\nD) Wrong: Mast cells mediate allergy.\nE) Wrong: Killer cells are cytotoxic lymphocytes.\nKey concept: Myofibroblasts pull wound edges together.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1606,7 +1607,7 @@ const KMU_2023_A = [
       "Risorius"
     ],
     "answer": 1,
-    "explanation": "Rectus femoris is the classic bipennate muscle (flexor pollicis longus is unipennate).",
+    "explanation": "A) Wrong: Sartorius is parallel/strap-like.\nB) Correct: Rectus femoris fibers attach on both sides of a central tendon like a feather.\nC) Wrong: Flexor pollicis longus is unipennate.\nD) Wrong: Digastric has two bellies in series.\nE) Wrong: Risorius is a thin parallel facial muscle.\nKey concept: Bipennate = feather-shaped (rectus femoris).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1620,7 +1621,7 @@ const KMU_2023_A = [
       "Tonsil"
     ],
     "answer": 0,
-    "explanation": "The adrenal gland is an endocrine gland, not a lymphoid organ.",
+    "explanation": "A) Correct: Adrenal is an endocrine gland (catecholamines, cortisol, aldosterone).\nB) Wrong: Peyer’s patches are gut-associated lymphoid tissue (MALT).\nC) Wrong: Spleen is a secondary lymphoid organ.\nD) Wrong: Thymus is a primary lymphoid organ.\nE) Wrong: Tonsil is a secondary lymphoid organ.\nKey concept: Adrenal = endocrine, not lymphoid.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1634,7 +1635,7 @@ const KMU_2023_A = [
       "Trabecular sinus"
     ],
     "answer": 3,
-    "explanation": "Lymph flow path: afferent vessels → subcapsular sinus → trabecular sinuses → medullary sinuses → efferent vessel at hilum.",
+    "explanation": "A) Wrong: Medullary sinuses are near the exit/hilum.\nB) Wrong: Deep cortical/paracortical zone is downstream.\nC) Wrong: Not the initial entry space.\nD) Correct: Afferent vessels pierce the convex capsule straight into the subcapsular (marginal) sinus.\nE) Wrong: Trabecular (cortical) sinuses carry lymph inward from the subcapsular sinus.\nKey concept: Flow: Afferent → Subcapsular → Trabecular → Medullary → Efferent.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1648,7 +1649,7 @@ const KMU_2023_A = [
       "Tendon"
     ],
     "answer": 3,
-    "explanation": "Type III collagen reticular fibers form the supporting meshwork of lymph nodes, spleen, and bone marrow. Khyber Medical University — Block-A 2023 Solved MCQs Page 22 of 23",
+    "explanation": "A) Wrong: Aponeurosis is dense regular CT.\nB) Wrong: Basement membrane is specialized ECM (type IV collagen/laminin).\nD) Correct: Spleen red/white pulp uses a type III collagen reticular meshwork.\nE) Wrong: Tendon is dense regular CT.\nKey concept: Reticular CT (Type III collagen) forms the soft sponge of spleen, lymph nodes, and marrow.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1662,7 +1663,7 @@ const KMU_2023_A = [
       "Tonsil"
     ],
     "answer": 3,
-    "explanation": "Primary lymphoid organs are bone marrow and thymus; secondary are lymph nodes, spleen, and MALT (tonsils, Peyer's patches).",
+    "explanation": "A) Wrong: Kidney is renal/excretory.\nB) Wrong: Lymph node is secondary.\nC) Wrong: Spleen is secondary.\nD) Correct: Thymus (and bone marrow) are the two primary lymphoid organs.\nE) Wrong: Tonsil is secondary.\nKey concept: Primary = Bone marrow + Thymus.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1676,7 +1677,7 @@ const KMU_2023_A = [
       "Tubal tonsil"
     ],
     "answer": 3,
-    "explanation": "Palatine (and lingual) tonsils are covered by non-keratinized stratified squamous epithelium that dips into deep crypts. Khyber Medical University — Block-A 2023 Solved MCQs Page 23 of 23",
+    "explanation": "A) Wrong: Thymus has a connective-tissue capsule and Hassall’s corpuscles.\nB) Wrong: Lymph node has a dense capsule and subcapsular sinus.\nC) Wrong: Spleen has a mesothelial-covered capsule and red/white pulp.\nD) Correct: Palatine tonsils are lined by oral stratified squamous non-keratinized epithelium dipping into deep crypts.\nE) Wrong: Tubal/pharyngeal tonsils carry respiratory epithelium.\nKey concept: Tonsillar crypts + stratified squamous non-keratinized epithelium = palatine tonsil.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   }
