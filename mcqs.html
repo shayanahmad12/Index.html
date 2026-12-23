@@ -2449,9 +2449,9 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         showUser(data.user);
     };
     $('logoutBtn').onclick = async () => {
-        // Sign out, then leave the MCQ page for the welcome page
+        // Sign out, then leave the MCQ page for the home page
         if (sb) { try { await sb.auth.signOut(); } catch (_) { /* still leave even if sign-out fails */ } }
-        window.location.href = 'welcome.html';
+        window.location.href = 'index.html';
     };
     if (sb) {
         // Hide the form until we know whether this visitor is already signed in
