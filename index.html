@@ -134,6 +134,14 @@ button,input,select{font-family:inherit;color:inherit}
 .mock-justify{margin-top:.85rem;padding:.9rem 1rem;border:1px solid rgba(28,127,82,.3);border-radius:12px;background:rgba(28,127,82,.06)}
 .mock-justify strong{display:block;font:700 .88rem var(--body);color:var(--success);margin-bottom:.35rem}
 .mock-justify p{font-size:.84rem;line-height:1.55;color:var(--text-secondary)}
+.mock-justify .mj-label{font:700 .88rem var(--body);color:var(--primary)}
+.mock-justify .mj-answer{font-weight:600;font-size:.9rem;color:var(--text-primary);margin:.1rem 0 .55rem}
+.mock-justify .mj-head{font:700 .84rem var(--body);color:var(--text-primary);margin:.6rem 0 .1rem}
+.mock-justify .mj-head.mj-right{color:var(--success)}
+.mock-justify .mj-head.mj-wrong{color:var(--error)}
+.mock-justify .mj-head.mj-pearl{color:#7C3AED}
+.mock-justify .mj-line{margin-top:.3rem}
+.mock-justify b{color:var(--text-primary)}
 .mock-justify .explain-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:.7rem;padding:.45rem .95rem;border:1.4px solid var(--border-color);border-radius:99px;background:var(--bg-card);font:700 .8rem var(--body);color:var(--text-primary);cursor:pointer;transition:border-color .15s ease,color .15s ease}
 .mock-justify .explain-link:hover{border-color:var(--primary);color:var(--primary)}
 .mock-side{padding:1.05rem;display:flex;flex-direction:column;gap:.8rem;background:linear-gradient(180deg,rgba(14,107,98,.035),transparent 30%)}
@@ -382,8 +390,21 @@ button,input,select{font-family:inherit;color:inherit}
                                 </div>
 
                                 <div class="mock-justify">
-                                    <strong>Correct Answer Justification:</strong>
-                                    <p>Digoxin inhibits the Na⁺/K⁺-ATPase pump, raising intracellular Na⁺. The Na⁺/Ca²⁺ exchanger then works less, so intracellular Ca²⁺ rises and cardiac contractility increases — the positive inotropic effect used in heart failure.</p>
+                                    <div class="mj-label">Answer:</div>
+                                    <div class="mj-answer">Inhibits the Na⁺/K⁺-ATPase pump</div>
+                                    <div class="mj-label">Explanation:</div>
+                                    <div class="mj-head">Key Point:</div>
+                                    <p>Digoxin inhibits the Na⁺/K⁺-ATPase pump, raising intracellular Na⁺ inside cardiac myocytes.</p>
+                                    <div class="mj-head">Core Concept:</div>
+                                    <p>The Na⁺/Ca²⁺ exchanger then extrudes less Ca²⁺, so intracellular Ca²⁺ rises and contractility increases — the positive inotropic effect used in heart failure.</p>
+                                    <div class="mj-head mj-right">Why Correct Answer is Right:</div>
+                                    <p>A. Inhibits the Na⁺/K⁺-ATPase pump: this is the defining mechanism of digoxin.</p>
+                                    <div class="mj-head mj-wrong">Why Other Options are Wrong:</div>
+                                    <p class="mj-line"><b>B. Activates the Na⁺/K⁺-ATPase pump:</b> the opposite — digoxin inhibits the pump.</p>
+                                    <p class="mj-line"><b>C. Blocks voltage-gated sodium channels:</b> that is the mechanism of class I antiarrhythmics, not digoxin.</p>
+                                    <p class="mj-line"><b>D. Inhibits angiotensin-converting enzyme:</b> that is the mechanism of ACE inhibitors.</p>
+                                    <div class="mj-head mj-pearl">Clinical Pearl:</div>
+                                    <p>Hypokalaemia (e.g. from diuretics) potentiates digoxin; toxicity classically causes yellow-green halos (xanthopsia).</p>
                                     <button class="explain-link" onclick="startTrial()">View Full Explanation <i class="fa-solid fa-arrow-right"></i></button>
                                 </div>
                             </div>

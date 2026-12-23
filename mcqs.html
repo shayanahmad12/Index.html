@@ -28,7 +28,7 @@
  --text-primary:#12262B;--text-secondary:#3F575C;--text-muted:#5C7176;--border-color:#D5E2DF;
  --primary:#0E6B62;--primary-hover:#0A534C;--primary-soft:rgba(14,107,98,.1);--on-primary:#fff;
  --success:#1C7F52;--success-soft:rgba(28,127,82,.12);--error:#BC3B37;--error-soft:rgba(188,59,55,.11);
- --warning:#8F5D0C;--warning-soft:rgba(233,162,59,.18);--marigold:#E9A23B;
+ --warning:#8F5D0C;--warning-soft:rgba(233,162,59,.18);--marigold:#E9A23B;--pearl:#7C3AED;
  --band:#0C3F3B;--band-text:#F1F8F6;--band-soft:#B4D3CD;
  --shadow-md:0 6px 20px rgba(12,63,59,.1);--shadow-lg:0 20px 48px rgba(4,30,28,.28);
  --radius-sm:10px;--radius-md:14px;--radius-lg:22px;
@@ -38,7 +38,7 @@
  --bg-main:#0D181A;--bg-card:#142326;--bg-hover:#1D3236;--bg-glass:rgba(13,24,26,.9);
  --text-primary:#EDF5F3;--text-secondary:#BDD0CC;--text-muted:#91A8A5;--border-color:#284246;
  --primary:#52C2B2;--primary-hover:#74D3C5;--primary-soft:rgba(82,194,178,.15);--on-primary:#06211E;
- --success:#58CB92;--error:#F28580;--warning:#F0B65A;--band:#0A332F;
+ --success:#58CB92;--error:#F28580;--warning:#F0B65A;--band:#0A332F;--pearl:#B79CF5;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:var(--body);background:var(--bg-main);color:var(--text-primary);line-height:1.6;min-height:100vh;padding-top:64px;padding-left:264px;transition:padding-left .2s}
@@ -357,9 +357,19 @@ body.collapsed .topbar{left:76px}
 .option-btn.eliminated{opacity:.45;text-decoration:line-through}
 .strike-btn{width:42px;flex-shrink:0;border-radius:var(--radius-sm);border:1px solid var(--border-color);background:none;color:var(--text-muted);cursor:pointer}
 .strike-btn:hover{color:var(--error);border-color:var(--error)}
-.explanation-box{margin-top:1.3rem;padding:1.1rem 1.2rem;border-radius:var(--radius-sm);background:var(--primary-soft)}
-.explanation-box h4{margin-bottom:.35rem}
-.explanation-box p{color:var(--text-secondary);max-width:70ch;white-space:pre-wrap}
+.explanation-box{margin-top:1.3rem;padding:1.15rem 1.25rem;border-radius:var(--radius-sm);background:var(--bg-card);border:1px solid var(--border-color);border-left:4px solid var(--primary)}
+.explanation-box h4{color:var(--primary);font-size:1.05rem;margin:.95rem 0 .1rem}
+.expl-answer-label{color:var(--primary);font-weight:700;font-size:1.02rem}
+.expl-answer-text{color:var(--text-primary);font-weight:600;font-size:1.05rem;margin-top:.1rem}
+.expl-body{max-width:74ch}
+.expl-head{font-weight:700;color:var(--text-primary);margin:.75rem 0 .12rem;font-size:.98rem}
+.expl-head.h-right{color:var(--success)}
+.expl-head.h-wrong{color:var(--error)}
+.expl-head.h-pearl{color:var(--pearl)}
+.explanation-box p{color:var(--text-secondary);margin:0;line-height:1.6}
+.expl-line{margin-top:.3rem}
+.expl-line b{color:var(--text-primary)}
+.expl-muted{color:var(--text-muted)}
 .quiz-footer{display:flex;justify-content:space-between;align-items:center;margin-top:1.6rem;gap:.75rem}
 .quiz-footer small{color:var(--text-muted)}
 .palette-card{padding:1.2rem;position:sticky;top:84px}
@@ -1109,8 +1119,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
                     <div class="options-list" id="optionsList"></div>
 
                     <div class="explanation-box hidden" id="explanationBox">
-                        <h4>Explanation</h4>
-                        <p id="explanationText"></p>
+                        <div id="explanationText"></div>
                     </div>
 
                     <div class="quiz-footer">
@@ -2217,6 +2226,64 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
     }
     function stopTimer() { clearInterval(timerId); timerId = null; }
 
+    const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    function splitSentences(t) {
+        let s = String(t).replace(/\s+/g, ' ').trim();
+        if (!s) return [];
+        const store = [];
+        const stash = m => (store.push(m), '\u0001' + (store.length - 1) + '\u0002');
+        s = s.replace(/\b(?:e\.g\.|i\.e\.)/gi, stash);
+        s = s.replace(/\b(?:dr|mr|mrs|ms|prof|vs|no|fig|approx|st|cf|ca)\./gi, stash);
+        s = s.replace(/(\d)\.(\d)/g, '$1\u0003$2');
+        return s.split(/(?<=[.!?])\s+(?=[A-Z0-9"'\u201c(\u0001])/)
+            .map(p => p.replace(/\u0001(\d+)\u0002/g, (m, i) => store[+i]).replace(/\u0003/g, '.').trim())
+            .filter(Boolean);
+    }
+    function buildExplanationHTML(qu) {
+        const L = 'ABCDE', opts = qu.options || [], ai = qu.answer;
+        const ansText = opts[ai] || '';
+        const expl = qu.explanation || '';
+        const raw = expl.replace(/\s+/g, ' ').trim();
+        let keyPoint = '', core = '', pearl = '', whyRight = '', wrongs = [];
+        const structured = /^[A-E]\) (?:Correct|Wrong|Flagged|Note)/m.test(expl) || /^Key concept:/mi.test(expl);
+        if (structured) {
+            const notes = {}; let keyConcept = '';
+            expl.split('\n').forEach(ln => {
+                ln = ln.trim(); if (!ln) return;
+                let m = ln.match(/^([A-E])\)\s*([^:]+):\s*(.*)$/);
+                if (m) { const i = L.indexOf(m[1]); if (i > -1) notes[i] = { kind: m[2].trim(), text: m[3].trim() }; return; }
+                m = ln.match(/^Key concept:\s*(.*)$/i);
+                if (m) keyConcept = m[1].trim();
+            });
+            const cn = notes[ai];
+            if (cn && cn.text) { keyPoint = cn.text; whyRight = `${L[ai]}. ${escHtml(ansText)}: ${escHtml(cn.text)}`; }
+            else whyRight = `${L[ai]}. ${escHtml(ansText)} is the correct answer.`;
+            const mt = keyConcept.match(/^(.*?)[\s\u2014-]*\(?\s*Memory trick:?\s*(.+)$/i);
+            if (mt) { keyConcept = mt[1].trim().replace(/[\s\u2014,-]+$/, ''); pearl = 'Memory trick: ' + mt[2].trim().replace(/\)\s*$/, ''); }
+            core = keyConcept;
+            wrongs = Object.keys(notes).map(Number).filter(i => i !== ai && opts[i]).sort((a, b) => a - b)
+                .map(i => ({ label: `${L[i]}. ${opts[i]}`, text: notes[i].text }));
+        } else if (raw && !/^The keyed answer is/i.test(raw)) {
+            const sents = splitSentences(raw);
+            keyPoint = sents[0] || raw;
+            core = sents.slice(1).join(' ');
+            whyRight = `${L[ai]}. ${escHtml(ansText)}: ${escHtml(raw)}`;
+        } else {
+            whyRight = `${L[ai]}. ${escHtml(ansText)} is the correct answer.`;
+        }
+        let h = `<div class="expl-answer-label">Answer:</div><div class="expl-answer-text">${escHtml(ansText)}</div>`;
+        h += `<h4>Explanation:</h4><div class="expl-body">`;
+        if (keyPoint) h += `<div class="expl-head">Key Point:</div><p>${escHtml(keyPoint)}</p>`;
+        if (core) h += `<div class="expl-head">Core Concept:</div><p>${escHtml(core)}</p>`;
+        h += `<div class="expl-head h-right">Why Correct Answer is Right:</div><p>${whyRight}</p>`;
+        if (wrongs.length) {
+            h += `<div class="expl-head h-wrong">Why Other Options are Wrong:</div>`;
+            wrongs.forEach(w => { h += `<p class="expl-line"><b>${escHtml(w.label)}:</b> ${escHtml(w.text)}</p>`; });
+        }
+        if (pearl) h += `<div class="expl-head h-pearl">Clinical Pearl:</div><p>${escHtml(pearl)}</p>`;
+        if (!keyPoint && !core && !wrongs.length && !pearl) h += `<p class="expl-muted">No further explanation is available for this question.</p>`;
+        return h + '</div>';
+    }
     function renderQuestion() {
         const qu = quiz.questions[quiz.current], i = quiz.current;
         const picked = quiz.answers[i], reveal = picked !== undefined && quiz.mode === 'tutor';
@@ -2245,7 +2312,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
             renderQuestion();
         });
         $('explanationBox').classList.toggle('hidden', !reveal);
-        $('explanationText').textContent = qu.explanation;
+        $('explanationText').innerHTML = buildExplanationHTML(qu);
         $('prevBtn').disabled = i === 0;
         $('nextBtn').innerHTML = i === quiz.questions.length - 1 ? 'Finish <i class="fa-solid fa-flag-checkered"></i>' : 'Next <i class="fa-solid fa-chevron-right"></i>';
         renderPalette();
