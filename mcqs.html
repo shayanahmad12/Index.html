@@ -949,9 +949,6 @@ body.home-active .topbar .search-bar i{color:#2456C8}
 .notif-pop p i{color:#0E9384;margin-top:.2rem}
 html[data-theme="dark"] .notif-pop{background:var(--bg-card);border-color:var(--border-color);color:var(--text-primary)}
 html[data-theme="dark"] .notif-pop p{color:var(--text-secondary);border-top-color:var(--border-color)}
-.profile-chip{display:flex;align-items:center;gap:.35rem;border:0;background:none;cursor:pointer;padding:0;border-radius:99px}
-.profile-chip img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2.5px solid #fff;box-shadow:0 8px 18px -8px rgba(10,37,78,.55);background:#D9EEFB}
-.profile-chip i{color:var(--d-navy,#0B2F6F);font-size:.8rem}
 .dash-row{gap:1.25rem;margin-bottom:1.25rem}
 .dash-row-top{grid-template-columns:1.38fr 1.02fr 1.08fr}
 .dash-row-bottom{grid-template-columns:1.08fr 1.12fr .98fr}
@@ -1071,7 +1068,7 @@ html[data-theme="dark"] .dash-link{background:var(--bg-card);color:var(--d-accen
  .dash-row-top,.dash-row-bottom{grid-template-columns:1fr}.dash-quick,.dash-library{grid-column:auto}
  .dash-card{padding:1.35rem 1.2rem}.dash-quick-meta{margin:1.3rem -1.2rem -1.35rem;padding:1rem 1.2rem}
  .dash-insights-body{gap:1rem}.dash-ring-lg{width:148px;height:148px;flex-basis:148px}
- .top-actions{gap:.35rem}.profile-chip img{width:40px;height:40px}
+ .top-actions{gap:.35rem}
  .notif-pop{right:-52px;width:min(290px,86vw)}
  body.home-active .topbar .search-bar input{font-size:.9rem}
 }
@@ -1406,10 +1403,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <p><i class="fa-solid fa-bookmark"></i><span>Bookmarked questions appear in your Library.</span></p>
                 </div>
             </div>
-            <button class="profile-chip" id="profileBtn" type="button" onclick="openAuth('login')" aria-label="Your profile">
-                <img src="assets/avatar-doctor.jpg" alt="" onerror="this.remove()">
-                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-            </button>
         </div>
     </header>
 
