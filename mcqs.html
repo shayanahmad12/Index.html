@@ -318,6 +318,78 @@ body.collapsed .topbar{left:76px}
 .book-card h4{margin:0 0 .15rem;font-size:1rem}
 .book-authors{margin:0 0 .35rem;font-size:.82rem;color:var(--text-muted);font-weight:700}
 .book-desc{margin:0;font-size:.88rem;color:var(--text-secondary);line-height:1.5}
+/* ---------- Books — Recommended MBBS Textbooks (reference design) ---------- */
+#booksView{--bk-navy:#0B2F6F;--bk-ink:#0E2A4A;--bk-muted:#486581}
+.bk-hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;border-radius:28px;padding:clamp(1.6rem,3.5vw,2.6rem) clamp(1rem,4vw,3rem) clamp(1.3rem,3vw,2rem);background:radial-gradient(ellipse at 90% 0%,rgba(82,194,178,.22),transparent 42%),linear-gradient(135deg,#E9F4FF 0%,#F4FBFF 48%,#E7F7F2 100%);border:1.5px solid #CFE6F7;box-shadow:0 22px 46px -30px rgba(13,84,140,.5);margin-bottom:2.6rem}
+html[data-theme="dark"] .bk-hero{background:linear-gradient(135deg,#0A2B33,#0D2231 55%,#0A3040);border-color:#1D4A5E}
+.bk-cross{position:absolute;background:rgba(47,143,247,.22);clip-path:polygon(36% 0,64% 0,64% 36%,100% 36%,100% 64%,64% 64%,64% 100%,36% 100%,36% 64%,0 64%,0 36%,36% 36%);z-index:0;pointer-events:none}
+.bk-cross.x1{top:22px;left:19%;width:30px;height:30px}.bk-cross.x2{top:34px;right:26%;width:38px;height:38px;background:rgba(37,181,174,.28)}
+.bk-cross.x3{bottom:38%;right:7%;width:30px;height:30px}.bk-cross.x4{bottom:14px;left:32%;width:20px;height:20px;background:rgba(37,181,174,.24)}
+.bk-hero-art-left{position:absolute;left:clamp(2px,2vw,26px);bottom:2px;width:clamp(120px,16vw,200px);z-index:0;pointer-events:none}
+.bk-stack{position:relative;width:118px;height:86px;margin:0 auto}
+.bk-stack i{position:absolute;left:0;width:118px;height:30px;border-radius:5px 10px 10px 5px;box-shadow:inset 8px 0 0 rgba(255,255,255,.22),0 10px 18px -10px rgba(11,47,111,.6)}
+.bk-stack i:nth-child(1){bottom:0;background:linear-gradient(90deg,#2F7BF6,#1749A6);transform:rotate(-2deg)}
+.bk-stack i:nth-child(2){bottom:26px;background:linear-gradient(90deg,#12325E,#0B2F6F);transform:rotate(1.5deg)}
+.bk-stack i:nth-child(3){bottom:52px;background:linear-gradient(90deg,#4FB3E8,#2F7BF6);transform:rotate(-3deg)}
+.bk-hero-art-left img{width:132px;margin:-16px auto 0;mix-blend-mode:multiply}
+html[data-theme="dark"] .bk-hero-art-left img{mix-blend-mode:normal;opacity:.85}
+.bk-hero-art-right{position:absolute;right:-8px;top:0;height:100%;width:clamp(110px,17vw,210px);object-fit:cover;opacity:.16;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.bk-hero-core{position:relative;z-index:1;max-width:680px;margin:0 auto}
+.bk-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.35rem;border-radius:99px;background:rgba(219,239,255,.85);border:1.5px solid #B9D9F8;color:var(--bk-navy);font:800 1.02rem var(--display);box-shadow:0 10px 22px -14px rgba(13,84,140,.55)}
+.bk-badge i{font-size:1.25rem}
+html[data-theme="dark"] .bk-badge{background:rgba(255,255,255,.08);border-color:rgba(160,220,255,.3);color:#DCEFFF}
+.bk-title{font-size:clamp(1.85rem,4.4vw,2.9rem);font-weight:800;letter-spacing:-.02em;line-height:1.08;color:var(--bk-navy);margin:1rem 0 .6rem}
+html[data-theme="dark"] .bk-title{color:#EAF6FF}
+.bk-title span{background:linear-gradient(95deg,#0B6FA4,#0E9384);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bk-sub{color:var(--bk-muted);font-size:clamp(.95rem,1.6vw,1.08rem)}
+html[data-theme="dark"] .bk-sub{color:#A9C6D6}
+.bk-ecg{display:block;width:min(430px,86%);height:28px;margin:1rem auto 0;overflow:visible}
+.bk-ecg path{fill:none;stroke:#12A3A0;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.bk-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.15rem;align-items:stretch}
+.bk-card{--bk-accent:#1749A6;--bk-accent2:#2F7BF6;--bk-tint:#EAF3FF;--bk-border:#A9CBF5;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.9rem 1rem 1.15rem;border:2px solid var(--bk-border);border-radius:24px;background:linear-gradient(180deg,var(--bk-tint),#fff 58%);box-shadow:0 18px 34px -24px rgba(13,60,110,.45);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease}
+.bk-card:hover{transform:translateY(-5px);box-shadow:0 26px 42px -24px rgba(13,60,110,.55)}
+html[data-theme="dark"] .bk-card{background:linear-gradient(180deg,var(--bk-tint),var(--bg-card) 62%)}
+.bk-card.bk-teal{--bk-accent:#0B6B62;--bk-accent2:#12A594;--bk-tint:#E6F7F2;--bk-border:#9ADBCB}
+.bk-card.bk-green{--bk-accent:#177245;--bk-accent2:#22A35C;--bk-tint:#EAF8EE;--bk-border:#A5DDB8}
+.bk-card.bk-purple{--bk-accent:#6D28C9;--bk-accent2:#9333EA;--bk-tint:#F4EDFE;--bk-border:#D3B8F7}
+.bk-num{position:absolute;top:-15px;left:50%;transform:translateX(-50%);width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(140deg,#123B8A,#0B2F6F);color:#fff;font:800 .95rem var(--display);border:2.5px solid #fff;box-shadow:0 8px 16px -6px rgba(11,47,111,.65);z-index:2}
+.bk-cover{position:relative;width:min(148px,82%);aspect-ratio:3/4.05;border-radius:5px 11px 11px 5px;padding:1rem .85rem .8rem 1.15rem;text-align:left;color:#fff;overflow:hidden;box-shadow:10px 16px 24px -14px rgba(8,30,60,.65),inset 0 0 0 1px rgba(255,255,255,.14);margin-bottom:1.05rem}
+.bk-cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:11px;background:linear-gradient(90deg,rgba(0,0,0,.38),rgba(255,255,255,.16) 55%,rgba(0,0,0,.12))}
+.bk-cover::after{content:"";position:absolute;right:0;top:0;bottom:0;width:4px;background:rgba(255,255,255,.35)}
+.bk-cover .bk-cov-author{font:700 .68rem var(--body);letter-spacing:.07em;text-transform:uppercase;opacity:.88;line-height:1.35}
+.bk-cover h4{font-size:1.04rem;line-height:1.22;letter-spacing:.01em;text-transform:uppercase;margin:.3rem 0}
+.bk-cover .bk-cov-icon{position:absolute;left:50%;bottom:2rem;transform:translateX(-50%);font-size:3rem;color:rgba(255,255,255,.92);filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.bk-cover .bk-cov-ed{position:absolute;right:.55rem;bottom:.5rem;background:rgba(0,0,0,.42);color:#fff;font:700 .6rem var(--body);padding:.22rem .5rem;border-radius:5px}
+.bk-cover.cov-anat{background:linear-gradient(165deg,#1D5FAF 0%,#123E7C 52%,#0C2A52 100%)}
+.bk-cover.cov-phys{background:radial-gradient(circle at 50% 78%,rgba(56,189,248,.55),transparent 46%),linear-gradient(165deg,#0B3D66,#061B3A 70%)}
+.bk-cover.cov-biochem{background:radial-gradient(circle at 72% 72%,rgba(96,165,250,.5),transparent 44%),linear-gradient(165deg,#1E3A8A,#0D1B3E 72%)}
+.bk-cover.cov-histo{background:linear-gradient(180deg,#241038 0 44%,#6D28C9 45%,#9333EA 100%)}
+.bk-cover.cov-histo::before{z-index:1}.bk-cover.cov-histo>*{position:relative;z-index:1}
+.bk-cover.cov-embryo{background:linear-gradient(165deg,#0F766E,#063F3B 72%)}
+.bk-card h3{font-size:1.18rem;line-height:1.25;color:var(--bk-navy);letter-spacing:-.01em}
+html[data-theme="dark"] .bk-card h3{color:var(--text-primary)}
+.bk-card h3 span{display:block;font-size:1.02rem;margin-top:.12rem}
+.bk-pill{display:inline-flex;align-items:center;gap:.5rem;margin:.85rem 0 1rem;padding:.5rem 1.05rem;border-radius:99px;background:var(--bk-tint);color:var(--bk-accent);font-weight:800;font-size:.9rem}
+html[data-theme="dark"] .bk-pill{background:rgba(255,255,255,.07)}
+.bk-checks{list-style:none;align-self:stretch;text-align:left;display:grid;gap:.55rem;margin:0 0 1.2rem;padding:0 .15rem}
+.bk-checks li{display:flex;gap:.55rem;align-items:flex-start;color:var(--bk-muted);font-size:.86rem;line-height:1.4}
+html[data-theme="dark"] .bk-checks li{color:var(--text-secondary)}
+.bk-checks i{color:#22A35C;font-size:1rem;margin-top:.12rem;flex-shrink:0}
+.bk-view{margin-top:auto;width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.78rem 1rem;border:0;border-radius:13px;background:linear-gradient(120deg,var(--bk-accent),var(--bk-accent2));color:#fff;font:700 .95rem var(--body);cursor:pointer;box-shadow:0 12px 22px -12px var(--bk-accent);transition:transform .16s ease,box-shadow .16s ease}
+.bk-view:hover{transform:translateY(-2px)}
+.bk-view i:last-child{transition:transform .16s ease}
+.bk-view:hover i:last-child{transform:translateX(3px)}
+.bk-foot{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.7rem 0;margin-top:1.8rem;padding:1.05rem 1.4rem;border:1.5px solid #CFE6F7;border-radius:20px;background:rgba(255,255,255,.86);box-shadow:0 14px 28px -24px rgba(13,84,140,.5)}
+html[data-theme="dark"] .bk-foot{background:var(--bg-card);border-color:var(--border-color)}
+.bk-foot span{display:inline-flex;align-items:center;gap:.6rem;font:800 1rem var(--display);color:var(--bk-navy)}
+html[data-theme="dark"] .bk-foot span{color:var(--text-primary)}
+.bk-foot span i{font-size:1.25rem}
+.bk-foot .f1 i{color:#123B8A}.bk-foot .f2 i{color:#E9A23B}.bk-foot .f3 i{color:#DC2626}
+.bk-foot .bk-sep{width:1.5px;height:26px;background:#C8DDF2;margin:0 1.6rem}
+html[data-theme="dark"] .bk-foot .bk-sep{background:var(--border-color)}
+@media(max-width:1200px){.bk-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.bk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bk-hero-art-left,.bk-hero-art-right{display:none}.bk-foot .bk-sep{display:none}.bk-foot{gap:.7rem 1.4rem}}
+@media(max-width:520px){.bk-grid{grid-template-columns:1fr}.bk-cover{width:min(168px,82%)}.bk-hero{border-radius:22px}}
 .module-tab:hover,.college-pill:hover{border-color:var(--primary);color:var(--primary)}
 .module-tab.active,.college-pill.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
 .tab-count{font-weight:400;font-size:.8rem;opacity:.8}
@@ -1666,157 +1738,114 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
 
         <!-- VIEW 6: BOOKS -->
         <section id="booksView" class="hidden">
-            <div class="section-header">
-                <h2>Books</h2>
-                <span style="font-size:0.88rem; color:var(--text-muted);">Recommended MBBS textbooks</span>
-            </div>
-
-            <div class="book-group">
-                <h3>Biochemistry</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Harper's Illustrated Biochemistry</h4>
-                            <p class="book-authors">Rodwell · Holtzapple · Botham</p>
-                            <p class="book-desc">The standard for metabolism and clinical biochemistry; mechanism-focused, exam-friendly chapters.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Lippincott's Illustrated Reviews: Biochemistry</h4>
-                            <p class="book-authors">Champe · Anderson</p>
-                            <p class="book-desc">Concise review-style text with strong illustrations; great for quick revision.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Satyanarayana's Biochemistry</h4>
-                            <p class="book-authors">Satyanarayana · Chakrapani</p>
-                            <p class="book-desc">Popular, student-friendly textbook with clinical cases and review questions.</p>
-                        </div>
-                    </div>
+            <div class="bk-hero">
+                <span class="bk-cross x1" aria-hidden="true"></span><span class="bk-cross x2" aria-hidden="true"></span>
+                <span class="bk-cross x3" aria-hidden="true"></span><span class="bk-cross x4" aria-hidden="true"></span>
+                <div class="bk-hero-art-left" aria-hidden="true">
+                    <div class="bk-stack"><i></i><i></i><i></i></div>
+                    <img src="assets/home/stethoscope.png" alt="" onerror="this.remove()">
+                </div>
+                <img class="bk-hero-art-right" src="assets/subjects/anatomy.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <div class="bk-hero-core">
+                    <span class="bk-badge"><i class="fa-solid fa-book-open"></i> Your Study Library</span>
+                    <h2 class="bk-title">Recommended <span>MBBS Textbooks</span></h2>
+                    <p class="bk-sub">Trusted resources for your MBBS journey &mdash; study smart, score higher!</p>
+                    <svg class="bk-ecg" viewBox="0 0 430 28" aria-hidden="true"><path d="M4 14 H168 l7 -1 6 -9 8 18 6 -12 5 4 H426"/></svg>
                 </div>
             </div>
 
-            <div class="book-group">
-                <h3>Physiology</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Guyton and Hall Textbook of Medical Physiology</h4>
-                            <p class="book-authors">Hall · Hall</p>
-                            <p class="book-desc">The classic depth reference for how the body works; ideal when you want the full explanation.</p>
-                        </div>
+            <div class="bk-grid" role="list" aria-label="Recommended MBBS textbooks">
+                <article class="bk-card ">
+                    <span class="bk-num" aria-hidden="true">1</span>
+                    <div class="bk-cover cov-anat" aria-hidden="true">
+                        <p class="bk-cov-author">Snell</p>
+                        <h4>Clinical Anatomy</h4>
+                        <i class="fa-solid fa-person bk-cov-icon"></i>
+                        <span class="bk-cov-ed">7th Edition</span>
                     </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Ganong's Review of Medical Physiology</h4>
-                            <p class="book-authors">Barrett · Barman · et al.</p>
-                            <p class="book-desc">Tighter review text; good for exam prep after Guyton.</p>
-                        </div>
+                    <h3>Anatomy<span>by Snell</span></h3>
+                    <span class="bk-pill"><i class="fa-solid fa-person"></i> Anatomy</span>
+                    <ul class="bk-checks">
+                            <li><i class="fa-solid fa-circle-check"></i>Detailed illustrations</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Clinical correlations</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Exam-focused content</li>
+                    </ul>
+                    <button class="bk-view" type="button" onclick="viewBookSubject('Anatomy')" aria-label="View Anatomy MCQs for Anatomy by Snell"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+                <article class="bk-card bk-teal">
+                    <span class="bk-num" aria-hidden="true">2</span>
+                    <div class="bk-cover cov-phys" aria-hidden="true">
+                        <p class="bk-cov-author">Guyton and Hall</p>
+                        <h4>Textbook of Medical Physiology</h4>
+                        <i class="fa-solid fa-heart-pulse bk-cov-icon"></i>
+                        <span class="bk-cov-ed">14th Edition</span>
                     </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Textbook of Medical Physiology</h4>
-                            <p class="book-authors">Sembulingam · Sembulingam · Nisha</p>
-                            <p class="book-desc">Straightforward, exam-oriented writing widely used in South Asian medical colleges.</p>
-                        </div>
+                    <h3>Physiology<span>by Guyton and Hall</span></h3>
+                    <span class="bk-pill"><i class="fa-solid fa-heart-pulse"></i> Physiology</span>
+                    <ul class="bk-checks">
+                            <li><i class="fa-solid fa-circle-check"></i>Clear concepts</li>
+                            <li><i class="fa-solid fa-circle-check"></i>High-yield points</li>
+                            <li><i class="fa-solid fa-circle-check"></i>MCQ focused</li>
+                    </ul>
+                    <button class="bk-view" type="button" onclick="viewBookSubject('Physiology')" aria-label="View Physiology MCQs for Physiology by Guyton and Hall"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+                <article class="bk-card bk-green">
+                    <span class="bk-num" aria-hidden="true">3</span>
+                    <div class="bk-cover cov-biochem" aria-hidden="true">
+                        <p class="bk-cov-author">Chatterjea</p>
+                        <h4>Human Biochemistry</h4>
+                        <i class="fa-solid fa-dna bk-cov-icon"></i>
+                        <span class="bk-cov-ed">10th Edition</span>
                     </div>
-                </div>
+                    <h3>Biochemistry<span>by Chatterjea</span></h3>
+                    <span class="bk-pill"><i class="fa-solid fa-flask"></i> Biochemistry</span>
+                    <ul class="bk-checks">
+                            <li><i class="fa-solid fa-circle-check"></i>Easy explanations</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Important diagrams</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Exam oriented</li>
+                    </ul>
+                    <button class="bk-view" type="button" onclick="viewBookSubject('Biochemistry')" aria-label="View Biochemistry MCQs for Biochemistry by Chatterjea"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+                <article class="bk-card bk-purple">
+                    <span class="bk-num" aria-hidden="true">4</span>
+                    <div class="bk-cover cov-histo" aria-hidden="true">
+                        <p class="bk-cov-author">Laiq Hussain</p>
+                        <h4>Histology</h4>
+                        <i class="fa-solid fa-microscope bk-cov-icon"></i>
+                        <span class="bk-cov-ed">7th Edition</span>
+                    </div>
+                    <h3>Histology<span>by Laiq Hussain</span></h3>
+                    <span class="bk-pill"><i class="fa-solid fa-microscope"></i> Histology</span>
+                    <ul class="bk-checks">
+                            <li><i class="fa-solid fa-circle-check"></i>High-quality images</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Concept clarity</li>
+                            <li><i class="fa-solid fa-circle-check"></i>MCQ friendly</li>
+                    </ul>
+                    <button class="bk-view" type="button" onclick="viewBookSubject('Histology')" aria-label="View Histology MCQs for Histology by Laiq Hussain"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+                <article class="bk-card bk-teal">
+                    <span class="bk-num" aria-hidden="true">5</span>
+                    <div class="bk-cover cov-embryo" aria-hidden="true">
+                        <p class="bk-cov-author">Langman&rsquo;s</p>
+                        <h4>Medical Embryology</h4>
+                        <i class="fa-solid fa-baby bk-cov-icon"></i>
+                        <span class="bk-cov-ed">14th Edition</span>
+                    </div>
+                    <h3>Embryology<span>by Langman</span></h3>
+                    <span class="bk-pill"><i class="fa-solid fa-baby"></i> Embryology</span>
+                    <ul class="bk-checks">
+                            <li><i class="fa-solid fa-circle-check"></i>Step-by-step approach</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Clinical relevance</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Exam oriented</li>
+                    </ul>
+                    <button class="bk-view" type="button" onclick="viewBookSubject('Embryology')" aria-label="View Embryology MCQs for Embryology by Langman"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
             </div>
 
-            <div class="book-group">
-                <h3>Anatomy</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Gray's Anatomy for Students</h4>
-                            <p class="book-authors">Drake · Vogl · Mitchell</p>
-                            <p class="book-desc">Student-focused anatomy with clinical correlates and clear illustrations.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Snell's Clinical Anatomy by Regions</h4>
-                            <p class="book-authors">Wineski</p>
-                            <p class="book-desc">Region-by-region clinical anatomy; strong for viva and clinical questions.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>BD Chaurasia's Human Anatomy (4 volumes)</h4>
-                            <p class="book-authors">B.D. Chaurasia</p>
-                            <p class="book-desc">Upper Limb &amp; Thorax, Abdomen &amp; Pelvis, Head &amp; Neck, Lower Limb — the South Asian student favourite.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Moore's Clinically Oriented Anatomy</h4>
-                            <p class="book-authors">Moore · Dalley · Agur</p>
-                            <p class="book-desc">Clinical scenarios tied to gross anatomy; excellent for boards-style questions.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="book-group">
-                <h3>Embryology</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Langman's Medical Embryology</h4>
-                            <p class="book-authors">Sadler</p>
-                            <p class="book-desc">The standard embryology text; clear staging and clinical correlates.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="book-group">
-                <h3>Histology</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Junqueira's Basic Histology</h4>
-                            <p class="book-authors">Mescher</p>
-                            <p class="book-desc">Core histology with superb micrographs and concise explanations.</p>
-                        </div>
-                    </div>
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Wheater's Functional Histology</h4>
-                            <p class="book-authors">Young · Heath</p>
-                            <p class="book-desc">Links histology structure to function; great figure legends.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="book-group">
-                <h3>Pathology (foundation)</h3>
-                <div class="book-grid">
-                    <div class="book-card">
-                        <i class="fa-solid fa-book"></i>
-                        <div>
-                            <h4>Robbins Basic Pathology</h4>
-                            <p class="book-authors">Kumar · Abbas · Aster</p>
-                            <p class="book-desc">The pathology backbone — start here before Block B clinical sciences.</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="bk-foot" aria-hidden="true">
+                <span class="f1"><i class="fa-solid fa-graduation-cap"></i> Study Smart</span><span class="bk-sep"></span>
+                <span class="f2"><i class="fa-solid fa-trophy"></i> Score Higher</span><span class="bk-sep"></span>
+                <span class="f3"><i class="fa-solid fa-bullseye"></i> Achieve Your Goals</span>
             </div>
         </section>
 
@@ -2931,6 +2960,12 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
     function renderDashboard() { renderSubjectBlocks(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
+    // "View Book" on a recommended textbook: jump to that subject's MCQs
+    window.viewBookSubject = function (subject) {
+        const input = $('subjectSearch');
+        input.value = subject;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+    };
     window.showView = function (v) {
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
