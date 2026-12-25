@@ -1138,6 +1138,9 @@ html[data-theme="dark"] .dash-link{background:var(--bg-card);color:var(--d-accen
 .msub-block-copy{min-width:0}
 .msub-block-copy h3{font:800 clamp(1.08rem,1.8vw,1.3rem)/1.25 var(--display);color:var(--text-primary);letter-spacing:-.01em}
 .msub-block-copy p{font-size:.85rem;font-weight:600;color:var(--text-muted)}
+.msub-block-art{margin-left:auto;height:96px;width:auto;max-width:190px;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 12px 14px rgba(15,42,74,.18));pointer-events:none;flex-shrink:0}
+html[data-theme="dark"] .msub-block-art{mix-blend-mode:normal;opacity:.92}
+@media(max-width:768px){.msub-block-art{height:70px;max-width:118px}}
 .msub-empty{display:flex;align-items:center;gap:.95rem;padding:1.5rem 1.4rem;border:1.6px dashed var(--border-color);border-radius:20px;background:var(--bg-card)}
 .msub-empty i{font-size:1.5rem;color:var(--primary);flex-shrink:0}
 .msub-empty strong{display:block;color:var(--text-primary);font-size:1rem}
@@ -2585,6 +2588,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
     };
     const MSUB_LABEL = { anatomy: 'Anatomy' };
     const MSUB_BLOCK_STYLE = { bA: '#2F7BF6', bB: '#8B5CF6', bC: '#F59E0B' };
+    const MSUB_BLOCK_ART = { bA: 'assets/home/block-a-blood.png', bB: 'assets/home/block-b-knee.png', bC: 'assets/home/block-c-lungs.png' };
 
     function startChapterQuiz(subjectId, chapterIndex) {
         const subject = ALL_SUBJECTS.find(item => item.id === subjectId);
@@ -2652,6 +2656,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                         <h3>${m.desc}</h3>
                         <p>${blockMeta}</p>
                     </div>
+                    ${MSUB_BLOCK_ART[m.id] ? `<img class="msub-block-art" src="${MSUB_BLOCK_ART[m.id]}" alt="" loading="lazy" onerror="this.remove()">` : ''}
                 </header>
                 ${subjects.length ? `<div class="msub-grid">${cards}</div>` : `<div class="msub-empty"><i class="fa-solid fa-flask" aria-hidden="true"></i><div><strong>No MCQ subjects yet</strong><span>${m.name} MCQs will appear here once they are added.</span></div></div>`}
             </section>`;
