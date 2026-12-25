@@ -2931,11 +2931,22 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             let done = 0;
             module.subjects.forEach(subject => { done += Math.min(store.progress[subject.id] || 0, subject.questions.length); });
             const pct = count ? Math.round(done / count * 100) : 0;
-            const art = moduleArt[module.id] || { cls: '', img: '', icon: 'fa-book-open' };
+            const art = moduleArt[module.id] || { cls: '', img: '', icon: 'fa-book-open', title: module.name };
             return `<button class="home-block-card ${art.cls}" type="button" data-home-module="${module.id}" aria-label="${module.name}: ${module.subjects.length} subjects, ${count.toLocaleString()} questions, ${pct}% practised">
-                <span class="hbc-copy"><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span>
-                <span class="hbc-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
-                <span class="hbc-bar" role="img" aria-label="${pct}% of this block practised"><span class="hbc-bar-fill" style="width:${pct}%"></span></span>
+                <img class="hbc-photo" src="${art.img}" alt="" loading="lazy" onerror="this.remove()">
+                <span class="hbc-main">
+                    <span class="hbc-badge">${module.name}</span>
+                    <span class="hbc-title">${art.title}</span>
+                    <span class="hbc-meta">
+                        <span><i class="fa-solid fa-book-open"></i> ${module.subjects.length} Subjects</span>
+                        <span><i class="fa-solid fa-circle-question"></i> ${count.toLocaleString()} MCQs</span>
+                    </span>
+                </span>
+                <span class="hbc-foot">
+                    <span class="hbc-bar" role="img" aria-label="${pct}% of this block practised"><span class="hbc-bar-fill" style="width:${pct}%"></span></span>
+                    <span class="hbc-pct">${pct}% Complete</span>
+                    <span class="hbc-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                </span>
             </button>`;
         }).join('');
         $('homeBlockCards').querySelectorAll('[data-home-module]').forEach(button => button.onclick = () => {
