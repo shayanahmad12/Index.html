@@ -2698,9 +2698,9 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         $('libraryList').querySelectorAll('[data-library-review]').forEach(button => button.onclick = () => startBookmarksQuiz());
         // Block cards
         const moduleArt = {
-            bA: { cls: 'hbc-a', img: 'assets/home/block-a-heart.png', icon: 'fa-droplet' },
-            bB: { cls: 'hbc-b', img: 'assets/home/block-b-ribs.png', icon: 'fa-bone' },
-            bC: { cls: 'hbc-c', img: 'assets/home/block-c-brain.png', icon: 'fa-heart-pulse' }
+            bA: { cls: 'hbc-a', img: 'assets/home/block-a-blood.png', icon: 'fa-droplet' },
+            bB: { cls: 'hbc-b', img: 'assets/home/block-b-knee.png', icon: 'fa-bone' },
+            bC: { cls: 'hbc-c', img: 'assets/home/block-c-lungs.png', icon: 'fa-heart-pulse' }
         };
         $('homeBlockCards').innerHTML = MODULES.map(module => {
             const count = module.subjects.reduce((sum, subject) => sum + subject.questions.length, 0);
