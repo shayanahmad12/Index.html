@@ -11,7 +11,7 @@ const KMU_BLOCK_B_MSK = {
         "Serine"
       ],
       "answer": 1,
-      "explanation": "Leucine and lysine are purely ketogenic; most other amino acids are glucogenic or mixed.",
+      "explanation": "A) Wrong: Alanine is glucogenic.\nB) Correct: Leucine and lysine are purely ketogenic.\nC) Wrong: Glycine is glucogenic.\nD) Wrong: Glutamate is glucogenic via alpha-ketoglutarate.\nE) Wrong: Serine is glucogenic.\nKey concept: Their carbon skeletons yield acetyl-CoA or acetoacetate. These cannot give a net gain of glucose. Memory trick: Both purely ketogenic amino acids start with L.",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -25,7 +25,7 @@ const KMU_BLOCK_B_MSK = {
         "Methionine"
       ],
       "answer": 1,
-      "explanation": "Proline is an imino acid often found in β-turns and collagen helices.",
+      "explanation": "A) Wrong: Alanine favours helices.\nB) Correct: Proline breaks alpha-helices.\nC) Wrong: Glutamate commonly occurs in helices.\nD) Wrong: Leucine is a good helix former.\nE) Wrong: Methionine also favours helices.\nKey concept: Its ring restricts rotation and its nitrogen lacks a free hydrogen in a peptide bond. This introduces a kink. Memory trick: Glycine also destabilizes helices because it is very flexible.",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -39,7 +39,7 @@ const KMU_BLOCK_B_MSK = {
         "Sulfhydryl groups"
       ],
       "answer": 1,
-      "explanation": "Peptide bonds have partial double-bond character, making them rigid and planar.",
+      "explanation": "A) Wrong: Two carboxyl groups do not form a peptide bond.\nB) Correct: A peptide bond links alpha-carboxyl to alpha-amino.\nC) Wrong: Side chains are not the backbone linkage.\nD) Wrong: Two amino groups do not form this bond.\nE) Wrong: Sulfhydryl groups form disulfide bonds.\nKey concept: It forms by condensation with loss of water. Resonance makes it planar and rigid. Memory trick: The trans configuration is usual.",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -1695,7 +1695,7 @@ const KMU_BLOCK_B_MSK = {
         "Multifidus"
       ],
       "answer": 1,
-      "explanation": "Latissimus dorsi forms the posterior axillary fold along with teres major.",
+      "explanation": "A) Wrong: Trapezius is supplied by the accessory nerve and moves the scapula.\nB) Correct: Latissimus dorsi adducts, extends and medially rotates the humerus.\nC) Wrong: Rhomboid minor retracts the scapula via the dorsal scapular nerve.\nD) Wrong: Splenius capitis moves the head and neck.\nE) Wrong: Multifidus stabilizes the vertebrae.\nKey concept: It runs from the lower back to the intertubercular groove. The thoracodorsal nerve supplies it, and weakness affects climbing and pull-ups. Memory trick: The thoracodorsal nerve is at risk in axillary dissection.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1709,7 +1709,7 @@ const KMU_BLOCK_B_MSK = {
         "Sympathetic chain"
       ],
       "answer": 1,
-      "explanation": "Posterior rami supply intrinsic back muscles and overlying dorsal skin segmentally.",
+      "explanation": "A) Wrong: Anterior rami supply limbs and anterolateral trunk.\nB) Correct: Intrinsic back muscles are supplied by dorsal rami.\nC) Wrong: CN XI supplies trapezius and sternocleidomastoid.\nD) Wrong: The brachial plexus supplies upper limb muscles.\nE) Wrong: The sympathetic chain is autonomic.\nKey concept: These muscles extend and rotate the spine. Supply is segmental. Memory trick: Superficial limb muscles of the back are mostly supplied by anterior rami.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1723,7 +1723,7 @@ const KMU_BLOCK_B_MSK = {
         "Posterior longitudinal ligament"
       ],
       "answer": 1,
-      "explanation": "Ligamentum flavum is rich in elastic fibers (giving it a yellowish color) and resists hyperflexion.",
+      "explanation": "A) Wrong: The anterior longitudinal ligament covers the front of the vertebral bodies.\nB) Correct: Ligamentum flavum is the elastic ligament between laminae.\nC) Wrong: The nuchal ligament lies in the neck.\nD) Wrong: The supraspinous ligament joins spinous process tips.\nE) Wrong: The posterior longitudinal ligament lies behind the vertebral bodies.\nKey concept: It helps restore the flexed spine. A needle gives a sudden loss of resistance on passing it. Memory trick: It is the last ligament pierced; dura and arachnoid come after.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1737,7 +1737,7 @@ const KMU_BLOCK_B_MSK = {
         "Brachial artery"
       ],
       "answer": 0,
-      "explanation": "The third part of the vertebral artery courses through the suboccipital triangle before entering the foramen magnum.",
+      "explanation": "A) Correct: The suboccipital triangle contains the vertebral artery and suboccipital nerve.\nB) Wrong: The internal carotid lies anterolaterally in the neck.\nC) Wrong: The phrenic nerve lies on scalenus anterior.\nD) Wrong: The accessory nerve is in the posterior triangle.\nE) Wrong: The brachial artery is in the arm.\nKey concept: Three muscles form its sides. The nerve is the C1 dorsal ramus and supplies them. Memory trick: The stem is loosely worded: these are contents, not a boundary.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1751,7 +1751,7 @@ const KMU_BLOCK_B_MSK = {
         "Pia and dura mater"
       ],
       "answer": 1,
-      "explanation": "Both rami carry mixed (motor + sensory) fibers; anterior rami form limb plexuses.",
+      "explanation": "A) Wrong: Neither ramus is purely sensory or purely motor.\nB) Correct: A spinal nerve divides into mixed anterior and posterior rami.\nC) Wrong: Roots join to form the nerve before it divides.\nD) Wrong: These are not divisions of a spinal nerve.\nE) Wrong: These are meninges.\nKey concept: The spinal nerve forms from dorsal and ventral roots. It splits just beyond the foramen. Memory trick: Roots are pure; rami are mixed.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     }
@@ -2119,7 +2119,7 @@ const KMU_BLOCK_B_MSK = {
         "Calmodulin"
       ],
       "answer": 1,
-      "explanation": "Ca2+ binding to troponin C causes a conformational shift moving tropomyosin off the myosin-binding sites on actin.",
+      "explanation": "A) Wrong: Tropomyosin covers the binding sites at rest but does not bind Ca2+.\nB) Correct: Troponin C is the Ca2+ sensor of skeletal muscle.\nC) Wrong: Troponin I is the inhibitory subunit that blocks actin-myosin interaction.\nD) Wrong: Troponin T anchors the troponin complex to tropomyosin.\nE) Wrong: Calmodulin is the Ca2+ sensor mainly of smooth muscle.\nKey concept: Ca2+ released from the SR binds troponin C on the thin filament. The troponin complex changes shape and moves tropomyosin off the myosin-binding sites, allowing cross-bridges to form. Memory trick: C = Calcium, I = Inhibitory, T = Tropomyosin.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2133,7 +2133,7 @@ const KMU_BLOCK_B_MSK = {
         "Depolarization of the T-tubule"
       ],
       "answer": 1,
-      "explanation": "ATP binding detaches myosin from actin; lack of ATP after death causes rigor mortis.",
+      "explanation": "A) Wrong: The power stroke accompanies release of Pi and ADP, not ATP binding.\nB) Correct: ATP binding detaches myosin from actin.\nC) Wrong: Ca2+ release from the SR is triggered by DHPR-RyR coupling.\nD) Wrong: The A-band keeps a constant length during contraction.\nE) Wrong: T-tubule depolarization is caused by the action potential.\nKey concept: A new ATP on the myosin head lowers its affinity for actin, breaking the rigor bond. ATP is then hydrolysed to re-cock the head for the next cycle. Memory trick: No ATP means no detachment, which produces rigor mortis.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2147,7 +2147,7 @@ const KMU_BLOCK_B_MSK = {
         "Break the Z-disc"
       ],
       "answer": 0,
-      "explanation": "Release of Pi triggers the power stroke pulling the thin filament toward the M-line.",
+      "explanation": "A) Correct: ATP hydrolysis cocks the myosin head.\nB) Wrong: Acetylcholine receptors close when ACh dissociates, not through myosin ATP hydrolysis.\nC) Wrong: Na+ is pumped by the membrane Na+-K+ ATPase.\nD) Wrong: Tropomyosin and troponin positions are controlled by Ca2+.\nE) Wrong: Z-discs are not broken during normal contraction.\nKey concept: Myosin ATPase splits ATP into ADP and Pi, which stay bound to the head. The released energy puts the head in a high-energy position ready to bind actin. Memory trick: Order: ATP binds (detach), hydrolysis (cock), attach, Pi release (power stroke).",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2161,7 +2161,7 @@ const KMU_BLOCK_B_MSK = {
         "H+-K+ ATPase"
       ],
       "answer": 1,
-      "explanation": "Once cytosolic Ca2+ drops, tropomyosin re-covers actin binding sites and the muscle relaxes.",
+      "explanation": "A) Wrong: Na+-K+ ATPase maintains Na+ and K+ gradients across the sarcolemma.\nB) Correct: SERCA pumps Ca2+ back into the SR to relax muscle.\nC) Wrong: The ryanodine receptor releases Ca2+ from the SR.\nD) Wrong: DHPR is the T-tubule voltage sensor.\nE) Wrong: H+-K+ ATPase is the gastric proton pump.\nKey concept: SERCA is an ATP-dependent pump in the SR membrane. As cytosolic Ca2+ falls, tropomyosin again covers the actin binding sites. Memory trick: Relaxation is active and needs ATP, just as contraction does.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2175,7 +2175,7 @@ const KMU_BLOCK_B_MSK = {
         "0.5 μm"
       ],
       "answer": 1,
-      "explanation": "At 2.0–2.2 μm, maximal cross-bridge formation is possible without thin filaments overlapping each other excessively.",
+      "explanation": "A) Wrong: At 1.0 um the sarcomere is severely compressed and force is minimal.\nB) Correct: Maximum active tension occurs at a sarcomere length of 2.0-2.2 um.\nC) Wrong: At 3.6 um overlap is essentially lost, so active tension is near zero.\nD) Wrong: 4.5 um is beyond any overlap.\nE) Wrong: 0.5 um is shorter than the thick filament and is not physiological.\nKey concept: Active force depends on the number of cross-bridges that can form. This is greatest when thin filaments fully overlap the cross-bridge regions of thick filaments without interfering with each other. Memory trick: Beyond optimal length, active tension falls while passive tension rises.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2189,7 +2189,7 @@ const KMU_BLOCK_B_MSK = {
         "Calmodulin"
       ],
       "answer": 0,
-      "explanation": "Titin is the largest known protein in the human body and keeps myosin centered in the sarcomere.",
+      "explanation": "A) Correct: Titin is the giant elastic spring of the sarcomere.\nB) Wrong: Dystrophin links actin to the extracellular matrix through a membrane complex.\nC) Wrong: Troponin regulates the thin filament.\nD) Wrong: Nebulin runs along actin and sets thin-filament length.\nE) Wrong: Calmodulin is a Ca2+-binding signalling protein.\nKey concept: Titin runs from the Z-disc to the M-line and tethers thick filaments. It centres myosin and produces passive recoil when muscle is stretched. Memory trick: Titin = thick filament spring; nebulin = thin filament ruler.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2203,7 +2203,7 @@ const KMU_BLOCK_B_MSK = {
         "Glucose-6-phosphate"
       ],
       "answer": 1,
-      "explanation": "Creatine kinase transfers a phosphate from phosphocreatine to ADP immediately during explosive exercise.",
+      "explanation": "A) Wrong: Glycogen needs several glycolytic steps to yield ATP.\nB) Correct: Phosphocreatine is the fastest reserve for regenerating ATP.\nC) Wrong: Free fatty acids supply slower aerobic metabolism.\nD) Wrong: Lactate is a product of anaerobic glycolysis, not a phosphate donor.\nE) Wrong: Glucose-6-phosphate is a glycolytic intermediate and cannot directly rephosphorylate ADP.\nKey concept: Creatine kinase moves a phosphate from phosphocreatine to ADP in a single step. It covers the first few seconds of maximal effort before glycolysis dominates. Memory trick: Sequence: phosphocreatine, then glycolysis, then oxidative phosphorylation.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2217,7 +2217,7 @@ const KMU_BLOCK_B_MSK = {
         "Smooth muscle"
       ],
       "answer": 0,
-      "explanation": "Type IIb (white) fibers are larger, rely on anaerobic glycolysis, and fatigue rapidly.",
+      "explanation": "A) Correct: Type I fibres are red, oxidative and fatigue-resistant.\nB) Wrong: Type IIb fibres are white, glycolytic and fatigue quickly.\nC) Wrong: Type IIx is also a fast glycolytic-leaning fibre.\nD) Wrong: Fast fatigable fibres generate high power for short periods only.\nE) Wrong: Smooth muscle is involuntary muscle of viscera and vessels.\nKey concept: Abundant myoglobin, mitochondria and capillaries support sustained aerobic ATP production. Their slow myosin ATPase suits posture and endurance. Memory trick: \"Slow red ox\": slow twitch, red, oxidative.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2231,7 +2231,7 @@ const KMU_BLOCK_B_MSK = {
         "Fibrillation"
       ],
       "answer": 1,
-      "explanation": "Tetanization occurs because cytosolic Ca2+ remains continuously elevated.",
+      "explanation": "A) Wrong: A single twitch is one brief contraction-relaxation cycle.\nB) Correct: High-frequency stimulation without relaxation produces fused tetanus.\nC) Wrong: Treppe is a stepwise rise in force with full relaxation between twitches.\nD) Wrong: Isometric relaxation is not a sustained contraction.\nE) Wrong: Fibrillation is spontaneous uncoordinated activity of single fibres.\nKey concept: Action potentials arrive before Ca2+ can be re-sequestered. Cytosolic Ca2+ stays high and force summates into a smooth plateau. Memory trick: Skeletal muscle can tetanize; cardiac muscle cannot because of its long refractory period.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2245,7 +2245,7 @@ const KMU_BLOCK_B_MSK = {
         "Extending sarcomere to 4 μm"
       ],
       "answer": 0,
-      "explanation": "Small motor units are recruited first, followed by progressively larger motor units for greater force.",
+      "explanation": "A) Correct: Motor unit recruitment grades whole-muscle force.\nB) Wrong: Action potential amplitude is all-or-none and does not grade force.\nC) Wrong: Fibre types cannot convert into smooth muscle.\nD) Wrong: Blocking ACh release would abolish contraction.\nE) Wrong: At 4 um there is no filament overlap, so force falls.\nKey concept: The CNS activates more motor units as demand rises, from small to large. Increasing firing frequency adds further force. Memory trick: Size principle: small fatigue-resistant units are recruited first.",
       "difficulty": "Medium",
       "chapter": "SKELETAL MUSCLE CONTRACTION — CH 6"
     },
@@ -2259,7 +2259,7 @@ const KMU_BLOCK_B_MSK = {
         "Glycine"
       ],
       "answer": 1,
-      "explanation": "ACh binds nicotinic (NM) receptors on the motor end plate, opening Na+/K+ channels to generate an end-plate potential (EPP).",
+      "explanation": "A) Wrong: Norepinephrine is released by most sympathetic postganglionic fibres.\nB) Correct: Ca2+ entry triggers ACh release at the NMJ.\nC) Wrong: Dopamine is a mainly central neurotransmitter.\nD) Wrong: GABA is the chief inhibitory transmitter of the brain.\nE) Wrong: Glycine is an inhibitory transmitter of the spinal cord.\nKey concept: The nerve action potential opens voltage-gated Ca2+ channels, and vesicles fuse with the membrane. ACh acts on nicotinic receptors to produce the end-plate potential. Memory trick: Nm receptors are ligand-gated cation channels.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2273,7 +2273,7 @@ const KMU_BLOCK_B_MSK = {
         "Degeneration of upper motor neurons"
       ],
       "answer": 0,
-      "explanation": "Anticholinesterase drugs (e.g., neostigmine, pyridostigmine) increase ACh in the synaptic cleft and improve strength.",
+      "explanation": "A) Correct: Myasthenia gravis is caused by antibodies against postsynaptic nicotinic receptors.\nB) Wrong: Antibodies to presynaptic Ca2+ channels cause Lambert-Eaton syndrome.\nC) Wrong: Excess ACh causes cholinergic signs, not this pattern.\nD) Wrong: Absent dystrophin causes Duchenne dystrophy in young boys.\nE) Wrong: Upper motor neuron degeneration causes spasticity and hyperreflexia.\nKey concept: Fewer functional receptors give a smaller end-plate potential. Ocular muscles are often affected first and weakness worsens with use. Memory trick: Repetitive nerve stimulation shows a decremental response; check for thymoma.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2287,7 +2287,7 @@ const KMU_BLOCK_B_MSK = {
         "Adenylyl cyclase"
       ],
       "answer": 1,
-      "explanation": "AChE breaks ACh down into acetate and choline (reuptaken into the nerve terminal).",
+      "explanation": "A) Wrong: MAO degrades monoamines such as norepinephrine and serotonin.\nB) Correct: Acetylcholinesterase ends ACh action.\nC) Wrong: COMT inactivates catecholamines.\nD) Wrong: Creatine kinase regenerates ATP in muscle.\nE) Wrong: Adenylyl cyclase makes cAMP.\nKey concept: AChE in the basal lamina of the synaptic cleft splits ACh into acetate and choline. Choline is taken back into the nerve terminal. Memory trick: AChE inhibitors such as neostigmine prolong ACh action.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2301,7 +2301,7 @@ const KMU_BLOCK_B_MSK = {
         "K+ leak channel"
       ],
       "answer": 1,
-      "explanation": "Direct mechanical coupling between DHP and RyR1 allows skeletal muscle to release Ca2+ without requiring extracellular Ca2+ influx.",
+      "explanation": "A) Wrong: SERCA takes Ca2+ back into the SR.\nB) Correct: DHP receptors mechanically open RyR1 in skeletal muscle.\nC) Wrong: Voltage-gated Na+ channels are in the sarcolemma and carry the action potential.\nD) Wrong: Nicotinic ACh receptors are on the motor end plate.\nE) Wrong: K+ leak channels help set the resting potential.\nKey concept: Depolarization changes the shape of the DHP voltage sensor in the T-tubule. This pulls open RyR1 on the terminal cisterna, releasing Ca2+. Memory trick: Skeletal = mechanical coupling; cardiac = Ca2+-induced Ca2+ release.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2315,7 +2315,7 @@ const KMU_BLOCK_B_MSK = {
         "Destroying actin filaments"
       ],
       "answer": 1,
-      "explanation": "Botox uses this mechanism therapeutically for focal dystonias and spasticity.",
+      "explanation": "A) Wrong: Postsynaptic receptor blockade is the action of curare-like drugs.\nB) Correct: Botulinum toxin blocks ACh exocytosis.\nC) Wrong: AChE inhibition raises ACh and causes cholinergic excess.\nD) Wrong: RyR1 blockade is the action of dantrolene.\nE) Wrong: The toxin does not destroy actin.\nKey concept: The toxin cleaves SNARE proteins needed for vesicle fusion. Without ACh release there is descending flaccid paralysis. Memory trick: Infant botulism is classically linked to honey.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2329,7 +2329,7 @@ const KMU_BLOCK_B_MSK = {
         "Caffeine"
       ],
       "answer": 0,
-      "explanation": "Non-depolarizing neuromuscular blockers are reversed by AChE inhibitors like neostigmine.",
+      "explanation": "A) Correct: Curare-like drugs competitively block nicotinic receptors.\nB) Wrong: Neostigmine inhibits AChE and reverses this block.\nC) Wrong: Atropine blocks muscarinic receptors.\nD) Wrong: Epinephrine acts on adrenergic receptors.\nE) Wrong: Caffeine enhances RyR Ca2+ release.\nKey concept: Non-depolarizing blockers occupy the receptor without opening it. Raising ACh with an AChE inhibitor can overcome the block. Memory trick: Sugammadex specifically binds rocuronium and vecuronium.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2343,7 +2343,7 @@ const KMU_BLOCK_B_MSK = {
         "Titin"
       ],
       "answer": 1,
-      "explanation": "Repeated nerve stimulation builds up presynaptic Ca2+, progressively increasing ACh release and muscle strength.",
+      "explanation": "A) Wrong: Postsynaptic nicotinic receptor antibodies cause myasthenia, which worsens with use.\nB) Correct: Lambert-Eaton syndrome targets presynaptic Ca2+ channels.\nC) Wrong: Ryanodine receptor defects relate to malignant hyperthermia.\nD) Wrong: Tropomyosin is not the autoimmune target.\nE) Wrong: Titin is a structural spring, not the cause of this syndrome.\nKey concept: Reduced Ca2+ entry lowers ACh release. Repeated activity builds up terminal Ca2+, so strength temporarily improves. Memory trick: Repetitive nerve stimulation shows an incremental response.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2357,7 +2357,7 @@ const KMU_BLOCK_B_MSK = {
         "Digoxin"
       ],
       "answer": 0,
-      "explanation": "Malignant hyperthermia is triggered by volatile anesthetics or succinylcholine causing uncontrolled SR Ca2+ release.",
+      "explanation": "A) Correct: Dantrolene treats malignant hyperthermia.\nB) Wrong: Neostigmine inhibits AChE and does not stop SR release.\nC) Wrong: Propranolol is a beta-blocker.\nD) Wrong: Atropine is an antimuscarinic.\nE) Wrong: Digoxin inhibits the Na+-K+ ATPase.\nKey concept: Susceptible people have abnormal RyR1 channels that release excess Ca2+ with volatile anaesthetics or succinylcholine. Rigidity, hypercapnia and hyperthermia follow. Memory trick: A rising end-tidal CO2 is often the earliest sign.",
       "difficulty": "Medium",
       "chapter": "EXCITATION OF SKELETAL MUSCLE — CH 7"
     },
@@ -2371,7 +2371,7 @@ const KMU_BLOCK_B_MSK = {
         "Dystrophin"
       ],
       "answer": 1,
-      "explanation": "The Ca2+–calmodulin complex activates myosin light chain kinase (MLCK), which phosphorylates myosin to allow cross-bridge cycling.",
+      "explanation": "A) Wrong: Troponin C is absent from smooth muscle.\nB) Correct: Calmodulin is the Ca2+ sensor of smooth muscle.\nC) Wrong: Tropomyosin is present but is not the Ca2+ sensor.\nD) Wrong: Titin is an elastic structural protein.\nE) Wrong: Dystrophin stabilizes the muscle membrane.\nKey concept: The Ca2+-calmodulin complex activates myosin light chain kinase. Phosphorylated myosin can then cycle on actin. Memory trick: Smooth muscle regulation is myosin-based; skeletal is actin-based.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2385,7 +2385,7 @@ const KMU_BLOCK_B_MSK = {
         "Phospholipase C"
       ],
       "answer": 1,
-      "explanation": "Nitric oxide (NO) activates guanylyl cyclase → cGMP → activates MLCP, causing vasodilation.",
+      "explanation": "A) Wrong: MLCK phosphorylates the light chain and promotes contraction.\nB) Correct: Myosin light chain phosphatase relaxes smooth muscle.\nC) Wrong: SERCA lowers Ca2+ but does not dephosphorylate myosin.\nD) Wrong: Creatine kinase transfers phosphate to ADP.\nE) Wrong: Phospholipase C generates IP3 and raises Ca2+.\nKey concept: MLCP removes phosphate from the myosin regulatory light chain. Relaxation follows when phosphatase activity exceeds kinase activity. Memory trick: NO raises cGMP, which activates PKG and MLCP.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2399,7 +2399,7 @@ const KMU_BLOCK_B_MSK = {
         "Ciliary muscle"
       ],
       "answer": 1,
-      "explanation": "Multi-unit smooth muscle (iris, ciliary muscle, piloerector muscles) lacks extensive gap junctions and is finely controlled by nerves.",
+      "explanation": "A) Wrong: Multi-unit muscle cells are controlled individually.\nB) Correct: Unitary smooth muscle acts as a syncytium through gap junctions.\nC) Wrong: Skeletal fibres are electrically insulated from one another.\nD) Wrong: Branchiomeric muscle is skeletal muscle from pharyngeal arches.\nE) Wrong: The ciliary muscle is an example of multi-unit muscle.\nKey concept: Electrical activity spreads from cell to cell, so sheets contract together. It is typical of gut, uterus and ureter. Memory trick: Unitary = visceral = syncytial.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2413,7 +2413,7 @@ const KMU_BLOCK_B_MSK = {
         "Complete absence of Ca2+"
       ],
       "answer": 1,
-      "explanation": "Latch bridges keep sphincters and blood vessel walls contracted for hours using minimal energy.",
+      "explanation": "A) Wrong: Latch bridges cycle slowly and cannot produce explosive speed.\nB) Correct: Latch bridges maintain tone cheaply.\nC) Wrong: Smooth muscle does not reach tetanus within 1 ms.\nD) Wrong: Smooth muscle is involuntary.\nE) Wrong: Ca2+ is still required to initiate contraction.\nKey concept: Myosin dephosphorylated while still attached detaches very slowly. Tension is held for long periods with little ATP. Memory trick: Key sites are sphincters and blood vessels.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2427,7 +2427,7 @@ const KMU_BLOCK_B_MSK = {
         "Motor end plates"
       ],
       "answer": 0,
-      "explanation": "Smooth muscle also exhibits stress-relaxation (plasticity), allowing the urinary bladder to accommodate increasing volume without steep pressure rises.",
+      "explanation": "A) Correct: Stretch can directly excite smooth muscle.\nB) Wrong: Nicotinic receptors are chemically gated and are not the stretch sensor.\nC) Wrong: Smooth muscle has no T-tubules.\nD) Wrong: RyR1 is the skeletal muscle isoform coupled to DHPR.\nE) Wrong: Smooth muscle has no motor end plates.\nKey concept: Stretch opens mechanosensitive cation channels, depolarizing the membrane. Ca2+ entry then produces contraction. Memory trick: The myogenic response supports autoregulation. It is distinct from stress-relaxation, despite the wording of option A.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2441,7 +2441,7 @@ const KMU_BLOCK_B_MSK = {
         "T-tubules"
       ],
       "answer": 0,
-      "explanation": "Smooth muscle has poorly developed SR and relies heavily on extracellular Ca2+ entry.",
+      "explanation": "A) Correct: Smooth muscle relies heavily on extracellular Ca2+.\nB) Wrong: SR alone is insufficient and influx is not zero.\nC) Wrong: Mitochondria are not the main source.\nD) Wrong: The nucleus does not supply contractile Ca2+.\nE) Wrong: Smooth muscle lacks T-tubules.\nKey concept: Ca2+ enters through L-type and other membrane channels. IP3 releases additional Ca2+ from a modest SR. Memory trick: This explains why Ca2+ channel blockers relax vessels.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2455,7 +2455,7 @@ const KMU_BLOCK_B_MSK = {
         "Voluntary alpha motor neurons"
       ],
       "answer": 0,
-      "explanation": "Agonists binding Gq-coupled receptors generate IP3, triggering SR Ca2+ release without membrane depolarization.",
+      "explanation": "A) Correct: Pharmacomechanical coupling uses Gq and IP3.\nB) Wrong: DHP-RyR1 coupling is the skeletal mechanism and needs depolarization.\nC) Wrong: Troponin C is absent from smooth muscle.\nD) Wrong: AChE inhibition is not the coupling pathway.\nE) Wrong: Alpha motor neurons supply skeletal muscle.\nKey concept: Agonists activate phospholipase C, which forms IP3. IP3 releases SR Ca2+ without needing an action potential. Memory trick: Gq: PLC gives IP3 and DAG.",
       "difficulty": "Medium",
       "chapter": "SMOOTH MUSCLE — CHAPTER 8"
     },
@@ -2469,7 +2469,7 @@ const KMU_BLOCK_B_MSK = {
         "0 mV"
       ],
       "answer": 2,
-      "explanation": "Skeletal muscle RMP is slightly more negative than most neurons (−70 mV).",
+      "explanation": "A) Wrong: -40 mV is markedly depolarized.\nB) Wrong: -70 mV is typical of many neurons.\nC) Correct: Skeletal muscle rests at about -80 to -90 mV.\nD) Wrong: +30 mV is near the action potential peak.\nE) Wrong: 0 mV means loss of polarization.\nKey concept: The resting potential is set mainly by K+ permeability, with the Na+-K+ pump maintaining gradients. It lies close to the K+ equilibrium potential. Memory trick: Large nerve fibres are about -70 to -90 mV, depending on the source.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2483,7 +2483,7 @@ const KMU_BLOCK_B_MSK = {
         "5 seconds"
       ],
       "answer": 0,
-      "explanation": "The very short action potential allows skeletal muscle to undergo summation and tetanus, unlike cardiac muscle.",
+      "explanation": "A) Correct: Skeletal muscle action potentials last only 1-5 ms.\nB) Wrong: 100 ms approximates the twitch of a slow muscle.\nC) Wrong: 250-300 ms is typical of ventricular muscle.\nD) Wrong: 1 second is far too long.\nE) Wrong: 5 seconds is not a normal action potential duration.\nKey concept: They have no plateau, so the membrane repolarizes quickly. The much longer twitch allows summation. Memory trick: Short refractory period permits tetanus.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2497,7 +2497,7 @@ const KMU_BLOCK_B_MSK = {
         "Form cross-bridges"
       ],
       "answer": 1,
-      "explanation": "T-tubules are continuous with the sarcolemma and open to the extracellular fluid.",
+      "explanation": "A) Wrong: ATP is made mainly in mitochondria and by glycolysis.\nB) Correct: T-tubules carry excitation into the fibre.\nC) Wrong: Glycogen is stored as cytoplasmic granules.\nD) Wrong: ACh is made in the nerve terminal.\nE) Wrong: Cross-bridges form between myosin and actin.\nKey concept: They are invaginations of the sarcolemma containing extracellular fluid. Depolarization reaches DHP receptors next to the SR. Memory trick: Skeletal triads sit at the A-I junction.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2511,7 +2511,7 @@ const KMU_BLOCK_B_MSK = {
         "Atrophy"
       ],
       "answer": 1,
-      "explanation": "Treppe is caused by gradual accumulation of cytosolic Ca2+ faster than SERCA can re-sequester it.",
+      "explanation": "A) Wrong: Complete tetanus has no relaxation between stimuli.\nB) Correct: Treppe is a stepwise rise in twitch force.\nC) Wrong: Rigor mortis is ATP-depletion stiffness after death.\nD) Wrong: Fatigue reduces force.\nE) Wrong: Atrophy is loss of muscle mass.\nKey concept: Ca2+ accumulates slightly between closely spaced twitches. Warming and enzyme effects also contribute. Memory trick: Treppe differs from summation because each twitch relaxes fully.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2525,7 +2525,7 @@ const KMU_BLOCK_B_MSK = {
         "Hypercalcemia"
       ],
       "answer": 1,
-      "explanation": "Glycogen depletion correlates closely with exhaustion during prolonged endurance exercise.",
+      "explanation": "A) Wrong: ACh is not completely depleted in healthy muscle.\nB) Correct: Intense exercise fatigue reflects metabolite build-up and fuel depletion.\nC) Wrong: Actin is not permanently destroyed.\nD) Wrong: Motor nerves are not lost during exercise.\nE) Wrong: Hypercalcaemia is not the mechanism.\nKey concept: Pi and H+ impair cross-bridge function and Ca2+ handling. Falling glycogen further limits ATP supply. Memory trick: Glycogen loading delays endurance fatigue.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2539,7 +2539,7 @@ const KMU_BLOCK_B_MSK = {
         "Tetanic"
       ],
       "answer": 2,
-      "explanation": "Eccentric contractions generate high force and are a common cause of delayed-onset muscle soreness (DOMS).",
+      "explanation": "A) Wrong: Isometric contraction has no change in muscle length.\nB) Wrong: Concentric contraction shortens the muscle.\nC) Correct: Lengthening under tension is an eccentric contraction.\nD) Wrong: Flaccidity means absent tone.\nE) Wrong: Tetanic describes stimulation pattern, not direction of length change.\nKey concept: The external load exceeds the muscle force, so attached cross-bridges are stretched. High force per fibre causes microinjury. Memory trick: Eccentric work is the classic cause of DOMS.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2553,7 +2553,7 @@ const KMU_BLOCK_B_MSK = {
         "Titin"
       ],
       "answer": 0,
-      "explanation": "The myosin head contains both an actin-binding site and an ATP-binding/ATPase site.",
+      "explanation": "A) Correct: The myosin head is the motor ATPase.\nB) Wrong: Actin monomers provide the binding site.\nC) Wrong: Tropomyosin blocks or exposes binding sites.\nD) Wrong: Troponin T binds tropomyosin.\nE) Wrong: Titin provides elasticity.\nKey concept: Each head binds actin and hydrolyses ATP. This converts chemical energy into filament sliding. Memory trick: Myosin ATPase rate largely determines contraction speed.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2567,7 +2567,7 @@ const KMU_BLOCK_B_MSK = {
         "Calmodulin"
       ],
       "answer": 1,
-      "explanation": "X-linked recessive loss of dystrophin causes progressive sarcolemmal fragility and calf pseudohypertrophy.",
+      "explanation": "A) Wrong: Titin anchors thick filaments to Z-discs.\nB) Correct: Dystrophin links the cytoskeleton to the extracellular matrix.\nC) Wrong: Myomesin stabilizes the M-line.\nD) Wrong: Nebulin regulates thin-filament length.\nE) Wrong: Calmodulin binds Ca2+.\nKey concept: It connects actin to a sarcolemmal glycoprotein complex. Without it the membrane tears during contraction. Memory trick: Look for high CK and Gowers sign.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2581,7 +2581,7 @@ const KMU_BLOCK_B_MSK = {
         "Rigor mortis"
       ],
       "answer": 1,
-      "explanation": "MEPPs are too small (~0.5 mV) to trigger a muscle action potential.",
+      "explanation": "A) Wrong: Full action potentials are large and propagated.\nB) Correct: A MEPP is the response to one quantum of ACh.\nC) Wrong: Tetanus is a sustained contraction.\nD) Wrong: Fatigue is a fall in force.\nE) Wrong: Rigor is ATP-depletion stiffness.\nKey concept: Single vesicles fuse spontaneously at rest. The small local depolarization stays below threshold. Memory trick: One nerve impulse releases many quanta together.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2595,7 +2595,7 @@ const KMU_BLOCK_B_MSK = {
         "Dantrolene"
       ],
       "answer": 1,
-      "explanation": "Succinylcholine is degraded slowly by plasma pseudocholinesterase rather than synaptic AChE.",
+      "explanation": "A) Wrong: Rocuronium is non-depolarizing and causes no fasciculations.\nB) Correct: Succinylcholine is a depolarizing blocker.\nC) Wrong: Atropine blocks muscarinic receptors.\nD) Wrong: Neostigmine inhibits AChE.\nE) Wrong: Dantrolene blocks RyR1.\nKey concept: It opens nicotinic channels and persists at the end plate. Fasciculations are followed by inactivation of nearby Na+ channels and paralysis. Memory trick: Watch for hyperkalaemia and malignant hyperthermia.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2609,7 +2609,7 @@ const KMU_BLOCK_B_MSK = {
         "Activating SERCA"
       ],
       "answer": 1,
-      "explanation": "Treatment includes atropine (muscarinic antagonist) and pralidoxime (2-PAM, regenerates AChE).",
+      "explanation": "A) Wrong: Receptor blockade would not produce cholinergic excess.\nB) Correct: Organophosphates irreversibly inhibit acetylcholinesterase.\nC) Wrong: Na+ channel blockade prevents action potentials.\nD) Wrong: Ca2+ channel destruction would reduce ACh release.\nE) Wrong: SERCA activation is not the mechanism.\nKey concept: ACh accumulates at muscarinic and nicotinic sites. This causes secretions, bradycardia, fasciculations and then paralysis. Memory trick: Atropine does not reverse nicotinic weakness; pralidoxime is used before ageing.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2623,7 +2623,7 @@ const KMU_BLOCK_B_MSK = {
         "Epinephrine blocks transmission"
       ],
       "answer": 0,
-      "explanation": "Because of this large safety factor, normal NMJ transmission rarely fails.",
+      "explanation": "A) Correct: The NMJ releases much more ACh than needed.\nB) Wrong: All fibres of an activated motor unit fire, not 1%.\nC) Wrong: Adrenaline is not required for contraction.\nD) Wrong: AChE is abundant at the NMJ.\nE) Wrong: Epinephrine does not block transmission.\nKey concept: The end-plate potential is normally well above threshold. This ensures each nerve impulse produces a muscle impulse. Memory trick: Myasthenia gravis erodes the safety factor.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2637,7 +2637,7 @@ const KMU_BLOCK_B_MSK = {
         "Titin"
       ],
       "answer": 1,
-      "explanation": "Calsequestrin allows the SR to store massive Ca2+ reserves inside terminal cisternae.",
+      "explanation": "A) Wrong: Troponin C binds Ca2+ on the thin filament.\nB) Correct: Calsequestrin stores Ca2+ inside the SR.\nC) Wrong: Calmodulin is a cytosolic signalling protein.\nD) Wrong: Actin is a contractile protein.\nE) Wrong: Titin is an elastic protein.\nKey concept: It binds many Ca2+ ions with low affinity in the terminal cisternae. This raises storage capacity while keeping free Ca2+ manageable. Memory trick: Calsequestrin = Ca2+ sequestration in the SR.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2651,7 +2651,7 @@ const KMU_BLOCK_B_MSK = {
         "Conversion to smooth muscle"
       ],
       "answer": 1,
-      "explanation": "Hypertrophy adds sarcomeres in parallel, increasing peak force.",
+      "explanation": "A) Wrong: Large-scale formation of new fibres is not the main adaptation.\nB) Correct: Training enlarges existing fibres.\nC) Wrong: Training does not remove mitochondria as the cause of growth.\nD) Wrong: Fat replacement is pathological.\nE) Wrong: Skeletal muscle does not become smooth muscle.\nKey concept: Mechanical overload increases protein synthesis. More myofibrils are added in parallel, raising cross-sectional area. Memory trick: Sarcomeres in parallel add force; in series add length and speed.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2665,7 +2665,7 @@ const KMU_BLOCK_B_MSK = {
         "Schwann cells"
       ],
       "answer": 1,
-      "explanation": "When slow waves reach threshold, spike potentials fire and trigger peristaltic contraction.",
+      "explanation": "A) Wrong: Skeletal muscle has a stable resting potential.\nB) Correct: Slow waves are typical of GI unitary smooth muscle.\nC) Wrong: Iris muscle is mainly under direct nerve control.\nD) Wrong: Motor neurons do not have Cajal-driven slow waves.\nE) Wrong: Schwann cells are glia that myelinate axons.\nKey concept: Interstitial cells of Cajal generate rhythmic oscillations in membrane potential. Spikes arise when threshold is crossed. Memory trick: Slow waves set maximum contraction frequency: about 3/min stomach, 12/min duodenum.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2679,7 +2679,7 @@ const KMU_BLOCK_B_MSK = {
         "Acetylcholine"
       ],
       "answer": 1,
-      "explanation": "Salbutamol (β2-agonist) increases cAMP → relaxes airway smooth muscle in asthma.",
+      "explanation": "A) Wrong: IP3 releases Ca2+ and promotes contraction.\nB) Correct: cAMP relaxes smooth muscle through PKA.\nC) Wrong: Ca2+ activates contraction.\nD) Wrong: DAG activates protein kinase C, not PKA.\nE) Wrong: ACh causes bronchoconstriction through M3 receptors.\nKey concept: Beta-2 receptors act through Gs to raise cAMP. PKA phosphorylates MLCK, reducing its activity, so airways dilate. Memory trick: Salbutamol is the classic beta-2 bronchodilator.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2693,7 +2693,7 @@ const KMU_BLOCK_B_MSK = {
         "Only glucose without oxygen"
       ],
       "answer": 1,
-      "explanation": "Slow myosin ATPase activity and latch-bridge cycling give smooth muscle exceptional energy efficiency.",
+      "explanation": "A) Wrong: Smooth muscle uses far less ATP, not more.\nB) Correct: Smooth muscle is extremely energy-efficient.\nC) Wrong: ATP use is not equal because cycling rates differ.\nD) Wrong: ATP is still required.\nE) Wrong: Smooth muscle can use oxygen and substrates other than glucose.\nKey concept: Its cross-bridges cycle slowly and stay attached longer. One ATP therefore sustains tension for much longer. Memory trick: Slow myosin ATPase plus latch bridges save energy.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2707,7 +2707,7 @@ const KMU_BLOCK_B_MSK = {
         "Infinite"
       ],
       "answer": 1,
-      "explanation": "As load increases, shortening velocity decreases inversely.",
+      "explanation": "A) Wrong: At maximal isometric load velocity is zero.\nB) Correct: Shortening velocity is maximal at zero load.\nC) Wrong: At half-maximal load velocity is intermediate.\nD) Wrong: A load above maximal force lengthens the muscle.\nE) Wrong: An infinite load cannot be moved.\nKey concept: In the force-velocity relationship, velocity falls as afterload rises. It is zero when load equals maximal isometric force. Memory trick: Vmax reflects myosin ATPase activity.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2721,7 +2721,7 @@ const KMU_BLOCK_B_MSK = {
         "Dopamine D1 receptor"
       ],
       "answer": 0,
-      "explanation": "α1 = vasoconstriction; β2 = vasodilation and bronchodilation.",
+      "explanation": "A) Correct: Alpha-1 receptors constrict arterioles.\nB) Wrong: Beta-2 receptors cause vasodilation and bronchodilation.\nC) Wrong: M2 receptors mainly slow the heart.\nD) Wrong: Nm receptors are at the skeletal NMJ.\nE) Wrong: D1 receptors dilate renal vessels.\nKey concept: Norepinephrine acts through Gq to form IP3 and raise Ca2+. Vascular tone and blood pressure increase. Memory trick: Phenylephrine is a selective alpha-1 agonist.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2735,7 +2735,7 @@ const KMU_BLOCK_B_MSK = {
         "Hyperplasia"
       ],
       "answer": 1,
-      "explanation": "Rearrangement of smooth muscle cross-bridges accommodates volume changes without sustained wall tension.",
+      "explanation": "A) Wrong: Tetany is sustained involuntary contraction.\nB) Correct: Stress-relaxation lets hollow organs accommodate volume.\nC) Wrong: Rigor mortis follows ATP depletion after death.\nD) Wrong: Treppe is a rise in twitch force.\nE) Wrong: Hyperplasia is an increase in cell number.\nKey concept: After a sudden stretch, pressure rises and then drifts back. Cross-bridges detach and reattach at new positions. Memory trick: The bladder fills with little pressure rise because of this.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2749,7 +2749,7 @@ const KMU_BLOCK_B_MSK = {
         "Mg2+ influx"
       ],
       "answer": 1,
-      "explanation": "Repolarization occurs via delayed opening of voltage-gated K+ channels.",
+      "explanation": "A) Wrong: K+ efflux repolarizes the membrane.\nB) Correct: Na+ influx produces the skeletal upstroke.\nC) Wrong: Cl- influx stabilizes or hyperpolarizes.\nD) Wrong: Ca2+ efflux does not generate the upstroke.\nE) Wrong: Mg2+ is not the depolarizing current.\nKey concept: Threshold opens voltage-gated Na+ channels. Na+ enters rapidly and depolarizes the membrane. Memory trick: Smooth muscle differs: its upstroke is mainly Ca2+.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2763,7 +2763,7 @@ const KMU_BLOCK_B_MSK = {
         "Neuromuscular cleft"
       ],
       "answer": 1,
-      "explanation": "Fine-control muscles (e.g., extraocular muscles) have very small motor units (~5–10 fibers per neuron).",
+      "explanation": "A) Wrong: A sarcomere is the contractile unit between Z-discs.\nB) Correct: A motor unit is one motor neuron and all its fibres.\nC) Wrong: A fascicle is a bundle of muscle fibres.\nD) Wrong: A triad is one T-tubule with two cisternae.\nE) Wrong: The neuromuscular cleft is the synaptic gap.\nKey concept: All fibres in the unit contract together. Small units give precision and large units give power. Memory trick: Extraocular muscles have very small units.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2777,7 +2777,7 @@ const KMU_BLOCK_B_MSK = {
         "Actin"
       ],
       "answer": 2,
-      "explanation": "Troponin T = Tropomyosin; Troponin I = Inhibits actin–myosin binding; Troponin C = binds Ca2+.",
+      "explanation": "A) Wrong: Troponin C binds Ca2+.\nB) Wrong: Troponin I inhibits actin-myosin binding.\nC) Correct: Troponin T binds tropomyosin.\nD) Wrong: Calmodulin is not part of the troponin complex.\nE) Wrong: Actin is the thin filament backbone.\nKey concept: The troponin complex has three subunits with separate roles. Troponin T holds the complex on tropomyosin. Memory trick: Cardiac troponins I and T are markers of myocardial injury.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2791,7 +2791,7 @@ const KMU_BLOCK_B_MSK = {
         "Titin breaks down immediately"
       ],
       "answer": 1,
-      "explanation": "Rigor mortis resolves after ~24–36 hours as lysosomal enzymes digest muscle proteins.",
+      "explanation": "A) Wrong: ATP falls after death rather than rising.\nB) Correct: Rigor mortis results from ATP depletion.\nC) Wrong: AChE failure does not explain the locked cross-bridges.\nD) Wrong: Ca2+ accumulates in the cytosol rather than disappearing.\nE) Wrong: Immediate titin breakdown would not cause stiffness.\nKey concept: Without ATP, myosin cannot release actin and SERCA cannot clear Ca2+. Muscles stay stiff until proteins are degraded. Memory trick: Timing of rigor helps estimate time since death.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2805,7 +2805,7 @@ const KMU_BLOCK_B_MSK = {
         "Ketogenesis only"
       ],
       "answer": 1,
-      "explanation": "Aerobic respiration generates ~30–32 ATP per glucose molecule.",
+      "explanation": "A) Wrong: Phosphocreatine lasts only seconds.\nB) Correct: Long exercise depends on oxidative phosphorylation.\nC) Wrong: Anaerobic glycolysis dominates short intense bursts.\nD) Wrong: The urea cycle disposes of nitrogen.\nE) Wrong: Ketogenesis occurs in liver and is not muscle's main ATP pathway.\nKey concept: Mitochondria oxidize fatty acids and glucose for a large ATP yield. Fat use increases as duration lengthens. Memory trick: Fat yields more ATP, but more slowly.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2819,7 +2819,7 @@ const KMU_BLOCK_B_MSK = {
         "Cardiac muscle"
       ],
       "answer": 1,
-      "explanation": "Type IIa fibers combine fast myosin ATPase with good oxidative capacity.",
+      "explanation": "A) Wrong: Type I is slow oxidative.\nB) Correct: Type IIa fibres are fast oxidative-glycolytic.\nC) Wrong: Type IIb is fast glycolytic and fatigable.\nD) Wrong: Smooth muscle is not a skeletal fibre type.\nE) Wrong: Cardiac muscle is a separate muscle type.\nKey concept: They combine fast myosin ATPase with many mitochondria. This gives speed with moderate endurance. Memory trick: Humans' fastest glycolytic fibres are usually termed IIx.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2833,7 +2833,7 @@ const KMU_BLOCK_B_MSK = {
         "Tetanus phase"
       ],
       "answer": 0,
-      "explanation": "During the latent period (~2–3 ms), excitation–contraction coupling and SR Ca2+ release occur.",
+      "explanation": "A) Correct: The latent period precedes tension.\nB) Wrong: The contraction phase is rising tension.\nC) Wrong: The relaxation phase is falling tension.\nD) Wrong: The refractory period concerns excitability.\nE) Wrong: Tetanus is sustained contraction.\nKey concept: It covers action potential spread, Ca2+ release and binding, and stretching of elastic elements. Mechanical force appears afterwards. Memory trick: The electrical event always comes before the mechanical one.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2847,7 +2847,7 @@ const KMU_BLOCK_B_MSK = {
         "Calsequestrin"
       ],
       "answer": 0,
-      "explanation": "Total tension = active tension (cross-bridges) + passive tension (elastic elements).",
+      "explanation": "A) Correct: Passive tension comes from elastic elements.\nB) Wrong: ACh triggers excitation.\nC) Wrong: Troponin C regulates active contraction.\nD) Wrong: SERCA pumps Ca2+.\nE) Wrong: Calsequestrin buffers Ca2+ in the SR.\nKey concept: Titin and the connective tissue sheaths resist stretch. No ATP or stimulation is needed. Memory trick: Total tension = active + passive.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2861,7 +2861,7 @@ const KMU_BLOCK_B_MSK = {
         "Dantrolene"
       ],
       "answer": 1,
-      "explanation": "Edrophonium is ultra-short-acting (diagnostic); pyridostigmine is longer-acting (maintenance therapy).",
+      "explanation": "A) Wrong: Rocuronium blocks nicotinic receptors and worsens weakness.\nB) Correct: AChE inhibitors help myasthenia gravis.\nC) Wrong: Atropine blocks muscarinic receptors.\nD) Wrong: Botulinum toxin blocks ACh release.\nE) Wrong: Dantrolene blocks RyR1.\nKey concept: They raise ACh levels at the end plate. More of the remaining receptors are activated. Memory trick: Antibody testing has largely replaced the Tensilon test.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2875,7 +2875,7 @@ const KMU_BLOCK_B_MSK = {
         "Epinephrine"
       ],
       "answer": 1,
-      "explanation": "Tetanus = spastic paralysis (blocks glycine/GABA); botulism = flaccid paralysis (blocks ACh).",
+      "explanation": "A) Wrong: Blocking ACh release causes flaccid paralysis, as in botulism.\nB) Correct: Tetanus toxin blocks glycine and GABA release.\nC) Wrong: Dopamine and serotonin are not the main targets.\nD) Wrong: Glutamate is excitatory.\nE) Wrong: Epinephrine is not involved.\nKey concept: It travels retrogradely to the spinal cord and cleaves synaptobrevin in inhibitory interneurons. Motor neurons then fire unchecked. Memory trick: Risus sardonicus and trismus are buzzwords.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2889,7 +2889,7 @@ const KMU_BLOCK_B_MSK = {
         "H+ influx"
       ],
       "answer": 1,
-      "explanation": "Because voltage-gated Ca2+ channels open slowly, smooth muscle action potentials have a slow upstroke and long duration.",
+      "explanation": "A) Wrong: Na+ alone is not the main current in most smooth muscle.\nB) Correct: Smooth muscle upstroke is mainly Ca2+ entry.\nC) Wrong: K+ efflux repolarizes.\nD) Wrong: Cl- currents are not the principal upstroke.\nE) Wrong: H+ influx does not generate action potentials.\nKey concept: L-type channels open slowly and admit Ca2+. This gives a slower action potential and supplies contractile Ca2+. Memory trick: Ca2+ channel blockers act on this channel.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2903,7 +2903,7 @@ const KMU_BLOCK_B_MSK = {
         "Sodium–potassium ATPase"
       ],
       "answer": 0,
-      "explanation": "Reduced intracellular Ca2+ decreases MLCK activity, causing arteriolar vasodilation.",
+      "explanation": "A) Correct: Dihydropyridines relax vessels by blocking L-type channels.\nB) Wrong: Skeletal RyR1 is blocked by dantrolene.\nC) Wrong: Nicotinic receptors are targets of neuromuscular blockers.\nD) Wrong: SERCA is not their target.\nE) Wrong: Na+-K+ ATPase is inhibited by digoxin.\nKey concept: Less Ca2+ enters vascular smooth muscle. MLCK activity falls and arterioles dilate. Memory trick: Ankle oedema is a common side effect.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2917,7 +2917,7 @@ const KMU_BLOCK_B_MSK = {
         "Somatostatin"
       ],
       "answer": 0,
-      "explanation": "Estrogen upregulates oxytocin receptors and gap junctions in the myometrium near term.",
+      "explanation": "A) Correct: Oxytocin drives labour contractions.\nB) Wrong: Calcitonin lowers plasma Ca2+.\nC) Wrong: Insulin regulates glucose.\nD) Wrong: Erythropoietin stimulates red cell production.\nE) Wrong: Somatostatin is inhibitory.\nKey concept: It acts on Gq-coupled receptors to raise IP3 and Ca2+. Receptor numbers rise near term. Memory trick: Labour is a classic positive feedback loop.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2931,7 +2931,7 @@ const KMU_BLOCK_B_MSK = {
         "Stretch alone"
       ],
       "answer": 0,
-      "explanation": "Multi-unit smooth muscle fibers operate independently for fine, discrete control.",
+      "explanation": "A) Correct: Multi-unit smooth muscle is nerve controlled.\nB) Wrong: Gap junction spread is typical of unitary muscle.\nC) Wrong: Slow waves are typical of gut muscle.\nD) Wrong: Somatic motor neurons supply skeletal muscle.\nE) Wrong: Stretch mainly triggers unitary muscle.\nKey concept: Fibres are largely electrically independent. Autonomic nerves allow discrete, graded responses. Memory trick: Pupil size is under fine autonomic control.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     },
@@ -2945,7 +2945,7 @@ const KMU_BLOCK_B_MSK = {
         "Thromboxane A2"
       ],
       "answer": 1,
-      "explanation": "NO activates soluble guanylyl cyclase → ↑cGMP → activates MLCP → vasodilation.",
+      "explanation": "A) Wrong: Endothelin-1 is a potent vasoconstrictor.\nB) Correct: Nitric oxide relaxes vessels through cGMP.\nC) Wrong: Angiotensin II constricts.\nD) Wrong: Norepinephrine mainly constricts through alpha-1.\nE) Wrong: Thromboxane A2 constricts and aggregates platelets.\nKey concept: Endothelium makes NO from L-arginine. NO activates soluble guanylyl cyclase in smooth muscle. Memory trick: Sildenafil prolongs cGMP by inhibiting PDE5.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — SKELETAL & SMOOTH MUSCLE PHYSIOLOGY"
     }
