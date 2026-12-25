@@ -364,6 +364,7 @@ html[data-theme="dark"] .bk-card{background:linear-gradient(180deg,var(--bk-tint
 .bk-cover.cov-histo{background:linear-gradient(180deg,#241038 0 44%,#6D28C9 45%,#9333EA 100%)}
 .bk-cover.cov-histo::before{z-index:1}.bk-cover.cov-histo>*{position:relative;z-index:1}
 .bk-cover.cov-embryo{background:linear-gradient(165deg,#0F766E,#063F3B 72%)}
+.bk-cover-img{width:min(158px,86%);aspect-ratio:3/4.05;object-fit:cover;display:block;border-radius:5px 11px 11px 5px;box-shadow:10px 16px 24px -14px rgba(8,30,60,.65),inset 0 0 0 1px rgba(255,255,255,.14);margin-bottom:1.05rem;background:#EAF3FF}
 .bk-card h3{font-size:1.18rem;line-height:1.25;color:var(--bk-navy);letter-spacing:-.01em}
 html[data-theme="dark"] .bk-card h3{color:var(--text-primary)}
 .bk-card h3 span{display:block;font-size:1.02rem;margin-top:.12rem}
@@ -1754,10 +1755,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             <div class="bk-grid" role="list" aria-label="Recommended MBBS textbooks">
                 <article class="bk-card ">
                     <span class="bk-num" aria-hidden="true">1</span>
-                    <div class="bk-cover cov-anat" aria-hidden="true">
-                        <p class="bk-cov-author">Snell</p>
-                        <h4>Clinical Anatomy</h4>
-                    </div>
+                    <img class="bk-cover-img" src="assets/books/snell-clinical-anatomy.jpg" alt="Snell's Clinical Anatomy by Regions book cover" loading="lazy">
                     <h3>Anatomy<span>by Snell</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-person"></i> Anatomy</span>
                     <ul class="bk-checks">
@@ -1765,14 +1763,10 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                             <li><i class="fa-solid fa-circle-check"></i>Clinical correlations</li>
                             <li><i class="fa-solid fa-circle-check"></i>Exam-focused content</li>
                     </ul>
-                    <button class="bk-view" type="button" onclick="viewBookSubject('Anatomy')" aria-label="View Anatomy MCQs for Anatomy by Snell"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
                 </article>
                 <article class="bk-card bk-teal">
                     <span class="bk-num" aria-hidden="true">2</span>
-                    <div class="bk-cover cov-phys" aria-hidden="true">
-                        <p class="bk-cov-author">Guyton and Hall</p>
-                        <h4>Textbook of Medical Physiology</h4>
-                    </div>
+                    <img class="bk-cover-img" src="assets/books/Guyton-and-hall-physiology.jpg" alt="Guyton and Hall Textbook of Medical Physiology book cover" loading="lazy">
                     <h3>Physiology<span>by Guyton and Hall</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-heart-pulse"></i> Physiology</span>
                     <ul class="bk-checks">
@@ -1780,29 +1774,21 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                             <li><i class="fa-solid fa-circle-check"></i>High-yield points</li>
                             <li><i class="fa-solid fa-circle-check"></i>MCQ focused</li>
                     </ul>
-                    <button class="bk-view" type="button" onclick="viewBookSubject('Physiology')" aria-label="View Physiology MCQs for Physiology by Guyton and Hall"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
                 </article>
                 <article class="bk-card bk-green">
                     <span class="bk-num" aria-hidden="true">3</span>
-                    <div class="bk-cover cov-biochem" aria-hidden="true">
-                        <p class="bk-cov-author">Chatterjea</p>
-                        <h4>Human Biochemistry</h4>
-                    </div>
-                    <h3>Biochemistry<span>by Chatterjea</span></h3>
+                    <img class="bk-cover-img" src="assets/books/pankaja-naik-biochemistry.jpg" alt="Biochemistry by Pankaja Naik book cover" loading="lazy">
+                    <h3>Biochemistry<span>by Pankaja Naik</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-flask"></i> Biochemistry</span>
                     <ul class="bk-checks">
                             <li><i class="fa-solid fa-circle-check"></i>Easy explanations</li>
                             <li><i class="fa-solid fa-circle-check"></i>Important diagrams</li>
                             <li><i class="fa-solid fa-circle-check"></i>Exam oriented</li>
                     </ul>
-                    <button class="bk-view" type="button" onclick="viewBookSubject('Biochemistry')" aria-label="View Biochemistry MCQs for Biochemistry by Chatterjea"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
                 </article>
                 <article class="bk-card bk-purple">
                     <span class="bk-num" aria-hidden="true">4</span>
-                    <div class="bk-cover cov-histo" aria-hidden="true">
-                        <p class="bk-cov-author">Laiq Hussain</p>
-                        <h4>Histology</h4>
-                    </div>
+                    <img class="bk-cover-img" src="assets/books/laiq-hussain-histology.jpg" alt="Medical Histology Text and Atlas by Laiq Hussain Siddiqui book cover" loading="lazy">
                     <h3>Histology<span>by Laiq Hussain</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-microscope"></i> Histology</span>
                     <ul class="bk-checks">
@@ -1810,14 +1796,10 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                             <li><i class="fa-solid fa-circle-check"></i>Concept clarity</li>
                             <li><i class="fa-solid fa-circle-check"></i>MCQ friendly</li>
                     </ul>
-                    <button class="bk-view" type="button" onclick="viewBookSubject('Histology')" aria-label="View Histology MCQs for Histology by Laiq Hussain"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
                 </article>
                 <article class="bk-card bk-teal">
                     <span class="bk-num" aria-hidden="true">5</span>
-                    <div class="bk-cover cov-embryo" aria-hidden="true">
-                        <p class="bk-cov-author">Langman&rsquo;s</p>
-                        <h4>Medical Embryology</h4>
-                    </div>
+                    <img class="bk-cover-img" src="assets/books/langman-embryology.jpg" alt="Langman's Medical Embryology book cover" loading="lazy">
                     <h3>Embryology<span>by Langman</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-baby"></i> Embryology</span>
                     <ul class="bk-checks">
@@ -1825,7 +1807,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                             <li><i class="fa-solid fa-circle-check"></i>Clinical relevance</li>
                             <li><i class="fa-solid fa-circle-check"></i>Exam oriented</li>
                     </ul>
-                    <button class="bk-view" type="button" onclick="viewBookSubject('Embryology')" aria-label="View Embryology MCQs for Embryology by Langman"><i class="fa-solid fa-book-open"></i> View Book <i class="fa-solid fa-arrow-right"></i></button>
                 </article>
             </div>
 
@@ -2946,12 +2927,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
     function renderDashboard() { renderSubjectBlocks(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
-    // "View Book" on a recommended textbook: jump to that subject's MCQs
-    window.viewBookSubject = function (subject) {
-        const input = $('subjectSearch');
-        input.value = subject;
-        input.dispatchEvent(new Event('input', { bubbles: true }));
-    };
     window.showView = function (v) {
         if (v === 'dashboard') v = 'home'; // legacy callers
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
