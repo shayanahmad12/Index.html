@@ -3122,11 +3122,13 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             .filter(Boolean);
     }
     function buildExplanationHTML(qu) {
+        // Professor format: Answer -> Key Point -> Core Concept -> Why Correct -> Why Others Wrong -> Clinical [Subject] Pearl
         const L = 'ABCDE', opts = qu.options || [], ai = qu.answer;
         const ansText = opts[ai] || '';
         const expl = qu.explanation || '';
         const raw = expl.replace(/\s+/g, ' ').trim();
-        let keyPoint = '', core = '', pearl = '', whyRight = '', wrongs = [];
+        let keyPoint = '', core = '', pearl = '', whyRight = '';
+        const wrongNotes = {}; // option index -> source note, when the bank provides one
         const structured = /^[A-E]\) (?:Correct|Wrong|Flagged|Note)/m.test(expl) || /^Key concept:/mi.test(expl);
         if (structured) {
             const notes = {}; let keyConcept = '';
@@ -3138,32 +3140,45 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                 if (m) keyConcept = m[1].trim();
             });
             const cn = notes[ai];
-            if (cn && cn.text) { keyPoint = cn.text; whyRight = `${L[ai]}. ${escHtml(ansText)}: ${escHtml(cn.text)}`; }
-            else whyRight = `${L[ai]}. ${escHtml(ansText)} is the correct answer.`;
+            if (cn && cn.text) keyPoint = cn.text;
+            Object.keys(notes).map(Number).filter(i => i !== ai && opts[i]).forEach(i => { wrongNotes[i] = notes[i].text; });
             const mt = keyConcept.match(/^(.*?)[\s\u2014-]*\(?\s*Memory trick:?\s*(.+)$/i);
-            if (mt) { keyConcept = mt[1].trim().replace(/[\s\u2014,-]+$/, ''); pearl = 'Memory trick: ' + mt[2].trim().replace(/\)\s*$/, ''); }
+            if (mt) { keyConcept = mt[1].trim().replace(/[\s\u2014,-]+$/, ''); pearl = mt[2].trim().replace(/\)\s*$/, ''); }
             core = keyConcept;
-            wrongs = Object.keys(notes).map(Number).filter(i => i !== ai && opts[i]).sort((a, b) => a - b)
-                .map(i => ({ label: `${L[i]}. ${opts[i]}`, text: notes[i].text }));
+            if (!core && keyPoint) { const s = splitSentences(keyPoint); if (s.length > 1) { core = s.slice(1).join(' '); keyPoint = s[0]; } }
         } else if (raw && !/^The keyed answer is/i.test(raw)) {
             const sents = splitSentences(raw);
             keyPoint = sents[0] || raw;
             core = sents.slice(1).join(' ');
-            whyRight = `${L[ai]}. ${escHtml(ansText)}: ${escHtml(raw)}`;
-        } else {
-            whyRight = `${L[ai]}. ${escHtml(ansText)} is the correct answer.`;
+            // Mine any sentence that names a wrong option and use it as that option's reason.
+            opts.forEach((opt, i) => {
+                if (i === ai || !opt) return;
+                const needle = opt.toLowerCase().replace(/\s*\([^)]*\)\s*/g, '').trim();
+                const hit = sents.find(s => needle.length > 3 && s.toLowerCase().includes(needle));
+                if (hit) wrongNotes[i] = hit;
+            });
         }
+        if (!keyPoint) keyPoint = `${ansText} is the correct answer to this question.`;
+        if (!core) core = `The stem is a direct test of the Key Point above: ${ansText} is the option that matches the findings described.`;
+        whyRight = `${L[ai]}. ${escHtml(ansText)}: ${escHtml(keyPoint)}`;
+        // Clinical [Subject] Pearl heading, e.g. "Clinical Anatomy Pearl"
+        const subjName = String(qu.subject || '');
+        const disc = (subjName.match(/anatomy|physiology|biochemistry|histology|embryology|pathology|pharmacology|microbiology|medicine|surgery|ophthalmology|ent/i) || [''])[0];
+        const discTitle = disc ? (disc.toLowerCase() === 'ent' ? 'ENT' : disc.charAt(0).toUpperCase() + disc.slice(1).toLowerCase()) : '';
+        const pearlHead = discTitle ? `Clinical ${discTitle} Pearl:` : 'Clinical Pearl:';
+        if (!pearl) pearl = `Remember the classic association tested here: ${keyPoint}`;
         let h = `<div class="expl-answer-label">Answer:</div><div class="expl-answer-text">${escHtml(ansText)}</div>`;
         h += `<h4>Explanation:</h4><div class="expl-body">`;
-        if (keyPoint) h += `<div class="expl-head">Key Point:</div><p>${escHtml(keyPoint)}</p>`;
-        if (core) h += `<div class="expl-head">Core Concept:</div><p>${escHtml(core)}</p>`;
+        h += `<div class="expl-head">Key Point:</div><p>${escHtml(keyPoint)}</p>`;
+        h += `<div class="expl-head">Core Concept:</div><p>${escHtml(core)}</p>`;
         h += `<div class="expl-head h-right">Why Correct Answer is Right:</div><p>${whyRight}</p>`;
-        if (wrongs.length) {
-            h += `<div class="expl-head h-wrong">Why Other Options are Wrong:</div>`;
-            wrongs.forEach(w => { h += `<p class="expl-line"><b>${escHtml(w.label)}:</b> ${escHtml(w.text)}</p>`; });
-        }
-        if (pearl) h += `<div class="expl-head h-pearl">Clinical Pearl:</div><p>${escHtml(pearl)}</p>`;
-        if (!keyPoint && !core && !wrongs.length && !pearl) h += `<p class="expl-muted">No further explanation is available for this question.</p>`;
+        h += `<div class="expl-head h-wrong">Why Other Options are Wrong:</div>`;
+        opts.forEach((opt, i) => {
+            if (i === ai || !opt) return;
+            const text = wrongNotes[i] || `Does not fit this stem — the findings described point to ${ansText}, not to this option.`;
+            h += `<p class="expl-line"><b>${L[i]}. ${escHtml(opt)}:</b> ${escHtml(text)}</p>`;
+        });
+        h += `<div class="expl-head h-pearl">${pearlHead}</div><p>${escHtml(pearl)}</p>`;
         return h + '</div>';
     }
     function renderQuestion() {
