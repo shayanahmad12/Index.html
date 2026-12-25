@@ -79,6 +79,7 @@ body.collapsed .side-link{justify-content:center;padding-inline:0}
 body.collapsed .side-link.active::before{left:calc(-.7rem - 1px)}
 body.collapsed .side-foot{align-items:center}
 .mobile-nav{display:none}
+.mobile-more,.mobile-more-backdrop{display:none}
 /* Foot: account card, auth actions, tagline */
 .side-foot{margin-top:auto;display:flex;flex-direction:column;gap:.7rem;padding:.8rem .7rem .45rem}
 .account-card{display:flex;align-items:center;gap:.65rem;padding:.6rem .7rem;border:1px solid var(--border-color);border-radius:16px;background:var(--bg-main);flex-wrap:nowrap}
@@ -549,12 +550,22 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 @media(max-width:768px){
  .form-row{grid-template-columns:1fr}
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
- .mobile-nav{position:fixed;z-index:1001;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:stretch;height:76px;padding:0 4px env(safe-area-inset-bottom);background:var(--bg-card);border-top:1px solid var(--border-color);box-shadow:0 -4px 18px rgba(12,63,59,.08)}
+ .mobile-nav{position:fixed;z-index:1001;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;height:76px;padding:0 4px env(safe-area-inset-bottom);background:var(--bg-card);border-top:1px solid var(--border-color);box-shadow:0 -4px 18px rgba(12,63,59,.08)}
  .mobile-nav button{position:relative;display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px 1px 5px;border:0;background:none;color:var(--text-muted);font:600 .68rem/1.1 var(--body);cursor:pointer;text-align:center}
  .mobile-nav button i{font-size:1.35rem;line-height:1}
  .mobile-nav button.active{color:var(--primary);font-weight:700}
  .mobile-nav button.active::before{content:"";position:absolute;top:0;left:50%;width:42px;height:4px;transform:translateX(-50%);border-radius:0 0 5px 5px;background:var(--primary)}
  .mobile-nav button:active{background:var(--primary-soft)}
+ .mobile-more-backdrop{display:none;position:fixed;inset:0;z-index:1199;background:rgba(0,0,0,.28)}
+ .mobile-more-backdrop.show{display:block}
+ .mobile-more{position:fixed;left:.7rem;right:.7rem;bottom:calc(76px + .55rem);z-index:1200;display:none;flex-direction:column;gap:.15rem;padding:.5rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:18px;box-shadow:0 26px 50px -22px rgba(10,30,60,.5)}
+ .mobile-more.show{display:flex}
+ .mobile-more button{display:flex;align-items:center;gap:.75rem;width:100%;padding:.82rem .85rem;border:0;border-radius:12px;background:none;color:var(--text-primary);font:700 .95rem var(--body);cursor:pointer;text-align:left}
+ .mobile-more button i{width:22px;font-size:1.05rem;text-align:center;color:var(--text-secondary)}
+ .mobile-more button:hover,.mobile-more button:active{background:var(--primary-soft);color:var(--primary)}
+ .mobile-more button:hover i{color:var(--primary)}
+ .mobile-more .mobile-signout,.mobile-more .mobile-signout i{color:var(--error)}
+ .mobile-more .mobile-signout:hover,.mobile-more .mobile-signout:active{background:rgba(200,40,40,.1);color:var(--error)}
  .nt-filter{padding:.7rem .85rem}
  .nt-filter-label{font-size:.9rem}
  .nt-grid{gap:.8rem}
@@ -1047,9 +1058,14 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         <button type="button" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span></button>
         <button type="button" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span></button>
         <button type="button" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span></button>
-        <button type="button" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
-        <button type="button" data-view="leaderboard" onclick="showView('leaderboard')"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span></button>
+        <button type="button" id="mobileMoreBtn" onclick="toggleMobileMore()"><i class="fa-solid fa-ellipsis"></i><span>More</span></button>
     </nav>
+    <div class="mobile-more-backdrop" id="mobileMoreBackdrop"></div>
+    <div class="mobile-more" id="mobileMore" aria-label="More navigation">
+        <button type="button" data-view="progress" onclick="showView('progress');closeMobileMore()"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
+        <button type="button" data-view="leaderboard" onclick="showView('leaderboard');closeMobileMore()"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span></button>
+        <button type="button" class="mobile-signout hidden" id="mobileSignoutBtn"><i class="fa-solid fa-right-from-bracket"></i><span>Sign out</span></button>
+    </div>
 
     <!-- Slim top bar -->
     <header class="topbar" id="topbar">
@@ -2568,7 +2584,7 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         MAIN_VIEWS.forEach(n => $(n + 'View').classList.toggle('hidden', n !== v));
         document.body.classList.toggle('home-active', v === 'home');
         if (!['quiz', 'results'].includes(v)) { stopTimer(); renderDashboard(); }
-        document.querySelectorAll('.side-link, .mobile-nav button').forEach(b => b.classList.toggle('active', b.dataset.view === v));
+        document.querySelectorAll('.side-link, .mobile-nav button').forEach(b => b.classList.toggle('active', b.dataset.view === v || (b.id === 'mobileMoreBtn' && (v === 'progress' || v === 'leaderboard'))));
         if (window.innerWidth <= 768) { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); }
         window.scrollTo({ top: 0 });
     };
@@ -2669,6 +2685,16 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         $('sideBackdrop').classList.toggle('show', $('sidebar').classList.contains('open'));
     };
     $('sideBackdrop').onclick = () => { $('sidebar').classList.remove('open'); $('sideBackdrop').classList.remove('show'); };
+    window.toggleMobileMore = () => {
+        const open = !$('mobileMore').classList.contains('show');
+        $('mobileMore').classList.toggle('show', open);
+        $('mobileMoreBackdrop').classList.toggle('show', open);
+    };
+    window.closeMobileMore = () => {
+        $('mobileMore').classList.remove('show');
+        $('mobileMoreBackdrop').classList.remove('show');
+    };
+    $('mobileMoreBackdrop').onclick = closeMobileMore;
     $('collapseBtn').onclick = () => {
         document.body.classList.toggle('collapsed');
         $('collapseBtn').querySelector('i').className =
@@ -2963,6 +2989,7 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         const name = user && user.user_metadata && user.user_metadata.full_name;
         $('authOpenBtn').classList.toggle('hidden', !!user);
         $('logoutBtn').classList.toggle('hidden', !user);
+        $('mobileSignoutBtn').classList.toggle('hidden', !user);
         $('authUser').classList.toggle('hidden', !user);
         $('authUser').textContent = user ? (name || user.email) : '';
         const sub = $('acctSub');
@@ -3001,6 +3028,11 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
     };
     $('logoutBtn').onclick = async () => {
         // Sign out, then leave the MCQ page for the home page
+        if (sb) { try { await sb.auth.signOut(); } catch (_) { /* still leave even if sign-out fails */ } }
+        window.location.href = 'index.html';
+    };
+    $('mobileSignoutBtn').onclick = async () => {
+        // Sign out from the mobile More sheet, then leave for the home page
         if (sb) { try { await sb.auth.signOut(); } catch (_) { /* still leave even if sign-out fails */ } }
         window.location.href = 'index.html';
     };
