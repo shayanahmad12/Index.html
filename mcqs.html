@@ -840,6 +840,152 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
     .dash-ring-lg{width:172px;height:172px}
     .dash-big{font-size:2.2rem}
 }
+/* ---------- Home upper portion — bright dashboard (reference design) ---------- */
+#homeView{--d-card:#fff;--d-border:#D8E8F7;--d-ink:#0A254E;--d-muted:#486581;--d-soft:#7A93AC;--d-accent:#2456C8;--d-accent-deep:#0B2F6F;--d-accent-soft:#EAF1FF;--d-green:#16A34A;--d-track:#E4EEF8;--d-hover:#F0F7FF;--d-shadow:0 18px 38px -24px rgba(24,86,160,.38),0 3px 10px -6px rgba(24,86,160,.14);--d-navy:#0B2F6F;--d-teal:#0E9384}
+html[data-theme="dark"] #homeView{--d-card:var(--bg-card);--d-border:var(--border-color);--d-ink:var(--text-primary);--d-muted:var(--text-muted);--d-soft:var(--text-muted);--d-accent:#7C93FF;--d-accent-deep:#93A6FF;--d-accent-soft:rgba(124,147,255,.16);--d-green:#4ADE80;--d-track:var(--bg-hover);--d-hover:var(--bg-hover);--d-shadow:none;--d-navy:var(--text-primary);--d-teal:#52C2B2}
+body.home-active{background:radial-gradient(ellipse at 88% -4%,rgba(82,194,178,.20),transparent 42%),radial-gradient(ellipse at -4% 30%,rgba(59,130,246,.13),transparent 38%),linear-gradient(180deg,#EAF4FF 0%,#E9F3FF 52%,#DDEFFF 100%)}
+html[data-theme="dark"] body.home-active{background:var(--bg-main)}
+body.home-active .topbar{background:rgba(234,244,255,.88);border-bottom-color:rgba(160,195,235,.55)}
+body.home-active .topbar .search-bar{max-width:660px}
+body.home-active .topbar .search-bar input{border-color:transparent;background:#fff;box-shadow:0 10px 26px -16px rgba(24,86,160,.45);padding:.78rem 1.1rem .78rem 2.8rem;font-size:.98rem}
+body.home-active .topbar .search-bar i{color:#2456C8}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:.9rem;flex-shrink:0}
+.notif-wrap{position:relative}
+.notif-btn{position:relative;width:44px;height:44px;border:0;background:none;color:var(--d-navy,#0B2F6F);font-size:1.45rem;cursor:pointer;display:grid;place-items:center;border-radius:50%;transition:transform .16s ease,background .16s ease}
+.notif-btn:hover{background:rgba(255,255,255,.75);transform:translateY(-1px)}
+.notif-badge{position:absolute;top:1px;right:0;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:#EF4444;color:#fff;font:800 .68rem/20px var(--body);text-align:center;border:2px solid #EAF4FF}
+.notif-pop{position:absolute;top:calc(100% + 10px);right:0;width:290px;background:#fff;border:1px solid #D8E8F7;border-radius:16px;box-shadow:0 24px 48px -22px rgba(10,37,78,.45);padding:.9rem 1rem;z-index:50;color:#0A254E}
+.notif-pop h4{font-size:.95rem;margin-bottom:.5rem}
+.notif-pop p{display:flex;gap:.55rem;font-size:.84rem;color:#486581;padding:.42rem 0;border-top:1px solid #EDF3FA;line-height:1.45}
+.notif-pop p i{color:#0E9384;margin-top:.2rem}
+html[data-theme="dark"] .notif-pop{background:var(--bg-card);border-color:var(--border-color);color:var(--text-primary)}
+html[data-theme="dark"] .notif-pop p{color:var(--text-secondary);border-top-color:var(--border-color)}
+.profile-chip{display:flex;align-items:center;gap:.35rem;border:0;background:none;cursor:pointer;padding:0;border-radius:99px}
+.profile-chip img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2.5px solid #fff;box-shadow:0 8px 18px -8px rgba(10,37,78,.55);background:#D9EEFB}
+.profile-chip i{color:var(--d-navy,#0B2F6F);font-size:.8rem}
+.dash-row{gap:1.25rem;margin-bottom:1.25rem}
+.dash-row-top{grid-template-columns:1.38fr 1.02fr 1.08fr}
+.dash-row-bottom{grid-template-columns:1.08fr 1.12fr .98fr}
+.dash-card{position:relative;overflow:hidden;border:1px solid var(--d-border);border-radius:26px;padding:1.55rem 1.65rem;box-shadow:var(--d-shadow)}
+.dash-card>*{position:relative;z-index:1}
+.dash-card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:74px;z-index:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52 C120 18 240 84 380 52 C470 32 540 58 600 38 L600 90 L0 90 Z' fill='rgba(56,178,199,.13)'/%3E%3Cpath d='M0 68 C140 38 280 92 420 64 C500 48 560 70 600 58 L600 90 L0 90 Z' fill='rgba(14,147,132,.10)'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+html[data-theme="dark"] .dash-card::after{opacity:.25}
+.dash-badge{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(120deg,#0B2F6F,#1749A6);color:#fff;font-size:.86rem;font-weight:800;letter-spacing:.01em;text-transform:none;padding:.55rem 1.05rem;border-radius:99px;margin-bottom:1.15rem;box-shadow:0 10px 20px -12px rgba(11,47,111,.7)}
+.dash-badge i{color:#7DD3FC}
+.dash-badge-teal{background:linear-gradient(120deg,#0B7C74,#12A594);box-shadow:0 10px 20px -12px rgba(11,124,116,.65)}
+.dash-badge-teal i{color:#fff}
+.dash-badge-streak{background:#E5F7EA;color:#147A4A;box-shadow:none}
+.dash-badge-streak i{font-size:1.15rem;color:#F97316}
+.dash-title{font-size:clamp(1.65rem,2.2vw,2.05rem);color:var(--d-navy);letter-spacing:-.02em;margin-bottom:.6rem}
+.dash-title span{background:linear-gradient(95deg,#0E9384,#12B5A5);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.dash-desc{color:var(--d-muted);font-size:.98rem;max-width:34ch;margin-bottom:1.35rem}
+.dash-btn{background:linear-gradient(120deg,#0B2F6F,#1749A6);border-radius:14px;padding:.95rem 1.35rem;font-size:1rem;box-shadow:0 14px 26px -14px rgba(11,47,111,.75)}
+.dash-btn:hover{background:linear-gradient(120deg,#081F4A,#123B8A)}
+.dash-btn .fa-play{font-size:.78rem}
+.dash-quick{padding-right:8.2rem}
+.dash-quick-art{position:absolute;z-index:0;right:.7rem;top:4.2rem;width:122px;height:150px;pointer-events:none;color:var(--d-navy)}
+.dash-quick-art .qa-cap{position:absolute;top:0;right:8px;font-size:4.3rem;color:#123B8A;transform:rotate(-5deg);filter:drop-shadow(0 10px 12px rgba(11,47,111,.25))}
+.dash-quick-art .qa-book{position:absolute;top:52px;right:22px;font-size:3.1rem;color:#2F7BF6}
+.dash-quick-art img{position:absolute;left:-16px;bottom:-8px;width:104px;mix-blend-mode:multiply;opacity:.96}
+.dash-quick-meta{gap:0;margin:1.5rem -1.65rem -1.55rem;padding:1rem 1.65rem;background:rgba(234,243,255,.78);border-top:1px solid #E1EEFC;align-items:center}
+.dash-quick-meta span{gap:.6rem;color:var(--d-muted)}
+.dash-quick-meta span+span{border-left:1px solid #C9DDF3;padding-left:1.1rem;margin-left:1.1rem}
+.dash-quick-meta strong{color:var(--d-navy);font-size:1rem}
+.qm-ico{width:34px;height:34px;flex:0 0 34px;display:grid!important;place-items:center;border-radius:50%;background:var(--d-navy);color:#fff!important;font-size:.95rem!important}
+.qm-ico i{color:#fff;font-size:.95rem}
+.dash-quick-meta>span>span:last-child{display:block;line-height:1.3}
+.dash-bank .dash-big{font-size:3.3rem;color:var(--d-navy)}
+.dash-bank-body{align-items:flex-start;flex:0 0 auto}
+.dash-bank-label{font:800 1.05rem var(--display);color:var(--d-navy);margin-top:.15rem}
+.dash-check-row{display:flex;align-items:center;gap:.55rem;margin-top:1.25rem;color:var(--d-navy);font-weight:700;font-size:.96rem}
+.dash-check-row i{color:#22C55E;font-size:1.15rem}
+.dash-total-row{margin-top:.45rem;color:var(--d-navy);font-size:.96rem}
+.dash-total-row strong{font-weight:800}
+.dash-ring{background:conic-gradient(#0E9384 calc(var(--pct,0)*1%),var(--d-track) 0)}
+#bankRing{width:118px;height:118px}
+#bankRing::before{inset:11px}
+#bankRing>span{font:800 1.25rem var(--display);color:var(--d-navy)}
+.dash-ring-blue{background:conic-gradient(#2563EB calc(var(--pct,0)*1%),var(--d-track) 0)}
+.dash-cross{position:absolute;color:rgba(37,181,174,.28);z-index:0;pointer-events:none}
+.dash-cross.c1{top:16px;right:20px;font-size:2rem}
+.dash-cross.c2{top:64px;right:64px;font-size:1.1rem;color:rgba(37,181,174,.2)}
+.dash-streak{gap:0}
+.dash-streak-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.dash-streak .dash-big{font-size:3.3rem;color:var(--d-navy)}
+.dash-streak .dash-big small{color:var(--d-navy);font-size:1.15rem}
+.dash-cal{position:relative;width:104px;flex:0 0 104px;margin-top:2.1rem;border-radius:14px;background:#fff;border:1.5px solid #C9DDF3;box-shadow:0 16px 26px -16px rgba(11,47,111,.5);transform:rotate(3deg);overflow:hidden}
+.dash-cal-head{height:26px;background:linear-gradient(120deg,#1749A6,#2F7BF6);display:flex;justify-content:space-evenly;align-items:flex-start}
+.dash-cal-head i{width:7px;height:12px;margin-top:-3px;border-radius:99px;background:#D9E9FF;display:block}
+.dash-cal-body{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px 10px 12px;justify-items:center}
+.dash-cal-body i{width:7px;height:7px;border-radius:50%;background:#CBDCF2;display:block}
+.dash-cal-body .fa-star{width:auto;height:auto;background:none;color:#F59E0B;font-size:1rem}
+.dash-exam{margin-top:1.35rem;padding-top:1.25rem;border-top:1px solid #DCEAF8}
+.dash-exam-head{display:flex;align-items:center;gap:.6rem;font:800 1rem var(--display);color:var(--d-navy);margin-bottom:.7rem}
+.dash-exam-head i{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#EAF1FF;color:#2456C8}
+.dash-exam-row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.dash-exam-days{font:800 1.55rem var(--display);color:var(--d-navy)}
+.dash-exam-days small{font-size:1rem;font-weight:700}
+.dash-date-field{margin:0;background:#EEF4FE;border:1px solid #D3E3F8;border-radius:99px;padding:.28rem .35rem .28rem .8rem;text-transform:none;letter-spacing:0;font-size:.85rem;color:var(--d-navy)}
+.dash-date-field>span{display:none}
+.dash-date-field i{color:#0E9384}
+.dash-date-field input{border:0;background:none;padding:.35rem .2rem;font-size:.88rem;font-weight:700;width:128px}
+.dash-date-field input:focus{outline:none}
+.dash-date-field:focus-within{outline:3px solid var(--marigold);outline-offset:2px}
+.dash-exam-status{display:flex;align-items:center;gap:.5rem;margin-top:.65rem;color:var(--d-muted);font-size:.9rem}
+.dash-exam-status i{color:#22C55E}
+.dash-goal-row{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;font-size:.74rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--d-soft)}
+.dash-goal-row .dash-bar-fill{background:linear-gradient(90deg,#2456C8,#12B5A5)}
+.dash-card-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.35rem}
+.dash-head-title{display:flex;align-items:center;gap:.6rem;font:800 1.08rem var(--display);color:var(--d-navy)}
+.dash-head-title i{color:#2456C8;font-size:1.2rem}
+.dash-head-title .fa-book-open{color:#2456C8}
+.dash-view-link{display:inline-flex;align-items:center;gap:.45rem;border:0;background:none;color:#2456C8;font:700 .9rem var(--body);cursor:pointer;padding:.2rem 0;white-space:nowrap}
+.dash-view-link i{transition:transform .16s ease}
+.dash-view-link:hover i{transform:translateX(3px)}
+html[data-theme="dark"] .dash-view-link{color:var(--d-accent)}
+.dash-subtitle{color:var(--d-navy);font-size:1.22rem;margin-bottom:1rem}
+.dash-insights-body{display:flex;align-items:center;gap:1.35rem;flex:1}
+.dash-ring-lg{width:168px;height:168px;flex-basis:168px}
+.dash-ring-lg::before{inset:14px}
+.dash-ring-center strong{font-size:2.15rem;color:var(--d-navy)}
+.dash-ring-center span{font-size:.8rem;color:var(--d-muted)}
+.dash-ring-center small{margin-top:.2rem}
+.dash-legend{display:grid;gap:.75rem;min-width:118px}
+.dash-legend p{display:flex;align-items:center;gap:.55rem;color:var(--d-muted);font-size:.92rem}
+.dash-legend b{margin-left:auto;color:var(--d-navy);font-variant-numeric:tabular-nums}
+.dash-dot{width:11px;height:11px;border-radius:50%;flex:0 0 11px}
+.dash-dot.ok{background:#22C55E}.dash-dot.bad{background:#EF4444}.dash-dot.skip{background:#C4CFDB}
+.dash-note{display:flex;align-items:center;justify-content:center;gap:.55rem;margin-top:1.15rem;padding:.72rem 1rem;border-radius:12px;background:#EAF9EE;color:#147A4A;font-weight:700;font-size:.9rem;text-align:center}
+.dash-note i{color:#D97706}
+html[data-theme="dark"] .dash-note{background:rgba(34,197,94,.13);color:var(--d-green)}
+.dash-insights-stage{border:0;background:none;padding:0;display:block}
+.dash-hist{padding:.75rem .55rem}
+.dash-hist-time{background:#E3EDFF;color:#2456C8;padding:.32rem .7rem;border-radius:99px;letter-spacing:.06em}
+html[data-theme="dark"] .dash-hist-time{background:var(--d-accent-soft)}
+.dash-hist-title{color:var(--d-navy);font-size:1.02rem;margin:.55rem 0 .6rem}
+.dash-bar{height:9px}
+.dash-bar-fill{background:linear-gradient(90deg,#2456C8,#2F7BF6)}
+.dash-link{border:1.6px solid #9DB9E8;background:#fff;color:#2456C8;border-radius:99px;padding:.48rem 1.05rem;font-size:.88rem;box-shadow:0 8px 16px -12px rgba(11,47,111,.6)}
+.dash-link:hover{border-color:#2456C8}
+html[data-theme="dark"] .dash-link{background:var(--bg-card);color:var(--d-accent);border-color:var(--border-color)}
+.dash-lib{border:1px solid #DCE9F8;background:#F7FBFF;border-radius:16px;padding:.8rem .85rem;align-items:center}
+.dash-lib>i{width:44px;height:56px;flex:0 0 44px;display:grid;place-items:center;border-radius:8px;background:linear-gradient(160deg,#0E9384,#0B5F56);color:#fff;font-size:1.05rem;box-shadow:0 10px 18px -10px rgba(11,95,86,.7)}
+.dash-lib-copy strong{color:var(--d-navy);white-space:normal;line-height:1.35}
+.dash-lib-copy small{color:var(--d-soft);letter-spacing:.02em;text-transform:none;font-size:.78rem}
+.dash-lib-mark{margin-left:auto;color:#2456C8;font-size:1.05rem;flex-shrink:0}
+.dash-lib-tip{display:flex;gap:.6rem;margin-top:auto;padding-top:1rem;color:var(--d-muted);font-size:.86rem;line-height:1.5}
+.dash-lib-tip i{color:#D97706;font-size:1.05rem;margin-top:.15rem}
+.dash-clip-art{position:absolute;top:5.4rem;right:1.3rem;font-size:3.4rem;color:#2F7BF6;opacity:.9;transform:rotate(5deg);z-index:0}
+@media(max-width:1280px){.dash-quick-art{display:none}.dash-quick{padding-right:1.65rem}}
+@media(max-width:1180px){.dash-row-top,.dash-row-bottom{grid-template-columns:1fr 1fr}.dash-quick,.dash-library{grid-column:1/-1}.dash-clip-art{display:none}}
+@media(max-width:768px){
+ .dash-row-top,.dash-row-bottom{grid-template-columns:1fr}.dash-quick,.dash-library{grid-column:auto}
+ .dash-card{padding:1.35rem 1.2rem}.dash-quick-meta{margin:1.3rem -1.2rem -1.35rem;padding:1rem 1.2rem}
+ .dash-insights-body{gap:1rem}.dash-ring-lg{width:148px;height:148px;flex-basis:148px}
+ .top-actions{gap:.35rem}.profile-chip img{width:40px;height:40px}
+ .notif-pop{right:-52px;width:min(290px,86vw)}
+ body.home-active .topbar .search-bar input{font-size:.9rem}
+}
 /* ---------- Subject Library section (MBBS Subjects) ---------- */
 .msub-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius-lg);padding:clamp(1.7rem,4vw,2.7rem) clamp(1.1rem,4vw,3rem) clamp(1.5rem,3.5vw,2.3rem);text-align:center;background:linear-gradient(135deg,#e9f3ff 0%,#f4faff 46%,#e6f4ff 100%);border:1.5px solid #d3e7fb;box-shadow:0 20px 44px -28px rgba(21,78,138,.4);margin-bottom:1.35rem}
 .msub-hero-core{position:relative;z-index:2;max-width:780px;margin:0 auto}
@@ -1156,6 +1302,23 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             <i class="fa-solid fa-magnifying-glass"></i>
             <input type="text" id="subjectSearch" placeholder="Search MBBS subjects or modules...">
         </div>
+        <div class="top-actions">
+            <div class="notif-wrap">
+                <button class="notif-btn" id="notifBtn" type="button" aria-label="Notifications, 3 unread" aria-expanded="false">
+                    <i class="fa-regular fa-bell"></i><span class="notif-badge">3</span>
+                </button>
+                <div class="notif-pop hidden" id="notifPop" role="status">
+                    <h4>Notifications</h4>
+                    <p><i class="fa-solid fa-fire"></i><span>Keep your streak alive — practise a session today.</span></p>
+                    <p><i class="fa-solid fa-calendar-check"></i><span>Check your exam countdown on the home dashboard.</span></p>
+                    <p><i class="fa-solid fa-bookmark"></i><span>Bookmarked questions appear in your Library.</span></p>
+                </div>
+            </div>
+            <button class="profile-chip" id="profileBtn" type="button" onclick="openAuth('login')" aria-label="Your profile">
+                <img src="assets/avatar-doctor.jpg" alt="" onerror="this.remove()">
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
     </header>
 
     <!-- Main Content Container -->
@@ -1166,57 +1329,94 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             <!-- Dashboard row 1: Quick start · Bank progress · Streak & exam -->
             <div class="dash-row dash-row-top">
                 <article class="dash-card dash-quick">
-                    <span class="dash-badge"><i class="fa-solid fa-bolt"></i> QUICK START</span>
-                    <h2 class="dash-title">Ready to practice?</h2>
+                    <span class="dash-badge"><i class="fa-solid fa-bolt"></i> Quick Start</span>
+                    <div class="dash-quick-art" aria-hidden="true">
+                        <i class="fa-solid fa-graduation-cap qa-cap"></i>
+                        <i class="fa-solid fa-book-open qa-book"></i>
+                        <img src="assets/home/stethoscope.png" alt="" onerror="this.remove()">
+                    </div>
+                    <h2 class="dash-title">Ready to <span>practice?</span></h2>
                     <p class="dash-desc">Jump straight into a new question session to test your knowledge and build your streak.</p>
-                    <button class="dash-btn" type="button" onclick="openConfigModal('ALL')">Start New Session <i class="fa-solid fa-arrow-right"></i></button>
-                    <div class="dash-quick-meta"><span><i class="fa-solid fa-circle"></i> <strong id="qsTotal">0</strong> questions</span><span><i class="fa-solid fa-circle"></i> Tutor &amp; exam modes</span></div>
+                    <button class="dash-btn" type="button" onclick="openConfigModal('ALL')"><i class="fa-solid fa-play"></i> Start New Session <i class="fa-solid fa-arrow-right"></i></button>
+                    <div class="dash-quick-meta">
+                        <span><span class="qm-ico"><i class="fa-solid fa-circle-question"></i></span><span><strong id="qsTotal">0</strong><br>Questions</span></span>
+                        <span><span class="qm-ico"><i class="fa-solid fa-graduation-cap"></i></span><span>Tutor &amp; Exam<br>Modes</span></span>
+                    </div>
                 </article>
                 <article class="dash-card dash-bank">
-                    <p class="dash-label"><i class="fa-solid fa-bullseye dash-ico-green"></i> BANK PROGRESS</p>
+                    <i class="fa-solid fa-plus dash-cross c1" aria-hidden="true"></i>
+                    <i class="fa-solid fa-plus dash-cross c2" aria-hidden="true"></i>
+                    <span class="dash-badge dash-badge-teal"><i class="fa-solid fa-database"></i> Bank Progress</span>
                     <div class="dash-bank-body">
                         <div>
-                            <p class="dash-big"><span id="bankDone">0</span><small> questions</small></p>
-                            <p class="dash-sub"><strong id="bankPct">0%</strong> complete • <span id="bankTotal">0</span> total</p>
+                            <p class="dash-big"><span id="bankDone">0</span></p>
+                            <p class="dash-bank-label">Questions</p>
+                            <p class="dash-check-row"><i class="fa-solid fa-circle-check"></i><span><strong id="bankPct">0%</strong> Complete</span></p>
+                            <p class="dash-total-row"><strong id="bankTotal">0</strong> Total</p>
                         </div>
                         <div class="dash-ring dash-ring-green" id="bankRing" role="img" aria-label="Question bank completion" style="--pct:0"><span id="bankRingPct">0%</span></div>
                     </div>
                 </article>
                 <article class="dash-card dash-streak">
-                    <div class="dash-streak-block">
-                        <p class="dash-label">CURRENT STREAK</p>
-                        <p class="dash-big"><span id="streakDays">0</span><small> days</small></p>
-                        <p class="dash-sub" id="streakHint">Practise today to start a streak</p>
+                    <div class="dash-streak-top">
+                        <div>
+                            <span class="dash-badge dash-badge-streak"><i class="fa-solid fa-fire"></i> Current Streak</span>
+                            <p class="dash-big"><span id="streakDays">0</span><small> days</small></p>
+                            <p class="dash-sub" id="streakHint">Practise today to start a streak</p>
+                        </div>
+                        <div class="dash-cal" aria-hidden="true">
+                            <div class="dash-cal-head"><i></i><i></i></div>
+                            <div class="dash-cal-body"><i></i><i></i><i></i><i></i><i></i><i class="fa-solid fa-star"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
                     </div>
-                    <div class="dash-streak-block">
-                        <p class="dash-label">EXAM COUNTDOWN</p>
-                        <p class="dash-big"><span id="examDays">—</span><small> days</small></p>
-                        <p class="dash-sub" id="examDateText">Set your exam date</p>
-                        <div class="dash-bar" role="img" aria-label="Today's question goal"><div class="dash-bar-fill" id="goalBar" style="width:0%"></div></div>
-                        <label class="dash-date-field"><span>Exam date</span><input type="date" id="examDateInput" aria-label="Exam date"></label>
+                    <div class="dash-exam">
+                        <p class="dash-exam-head"><i class="fa-regular fa-clock"></i> Exam Countdown</p>
+                        <div class="dash-exam-row">
+                            <p class="dash-exam-days"><span id="examDays">—</span><small> days</small></p>
+                            <label class="dash-date-field"><span>Exam date</span><i class="fa-regular fa-calendar"></i><input type="date" id="examDateInput" aria-label="Exam date"></label>
+                        </div>
+                        <p class="dash-exam-status"><i class="fa-solid fa-circle-check"></i><span id="examDateText">Set your exam date</span></p>
+                        <div class="dash-goal-row"><span>Today's goal</span><div class="dash-bar" role="img" aria-label="Today's question goal"><div class="dash-bar-fill" id="goalBar" style="width:0%"></div></div></div>
                     </div>
                 </article>
             </div>
             <!-- Dashboard row 2: Insights · History · Library -->
             <div class="dash-row dash-row-bottom">
                 <article class="dash-card dash-insights">
-                    <p class="dash-label dash-label-accent"><i class="fa-solid fa-wand-magic-sparkles"></i> PERFORMANCE INSIGHTS</p>
+                    <div class="dash-card-head">
+                        <p class="dash-head-title"><i class="fa-solid fa-chart-line"></i> Performance Insights</p>
+                        <button class="dash-view-link" type="button" onclick="showView('progress')">View Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
                     <h3 class="dash-subtitle">Your study analysis</h3>
-                    <div class="dash-insights-stage">
+                    <div class="dash-insights-body">
                         <div class="dash-ring dash-ring-blue dash-ring-lg" id="accRing" role="img" aria-label="Accuracy" style="--pct:0">
-                            <div class="dash-ring-center"><strong id="accPct">0%</strong><span>accuracy</span><small id="accCount">0 questions</small></div>
+                            <div class="dash-ring-center"><strong id="accPct">0%</strong><span>Overall Accuracy</span><small id="accCount">0 questions</small></div>
+                        </div>
+                        <div class="dash-legend">
+                            <p><span class="dash-dot ok"></span>Correct <b id="accCorrect">0</b></p>
+                            <p><span class="dash-dot bad"></span>Incorrect <b id="accIncorrect">0</b></p>
+                            <p><span class="dash-dot skip"></span>Skipped <b id="accSkipped">0</b></p>
                         </div>
                     </div>
+                    <p class="dash-note"><i class="fa-solid fa-trophy"></i><span id="accNote">Start practising to build your insights!</span></p>
                 </article>
                 <article class="dash-card dash-history">
-                    <p class="dash-label"><i class="fa-solid fa-clock-rotate-left"></i> HISTORY</p>
+                    <i class="fa-solid fa-clipboard-check dash-clip-art" aria-hidden="true"></i>
+                    <div class="dash-card-head">
+                        <p class="dash-head-title"><i class="fa-solid fa-clock-rotate-left"></i> History</p>
+                        <button class="dash-view-link" type="button" onclick="showView('progress')">View All <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
                     <h3 class="dash-subtitle">Recent study sessions</h3>
                     <div class="dash-list" id="historyList"></div>
                 </article>
                 <article class="dash-card dash-library">
-                    <p class="dash-label"><i class="fa-solid fa-book-open"></i> LIBRARY</p>
+                    <div class="dash-card-head">
+                        <p class="dash-head-title"><i class="fa-solid fa-book-open"></i> Library</p>
+                        <button class="dash-view-link" type="button" onclick="showView('books')">Browse All <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
                     <h3 class="dash-subtitle">Recently bookmarked</h3>
                     <div class="dash-list" id="libraryList"></div>
+                    <p class="dash-lib-tip"><i class="fa-regular fa-lightbulb"></i><span>Bookmark questions during a quiz and they will show up here.</span></p>
                 </article>
             </div>
             <!-- ============ Choose Your Study Block ============ -->
@@ -2649,6 +2849,10 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         const acc = store.attempted ? Math.round(store.correct / store.attempted * 100) : 0;
         $('accPct').textContent = acc + '%';
         $('accCount').textContent = `${fmtCount(store.attempted)} questions`;
+        $('accCorrect').textContent = fmtCount(store.correct);
+        $('accIncorrect').textContent = fmtCount(Math.max(0, store.attempted - store.correct));
+        $('accSkipped').textContent = '0';
+        $('accNote').textContent = !store.attempted ? 'Start practising to build your insights!' : acc >= 60 ? 'Great progress! Keep going!' : 'Keep practising — every question counts!';
         $('accRing').style.setProperty('--pct', acc);
         $('accRing').setAttribute('aria-label', `${acc}% accuracy across ${store.attempted} questions`);
         // History — recent sessions (paused quiz first)
@@ -2693,7 +2897,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             libraryItems.push({ topic, category: subject.name });
         }
         $('libraryList').innerHTML = libraryItems.length
-            ? libraryItems.map(item => `<button class="dash-lib" type="button" data-library-review><i class="fa-regular fa-bookmark"></i><span class="dash-lib-copy"><strong>${item.topic}</strong><small>${item.category}</small></span></button>`).join('')
+            ? libraryItems.map(item => `<button class="dash-lib" type="button" data-library-review><i class="fa-solid fa-staff-snake"></i><span class="dash-lib-copy"><strong>${item.topic}</strong><small>${item.category}</small></span><i class="fa-solid fa-bookmark dash-lib-mark"></i></button>`).join('')
             : '<p class="dash-empty">Bookmark questions during a quiz and they will show up here.</p>';
         $('libraryList').querySelectorAll('[data-library-review]').forEach(button => button.onclick = () => startBookmarksQuiz());
         // Block cards
@@ -3061,6 +3265,19 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         localStorage.setItem('medprep_theme', t); setTheme(t);
     };
     $('hamburgerBtn').onclick = toggleMobileMenu;
+    $('notifBtn').onclick = e => {
+        e.stopPropagation();
+        const pop = $('notifPop');
+        pop.classList.toggle('hidden');
+        $('notifBtn').setAttribute('aria-expanded', String(!pop.classList.contains('hidden')));
+    };
+    document.addEventListener('click', e => {
+        const pop = $('notifPop');
+        if (pop && !pop.classList.contains('hidden') && !e.target.closest('.notif-wrap')) {
+            pop.classList.add('hidden');
+            $('notifBtn').setAttribute('aria-expanded', 'false');
+        }
+    });
     const onSearch = e => {
         searchTerm = e.target.value.trim().toLowerCase();
         $('subjectSearch').value = e.target.value;
