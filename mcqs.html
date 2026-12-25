@@ -968,7 +968,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
             <!-- Section footer: quick facts + view-all CTA -->
             <div class="msub-foot-bar" id="msubFootBar">
                 <div class="msub-pills">
-                    <span><i class="fa-solid fa-circle-check ok"></i> <b id="msubCount">12 Major Subjects</b></span>
+                    <span><i class="fa-solid fa-circle-check ok"></i> <b id="msubCount">5 Major Subjects</b></span>
                     <span class="sep" aria-hidden="true"></span>
                     <span><i class="fa-solid fa-book-open book"></i> Premium MCQs</span>
                 </div>
@@ -1974,36 +1974,39 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
 
     // ---------- Subject Library: major subject cards ----------
     const MSUB_META = {
-        anatomy:       { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' },
-        physiology:    { a: '#FFEEF1', b: '#FFDBE3', accent: '#F2557A', ring: 'rgba(242,85,122,.30)' },
-        biochemistry:  { a: '#EEFAF3', b: '#DBF6E6', accent: '#22B573', ring: 'rgba(34,181,115,.30)' },
-        pathology:     { a: '#F4EFFF', b: '#E8E0FF', accent: '#8B5CF6', ring: 'rgba(139,92,246,.30)' },
-        pharmacology:  { a: '#FFF5E9', b: '#FFEDD7', accent: '#F59E0B', ring: 'rgba(245,158,11,.32)' },
-        microbiology:  { a: '#E9F9FB', b: '#D5F2F8', accent: '#0EA5B7', ring: 'rgba(14,165,183,.30)' },
-        forensic:      { a: '#EEF3FF', b: '#E1E9FF', accent: '#3B5BDB', ring: 'rgba(59,91,219,.30)' },
-        community:     { a: '#EEFBF3', b: '#DBF7E7', accent: '#2FBF71', ring: 'rgba(47,191,113,.30)' },
-        medicine:      { a: '#E9F7FB', b: '#D7F0F8', accent: '#17A2B8', ring: 'rgba(23,162,184,.30)' },
-        surgery:       { a: '#F3F0FF', b: '#E7E2FF', accent: '#7C6CF6', ring: 'rgba(124,108,246,.30)' },
-        ophthalmology: { a: '#FFF6E6', b: '#FFEDCF', accent: '#F59E0B', ring: 'rgba(245,158,11,.32)' },
-        ent:           { a: '#FFEFF4', b: '#FFE0E9', accent: '#EF5D86', ring: 'rgba(239,93,134,.30)' }
+        anatomy:      { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' },
+        physiology:   { a: '#FFEEF1', b: '#FFDBE3', accent: '#F2557A', ring: 'rgba(242,85,122,.30)' },
+        biochemistry: { a: '#EEFAF3', b: '#DBF6E6', accent: '#22B573', ring: 'rgba(34,181,115,.30)' },
+        histology:    { a: '#FDF1F8', b: '#FBE2F1', accent: '#D6459B', ring: 'rgba(214,69,155,.30)' },
+        embryo:       { a: '#FFF3EA', b: '#FFE7D9', accent: '#F0834E', ring: 'rgba(240,131,78,.30)' }
     };
     const MSUB_DEFAULT_META = { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' };
+    // Illustrated showcase — only these subjects appear as cards; all others are removed.
+    const MSUB_SHOWCASE = [
+        { id: 'anatomy', label: 'Anatomy' },
+        { id: 'physiology' },
+        { id: 'biochemistry' },
+        { id: 'histology' },
+        { id: 'embryo' }
+    ];
     function renderMajorSubjects() {
         const grid = $('msubGrid');
         if (!grid) return;
-        grid.innerHTML = LIBRARY.map(s => {
-            const slug = s.id.replace(/^lib-/, '');
-            const m = MSUB_META[slug] || MSUB_DEFAULT_META;
+        grid.innerHTML = MSUB_SHOWCASE.map(entry => {
+            const s = ALL_SUBJECTS.find(x => x.id === entry.id);
+            if (!s) return '';
+            const m = MSUB_META[entry.id] || MSUB_DEFAULT_META;
+            const label = entry.label || s.name;
             const n = s.questions.length;
-            return `<article class="msub-card" tabindex="0" role="button" data-msub="${s.id}" aria-label="Practice ${s.name} — ${n} MCQ${n === 1 ? '' : 's'}" style="--ms-a:${m.a};--ms-b:${m.b};--ms-accent:${m.accent};--ms-ring:${m.ring}">
+            return `<article class="msub-card" tabindex="0" role="button" data-msub="${s.id}" aria-label="Practice ${label} — ${n} MCQ${n === 1 ? '' : 's'}" style="--ms-a:${m.a};--ms-b:${m.b};--ms-accent:${m.accent};--ms-ring:${m.ring}">
                 <span class="msub-bar" aria-hidden="true"></span>
                 <div class="msub-art">
                     <i class="fa-solid ${s.icon} msub-fb" aria-hidden="true"></i>
-                    <img src="assets/subjects/${slug}.jpg" alt="" loading="lazy" onerror="this.closest('.msub-art').classList.add('msub-art-fallback')">
+                    <img src="assets/subjects/${entry.id}.jpg" alt="" loading="lazy" onerror="this.closest('.msub-art').classList.add('msub-art-fallback')">
                 </div>
                 <div class="msub-foot">
                     <div class="msub-copy">
-                        <h3>${s.name}</h3>
+                        <h3>${label}</h3>
                         <p class="msub-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${n} MCQ${n === 1 ? '' : 's'}</p>
                     </div>
                     <span class="msub-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
@@ -2011,7 +2014,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
             </article>`;
         }).join('');
         const countLabel = $('msubCount');
-        if (countLabel) countLabel.textContent = LIBRARY.length + ' Major Subjects';
+        if (countLabel) countLabel.textContent = MSUB_SHOWCASE.length + ' Major Subjects';
         grid.querySelectorAll('[data-msub]').forEach(card => {
             const open = () => openConfigModal(card.dataset.msub);
             card.onclick = open;
