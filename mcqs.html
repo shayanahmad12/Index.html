@@ -53,26 +53,61 @@ button,input,select{font-family:inherit;color:inherit}
 /* ---------- Left sidebar ---------- */
 .sidebar{position:fixed;inset:0 auto 0 0;width:264px;background:var(--bg-card);border-right:1px solid var(--border-color);display:flex;flex-direction:column;z-index:1000;transition:width .2s,transform .2s}
 body.collapsed .sidebar{width:76px}
-.side-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:1rem .9rem .6rem}
-.logo{display:flex;align-items:center;gap:.6rem;font:800 1.15rem var(--display);color:var(--text-primary);background:none;border:0;cursor:pointer;text-align:left;min-width:0}
-.logo i{color:var(--primary);font-size:1.25rem}
-.logo-copy{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap;overflow:hidden}
-.logo-copy small{font:600 .62rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
-body.collapsed .logo-copy,body.collapsed .side-link span,body.collapsed .account-card{display:none}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.95rem .85rem .8rem;border-bottom:1px solid var(--border-color)}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.28rem var(--display);color:var(--text-primary);background:none;border:0;cursor:pointer;text-align:left;min-width:0}
+.logo i{color:#11a0a4;font-size:1.45rem}
+.logo-copy{display:flex;flex-direction:column;line-height:1.12;white-space:nowrap;overflow:hidden}
+.logo-name{font-weight:800;letter-spacing:-.01em}
+.logo-name b{color:#11a0a4;font-weight:800}
+.logo-copy small{font:700 .6rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-top:.12rem}
+body.collapsed .logo-copy{display:none}
 body.collapsed .side-head{justify-content:center;padding-inline:.5rem}
 body.collapsed .side-collapse{display:none}
-body.collapsed .side-link{justify-content:center;padding-inline:0}
-body.collapsed .side-foot{align-items:center}
 .side-collapse{width:32px;height:32px}
-.side-nav{display:flex;flex-direction:column;gap:.25rem;padding:.5rem .75rem}
-.side-link{display:flex;align-items:center;gap:.75rem;width:100%;padding:.68rem .85rem;border:0;border-radius:var(--radius-md);background:none;font-weight:600;font-size:.95rem;color:var(--text-secondary);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s;text-align:left}
-.side-link i{width:20px;font-size:1rem;text-align:center;flex-shrink:0}
-.side-link:hover{background:var(--primary-soft);color:var(--primary)}
-.side-link.active{background:var(--primary-soft);color:var(--primary)}
+/* Nav links */
+.side-nav{display:flex;flex-direction:column;gap:.3rem;padding:.75rem .7rem}
+.side-link{position:relative;display:flex;align-items:center;gap:.8rem;width:100%;padding:.72rem .8rem;border:0;border-radius:14px;background:none;font-weight:700;font-size:.97rem;color:var(--text-secondary);cursor:pointer;white-space:nowrap;transition:background .16s ease,color .16s ease,transform .16s ease,box-shadow .16s ease;text-align:left}
+.side-link i{width:22px;font-size:1.05rem;text-align:center;flex-shrink:0}
+.side-link .side-chev{width:auto;margin-left:auto;font-size:.72rem;opacity:.5;transition:transform .16s ease,opacity .16s ease}
+.side-link:hover{background:var(--primary-soft);color:var(--primary);transform:translateX(2px)}
+.side-link:hover .side-chev{opacity:.9;transform:translateX(2px)}
+.side-link.active,.side-link.active:hover{background:linear-gradient(135deg,#0C3F3B 0%,#0E6B62 100%);color:#fff;box-shadow:0 12px 24px -14px rgba(12,63,59,.75);transform:none}
+.side-link.active::before{content:"";position:absolute;left:calc(-.7rem - 1px);top:50%;transform:translateY(-50%);width:5px;height:62%;min-height:26px;border-radius:0 6px 6px 0;background:#2AB5A9}
+.side-link.active .side-chev{opacity:.85}
+body.collapsed .side-link span,body.collapsed .side-link .side-chev{display:none}
+body.collapsed .side-link{justify-content:center;padding-inline:0}
+body.collapsed .side-link.active::before{left:calc(-.7rem - 1px)}
+body.collapsed .side-foot{align-items:center}
 .mobile-nav{display:none}
-.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:.7rem;padding:.9rem}
-.account-card{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.7rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-main)}
-.account-card .auth-user{flex:1;min-width:0}
+/* Foot: account card, auth actions, tagline */
+.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:.7rem;padding:.8rem .7rem .45rem}
+.account-card{display:flex;align-items:center;gap:.65rem;padding:.6rem .7rem;border:1px solid var(--border-color);border-radius:16px;background:var(--bg-main);flex-wrap:nowrap}
+.acct-avatar{position:relative;width:44px;height:44px;flex:0 0 44px;border-radius:50%;overflow:hidden;background:linear-gradient(140deg,#d9edfb,#c5e4f6);display:grid;place-items:center;color:#2F7BF6;font-size:1.3rem;border:2px solid var(--bg-card);box-shadow:0 4px 10px -4px rgba(15,42,74,.45)}
+.acct-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acct-copy{display:flex;flex-direction:column;min-width:0;flex:1;gap:.05rem}
+.acct-sub{display:flex;align-items:center;gap:.4rem;font:600 .76rem var(--body);color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acct-dot{width:8px;height:8px;border-radius:50%;background:var(--success);flex-shrink:0;box-shadow:0 0 0 3px rgba(28,127,82,.18)}
+.acct-dot.off{background:var(--text-muted);box-shadow:0 0 0 3px rgba(92,113,118,.15)}
+.acct-gear{width:34px;height:34px;flex:0 0 34px;border-radius:50%;border:1px solid var(--border-color);background:var(--bg-card);color:var(--text-secondary);display:grid;place-items:center;cursor:pointer;font-size:.95rem;transition:transform .3s ease,color .16s ease,border-color .16s ease}
+.acct-gear:hover{color:var(--primary);border-color:var(--primary);transform:rotate(35deg)}
+.side-auth-actions{display:flex;flex-direction:column;gap:.55rem}
+.side-signin{width:100%}
+.side-logout{display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;padding:.62rem 1rem;border-radius:99px;border:1.6px solid var(--border-color);background:var(--bg-card);color:var(--text-primary);font:700 .92rem var(--body);cursor:pointer;transition:border-color .16s ease,color .16s ease,transform .16s ease}
+.side-logout:hover{border-color:var(--error);color:var(--error);transform:translateY(-1px)}
+body.collapsed .side-auth-actions{display:none}
+body.collapsed .account-card{display:flex;flex-direction:column;gap:.4rem;padding:.5rem .35rem}
+body.collapsed .acct-copy{display:none}
+body.collapsed .acct-avatar{width:40px;height:40px;flex-basis:40px}
+.side-tagline{position:relative;margin:.4rem -.7rem -.45rem;padding:.55rem .7rem .85rem;text-align:center;overflow:hidden;isolation:isolate}
+.sp-wave{position:absolute;left:0;bottom:0;width:100%;height:66px;z-index:0;pointer-events:none}
+.side-pulse{position:relative;z-index:1;display:block;width:158px;height:46px;margin:0 auto}
+.sp-ecg{fill:none;stroke:#12A3A0;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sp-heart{fill:#12A3A0}
+.sp-cross{fill:#fff}
+.side-tag{position:relative;z-index:1;display:inline-block;font:700 1.32rem/1.1 'Caveat',cursive;color:#0d5b56;transform:rotate(-2deg);margin-top:.1rem}
+body.collapsed .side-tagline{display:none}
+html[data-theme="dark"] .side-tag{color:#7ce4d4}
+html[data-theme="dark"] .logo i,html[data-theme="dark"] .logo-name b{color:#5ad4c6}
 .side-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:999}
 .side-backdrop.show{display:block}
 /* ---------- Slim top bar ---------- */
@@ -473,7 +508,7 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 .auth-msg{font-size:.92rem;margin-top:.9rem;padding:.7rem .9rem;border-radius:var(--radius-sm)}
 .auth-msg.error{background:var(--error-soft);color:var(--error)}
 .auth-msg.ok{background:var(--success-soft);color:var(--success)}
-.auth-user{font-size:.9rem;font-weight:700;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.auth-user{font-size:.92rem;font-weight:800;color:var(--text-primary);max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
 #splash{position:fixed;inset:0;z-index:5000;background:var(--band);color:var(--band-text);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;transition:opacity .5s ease}
 #splash.out{opacity:0;pointer-events:none}
 #splash .steth{width:132px;height:132px;overflow:visible}
@@ -550,6 +585,11 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
  body.collapsed .side-link{justify-content:flex-start;padding-inline:.85rem}
  body.collapsed .side-head{justify-content:space-between;padding-inline:.9rem}
  body.collapsed .side-foot{align-items:stretch}
+ body.collapsed .account-card{flex-direction:row;padding:.6rem .7rem}
+ body.collapsed .acct-copy{display:flex}
+ body.collapsed .side-auth-actions{display:flex}
+ body.collapsed .side-tagline{display:block}
+ body.collapsed .side-link .side-chev{display:inline-block}
  .stats-grid{grid-template-columns:1fr 1fr}
  .stat-card:nth-child(3){border-left:0}
  .stat-card:nth-child(n+3){border-top:1px solid var(--border-color)}
@@ -954,29 +994,47 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         <div class="side-head">
             <button class="logo" onclick="showView('home')" title="MedPrep Pro — Home">
                 <i class="fa-solid fa-stethoscope"></i>
-                <span class="logo-copy">MedPrep Pro<small>MBBS MCQ practice</small></span>
+                <span class="logo-copy"><span class="logo-name">MedPrep <b>Pro</b></span><small>MBBS MCQ Practice</small></span>
             </button>
             <button class="icon-btn side-collapse" id="collapseBtn" title="Collapse sidebar">
                 <i class="fa-solid fa-angles-left"></i>
             </button>
         </div>
         <nav class="side-nav" id="sideLinks" aria-label="Main">
-            <button class="side-link active" data-view="home" onclick="showView('home')"><i class="fa-solid fa-house"></i><span>Home</span></button>
-            <button class="side-link" data-view="subjects" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i><span>Subjects</span></button>
-            <button class="side-link" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span></button>
-            <button class="side-link" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span></button>
-            <button class="side-link" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span></button>
-            <button class="side-link" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span></button>
-            <button class="side-link" data-view="leaderboard" onclick="showView('leaderboard')"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span></button>
+            <button class="side-link active" data-view="home" onclick="showView('home')"><i class="fa-solid fa-house"></i><span>Home</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="subjects" onclick="showView('subjects')"><i class="fa-solid fa-book-open"></i><span>Subjects</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="papers" onclick="showView('papers')"><i class="fa-solid fa-file-lines"></i><span>Past Papers</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="notes" onclick="showView('notes')"><i class="fa-solid fa-note-sticky"></i><span>Notes</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="books" onclick="showView('books')"><i class="fa-solid fa-book-bookmark"></i><span>Books</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="progress" onclick="showView('progress')"><i class="fa-solid fa-chart-simple"></i><span>Progress</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
+            <button class="side-link" data-view="leaderboard" onclick="showView('leaderboard')"><i class="fa-solid fa-trophy"></i><span>Leaderboard</span><i class="fa-solid fa-chevron-right side-chev" aria-hidden="true"></i></button>
         </nav>
         <div class="side-foot">
-            <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
             <div class="account-card" id="accountCard">
-                <span class="auth-user hidden" id="authUser"></span>
-                <button class="btn btn-primary btn-sm" id="authOpenBtn" onclick="openAuth('signup')">Sign up</button>
-                <button class="btn btn-outline btn-sm hidden" id="logoutBtn">Log out</button>
+                <span class="acct-avatar" aria-hidden="true"><i class="fa-solid fa-user-doctor"></i><img src="assets/avatar-doctor.jpg" alt="" onerror="this.remove()"></span>
+                <span class="acct-copy">
+                    <span class="auth-user hidden" id="authUser"></span>
+                    <small class="acct-sub" id="acctSub">Guest <span class="acct-dot off"></span></small>
+                </span>
+                <button class="acct-gear" id="themeToggle" title="Toggle Light/Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <div class="side-auth-actions">
+                <button class="btn btn-primary btn-sm side-signin" id="authOpenBtn" onclick="openAuth('signup')">Sign up</button>
+                <button class="side-logout hidden" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i><span>Log out</span></button>
+            </div>
+            <div class="side-tagline" aria-hidden="true">
+                <svg class="sp-wave" viewBox="0 0 264 66" preserveAspectRatio="none">
+                    <path d="M0 34 C64 10 138 56 264 26 L264 66 L0 66 Z" fill="rgba(47,181,169,.14)"/>
+                    <path d="M0 48 C74 28 156 62 264 42 L264 66 L0 66 Z" fill="rgba(47,181,169,.22)"/>
+                </svg>
+                <svg class="side-pulse" viewBox="0 0 170 48" aria-hidden="true">
+                    <path class="sp-ecg" d="M6 28 H52 l8 -2 l7 -14 l8 30 l7 -20 l6 6 H104"/>
+                    <path class="sp-heart" d="M126 12.5c-4.6-8.4-17.6-5.6-17.6 3.7 0 7.6 9.4 13.4 17.6 19.3 8.2-5.9 17.6-11.7 17.6-19.3 0-9.3-13-12.1-17.6-3.7z"/>
+                    <path class="sp-cross" d="M118.6 21.6h5.2v-5.2h4.4v5.2h5.2v4.4h-5.2v5.2h-4.4v-5.2h-5.2z"/>
+                </svg>
+                <span class="side-tag">Study Smart. Score High!</span>
             </div>
         </div>
     </aside>
@@ -2907,6 +2965,8 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
         $('logoutBtn').classList.toggle('hidden', !user);
         $('authUser').classList.toggle('hidden', !user);
         $('authUser').textContent = user ? (name || user.email) : '';
+        const sub = $('acctSub');
+        if (sub) sub.innerHTML = user ? 'Future Doctor <span class="acct-dot"></span>' : 'Guest <span class="acct-dot off"></span>';
         if (sb) setGate(!user);
         if (user) enterTrialSection();
     }
