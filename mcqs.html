@@ -242,24 +242,86 @@ body.collapsed .topbar{left:76px}
 .subject-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
 .subject-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:1rem 1.1rem;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:.6rem .85rem;align-items:center}
 .subject-card:hover{border-color:var(--primary);box-shadow:var(--shadow-md)}
-.resources-shell{padding:1.4rem;border-radius:22px;background:#10131b;color:#e7eaf2;min-height:70vh}
-.resources-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
-.resources-header h2{font-size:1.55rem;color:#f1f3f8}
-.resources-header p{color:#8e95a5;font-size:1rem;margin-top:.25rem}
-.resource-filters{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:.8rem}
-.resource-filter{padding:.7rem 1.25rem;border:1px solid #303543;border-radius:18px;background:transparent;color:#9299a8;font:600 .95rem var(--body);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
-.resource-filter:hover{border-color:#1788ff;color:#dceaff}
-.resource-filter.active{background:#1387f5;border-color:#1387f5;color:white}
-.resources-count{color:#838b9a;font-size:.84rem;margin:.5rem 0 1rem}
-.resources-empty{grid-column:1/-1;padding:1.5rem;border:1px dashed #343a47;border-radius:16px;color:#9299a8;text-align:center}
-.resources-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:1rem}
-.resource-card{display:block;overflow:hidden;padding:0;border:1px solid #242936;border-radius:20px;background:#191c25;color:#edf0f6;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}
-.resource-card:hover{transform:translateY(-3px);border-color:#3d4658;box-shadow:0 12px 28px rgba(0,0,0,.25)}
-.resource-cover{display:block;height:238px;overflow:hidden;background:#fff}
-.resource-cover img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}
-.resource-card-info{display:grid;gap:.3rem;padding:.9rem 1rem 1rem}
-.resource-card-title{font:700 1.02rem var(--display);color:#edf0f6}
-.resource-card-meta{font-size:.82rem;color:#969dad}
+/* ---------- Notes & Resources section ---------- */
+.nt-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius-lg);padding:clamp(1.7rem,4vw,2.5rem) clamp(1.1rem,4vw,2.6rem);background:linear-gradient(130deg,#e7f7f6 0%,#f2fbfb 46%,#e6f4fd 100%);border:1.5px solid #d1ecf3;box-shadow:0 20px 44px -28px rgba(21,102,124,.4);margin-bottom:1.25rem}
+.nt-art{position:absolute;left:-16px;bottom:-12%;height:128%;width:auto;max-width:42%;object-fit:contain;mix-blend-mode:multiply;opacity:.96;z-index:1;pointer-events:none;-webkit-user-select:none;user-select:none}
+.nt-brain{position:absolute;top:-16px;right:12px;font-size:clamp(96px,13vw,170px);color:rgba(47,123,255,.09);z-index:0;transform:rotate(8deg);pointer-events:none}
+.nt-core{position:relative;z-index:2;max-width:640px;margin-left:clamp(0px,17%,230px)}
+.nt-badge{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.05rem;border-radius:99px;background:#fff;border:1.5px solid #cfeceb;box-shadow:0 8px 20px -10px rgba(21,102,124,.45);color:#0d5b56;font:800 .9rem/1 var(--display)}
+.nt-badge i{color:#0E6B62}
+.nt-title{font:800 clamp(1.9rem,4.6vw,3rem)/1.08 var(--display);letter-spacing:-.02em;color:#0e2f4f;margin:.9rem 0 .5rem}
+.nt-title span{background:linear-gradient(94deg,#0b7184 0%,#11a0a4 55%,#2ab5a9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.nt-sub{color:#3a5a74;font-size:clamp(.95rem,1.5vw,1.05rem);max-width:54ch;line-height:1.55}
+.nt-underline{display:block;width:74px;height:5px;border-radius:99px;background:linear-gradient(90deg,#11a0a4,#2ab5a9);margin-top:1rem}
+.nt-note{position:absolute;top:clamp(4.4rem,9vw,6.4rem);right:clamp(1rem,4vw,3rem);z-index:2;text-align:right;color:#1a4f92;transform:rotate(-4deg);pointer-events:none;-webkit-user-select:none;user-select:none}
+.nt-note span{display:block;font:700 clamp(1.3rem,2.4vw,1.8rem)/1.15 'Caveat',cursive;white-space:nowrap}
+.nt-note svg{display:block;margin:.2rem .1rem 0 auto;width:72%;min-width:140px;height:16px;overflow:visible}
+.nt-note path{fill:none;stroke:#1a4f92;stroke-width:3;stroke-linecap:round}
+/* Filter bar */
+.nt-filter{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap;padding:.85rem 1.1rem;border:1.5px solid var(--border-color);border-radius:18px;background:var(--bg-card);box-shadow:var(--shadow-md);margin-bottom:1.25rem}
+.nt-filter-label{display:inline-flex;align-items:center;gap:.5rem;font:800 .97rem var(--display);color:var(--text-primary);white-space:nowrap}
+.nt-filter-label i{color:var(--primary)}
+.nt-pills{display:flex;flex-wrap:wrap;gap:.5rem;flex:1;min-width:0}
+.nt-pill{display:inline-flex;align-items:center;gap:.45rem;padding:.52rem 1.05rem;border-radius:99px;border:1.5px solid var(--border-color);background:var(--bg-card);color:var(--text-secondary);font:700 .88rem var(--body);cursor:pointer;transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease}
+.nt-pill:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-1px)}
+.nt-pill.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary);box-shadow:0 8px 18px -10px rgba(14,107,98,.55)}
+.nt-pill i{font-size:.84rem}
+.nt-count{font-size:.8rem;font-weight:700;color:var(--text-muted);white-space:nowrap}
+.nt-search{position:relative;flex-shrink:0}
+.nt-search i{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--text-muted);font-size:.85rem;pointer-events:none}
+.nt-search input{padding:.62rem 1rem .62rem 2.4rem;border-radius:99px;border:1.5px solid var(--border-color);background:var(--bg-main);font-size:.9rem;min-width:210px}
+.nt-search input:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft);outline:none}
+/* Note cards */
+.nt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.1rem}
+.nt-card{position:relative;display:grid;grid-template-columns:138px minmax(0,1fr);gap:1rem;align-items:stretch;padding:.95rem;border:1.5px solid var(--border-color);border-radius:20px;background:var(--bg-card);cursor:pointer;box-shadow:var(--shadow-md);text-align:left;transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s ease,border-color .2s ease}
+.nt-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--nt-accent)}
+.nt-ribbon{position:absolute;top:6px;right:14px;color:var(--nt-accent);font-size:1.35rem;z-index:2;filter:drop-shadow(0 3px 5px rgba(15,42,74,.3));transition:transform .2s ease}
+.nt-card:hover .nt-ribbon{transform:translateY(2px)}
+.nt-thumb{position:relative;border-radius:14px;overflow:hidden;min-height:158px;background:var(--bg-main)}
+.nt-thumb img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}
+.nt-pdf{position:absolute;left:8px;bottom:8px;padding:.24rem .6rem;border-radius:8px;background:#E53935;color:#fff;font:800 .68rem/1 var(--body);letter-spacing:.07em;box-shadow:0 5px 12px -5px rgba(229,57,53,.75)}
+.nt-body{display:flex;flex-direction:column;min-width:0;padding:.25rem .35rem .25rem 0}
+.nt-name{display:flex;align-items:center;gap:.5rem;font:800 1.12rem/1.25 var(--display);color:var(--text-primary);letter-spacing:-.01em}
+.nt-name i{color:var(--nt-accent);font-size:1rem}
+.nt-desc{font-size:.87rem;line-height:1.5;color:var(--text-secondary);margin-top:.35rem}
+.nt-meta{display:flex;flex-wrap:wrap;gap:.3rem .95rem;font-size:.79rem;font-weight:700;color:var(--text-muted);margin-top:.55rem}
+.nt-meta span{display:inline-flex;align-items:center;gap:.38rem}
+.nt-meta i{color:var(--nt-accent)}
+.nt-btn{display:inline-flex;align-items:center;gap:.5rem;align-self:flex-start;margin-top:auto;padding:.58rem 1.15rem;border-radius:12px;background:linear-gradient(135deg,#0C3F3B 0%,#0E6B62 100%);color:#fff;font:700 .88rem var(--body);box-shadow:0 12px 24px -14px rgba(14,107,98,.65);transition:transform .18s ease,box-shadow .18s ease}
+.nt-card:hover .nt-btn{transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(14,107,98,.7)}
+.nt-btn .fa-arrow-right{transition:transform .18s ease}
+.nt-card:hover .nt-btn .fa-arrow-right{transform:translateX(4px)}
+/* Dark theme */
+html[data-theme="dark"] .nt-hero{background:linear-gradient(130deg,#0a2b33 0%,#0d2231 50%,#0a3040 100%);border-color:#1d4a5e;box-shadow:0 20px 44px -26px rgba(0,0,0,.65)}
+html[data-theme="dark"] .nt-art{display:none}
+html[data-theme="dark"] .nt-brain{color:rgba(120,190,255,.1)}
+html[data-theme="dark"] .nt-badge{background:rgba(255,255,255,.08);border-color:rgba(160,220,255,.3);color:#dcefff}
+html[data-theme="dark"] .nt-badge i{color:#5ad4c6}
+html[data-theme="dark"] .nt-title{color:#eaf6ff}
+html[data-theme="dark"] .nt-title span{background:linear-gradient(94deg,#3fc2ae 0%,#5ad4c6 55%,#7ce4d4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme="dark"] .nt-sub{color:#a9c6d6}
+html[data-theme="dark"] .nt-note{color:#8ec6ff}
+html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
+/* Responsive */
+@media (max-width:1024px){
+  .nt-brain{font-size:120px;top:-8px;right:4px}
+}
+@media (max-width:900px){
+  .nt-art{display:none}
+  .nt-core{margin-left:0;max-width:none}
+  .nt-note{display:none}
+  .nt-search{width:100%}
+  .nt-search input{width:100%}
+}
+@media (max-width:640px){
+  .nt-card{grid-template-columns:112px minmax(0,1fr);gap:.8rem;padding:.8rem}
+  .nt-thumb{min-height:132px}
+  .nt-name{font-size:1rem}
+  .nt-meta{font-size:.74rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .nt-card:hover,.nt-card:hover .nt-btn,.nt-card:hover .nt-btn .fa-arrow-right,.nt-pill:hover,.nt-card:hover .nt-ribbon{transform:none!important}
+}
 .resource-reader{position:fixed;inset:0;z-index:2100;display:flex;flex-direction:column;background:#11141b;color:#e7eaf2}
 .pdf-reader-toolbar{height:62px;flex:0 0 62px;display:flex;align-items:center;gap:1.1rem;padding:0 1.25rem;background:#191d26;border-bottom:1px solid #2a2f3b}
 .pdf-reader-toolbar>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.95rem;color:#e2e6ee}
@@ -458,10 +520,10 @@ body.collapsed .topbar{left:76px}
  .mobile-nav button.active{color:var(--primary);font-weight:700}
  .mobile-nav button.active::before{content:"";position:absolute;top:0;left:50%;width:42px;height:4px;transform:translateX(-50%);border-radius:0 0 5px 5px;background:var(--primary)}
  .mobile-nav button:active{background:var(--primary-soft)}
- .resources-shell{padding:.9rem;border-radius:16px}
- .resource-filter{padding:.58rem .85rem;font-size:.85rem}
- .resources-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.7rem}
- .resource-cover{height:190px}
+ .nt-filter{padding:.7rem .85rem}
+ .nt-filter-label{font-size:.9rem}
+ .nt-grid{gap:.8rem}
+ .nt-count{display:none}
  .pdf-reader-toolbar{height:56px;flex-basis:56px;gap:.4rem;padding:0 .55rem}
  .pdf-reader-back{padding:.5rem;font-size:.84rem}
  .pdf-reader-toolbar>span{font-size:.8rem}
@@ -1137,13 +1199,42 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
 
         <!-- VIEW 6: NOTES -->
         <section id="notesView" class="hidden">
-            <div class="resources-shell">
-                <header class="resources-header">
-                    <div><h2>Resources</h2><p>Notes and review materials for your course.</p></div>
-                </header>
-                <div class="resource-filters" id="notesBlockTabs" role="tablist" aria-label="Resource categories"></div>
-                <p class="resources-count" id="notesBlockDesc"></p>
-                <div class="resources-grid" id="notesSubjectsGrid"></div>
+            <!-- Notes hero -->
+            <header class="nt-hero">
+                <div class="msub-deco" aria-hidden="true">
+                    <span class="msub-cross c1"></span>
+                    <span class="msub-cross c2"></span>
+                    <span class="msub-cross c3"></span>
+                    <svg class="msub-hex h1" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                    <svg class="msub-hex h2" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                </div>
+                <img class="nt-art" src="assets/notes/notes-books.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <i class="fa-solid fa-brain nt-brain" aria-hidden="true"></i>
+                <p class="nt-note" aria-hidden="true"><span>Learn · Revise · Excel</span>
+                    <svg viewBox="0 0 200 18"><path d="M4 11 C50 17 150 4 196 12"/></svg>
+                </p>
+                <div class="nt-core">
+                    <span class="nt-badge"><i class="fa-solid fa-book-open"></i> Notes &amp; Resources</span>
+                    <h2 class="nt-title">Notes and Study <span>Resources</span></h2>
+                    <p class="nt-sub">Access high-quality notes, study materials and revision resources for your MBBS preparation.</p>
+                    <span class="nt-underline" aria-hidden="true"></span>
+                </div>
+            </header>
+
+            <!-- Subject filter bar -->
+            <div class="nt-filter">
+                <span class="nt-filter-label"><i class="fa-solid fa-filter" aria-hidden="true"></i> Filter by Subject:</span>
+                <div class="nt-pills" id="notesBlockTabs" role="tablist" aria-label="Filter notes by subject"></div>
+                <span class="nt-count" id="notesBlockDesc"></span>
+                <div class="nt-search">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input type="text" id="notesSearch" placeholder="Search notes..." aria-label="Search notes">
+                </div>
+            </div>
+
+            <!-- Note cards -->
+            <div class="nt-grid" id="notesSubjectsGrid"></div>
+
                 <section class="resource-reader hidden" id="notesReader" aria-label="Notes reader">
                     <div class="pdf-reader-toolbar">
                         <button type="button" class="pdf-reader-back" id="closeNotesReader"><i class="fa-solid fa-arrow-left"></i><span>Back</span></button>
@@ -1162,7 +1253,6 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
                     </div>
                     <div id="notesPdfPages" class="pdf-reader-pages"><div class="pdf-reader-message">Choose a resource to read.</div></div>
                 </section>
-            </div>
         </section>
 
         <!-- VIEW 6: BOOKS -->
@@ -1832,6 +1922,7 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
     // ---------- Dashboard ----------
 
     let activeNotesCategory = 'all';
+    let notesSearchTerm = '';
     let notesPdfDocument = null, notesPdfZoom = 1, notesPdfRenderToken = 0;
     let activeNotesId = '', notesMarks = {}, notesInkTool = 'none', notesInkColor = '#ffcf33', notesInkWidth = 4;
     if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -1964,40 +2055,60 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
     }
 
     function renderNotesSection() {
+        // Only subjects that actually exist on the site are listed — no extra subjects, no download option.
         const resources = [
-            { id: 'minor', title: 'Block A Minors Review Notes', category: 'Minor Notes', block: 'Minor', src: 'assets/block-a-minors-review-notes.pdf', preview: 'assets/previews/block-a-minors-review-notes.jpg' },
-            { id: 'histology', title: 'Histology Review Notes', category: 'Histology Notes', block: 'Block A', src: 'assets/block-a-histology-review-notes.pdf', preview: 'assets/previews/block-a-histology-review-notes.jpg' },
-            { id: 'physiology', title: 'Physiology Review Notes', category: 'Physiology Notes', block: 'Block A', src: 'assets/block-a-physiology-review-notes.pdf', preview: 'assets/previews/block-a-physiology-review-notes.jpg' },
-            { id: 'block-b-physiology', title: 'Block B Physiology Review Notes', category: 'Physiology Notes', block: 'Block B', src: 'assets/block-b-physiology-review-notes.pdf', preview: 'assets/previews/block-b-physiology-review-notes.svg' },
-            { id: 'block-c-anatomy', title: 'Block C Anatomy Review Notes', category: 'Anatomy Notes', block: 'Block C', src: 'assets/block-c-anatomy-review-notes.pdf', preview: 'assets/previews/block-c-anatomy-review-notes.svg' },
-            { id: 'block-c-embryology', title: 'Block C Embryology Review Notes', category: 'Embryology Notes', block: 'Block C', src: 'assets/block-c-embryology-review-notes.pdf', preview: 'assets/previews/block-c-embryology-review-notes.svg' },
-            { id: 'block-c-histology', title: 'Block C Histology Review Notes', category: 'Histology Notes', block: 'Block C', src: 'assets/block-c-histology-review-notes.pdf', preview: 'assets/previews/block-c-histology-review-notes.svg' },
-            { id: 'block-c-biochemistry', title: 'Block C Biochemistry Review Notes', category: 'Biochemistry Notes', block: 'Block C', src: 'assets/block-c-biochemistry-review-notes.pdf', preview: 'assets/previews/block-c-biochemistry-review-notes.svg' },
-            { id: 'block-c-physiology', title: 'Block C Physiology Review Notes', category: 'Physiology Notes', block: 'Block C', src: 'assets/block-c-physiology-review-notes.pdf', preview: 'assets/previews/block-c-physiology-review-notes.svg' }
+            { id: 'minor', subject: 'Minors', subjectKey: 'minors', pages: 8, title: 'Block A Minors Review Notes', category: 'Minor Notes', block: 'Minor', src: 'assets/block-a-minors-review-notes.pdf', preview: 'assets/previews/block-a-minors-review-notes.jpg' },
+            { id: 'histology', subject: 'Histology', subjectKey: 'histology', pages: 7, title: 'Histology Review Notes', category: 'Histology Notes', block: 'Block A', src: 'assets/block-a-histology-review-notes.pdf', preview: 'assets/previews/block-a-histology-review-notes.jpg' },
+            { id: 'physiology', subject: 'Physiology', subjectKey: 'physiology', pages: 7, title: 'Physiology Review Notes', category: 'Physiology Notes', block: 'Block A', src: 'assets/block-a-physiology-review-notes.pdf', preview: 'assets/previews/block-a-physiology-review-notes.jpg' },
+            { id: 'block-b-physiology', subject: 'Physiology', subjectKey: 'physiology', pages: 4, title: 'Block B Physiology Review Notes', category: 'Physiology Notes', block: 'Block B', src: 'assets/block-b-physiology-review-notes.pdf', preview: 'assets/previews/block-b-physiology-review-notes.svg' },
+            { id: 'block-c-anatomy', subject: 'Anatomy', subjectKey: 'anatomy', pages: 3, title: 'Block C Anatomy Review Notes', category: 'Anatomy Notes', block: 'Block C', src: 'assets/block-c-anatomy-review-notes.pdf', preview: 'assets/previews/block-c-anatomy-review-notes.svg' },
+            { id: 'block-c-embryology', subject: 'Embryology', subjectKey: 'embryology', pages: 3, title: 'Block C Embryology Review Notes', category: 'Embryology Notes', block: 'Block C', src: 'assets/block-c-embryology-review-notes.pdf', preview: 'assets/previews/block-c-embryology-review-notes.svg' },
+            { id: 'block-c-histology', subject: 'Histology', subjectKey: 'histology', pages: 3, title: 'Block C Histology Review Notes', category: 'Histology Notes', block: 'Block C', src: 'assets/block-c-histology-review-notes.pdf', preview: 'assets/previews/block-c-histology-review-notes.svg' },
+            { id: 'block-c-biochemistry', subject: 'Biochemistry', subjectKey: 'biochemistry', pages: 2, title: 'Block C Biochemistry Review Notes', category: 'Biochemistry Notes', block: 'Block C', src: 'assets/block-c-biochemistry-review-notes.pdf', preview: 'assets/previews/block-c-biochemistry-review-notes.svg' },
+            { id: 'block-c-physiology', subject: 'Physiology', subjectKey: 'physiology', pages: 6, title: 'Block C Physiology Review Notes', category: 'Physiology Notes', block: 'Block C', src: 'assets/block-c-physiology-review-notes.pdf', preview: 'assets/previews/block-c-physiology-review-notes.svg' }
         ];
-        const categories = [
-            { id: 'all', label: 'All' }, { id: 'block-a', label: 'Block A' },
-            { id: 'block-b', label: 'Block B' }, { id: 'block-c', label: 'Block C' },
-            { id: 'minor', label: 'Minor' }, { id: 'histology', label: 'Histology' }, { id: 'physiology', label: 'Physiology' }
-        ];
-        $('notesBlockTabs').innerHTML = categories.map(category =>
-            `<button class="resource-filter ${activeNotesCategory === category.id ? 'active' : ''}" role="tab" aria-selected="${activeNotesCategory === category.id}" data-note-filter="${category.id}">${category.label}</button>`).join('');
+        const subjectOrder = ['anatomy', 'physiology', 'biochemistry', 'histology', 'embryology', 'minors'];
+        const subjectIcons = { all: 'fa-table-cells', anatomy: 'fa-bone', physiology: 'fa-heart-pulse', biochemistry: 'fa-flask', histology: 'fa-microscope', embryology: 'fa-egg', minors: 'fa-star' };
+        const subjectNames = { all: 'All', anatomy: 'Anatomy', physiology: 'Physiology', biochemistry: 'Biochemistry', histology: 'Histology', embryology: 'Embryology', minors: 'Minors' };
+        const presentSubjects = subjectOrder.filter(key => resources.some(r => r.subjectKey === key));
+        if (activeNotesCategory !== 'all' && !presentSubjects.includes(activeNotesCategory)) activeNotesCategory = 'all';
+        $('notesBlockTabs').innerHTML = ['all', ...presentSubjects].map(key =>
+            `<button class="nt-pill ${activeNotesCategory === key ? 'active' : ''}" role="tab" aria-selected="${activeNotesCategory === key}" data-note-filter="${key}"><i class="fa-solid ${subjectIcons[key]}" aria-hidden="true"></i> ${subjectNames[key]}</button>`).join('');
         $('notesBlockTabs').querySelectorAll('[data-note-filter]').forEach(button => button.onclick = () => {
             activeNotesCategory = button.dataset.noteFilter;
             renderNotesSection();
         });
-        const visible = activeNotesCategory === 'all' ? resources : activeNotesCategory.startsWith('block-')
-            ? resources.filter(r => r.block.toLowerCase().replace(' ', '-') === activeNotesCategory)
-            : resources.filter(r => r.id === activeNotesCategory);
-        $('notesBlockDesc').textContent = visible.length ? `${visible.length} ${visible.length === 1 ? 'resource' : 'resources'}` : 'No notes uploaded yet';
-        $('notesSubjectsGrid').innerHTML = visible.length ? visible.map(resource => `
-            <button class="resource-card" type="button" data-note-resource="${resource.id}" aria-label="Read ${resource.title}">
-                <span class="resource-cover"><img src="${resource.preview}" alt="Preview of ${resource.title}" loading="lazy"></span>
-                <span class="resource-card-info"><span class="resource-card-title">${resource.title}</span><span class="resource-card-meta">${resource.block} · ${resource.category}</span></span>
-            </button>`).join('') : '<div class="resources-empty">No notes have been added to this section yet.</div>';
-        $('notesSubjectsGrid').querySelectorAll('[data-note-resource]').forEach(button => button.onclick = () => {
-            const resource = resources.find(item => item.id === button.dataset.noteResource);
-            openNotesPdf(resource);
+        const searchInput = $('notesSearch');
+        if (searchInput) searchInput.oninput = e => {
+            notesSearchTerm = e.target.value.trim().toLowerCase();
+            renderNotesSection();
+        };
+        const term = notesSearchTerm;
+        const visible = resources.filter(r =>
+            (activeNotesCategory === 'all' || r.subjectKey === activeNotesCategory) &&
+            (!term || (r.title + ' ' + r.subject + ' ' + r.block + ' ' + r.category).toLowerCase().includes(term)));
+        $('notesBlockDesc').textContent = `${visible.length} ${visible.length === 1 ? 'note' : 'notes'}`;
+        const accents = ['#0E6B62', '#2F7BF6', '#8B5CF6', '#22B573', '#F0854B'];
+        $('notesSubjectsGrid').innerHTML = visible.length ? visible.map((resource, index) => {
+            const accent = accents[index % accents.length];
+            return `<article class="nt-card" tabindex="0" role="button" data-note-resource="${resource.id}" aria-label="Preview ${resource.title}" style="--nt-accent:${accent}">
+                <i class="fa-solid fa-bookmark nt-ribbon" aria-hidden="true"></i>
+                <span class="nt-thumb"><img src="${resource.preview}" alt="" loading="lazy"><span class="nt-pdf">PDF</span></span>
+                <span class="nt-body">
+                    <span class="nt-name"><i class="fa-solid ${subjectIcons[resource.subjectKey]}" aria-hidden="true"></i> ${resource.subject}</span>
+                    <span class="nt-desc">${resource.title}</span>
+                    <span class="nt-meta"><span><i class="fa-regular fa-file-lines" aria-hidden="true"></i> ${resource.pages} Pages</span><span><i class="fa-regular fa-clock" aria-hidden="true"></i> Updated: Dec 2026</span></span>
+                    <span class="nt-btn">View Preview <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                </span>
+            </article>`;
+        }).join('') : '<div class="msub-empty"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><div><strong>No notes found</strong><span>Try a different subject or search term.</span></div></div>';
+        $('notesSubjectsGrid').querySelectorAll('[data-note-resource]').forEach(card => {
+            const open = () => {
+                const resource = resources.find(item => item.id === card.dataset.noteResource);
+                if (resource) openNotesPdf(resource);
+            };
+            card.onclick = open;
+            card.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === card) { e.preventDefault(); open(); } };
         });
         $('closeNotesReader').onclick = () => {
             notesPdfRenderToken++;
