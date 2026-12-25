@@ -10,7 +10,7 @@ const KMU_2019_B = [
       "Chondroblasts"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Osteoblasts",
+    "explanation": "A) Wrong: Mature cartilage cells.\nB) Wrong: Mature mechanosensing cells maintaining bone.\nC) Correct: “Blasts build” new bone matrix. Osteoblasts synthesize osteoid and drive bone mineralization.\nD) Wrong: Bone-resorbing cells.\nE) Wrong: Cartilage-forming cells.\nKey concept: Derived from osteoprogenitor cells on bone surfaces, osteoblasts secrete type I collagen and matrix proteins before becoming embedded as osteocytes. Osteoblasts express alkaline phosphatase, a serum marker of bone formation.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -24,7 +24,7 @@ const KMU_2019_B = [
       "Chondroblasts"
     ],
     "answer": 3,
-    "explanation": "blasts.......builds i.e bone formation. Clast....... Consumes i.e bone resorption",
+    "explanation": "A) Wrong: / E. Chondroblasts: Cartilage cells.\nB) Wrong: Mature bone maintenance cells.\nC) Wrong: Bone-forming cells.\nD) Correct: “Clasts consume” bone during remodeling. Osteoclasts resorb bone matrix inside Howship’s lacunae.\nKey concept: These large multinucleated monocyte-macrophage lineage cells secrete H+ and lysosomal enzymes via a ruffled border to dissolve mineral and collagen. Bisphosphonates inhibit osteoclasts to treat osteoporosis.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -38,7 +38,7 @@ const KMU_2019_B = [
       "Macrophages"
     ],
     "answer": 0,
-    "explanation": "osteocytes are mature bone cells. Osteoblasts matures into osteocytes",
+    "explanation": "A) Correct: Direct precursors of osteocytes. Osteocytes are mature osteoblasts trapped inside mineralized lacunae.\nB) Wrong: / C. Fibroblasts: Give rise to chondrocytes/fibrocytes.\nD) Wrong: / E. Macrophages: Lineage of osteoclasts, not osteocytes.\nKey concept: Once surrounded by their own calcified matrix, osteoblasts reduce synthetic activity and extend cytoplasmic processes through canaliculi for nutrient exchange. Osteocytes act as mechanoreceptors regulating remodeling.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -52,7 +52,7 @@ const KMU_2019_B = [
       "Elastic c"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Mature bone",
+    "explanation": "A) Wrong: Cartilage types: Avascular, lack osteons.\nB) Wrong: Immature, disorganized collagen without osteons.\nC) Wrong: Cartilage types: Avascular, lack osteons.\nD) Correct: Contains organized Haversian systems. Osteons (Haversian systems) are the hallmark of mature lamellar compact bone.\nE) Wrong: Cartilage types: Avascular, lack osteons.\nKey concept: Concentric bone lamellae surround central vascular Haversian canals, giving cortical bone high compressive strength. Volkmann canals link adjacent Haversian canals transversely.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -66,7 +66,7 @@ const KMU_2019_B = [
       "Tomes process"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Lacunae",
+    "explanation": "A) Wrong: Channels for osteocyte processes.\nB) Correct: Direct housing space of the osteocyte body. Individual osteocytes reside inside small cavities called lacunae.\nC) Wrong: Sharpey’s fibres: Anchor periosteum to bone.\nD) Wrong: Struts of spongy bone.\nE) Wrong: Enamel-forming ameloblast structure.\nKey concept: Lacunae communicate with one another and with Haversian canals through tiny fluid-filled channels called canaliculi. Gap junctions inside canaliculi allow osteocyte signaling.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -80,7 +80,7 @@ const KMU_2019_B = [
       "Spongy bone"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Hyline cartilage",
+    "explanation": "A) Wrong: Ear/epiglottis.\nB) Wrong: Intervertebral discs/pubic symphysis.\nC) Correct: Hyaline cartilage: Forms the epiphyseal plate. Longitudinal bone growth occurs via endochondral ossification at a hyaline cartilage growth plate.\nD) Wrong: Compact/Spongy bone: Mature calcified tissue.\nE) Wrong: Compact/Spongy bone: Mature calcified tissue.\nKey concept: Chondrocytes proliferate, hypertrophy, and calcify in columns before osteoblasts replace the cartilage scaffold with bone. Salter–Harris fractures involve the epiphyseal growth plate in children.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -94,7 +94,7 @@ const KMU_2019_B = [
       "Colon"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Pectoralis major",
+    "explanation": "A) Correct: The only skeletal muscle listed. Skeletal muscle fibers are long, striated, and multinucleated with nuclei pushed to the periphery.\nB) Wrong: Single central nucleus, branched fibers.\nC) Wrong: /Gallbladder/Colon: Smooth muscle (single central nucleus).\nD) Wrong: Urinary bladder/Gallbladder/Colon: Smooth muscle (single central nucleus).\nE) Wrong: Urinary bladder/Gallbladder/Colon: Smooth muscle (single central nucleus).\nKey concept: Fusion of myoblasts creates a syncytium whose nuclei lie immediately beneath the sarcolemma. Peripheral nuclei help distinguish skeletal from cardiac muscle on H&E.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -108,7 +108,7 @@ const KMU_2019_B = [
       "Chondroblasts"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Osteoblasts",
+    "explanation": "A) Correct: Produce the organic osteoid matrix. Osteoblasts secrete osteoid, mainly type I collagen and ground substance.\nB) Wrong: Maintain existing matrix.\nC) Wrong: Resorb matrix.\nD) Wrong: /Chondroblasts: Produce cartilage matrix.\nE) Wrong: Chondrocytes/Chondroblasts: Produce cartilage matrix.\nKey concept: Osteoid provides tensile strength and acts as the scaffold for subsequent hydroxyapatite crystal deposition. Inorganic bone mineral is primarily calcium hydroxyapatite.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -122,7 +122,7 @@ const KMU_2019_B = [
       "Vitamin K"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Vitamin D",
+    "explanation": "A) Wrong: Vision/epithelial integrity.\nB) Wrong: Metabolic coenzymes.\nC) Wrong: Collagen hydroxylation.\nD) Correct: Directly drives calcium and phosphate absorption. Active vitamin D (calcitriol) upregulates calbindin in enterocytes to absorb dietary calcium.\nE) Wrong: Clotting factor γ-carboxylation.\nKey concept: Deficiency causes rickets in children and osteomalacia in adults due to defective bone mineralization. Final activation (1α-hydroxylation) occurs in the kidney.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -136,7 +136,7 @@ const KMU_2019_B = [
       "Virus"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Bacteria",
+    "explanation": "A) Wrong: Amoeba, fungi, parasites, viruses: Rare/atypical causes compared with bacteria.\nB) Correct: Primary causative class. Pyogenic osteomyelitis is most commonly bacterial, classically Staphylococcus aureus.\nC) Wrong: Amoeba, fungi, parasites, viruses: Rare/atypical causes compared with bacteria.\nD) Wrong: Amoeba, fungi, parasites, viruses: Rare/atypical causes compared with bacteria.\nE) Wrong: Amoeba, fungi, parasites, viruses: Rare/atypical causes compared with bacteria.\nKey concept: Bacteria reach bone hematogenously, from adjacent infection, or via direct trauma, triggering suppurative inflammation of bone and marrow. Salmonella is classically associated with osteomyelitis in sickle cell disease.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -150,7 +150,7 @@ const KMU_2019_B = [
       "Ryanodine"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Nicotinic",
+    "explanation": "A) Wrong: Alpha/Beta-adrenergic: Autonomic sympathetic receptors.\nB) Wrong: Alpha/Beta-adrenergic: Autonomic sympathetic receptors.\nC) Wrong: Muscarinic: Parasympathetic target organ receptors.\nD) Correct: Specific receptor at the skeletal neuromuscular junction. Vecuronium is a non-depolarizing neuromuscular blocker that competitively antagonizes postsynaptic nicotinic (NM) ACh receptors.\nE) Wrong: SR Ca2+ release channel.\nKey concept: Blocking NM receptors at the motor endplate prevents Na+ influx, endplate potentials, and muscle contraction. Reversed by acetylcholinesterase inhibitors such as neostigmine.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -164,7 +164,7 @@ const KMU_2019_B = [
       "It leads to multiple risk factors"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: It is the leading cause of activity limitation and workdays lost per annum around the globe",
+    "explanation": "A) Wrong: Descriptive details that do not explain the global public health classification.\nB) Correct: Directly captures its major public health impact. Low back pain is the top global contributor to years lived with disability and lost work productivity.\nC) Wrong: Descriptive details that do not explain the global public health classification.\nD) Wrong: Descriptive details that do not explain the global public health classification.\nE) Wrong: Descriptive details that do not explain the global public health classification.\nKey concept: High lifetime prevalence and functional limitation create substantial socioeconomic burden across all income regions. Ergonomics and core strengthening help prevent recurrence.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -178,7 +178,7 @@ const KMU_2019_B = [
       "You enjoying reading the academic research on your topic"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: To find what is already known about your area of interest",
+    "explanation": "A) Wrong: Procedural or non-scientific reasons. Research Pearl: Strong reviews synthesize critically rather than merely listing summaries.\nB) Correct: Core scientific purpose of reviewing prior literature. A literature review establishes existing knowledge and identifies gaps justifying the study.\nC) Wrong: Procedural or non-scientific reasons. Research Pearl: Strong reviews synthesize critically rather than merely listing summaries.\nD) Wrong: Procedural or non-scientific reasons. Research Pearl: Strong reviews synthesize critically rather than merely listing summaries.\nE) Wrong: Procedural or non-scientific reasons. Research Pearl: Strong reviews synthesize critically rather than merely listing summaries.\nKey concept: It prevents duplication, refines the research question, and guides methodology selection.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -192,7 +192,7 @@ const KMU_2019_B = [
       "Myoglobin"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Collagen",
+    "explanation": "A) Wrong: , hemoglobin, insulin, myoglobin: Globular proteins without the Gly–X–Y triple helix.\nB) Correct: Classic glycine- and proline-rich structural protein. Collagen follows a repeating Gly–X–Y motif where X is often proline and Y is often hydroxyproline.\nC) Wrong: Albumin, hemoglobin, insulin, myoglobin: Globular proteins without the Gly–X–Y triple helix.\nD) Wrong: Albumin, hemoglobin, insulin, myoglobin: Globular proteins without the Gly–X–Y triple helix.\nE) Wrong: Albumin, hemoglobin, insulin, myoglobin: Globular proteins without the Gly–X–Y triple helix.\nKey concept: Glycine sits every third residue because its tiny side chain fits inside the tight center of the triple helix. Glycine accounts for roughly one-third of all collagen residues.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -220,7 +220,7 @@ const KMU_2019_B = [
       "9-11 mg/dl"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: 4-5 mg/dl",
+    "explanation": "A) Wrong: Incorrect units or ranges.\nB) Wrong: Incorrect units or ranges.\nC) Correct: 4–5 mg/dl: Exact normal ionized Ca2+ range. Ionized (biologically active) calcium represents ~45–50% of total serum calcium (~4–5 mg/dL or ~1.1–1.3 mmol/L).\nD) Wrong: Incorrect units or ranges.\nE) Wrong: 9–11 mg/dl: Total serum calcium, not ionized. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 4 of 23.\nKey concept: Total serum calcium is ~9–11 mg/dL, with the remainder bound to albumin or complexed with anions. Acidosis increases ionized Ca2+; alkalosis decreases it (causing tetany).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -234,7 +234,7 @@ const KMU_2019_B = [
       "High levels of ceruloplasmin and low levels of plasma copper"
     ],
     "answer": 2,
-    "explanation": "defect in intestinal absorption of copper",
+    "explanation": "A) Wrong: Contradict systemic copper deficiency (D describes Wilson’s).\nB) Wrong: Contradict systemic copper deficiency (D describes Wilson’s).\nC) Correct: Classic diagnostic lab profile. X-linked recessive ATP7A mutation impairs intestinal copper absorption, lowering plasma copper and ceruloplasmin.\nD) Wrong: Contradict systemic copper deficiency (D describes Wilson’s).\nE) Wrong: Contradict systemic copper deficiency (D describes Wilson’s).\nKey concept: Systemic copper deficiency disrupts lysyl oxidase, causing fragile connective tissue, kinky hair, and tortuous vessels. Menkes = ATP7A (absorption defect); Wilson = ATP7B (biliary excretion defect).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -248,7 +248,7 @@ const KMU_2019_B = [
       "Calcium Source: Google"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Zinc",
+    "explanation": "A) Wrong: Ceruloplasmin/lysyl oxidase.\nB) Wrong: Potentiates insulin action peripherally.\nC) Wrong: Cobalt: Vitamin B12 core.\nD) Correct: Essential for insulin hexamer stabilization. Pancreatic β-cells store insulin as hexamers coordinated around zinc (Zn2+) ions.\nE) Wrong: Calcium: Triggers granule exocytosis rather than polymerization.\nKey concept: Zinc stabilizes secretory granules until glucose-stimulated exocytosis releases active insulin monomers. Zinc is also required for carbonic anhydrase and wound healing.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -262,7 +262,7 @@ const KMU_2019_B = [
       "II, III, VII, X"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: II, VII, IX, X",
+    "explanation": "C) Correct: Classic mnemonic “1972.” A/B/D/E: Include factor III (tissue factor) or IV (calcium), which are not vitamin K-dependent. Vitamin K is a cofactor for γ-glutamyl carboxylase activating factors II, VII, IX, and X (plus proteins C and S).\nKey concept: Γ-carboxylation adds negative charges that allow clotting factors to chelate Ca2+ on platelet membranes. Warfarin inhibits vitamin K epoxide reductase.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -276,7 +276,7 @@ const KMU_2019_B = [
       "Valinexylations"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Proline",
+    "explanation": "B) Correct: Only standard imino acid. A/C/D/E: Standard primary α-amino acids. Proline is an imino acid because its side chain loops back to form a rigid ring with its α-amino nitrogen.\nKey concept: This cyclic pyrrolidine structure limits flexibility and disrupts α-helices. Proline acts as an α-helix breaker.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -290,7 +290,7 @@ const KMU_2019_B = [
       "Vitamin K"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Vitamin A",
+    "explanation": "A) Correct: Essential for rod-mediated dim-light vision. Night blindness (nyctalopia) is the earliest classic sign of vitamin A deficiency.\nB) Wrong: Scurvy.\nC) Wrong: Rickets/osteomalacia.\nD) Wrong: Hemolytic anemia/neuropathy.\nE) Wrong: Bleeding disorder.\nKey concept: Fat malabsorption (IBD) plus fat-free parenteral nutrition depletes fat-soluble vitamins; retinal is required to form rhodopsin in rods. Also causes Bitot spots and xerophthalmia.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -304,7 +304,7 @@ const KMU_2019_B = [
       "Vitamin K"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Vitamin K",
+    "explanation": "E) Correct: Classic neonatal bleeding cause. A/B/C/D: Do not produce isolated neonatal factor II/VII/IX/X deficiency. Hemorrhagic disease of the newborn reflects vitamin K deficiency due to low hepatic stores and immature gut flora.\nKey concept: Without vitamin K, factors II, VII, IX, and X fail to carboxylate, causing prolonged PT/INR and bleeding. Prevented by routine IM vitamin K injection at birth.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -318,7 +318,7 @@ const KMU_2019_B = [
       "Smooth muscle fibres of uterus"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Skeletal muscle",
+    "explanation": "A) Wrong: Cardiac/Purkinje fibers: Classic long plateau (phase 2).\nB) Wrong: Cardiac/Purkinje fibers: Classic long plateau (phase 2).\nC) Correct: Lacks a plateau phase. Skeletal muscle action potentials are extremely brief (~2–5 ms) with no plateau phase.\nD) Wrong: Gut/uterus smooth muscle: Can display slow-wave/plateau-like potentials.\nE) Wrong: Gut/uterus smooth muscle: Can display slow-wave/plateau-like potentials.\nKey concept: Unlike cardiac muscle (which has L-type Ca2+ plateau preventing tetany), skeletal muscle can summate and tetanize. Rapid repolarization lets skeletal muscle fire repeatedly.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -332,7 +332,7 @@ const KMU_2019_B = [
       "Active contraction"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Isometric contraction",
+    "explanation": "C) Correct: Zero displacement, high tension. In an isometric contraction, muscle tension rises while muscle length stays constant.\nD) Wrong: Tension stays constant while muscle changes length. A/B/E: Too general or incorrect.\nKey concept: No external mechanical work (displacement) occurs because the load exceeds generated force. Postural muscles primarily perform isometric contractions.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -346,7 +346,7 @@ const KMU_2019_B = [
       "The nature of contactile proteins Source: Guyton page no.100 (14 Edition), chapter: 8, Topic: source of calcium that causes contraction"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: The source of activator calcium",
+    "explanation": "A) Correct: Key classic distinction (Guyton). B/C/D/E: Both use Ca2+ to trigger actin–myosin sliding powered by ATP. Smooth muscle relies heavily on extracellular Ca2+ influx, whereas skeletal muscle depends almost entirely on sarcoplasmic reticulum Ca2+.\nKey concept: Smooth muscle has poorly developed SR and uses calmodulin/MLCK instead of troponin. Ca2+ channel blockers preferentially relax vascular smooth muscle.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -360,7 +360,7 @@ const KMU_2019_B = [
       "low maximal force of contraction"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: contracts in response to stretch",
+    "explanation": "A) Wrong: ATP dependent: Both require ATP.\nB) Correct: Characteristic of visceral smooth muscle. Single-unit (visceral) smooth muscle exhibits myogenic stretch-induced contraction (Bayliss effect).\nC) Wrong: No actin: Smooth muscle has actin filaments.\nD) Wrong: Slow cross-bridge cycling & high maximal force per unit area.\nE) Wrong: Slow cross-bridge cycling & high maximal force per unit area.\nKey concept: Stretch opens mechanosensitive cation channels, depolarizing cells joined by gap junctions. Important in arteriolar autoregulation and gut peristalsis.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -374,7 +374,7 @@ const KMU_2019_B = [
       "Na+"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: K+",
+    "explanation": "D) Correct: Primary ionic determinant of RMP. High resting membrane permeability to potassium drives RMP close to the K+ equilibrium potential.\nE) Wrong: Low resting permeability (drives depolarization during AP). A/B/C: Minor contributions compared with K+.\nKey concept: K+ leaks outward down its concentration gradient, leaving intracellular negative charges behind. Hyperkalemia depolarizes RMP toward threshold, causing arrhythmias.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -388,7 +388,7 @@ const KMU_2019_B = [
       "Z discs of the sarcomere"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: I band of the sarcomere",
+    "explanation": "A) Wrong: A band: Constant length (equals thick filament length).\nB) Correct: Decreases in width. During sliding-filament contraction, the I band and H zone shorten while the A band remains constant.\nC) Wrong: Thick/thin filament lengths and Z discs do not shorten.\nD) Wrong: Thick/thin filament lengths and Z discs do not shorten.\nE) Wrong: Thick/thin filament lengths and Z discs do not shorten.\nKey concept: Thin actin filaments slide over thick myosin filaments, pulling Z discs closer together. Mnemonic: “HIZ shrinks” (H zone, I band, Z-to-Z distance).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -402,7 +402,7 @@ const KMU_2019_B = [
       "Neostigmine"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Neostigmine",
+    "explanation": "A) Wrong: Blocks muscarinic receptors only.\nB) Wrong: Botulinum antitoxin: For botulism.\nC) Wrong: Worsens MG (blocks NM receptors).\nD) Wrong: Inhaled anesthetic.\nE) Correct: Classic symptomatic treatment. Neostigmine inhibits acetylcholinesterase, raising synaptic ACh levels to overcome autoantibodies.\nKey concept: More ACh at the motor endplate increases the likelihood of binding remaining functional nicotinic receptors. Pyridostigmine is longer-acting for chronic outpatient use.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -416,7 +416,7 @@ const KMU_2019_B = [
       "Increase in the number of neuromuscular junctions"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Hypertrophy of individual muscle fibers",
+    "explanation": "B) Correct: Exact mechanism. A/C/D/E: Do not account for the dramatic bulk increase. Resistance training increases muscle cross-sectional area via myofibrillar hypertrophy, not hyperplasia.\nKey concept: Satellite cells donate nuclei and protein synthesis adds actin and myosin filaments inside existing fibers. Disuse/casting produces rapid atrophy via protein breakdown.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -430,7 +430,7 @@ const KMU_2019_B = [
       "A decrease in ATP level"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: A decrease in ATP level",
+    "explanation": "E) Correct: Prevents myosin detachment. A–D: Do not produce locked rigor cross-bridges. ATP is required to detach myosin heads from actin; ATP depletion locks cross-bridges in rigor.\nKey concept: After death, cessation of aerobic respiration depletes ATP, producing rigor mortis. Rigor mortis resolves later due to proteolytic breakdown of muscle proteins.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -444,7 +444,7 @@ const KMU_2019_B = [
       "Binding of Actin and Myosin"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Depolarization of sarcolemmal membrane",
+    "explanation": "A) Correct: Immediate preceding step. B–E: All occur after T-tubule depolarization. The muscle action potential originates at the motor endplate and sweeps across the sarcolemma before diving down T-tubules.\nKey concept: T-tubules are invaginations of the sarcolemma that transmit excitation deep to the sarcoplasmic reticulum. DHP receptors in T-tubules mechanically open RyR1 channels on SR.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -458,7 +458,7 @@ const KMU_2019_B = [
       "Glucose"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Lactic acid",
+    "explanation": "B) Correct: Byproduct associated with fatigue. A/C/D/E: Direct or indirect energy substrates for contraction. Lactic acid is an end-product/byproduct of anaerobic glycolysis, not a primary fuel source inside muscle contraction.\nKey concept: Muscle consumes ATP directly, buffered by creatine phosphate, glycogen, and glucose. Lactate is recycled back to glucose by the liver (Cori cycle).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -500,7 +500,7 @@ const KMU_2019_B = [
       "Spasm"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Fatigue",
+    "explanation": "A) Wrong: Sustained maximal contraction.\nB) Correct: Matches the definition directly. Muscle fatigue is the reversible decline in contractile force due to substrate depletion and metabolite/H+ accumulation.\nC) Wrong: Staircase phenomenon.\nD) Wrong: Oxygen debt: Post-exercise excess O2 consumption.\nE) Wrong: Involuntary contraction.\nKey concept: Intracellular acidosis impairs Ca2+ sensitivity and cross-bridge cycling. Recovery clears lactate and restores ATP/phosphocreatine stores.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -514,7 +514,7 @@ const KMU_2019_B = [
       "lengthening the nerve fiber"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: myelinating the nerve",
+    "explanation": "A) Wrong: Do not increase speed like myelination.\nB) Wrong: Do not increase speed like myelination.\nC) Wrong: Decreasing diameter slows conduction.\nD) Correct: Dramatically increases conduction speed. Myelination enables rapid saltatory conduction jumping between nodes of Ranvier.\nE) Wrong: Do not increase speed like myelination.\nKey concept: Myelin increases membrane resistance and decreases capacitance, accelerating depolarization spread. Demyelination (MS, GBS) severely slows nerve conduction velocity.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -528,7 +528,7 @@ const KMU_2019_B = [
       "Teres minor"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Subclavius",
+    "explanation": "A) Wrong: Coracoid process.\nB) Wrong: / D. Rhomboid major / E. Teres minor: Scapular attachments.\nC) Correct: Inserts onto the clavicle. Subclavius attaches directly to the subclavian groove on the inferior surface of the clavicle.\nKey concept: It stabilizes and depresses the clavicle during shoulder movements and protects underlying subclavian vessels. Cushions the brachial plexus in clavicular fractures.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -542,7 +542,7 @@ const KMU_2019_B = [
       "Posterior"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Inferior",
+    "explanation": "A) Wrong: Reinforced by coracoacromial arch or rotator cuff.\nB) Wrong: Reinforced by coracoacromial arch or rotator cuff.\nC) Wrong: Reinforced by coracoacromial arch or rotator cuff.\nD) Correct: Weakest anatomical aspect (exam standard). The glenohumeral joint is weakest inferiorly where rotator cuff tendons do not reinforce the capsule.\nE) Wrong: Reinforced by coracoacromial arch or rotator cuff.\nKey concept: Clinically, most dislocations are anteroinferior (subcoracoid) following abduction and external rotation. Frequently endangers the axillary nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -556,7 +556,7 @@ const KMU_2019_B = [
       "Ulnar"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Radial",
+    "explanation": "A) Wrong: Travel elsewhere around the humerus.\nB) Wrong: Travel elsewhere around the humerus.\nC) Correct: Classic spiral groove nerve. The radial nerve runs in the spiral groove with the profunda brachii artery.\nD) Wrong: Travel elsewhere around the humerus.\nE) Wrong: Travel elsewhere around the humerus.\nKey concept: Midshaft humeral fractures cause wrist drop due to loss of extensor innervation. “ARM” humeral fractures: Axillary (surgical neck), Radial (midshaft), Median (supracondylar).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -570,7 +570,7 @@ const KMU_2019_B = [
       "Synovial saddle"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Synovial elipsoid",
+    "explanation": "A) Wrong: Incorrect joint types for wrist.\nB) Correct: Synovial ellipsoid: Exact joint classification. The radiocarpal joint is a biaxial synovial ellipsoid (condyloid) joint.\nC) Wrong: Incorrect joint types for wrist.\nD) Wrong: Incorrect joint types for wrist.\nE) Wrong: Incorrect joint types for wrist.\nKey concept: Allows flexion/extension and radial/ulnar deviation, formed by radius, articular disc, and proximal carpals. Ulna does not directly articulate with carpal bones.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -584,7 +584,7 @@ const KMU_2019_B = [
       "Increased frequency of action potentials in nerves"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Decreased acetylcholine break down at neuromuscular junction",
+    "explanation": "A) Correct: Exact mechanism of AChE inhibition. Neostigmine reversibly inhibits acetylcholinesterase, prolonging ACh action in the synaptic cleft.\nB) Wrong: Do not describe neostigmine’s mechanism.\nC) Wrong: Do not describe neostigmine’s mechanism.\nD) Wrong: Do not describe neostigmine’s mechanism.\nE) Wrong: Do not describe neostigmine’s mechanism.\nKey concept: Elevated ACh improves neuromuscular transmission across damaged endplates. Edrophonium was historically used for diagnosis.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -598,7 +598,7 @@ const KMU_2019_B = [
       "Polydactyly"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Club foot",
+    "explanation": "A) Wrong: Distinct anomalies of digit number/clefting.\nB) Wrong: Distinct anomalies of digit number/clefting.\nC) Wrong: Distinct anomalies of digit number/clefting.\nD) Correct: Classic congenital presentation. Congenital talipes equinovarus (clubfoot) presents with inversion, adduction, and plantarflexion.\nE) Wrong: Distinct anomalies of digit number/clefting.\nKey concept: Multifactorial deformity affecting ankle/foot ligaments and tendons. First-line treatment is serial Ponseti casting.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -612,7 +612,7 @@ const KMU_2019_B = [
       "Obturator internus"
     ],
     "answer": 1,
-    "explanation": "Superior gluteal nerve....... Gluteus medius and minimus. Inferior gluteal nerve.......gluteus maximus",
+    "explanation": "A) Wrong: Inferior gluteal nerve.\nB) Correct: Supplied by superior gluteal nerve. Superior gluteal nerve (L4–S1) supplies gluteus medius, minimus, and TFL.\nC) Wrong: Short lateral rotators (sacral plexus branches).\nD) Wrong: Short lateral rotators (sacral plexus branches).\nE) Wrong: Short lateral rotators (sacral plexus branches).\nKey concept: These muscles abduct the hip and keep the pelvis level during gait. Injury causes Trendelenburg gait.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -626,7 +626,7 @@ const KMU_2019_B = [
       "Deep peroneal nerve"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Common peroneal nerve",
+    "explanation": "A) Correct: Exact anatomical relation. The common peroneal nerve winds superficially around the fibular neck.\nB) Wrong: Lie elsewhere or branch distally.\nC) Wrong: Lie elsewhere or branch distally.\nD) Wrong: Lie elsewhere or branch distally.\nE) Wrong: Lie elsewhere or branch distally.\nKey concept: Vulnerable to trauma, casts, or prolonged pressure, causing foot drop. Divides into superficial and deep peroneal nerves at the neck.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -640,7 +640,7 @@ const KMU_2019_B = [
       "Central part of the region"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Upper and lateral quadrant",
+    "explanation": "A) Correct: Safe injection zone. Inject into the superolateral (upper outer) quadrant to avoid the sciatic nerve and gluteal vessels.\nB) Wrong: Risk sciatic nerve or vessel injury.\nC) Wrong: Risk sciatic nerve or vessel injury.\nD) Wrong: Risk sciatic nerve or vessel injury.\nE) Wrong: Risk sciatic nerve or vessel injury.\nKey concept: The sciatic nerve courses through the lower/medial gluteal zone. Always avoid the inferomedial quadrant.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -654,7 +654,7 @@ const KMU_2019_B = [
       "Biceps femoris? It was given such in original paper"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Biceps femoris",
+    "explanation": "A) Correct: Inserts on the fibular head and laterally rotates the flexed knee.\nB) Wrong: Medial rotators of the knee.\nC) Wrong: Medial rotators of the knee.\nD) Wrong: Medial rotators of the knee.\nKey concept: Medial hamstrings (semimembranosus/semitendinosus) medially rotate the knee. Short head of biceps femoris is innervated by the common fibular nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -668,7 +668,7 @@ const KMU_2019_B = [
       "Deep fascia"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Ligaments of joint",
+    "explanation": "A) Wrong: Secondary/weak stabilizers compared with ligaments and quadriceps.\nB) Wrong: Secondary/weak stabilizers compared with ligaments and quadriceps.\nC) Correct: Keyed answer in KMU 2019 paper. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 11 of 23. Ligaments (ACL, PCL, MCL, LCL) provide primary passive stability to the knee joint.\nE) Wrong: Secondary/weak stabilizers compared with ligaments and quadriceps.\nKey concept: Because bony congruence between femoral and tibial condyles is shallow, ligaments and surrounding muscles maintain alignment. Dynamic stability comes from quadriceps/hamstrings.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -682,7 +682,7 @@ const KMU_2019_B = [
       "Medial collateral ligament"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Anterior cruciate ligament",
+    "explanation": "A) Wrong: Varus/valgus/capsular stabilizers.\nB) Correct: Exact stabilizer. ACL stops anterior translation of tibia (same as posterior displacement of femur).\nC) Wrong: PCL: Prevents posterior displacement of tibia.\nD) Wrong: Varus/valgus/capsular stabilizers.\nE) Wrong: Varus/valgus/capsular stabilizers.\nKey concept: Tested via anterior drawer and Lachman tests. ACL tears are common in pivoting sports.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -696,7 +696,7 @@ const KMU_2019_B = [
       "Obturator nerve"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Superficial peroneal nerve",
+    "explanation": "A) Wrong: Deep peroneal: Anterior compartment.\nB) Correct: Lateral compartment nerve. Superficial peroneal nerve supplies fibularis longus and brevis (evertors).\nC) Wrong: Tibial: Posterior compartment.\nD) Wrong: Thigh nerves.\nE) Wrong: Thigh nerves.\nKey concept: Emerges distally to supply skin over the dorsum of the foot (except first web space). Injury causes loss of foot eversion.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -710,7 +710,7 @@ const KMU_2019_B = [
       "Obturator nerve"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Deep peroneal nerve",
+    "explanation": "A) Correct: Anterior compartment nerve. Deep peroneal nerve supplies the ankle dorsiflexors and toe extensors.\nB) Wrong: Superficial peroneal: Lateral compartment.\nC) Wrong: Tibial: Posterior compartment.\nD) Wrong: Thigh nerves.\nE) Wrong: Thigh nerves.\nKey concept: Travels with the anterior tibial artery along the interosseous membrane. Sensory testing checks the first dorsal web space.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -724,7 +724,7 @@ const KMU_2019_B = [
       "Tendon passes beneath the extensor retinaculum"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Tendon passes beneath the extensor retinaculum",
+    "explanation": "A) Wrong: It does arise partly from interosseous membrane.\nB) Wrong: Inserts on 1st metatarsal/medial cuneiform.\nC) Wrong: Posterior tibial artery and tibial nerve are in posterior compartment.\nD) Wrong: Posterior tibial artery and tibial nerve are in posterior compartment.\nE) Correct: The only accurate statement. Tibialis anterior tendon passes under the superior and inferior extensor retinacula to insert on the medial cuneiform and 1st metatarsal.\nKey concept: Supplied by deep peroneal nerve and anterior tibial artery. Main dorsiflexor and inverter of the foot.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -738,7 +738,7 @@ const KMU_2019_B = [
       "Superior thoracic artery"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Lateral thoracic artery",
+    "explanation": "A) Wrong: Third part.\nB) Correct: Second-part branch. Second part gives thoracoacromial and lateral thoracic arteries.\nC) Wrong: Third part.\nD) Wrong: Third part.\nE) Wrong: Superior thoracic: First part.\nKey concept: Located deep to pectoralis minor. Accompanies the long thoracic nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -752,7 +752,7 @@ const KMU_2019_B = [
       "Popliteus"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Popliteus",
+    "explanation": "A) Wrong: Flexors/plantarflexors, not unlockers.\nB) Wrong: Flexors/plantarflexors, not unlockers.\nC) Wrong: Flexors/plantarflexors, not unlockers.\nD) Wrong: Flexors/plantarflexors, not unlockers.\nE) Correct: Knee unlocker. Popliteus laterally rotates the femur on fixed tibia to unlock full extension.\nKey concept: Reverses the terminal screw-home locking mechanism. Supplied by tibial nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -766,7 +766,7 @@ const KMU_2019_B = [
       "Inferior"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Posterior",
+    "explanation": "A) Wrong: Do not receive Achilles tendon insertion.\nB) Correct: Exact insertion surface. The calcaneal (Achilles) tendon inserts onto the middle third of the posterior surface of the calcaneus.\nC) Wrong: Do not receive Achilles tendon insertion.\nD) Wrong: Do not receive Achilles tendon insertion.\nE) Wrong: Do not receive Achilles tendon insertion.\nKey concept: Transmits powerful plantarflexion force from gastrocnemius and soleus. Tested via Thompson (calf squeeze) test.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -780,7 +780,7 @@ const KMU_2019_B = [
       "Sartorius"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Gluteus maximus",
+    "explanation": "A) Wrong: Hip abductors.\nB) Wrong: Hip abductors.\nC) Correct: Primary hip extensor. Gluteus maximus is the most powerful extensor of the hip joint.\nD) Wrong: Hip flexors.\nE) Wrong: Hip flexors.\nKey concept: Innervated by inferior gluteal nerve (L5–S2), crucial for climbing stairs and rising from seated position. Also laterally rotates the thigh.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -794,7 +794,7 @@ const KMU_2019_B = [
       "Great saphenous vein"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Tibial nerve",
+    "explanation": "A) Correct: Classic central content. From superficial to deep in popliteal fossa: tibial nerve, popliteal vein, popliteal artery (NVA).\nB) Wrong: Below the popliteal fossa.\nC) Wrong: Medial thigh nerve.\nD) Wrong: Below the popliteal fossa.\nE) Wrong: Superficial medial vein.\nKey concept: Common fibular nerve also skirts its superolateral border. Tibial nerve is the most superficial major structure in the fossa.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -808,7 +808,7 @@ const KMU_2019_B = [
       "Carpometacarpal joint"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Shoulder joint",
+    "explanation": "A) Wrong: Primarily ligament/bony stabilized.\nB) Correct: Classic muscle-stabilized joint. The glenohumeral joint relies on the rotator cuff muscles for dynamic stability.\nC) Wrong: Primarily ligament/bony stabilized.\nD) Wrong: Primarily ligament/bony stabilized.\nE) Wrong: Primarily ligament/bony stabilized.\nKey concept: Shallow glenoid fossa sacrifices bony stability for maximal mobility. Most frequently dislocated large joint.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -822,7 +822,7 @@ const KMU_2019_B = [
       "Cuboid"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Patella",
+    "explanation": "A) Wrong: Tarsal bones (not sesamoids).\nB) Wrong: Tarsal bones (not sesamoids).\nC) Correct: Largest sesamoid bone. The patella is the largest sesamoid bone in the body, embedded in the quadriceps tendon.\nD) Wrong: Tarsal bones (not sesamoids).\nE) Wrong: Tarsal bones (not sesamoids).\nKey concept: Increases the mechanical advantage (lever arm) of knee extension. Lacks a periosteum.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -836,7 +836,7 @@ const KMU_2019_B = [
       "Psoas"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Gracilis",
+    "explanation": "A) Wrong: Anterior/posterior abdominal wall muscles.\nB) Correct: True medial compartment muscle. Gracilis is the most superficial muscle of the medial (adductor) compartment, innervated by obturator nerve.\nC) Wrong: Anterior/posterior abdominal wall muscles.\nD) Wrong: Anterior/posterior abdominal wall muscles.\nE) Wrong: Anterior/posterior abdominal wall muscles.\nKey concept: Crosses both hip and knee, inserting into pes anserinus. Pes anserinus = Sartorius, Gracilis, Semitendinosus.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -850,7 +850,7 @@ const KMU_2019_B = [
       "Common peroneal nerve"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: The femoral nerve",
+    "explanation": "A) Wrong: Not in the anterior femoral triangle.\nB) Wrong: Not in the anterior femoral triangle.\nC) Correct: Outside the sheath. Femoral nerve lies lateral to and completely outside the femoral sheath.\nD) Wrong: Not in the anterior femoral triangle.\nE) Wrong: Not in the anterior femoral triangle.\nKey concept: Sheath contains femoral artery, vein, and femoral canal (lymphatics). Lateral to medial: NAVEL.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -864,7 +864,7 @@ const KMU_2019_B = [
       "Small lymph vessels"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Femoral artery",
+    "explanation": "A) Correct: Most lateral inside sheath. Inside the femoral sheath from lateral to medial: Artery, Vein, Canal (lymphatics).\nB) Wrong: Middle compartment.\nC) Wrong: Medial compartment (femoral canal).\nD) Wrong: Medial compartment (femoral canal).\nE) Wrong: Medial compartment (femoral canal).\nKey concept: Lateral compartment holds the femoral artery and femoral branch of genitofemoral nerve. Femoral vein is medial to the artery—remember “Vein toward the Vein/midline.”.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -878,7 +878,7 @@ const KMU_2019_B = [
       "Radial tuberosity"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Radial tuberosity",
+    "explanation": "A) Wrong: Olecranon: Triceps.\nB) Wrong: Ulnar tuberosity: Brachialis.\nC) Wrong: Brachialis.\nD) Wrong: Lodges long head tendon proximally.\nE) Correct: Exact insertion. Biceps brachii inserts via its main tendon onto the radial tuberosity and via bicipital aponeurosis into deep forearm fascia.\nKey concept: Enables powerful supination of the flexed forearm. Biceps tendon reflex tests C5–C6.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -892,7 +892,7 @@ const KMU_2019_B = [
       "Pectineus muscle"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Inguinal ligament",
+    "explanation": "A) Wrong: Lateral and medial boundaries.\nB) Wrong: Lateral and medial boundaries.\nC) Correct: Superior boundary. Femoral triangle boundaries: inguinal ligament (base/superior), sartorius (lateral), adductor longus (medial).\nD) Wrong: Floor muscles.\nE) Wrong: Floor muscles.\nKey concept: Forms the gateway between abdomen/pelvis and anterior thigh. Mnemonic: “SAIL” (Sartorius, Adductor longus, Inguinal Ligament).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -906,7 +906,7 @@ const KMU_2019_B = [
       "Femoral nerve"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Femoral nerve",
+    "explanation": "A) Wrong: Leg nerves.\nB) Wrong: Leg nerves.\nC) Wrong: Medial thigh.\nD) Wrong: Perineum.\nE) Correct: Anterior thigh nerve. Femoral nerve (L2–L4) innervates all anterior thigh muscles (quadriceps, sartorius).\nKey concept: Extends knee and flexes hip. Knee jerk tests L3–L4 via femoral nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -920,7 +920,7 @@ const KMU_2019_B = [
       "Gamellus superior"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Gluteus maximus",
+    "explanation": "A) Correct: Exclusive target. Inferior gluteal nerve (L5–S2) supplies gluteus maximus exclusively.\nB) Wrong: Superior gluteal nerve.\nC) Wrong: Superior gluteal nerve.\nD) Wrong: Lumbar plexus.\nE) Wrong: Nerve to obturator internus.\nKey concept: Exits greater sciatic foramen below piriformis. Palsy causes difficulty rising from a chair.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -934,7 +934,7 @@ const KMU_2019_B = [
       "Fracture of shaft of femur"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Fracture of neck of femur",
+    "explanation": "A) Wrong: Lower AVN risk than intracapsular neck fractures. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 15 of 23.\nB) Correct: Classic AVN risk. Intracapsular femoral neck fractures disrupt retinacular arteries from the medial circumflex femoral artery.\nC) Wrong: Lower AVN risk than intracapsular neck fractures. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 15 of 23.\nD) Wrong: Lower AVN risk than intracapsular neck fractures. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 15 of 23.\nE) Wrong: Lower AVN risk than intracapsular neck fractures. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 15 of 23.\nKey concept: Loss of retrograde perfusion starves the femoral head. Common in elderly osteoporotic women.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -948,7 +948,7 @@ const KMU_2019_B = [
       "C5, C7, C8, T1, T2"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: C5, C6, C7, C8, T1",
+    "explanation": "A) Wrong: Incorrect cervical/thoracic ranges.\nB) Wrong: Incorrect cervical/thoracic ranges.\nC) Correct: Exact root values. Formed by the anterior rami of spinal nerves C5–T1.\nD) Wrong: Incorrect cervical/thoracic ranges.\nE) Wrong: Incorrect cervical/thoracic ranges.\nKey concept: Supplies motor and sensory innervation to the entire upper limb. Emerges between anterior and middle scalenes.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -962,7 +962,7 @@ const KMU_2019_B = [
       "Piriformis"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Piriformis",
+    "explanation": "A) Wrong: Other short lateral rotators.\nB) Wrong: Other short lateral rotators.\nC) Wrong: Other short lateral rotators.\nD) Wrong: Other short lateral rotators.\nE) Correct: Key gluteal landmark. Piriformis exits the greater sciatic foramen dividing it into suprapiriform and infrapiriform compartments.\nKey concept: Superior gluteal exits above; inferior gluteal and sciatic exit below. Piriformis syndrome can mimic sciatica.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -976,7 +976,7 @@ const KMU_2019_B = [
       "Psoas muscle"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Psoas muscle",
+    "explanation": "A) Wrong: Trochanteric fossa / greater trochanter / quadrate tubercle.\nB) Wrong: Trochanteric fossa / greater trochanter / quadrate tubercle.\nC) Wrong: Trochanteric fossa / greater trochanter / quadrate tubercle.\nD) Wrong: Pectineal line of femur.\nE) Correct: Inserts on lesser trochanter. Iliopsoas (psoas major + iliacus) inserts onto the lesser trochanter.\nKey concept: Most powerful flexor of the hip joint. Psoas abscess can track down to the femoral triangle.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -990,7 +990,7 @@ const KMU_2019_B = [
       "T6"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: T7",
+    "explanation": "A) Wrong: Incorrect thoracic levels.\nB) Wrong: Incorrect thoracic levels.\nC) Wrong: Incorrect thoracic levels.\nD) Correct: Exact level. Inferior angle of scapula aligns with spinous process of T7 (spine of scapula = T3).\nE) Wrong: Incorrect thoracic levels.\nKey concept: Important surface landmark for counting ribs and performing thoracentesis. Superior angle = T2; Spine = T3; Inferior angle = T7.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1004,7 +1004,7 @@ const KMU_2019_B = [
       "C8, T1 and T2"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: C5 and C6",
+    "explanation": "A) Correct: Exact roots. Axillary nerve arises from the posterior cord with roots C5–C6.\nB) Wrong: Incorrect roots.\nC) Wrong: Incorrect roots.\nD) Wrong: Incorrect roots.\nE) Wrong: Incorrect roots.\nKey concept: Supplies deltoid and teres minor. Shares C5–C6 roots with musculocutaneous and suprascapular nerves.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1018,7 +1018,7 @@ const KMU_2019_B = [
       "Lateral pectoral nerve"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Cephalic vein",
+    "explanation": "A) Wrong: Not found in the superficial groove.\nB) Correct: Classic landmark. Cephalic vein runs superficially between deltoid and pectoralis major.\nC) Wrong: Not found in the superficial groove.\nD) Wrong: Not found in the superficial groove.\nE) Wrong: Not found in the superficial groove.\nKey concept: Pierces clavipectoral fascia to drain into axillary vein. Used for surgical approach to proximal humerus.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1032,7 +1032,7 @@ const KMU_2019_B = [
       "Trapezoid"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Lunate",
+    "explanation": "A) Wrong: All belong to the distal row.\nB) Wrong: All belong to the distal row.\nC) Correct: Only proximal row bone listed. Proximal row (lateral to medial): Scaphoid, Lunate, Triquetrum, Pisiform.\nD) Wrong: All belong to the distal row.\nE) Wrong: All belong to the distal row.\nKey concept: Distal row: Trapezium, Trapezoid, Capitate, Hamate. Anterior lunate dislocation compresses the median nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1046,7 +1046,7 @@ const KMU_2019_B = [
       "The anterior jugular vein"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Right subclavian lymph trunk",
+    "explanation": "A) Correct: Direct drainage pathway. Apical axillary nodes drain into the subclavian lymphatic trunk.\nB) Wrong: Thoracic duct drains the left side.\nC) Wrong: Venous trunks not directly receiving apical nodes.\nD) Wrong: Venous trunks not directly receiving apical nodes.\nE) Wrong: Venous trunks not directly receiving apical nodes.\nKey concept: On the right, this enters the right lymphatic duct (or right venous angle). Key final axillary node station in breast cancer.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1060,7 +1060,7 @@ const KMU_2019_B = [
       "Subscapularis"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Teres major",
+    "explanation": "A) Wrong: Abductor.\nB) Wrong: Lateral rotators.\nC) Correct: Classic adductor + medial rotator. Teres major adducts and medially rotates the humerus (lower subscapular nerve).\nD) Wrong: Lateral rotators.\nE) Wrong: Medial rotator (weaker adductor than teres major).\nKey concept: Inserts on medial lip of bicipital groove. Shares action with latissimus dorsi.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1074,7 +1074,7 @@ const KMU_2019_B = [
       "L4, L5, S1 and S2"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: L4, L5, S1, S2 and S3",
+    "explanation": "A) Wrong: Incomplete or lumbar plexus roots.\nB) Wrong: Incomplete or lumbar plexus roots.\nC) Wrong: Incomplete or lumbar plexus roots.\nD) Correct: Complete root value. Largest nerve in the body, arising from L4–S3 of the sacral plexus.\nE) Wrong: Incomplete or lumbar plexus roots.\nKey concept: Combines tibial and common fibular divisions in one sheath. Divides near the apex of popliteal fossa.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1088,7 +1088,7 @@ const KMU_2019_B = [
       "Pudendal nerve"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Pudendal nerve",
+    "explanation": "A) Wrong: Stay in greater sciatic foramen.\nB) Wrong: Stay in greater sciatic foramen.\nC) Wrong: Obturator foramen.\nD) Wrong: Stay in greater sciatic foramen.\nE) Correct: Classic lesser sciatic foramen structure. “PIN” exits greater sciatic foramen and re-enters via lesser sciatic foramen: Pudendal nerve, Internal pudendal vessels, Nerve to obturator internus.\nKey concept: Courses through Alcock’s (pudendal) canal to supply the perineum. Pudendal nerve block uses the ischial spine as landmark.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1102,7 +1102,7 @@ const KMU_2019_B = [
       "Fifth lumber vertebra"
     ],
     "answer": 0,
-    "explanation": "in children L3",
+    "explanation": "A) Correct: First lumbar vertebra: Standard adult level. In adults, the conus medullaris terminates at the lower border of L1 (or L1/L2 disc); in newborns, around L3.\nB) Wrong: Lower levels (C = newborn).\nC) Wrong: Lower levels (C = newborn).\nD) Wrong: Lower levels (C = newborn).\nE) Wrong: Lower levels (C = newborn).\nKey concept: Lumbar punctures are performed safely below this level (L3–L4 or L4–L5). Iliac crests align with L4–L5 interspace.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1116,7 +1116,7 @@ const KMU_2019_B = [
       "Triceps long head"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Surgical neck of the humerus",
+    "explanation": "A) Correct: Lateral border. Bounded laterally by surgical neck of humerus, medially by long head of triceps, superiorly by teres minor, inferiorly by teres major.\nB) Wrong: Other structures/borders.\nC) Wrong: Other structures/borders.\nD) Wrong: Other structures/borders.\nE) Wrong: Other structures/borders.\nKey concept: Transmits axillary nerve and posterior circumflex humeral vessels. Fracturing the lateral border injures the axillary nerve.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1130,7 +1130,7 @@ const KMU_2019_B = [
       "Trapezius"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Deltoid",
+    "explanation": "A) Correct: Exact origin. Anterior fibers of deltoid originate from the lateral third of the anterior clavicle.\nB) Wrong: Medial half.\nC) Wrong: Superior/inferior/posterior clavicular surfaces.\nD) Wrong: Superior/inferior/posterior clavicular surfaces.\nE) Wrong: Superior/inferior/posterior clavicular surfaces.\nKey concept: Pectoralis major arises from the medial half of the anterior clavicle. Inserts on deltoid tuberosity of humerus.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1144,7 +1144,7 @@ const KMU_2019_B = [
       "Musculocutanous nerve"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Axillary nerve",
+    "explanation": "A) Wrong: Much less frequently involved.\nB) Wrong: Much less frequently involved.\nC) Wrong: Much less frequently involved.\nD) Correct: Most commonly injured. Inferior dislocation stretches the axillary nerve beneath the glenohumeral joint.\nE) Wrong: Much less frequently involved.\nKey concept: Causes flat shoulder and regimental-badge anesthesia. Always document axillary sensation before reducing a shoulder dislocation.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1158,7 +1158,7 @@ const KMU_2019_B = [
       "Saddle joint"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Plane joint",
+    "explanation": "A) Correct: Exact classification. AC joint is a synovial plane (gliding) joint reinforced by the coracoclavicular ligament.\nB) Wrong: Incorrect classifications.\nC) Wrong: Incorrect classifications.\nD) Wrong: Incorrect classifications.\nE) Wrong: Incorrect classifications.\nKey concept: Permits slight gliding/rotation as scapula moves. “Shoulder separation” = AC joint injury.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1172,7 +1172,7 @@ const KMU_2019_B = [
       "Ulnar nerve"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Median nerve",
+    "explanation": "A) Wrong: Lateral to median nerve.\nB) Wrong: Lateral to median nerve.\nC) Correct: Medial-most major structure. Mnemonic lateral to medial: “TAN” (Tendon of biceps, Artery brachial, Nerve median)—or TAN-R with radial nerve far lateral.\nD) Wrong: Lateral to median nerve.\nE) Wrong: Behind medial epicondyle (outside fossa).\nKey concept: Median nerve lies medial to the brachial artery. Protected superficially by bicipital aponeurosis.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1186,7 +1186,7 @@ const KMU_2019_B = [
       "Gives off the anterior intercostal artery"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Begins from the lateral border of 1st rib",
+    "explanation": "A) Wrong: Internal thoracic comes from subclavian.\nB) Wrong: Ends at teres major, not minor.\nC) Wrong: Distributes widely to shoulder/chest/limb.\nD) Correct: Exact anatomical origin. Axillary artery is the continuation of subclavian artery from outer border of 1st rib to lower border of teres major.\nE) Wrong: Internal thoracic comes from subclavian.\nKey concept: Divided into 3 parts by pectoralis minor. Continues as brachial artery.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1200,7 +1200,7 @@ const KMU_2019_B = [
       "Is a type of mixed nerve"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Is a type of mixed nerve",
+    "explanation": "A) Wrong: Incomplete or incorrect fiber compositions.\nB) Wrong: Incomplete or incorrect fiber compositions.\nC) Wrong: Incomplete or incorrect fiber compositions.\nD) Wrong: Incomplete or incorrect fiber compositions.\nE) Correct: Mixed nerve: Accurate definition. Every typical spinal nerve contains motor, sensory, and autonomic (sympathetic) fibers.\nKey concept: Formed by union of dorsal (sensory) and ventral (motor) roots. Sympathetic postganglionic fibers supply sweat glands and vessels.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1214,7 +1214,7 @@ const KMU_2019_B = [
       "Axillary nerve"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Ulnar nerve",
+    "explanation": "A) Wrong: Do not supply lumbricals.\nB) Wrong: Do not supply lumbricals.\nC) Wrong: Median supplies lateral two.\nD) Correct: Supplies medial two lumbricals. Lateral two lumbricals = median nerve; medial two lumbricals = ulnar nerve.\nE) Wrong: Do not supply lumbricals.\nKey concept: Lumbricals flex MCP joints and extend IP joints. Matches innervation pattern of FDP (lateral half median, medial half ulnar).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1228,7 +1228,7 @@ const KMU_2019_B = [
       "Axillary nerve"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Median nerve",
+    "explanation": "A) Wrong: Do not travel through carpal tunnel.\nB) Wrong: Do not travel through carpal tunnel.\nC) Correct: Classic entrapment. Compression under flexor retinaculum causes paresthesia in lateral 3.5 digits and thenar weakness.\nD) Wrong: Do not travel through carpal tunnel.\nE) Wrong: Do not travel through carpal tunnel.\nKey concept: 9 flexor tendons share the tight osseofibrous tunnel with the median nerve. Positive Phalen’s and Tinel’s signs.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1242,7 +1242,7 @@ const KMU_2019_B = [
       "Short head of biceps"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Long head of biceps",
+    "explanation": "A) Wrong: Do not lie in the groove.\nB) Wrong: Do not lie in the groove.\nC) Wrong: Do not lie in the groove.\nD) Correct: Classic content. The tendon of long head of biceps brachii runs through the intertubercular groove.\nE) Wrong: Do not lie in the groove.\nKey concept: Stabilized by transverse humeral ligament. Accompanied by ascending branch of anterior circumflex humeral artery.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1256,7 +1256,7 @@ const KMU_2019_B = [
       "Fifth metacarpal"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: First metacarpal",
+    "explanation": "A) Correct: Shortest and most mobile. The 1st CMC (thumb) joint is a saddle joint enabling opposition and high mobility.\nB) Wrong: Much less mobile plane/condyloid joints.\nC) Wrong: Much less mobile plane/condyloid joints.\nD) Wrong: Much less mobile plane/condyloid joints.\nE) Wrong: Much less mobile plane/condyloid joints.\nKey concept: Formed by trapezium and base of 1st metacarpal. Common site of osteoarthritis.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1270,7 +1270,7 @@ const KMU_2019_B = [
       "Anterior group"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Infraclavicular group",
+    "explanation": "A) Correct: Keyed answer in KMU 2019. Lymph from the thumb runs with the cephalic vein toward the deltopectoral/infraclavicular (apical) group.\nB) Wrong: Drain central/back/anterior chest regions.\nD) Wrong: Drain central/back/anterior chest regions.\nE) Wrong: Drain central/back/anterior chest regions.\nKey concept: Lateral upper limb lymph follows superficial cephalic venous drainage. Medial hand lymph follows basilic vein to supratrochlear nodes.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1284,7 +1284,7 @@ const KMU_2019_B = [
       "Outer surface of second rib"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Outer border of first rib",
+    "explanation": "A) Wrong: Anterior.\nB) Wrong: Posterior.\nC) Correct: Medial boundary. Cervicoaxillary canal is bounded by clavicle (anterior), upper border of scapula (posterior), and outer border of 1st rib (medial).\nD) Wrong: Not apex boundaries.\nE) Wrong: Not apex boundaries.\nKey concept: Passageway connecting root of neck to upper limb. Subclavian vessels become axillary at this exact border.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1298,7 +1298,7 @@ const KMU_2019_B = [
       "Lower half of shaft of humerus"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Lower half of shaft of humerus",
+    "explanation": "A) Wrong: Incorrect sites.\nB) Wrong: Incorrect sites.\nC) Wrong: Incorrect sites.\nD) Wrong: Incorrect sites.\nE) Correct: Exact origin. Brachialis arises from the lower half of the anterior humeral shaft and inserts on the ulnar tuberosity.\nKey concept: Workhorse flexor of the elbow regardless of forearm pronation/supination. Dual innervation (musculocutaneous + small radial component).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1312,7 +1312,7 @@ const KMU_2019_B = [
       "Latissimus dorsi"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Pectoralis major",
+    "explanation": "A) Wrong: Medial lip.\nB) Wrong: Not attached to groove.\nC) Correct: Lateral lip attachment. Mnemonic: “A Lady Between Two Majors” — Pectoralis major = lateral lip; Teres major = medial lip; Latissimus dorsi = floor.\nD) Wrong: Not attached to groove.\nE) Wrong: Floor.\nKey concept: Bilaminar tendon inserts onto lateral lip. Adducts and medially rotates the humerus.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1326,7 +1326,7 @@ const KMU_2019_B = [
       "Junction of the lateral two thirds and the medial third"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Junction of the medial two thirds and the lateral third",
+    "explanation": "A) Wrong: Much less common sites.\nB) Wrong: Much less common sites.\nC) Wrong: Much less common sites.\nD) Correct: Classic fracture location. Weakest structural point where the two curves of the clavicle meet.\nE) Wrong: Much less common sites.\nKey concept: Typically caused by falling onto an outstretched hand or lateral shoulder. Protects underlying brachial plexus and subclavian artery.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1340,7 +1340,7 @@ const KMU_2019_B = [
       "Supraspinatus"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Teres minor",
+    "explanation": "A) Wrong: Subscapular nerves.\nB) Correct: Supplied by axillary nerve. Axillary nerve supplies only two muscles: deltoid and teres minor.\nC) Wrong: Lower subscapular.\nD) Wrong: Suprascapular nerve.\nE) Wrong: Suprascapular nerve.\nKey concept: Teres minor laterally rotates the arm. Also supplies skin over lateral proximal arm.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1354,7 +1354,7 @@ const KMU_2019_B = [
       "Palmar branches of Musculocutanous nerve"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Musculocutanous nerve",
+    "explanation": "A) Wrong: Do not supply anterior arm compartment.\nB) Wrong: Do not supply anterior arm compartment.\nC) Correct: Musculocutaneous nerve: Main elbow flexor nerve. Supplies all anterior arm flexors: biceps brachii, brachialis, coracobrachialis.\nD) Wrong: Do not supply anterior arm compartment.\nE) Wrong: Do not supply anterior arm compartment.\nKey concept: Also provides lateral forearm sensation. Weak flexion remains possible via brachioradialis (radial nerve).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1382,7 +1382,7 @@ const KMU_2019_B = [
       "Axillary nerve"
     ],
     "answer": 2,
-    "explanation": "The keyed answer is C: Radial nerve",
+    "explanation": "A) Wrong: Anterior/shoulder nerves.\nB) Wrong: Anterior/shoulder nerves.\nC) Correct: Supplies triceps. Radial nerve supplies all posterior arm (triceps) and forearm extensors.\nD) Wrong: Anterior/shoulder nerves.\nE) Wrong: Anterior/shoulder nerves.\nKey concept: Branches arise before and within the spiral groove. Triceps jerk tests C7–C8.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1396,7 +1396,7 @@ const KMU_2019_B = [
       "Posterior cord"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Posterior cord",
+    "explanation": "A) Wrong: Do not give rise to radial nerve.\nB) Wrong: Do not give rise to radial nerve.\nC) Wrong: Do not give rise to radial nerve.\nD) Wrong: Do not give rise to radial nerve.\nE) Correct: Exact origin. Posterior cord gives radial, axillary, upper/lower subscapular, and thoracodorsal nerves (ULTRA).\nKey concept: Carries fibers from C5–T1. Largest branch of the brachial plexus.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1410,7 +1410,7 @@ const KMU_2019_B = [
       "brachioradialis"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Brachialis",
+    "explanation": "A) Correct: Anterior compartment muscle. Anterior arm compartment = BBC (Biceps brachii, Brachialis, Coracobrachialis).\nB) Wrong: Posterior arm.\nC) Wrong: Scapular.\nD) Wrong: Scapular.\nE) Wrong: Forearm.\nKey concept: Supplied primarily by musculocutaneous nerve. Forms the floor of the cubital fossa.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1424,7 +1424,7 @@ const KMU_2019_B = [
       "Ulnar nerve"
     ],
     "answer": 4,
-    "explanation": "The keyed answer is E: Ulnar nerve",
+    "explanation": "A) Wrong: Incorrect for medial half.\nB) Wrong: Incorrect for medial half.\nC) Wrong: Incorrect for medial half.\nD) Wrong: Incorrect for medial half.\nE) Correct: Medial half. Flexor digitorum profundus has dual innervation: lateral half (digits 2–3) = AIN/median; medial half (digits 4–5) = ulnar.\nKey concept: Flexes DIP joints of the fingers. Tested by flexing DIP joint of little finger.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1438,7 +1438,7 @@ const KMU_2019_B = [
       "Subclavius"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Pectoralis minor",
+    "explanation": "A) Wrong: Do not define the 3 parts. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 22 of 23.\nB) Correct: Classic dividing landmark. Pectoralis minor crosses anterior to the axillary artery: part 1 proximal, part 2 deep, part 3 distal.\nC) Wrong: Do not define the 3 parts. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 22 of 23.\nD) Wrong: Do not define the 3 parts. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 22 of 23.\nE) Wrong: Do not define the 3 parts. KMU Paper-B (MSK Module) 2019 — MCQs & Explanations Page 22 of 23.\nKey concept: Gives 1, 2, and 3 branches respectively. Coracoid process is the insertion of pectoralis minor.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1452,7 +1452,7 @@ const KMU_2019_B = [
       "Teres minor"
     ],
     "answer": 3,
-    "explanation": "The keyed answer is D: Teres major",
+    "explanation": "A) Wrong: Musculocutaneous.\nB) Wrong: Radial.\nD) Correct: Classic target. Lower subscapular nerve supplies teres major and inferior subscapularis.\nE) Wrong: Axillary.\nKey concept: Branch of posterior cord (C5–C6). Upper subscapular supplies superior subscapularis only.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1466,7 +1466,7 @@ const KMU_2019_B = [
       "Medial cord"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Pectoralis major",
+    "explanation": "A) Correct: Overlies part 1 anteriorly. The first part lies medial/proximal to pectoralis minor, covered anteriorly by pectoralis major and clavipectoral fascia.\nB) Wrong: Overlies part 2.\nC) Wrong: Lies medially.\nD) Wrong: Related to parts 2/3.\nE) Wrong: Related to parts 2/3.\nKey concept: Gives off the superior thoracic artery. Loop of lateral/medial pectoral nerves lies anteriorly.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1480,7 +1480,7 @@ const KMU_2019_B = [
       "Supraspinatus"
     ],
     "answer": 1,
-    "explanation": "The keyed answer is B: Rhombid major and minor",
+    "explanation": "A) Wrong: Long thoracic.\nB) Correct: Rhomboid major and minor: Exact target. Dorsal scapular nerve (C5) supplies rhomboid major, minor, and levator scapulae.\nC) Wrong: Dorsal rami.\nD) Wrong: Subscapular.\nE) Wrong: Suprascapular.\nKey concept: Retracts the scapula toward the vertebral column. Descends along the medial border of the scapula.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1494,7 +1494,7 @@ const KMU_2019_B = [
       "Medain basilic vein"
     ],
     "answer": 0,
-    "explanation": "The keyed answer is A: Axillary vein",
+    "explanation": "A) Correct: Exact continuation. At the lower border of teres major, basilic vein joins paired brachial veins to form the axillary vein.\nB) Wrong: Cephalic drains into axillary vein more proximally.\nC) Wrong: Other superficial/proximal veins.\nD) Wrong: Other superficial/proximal veins.\nE) Wrong: Other superficial/proximal veins.\nKey concept: Becomes subclavian vein at outer border of 1st rib. Lies medial to axillary artery throughout its course.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1508,7 +1508,7 @@ const KMU_2019_B = [
       "Brachial artery"
     ],
     "answer": 1,
-    "explanation": "lady between two majors Clarification This document contains 108 mcqs instead of 120. Because 3–4 mcqs of embryology are not included. 2–3 mcqs were repeated in the paper which are excluded. Role Name Institution / Affiliation Written by Farhad khan Nowshehra Medical College, Nowshehra (Admin Med BHEAP Mcqs Bank) Reviewed by Adil Khan Ayub Medical College, Abbotabad (Admin Med BHEAP Mcqs Bank) Reviewed by Yasar Khan Nowshehra Medical College, Nowshehra",
+    "explanation": "A) Wrong: Lateral lip.\nB) Correct: Attaches directly in the groove floor. “A Lady Between Two Majors” — latissimus dorsi attaches to the floor of the bicipital groove.\nC) Wrong: Spiral groove.\nD) Wrong: Spiral groove.\nE) Wrong: Medial arm.\nKey concept: Pectoralis major is on the lateral lip, teres major on the medial lip. Remember all three groove muscles adduct and medially rotate the arm.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   }

@@ -65,7 +65,7 @@ const BKMC_2025_B = [
       "Compassion"
     ],
     "answer": 0,
-    "explanation": "Empathy is the ability to understand and share a patient's perspective while maintaining professional emotional balance. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 1 of 20",
+    "explanation": "Empathy is the ability to understand and share a patient's perspective while maintaining professional emotional balance.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -135,7 +135,7 @@ const BKMC_2025_B = [
       "Calcitriol"
     ],
     "answer": 3,
-    "explanation": "β-Carotene (provitamin A carotenoid) is a lipid-soluble antioxidant that quenches free radicals and singlet oxygen. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 2 of 20",
+    "explanation": "β-Carotene (provitamin A carotenoid) is a lipid-soluble antioxidant that quenches free radicals and singlet oxygen.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -205,7 +205,7 @@ const BKMC_2025_B = [
       "Ionic interactions"
     ],
     "answer": 1,
-    "explanation": "Vitamin C-dependent hydroxylation of proline enables interchain hydrogen bonding that stabilizes the collagen triple helix. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 3 of 20",
+    "explanation": "Vitamin C-dependent hydroxylation of proline enables interchain hydrogen bonding that stabilizes the collagen triple helix.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -289,7 +289,7 @@ const BKMC_2025_B = [
       "Low zinc"
     ],
     "answer": 2,
-    "explanation": "Defective ATP7A impairs intestinal copper absorption, causing severe deficiency of plasma copper and ceruloplasmin. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 4 of 20",
+    "explanation": "Defective ATP7A impairs intestinal copper absorption, causing severe deficiency of plasma copper and ceruloplasmin.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -359,7 +359,7 @@ const BKMC_2025_B = [
       "Supinator & anconeus"
     ],
     "answer": 2,
-    "explanation": "After passing between the two heads of pronator teres, the median nerve descends in the plane between FDS and FDP. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 5 of 20",
+    "explanation": "After passing between the two heads of pronator teres, the median nerve descends in the plane between FDS and FDP.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -443,7 +443,7 @@ const BKMC_2025_B = [
       "Tensor fasciae latae"
     ],
     "answer": 2,
-    "explanation": "Iliopsoas is the primary/strongest flexor of the hip; among intact printed options, rectus femoris is the next hip flexor. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 6 of 20",
+    "explanation": "Iliopsoas is the primary/strongest flexor of the hip; among intact printed options, rectus femoris is the next hip flexor.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -526,7 +526,7 @@ const BKMC_2025_B = [
       "None"
     ],
     "answer": 1,
-    "explanation": "The tendon of the long head of biceps brachii runs through the intertubercular groove. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 7 of 20",
+    "explanation": "The tendon of the long head of biceps brachii runs through the intertubercular groove.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -610,7 +610,7 @@ const BKMC_2025_B = [
       "Brachial"
     ],
     "answer": 2,
-    "explanation": "It arises from the 2nd part of the axillary artery deep to pectoralis minor. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 8 of 20",
+    "explanation": "It arises from the 2nd part of the axillary artery deep to pectoralis minor.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -680,7 +680,7 @@ const BKMC_2025_B = [
       "None"
     ],
     "answer": 2,
-    "explanation": "Remember 5 roots, 3 trunks, 6 divisions (3 anterior, 3 posterior), 3 cords, 5 terminal branches. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 9 of 20",
+    "explanation": "Remember 5 roots, 3 trunks, 6 divisions (3 anterior, 3 posterior), 3 cords, 5 terminal branches.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -764,7 +764,7 @@ const BKMC_2025_B = [
       "Loss of medial rotation of tibia"
     ],
     "answer": 3,
-    "explanation": "Common fibular supplies both anterior (dorsiflexors) and lateral (evertors) compartments. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 10 of 20",
+    "explanation": "Common fibular supplies both anterior (dorsiflexors) and lateral (evertors) compartments.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -848,7 +848,7 @@ const BKMC_2025_B = [
       "Lateral cord"
     ],
     "answer": 1,
-    "explanation": "Suprascapular and nerve to subclavius are the two branches arising from the upper trunk. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 11 of 20",
+    "explanation": "Suprascapular and nerve to subclavius are the two branches arising from the upper trunk.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -932,7 +932,7 @@ const BKMC_2025_B = [
       "None"
     ],
     "answer": 3,
-    "explanation": "The sciatic nerve normally exits the pelvis through the greater sciatic foramen below piriformis. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 12 of 20",
+    "explanation": "The sciatic nerve normally exits the pelvis through the greater sciatic foramen below piriformis.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1016,7 +1016,7 @@ const BKMC_2025_B = [
       "Condyloid"
     ],
     "answer": 2,
-    "explanation": "Permits dorsiflexion and plantar flexion in one plane (uniaxial hinge). BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 13 of 20",
+    "explanation": "Permits dorsiflexion and plantar flexion in one plane (uniaxial hinge).",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1100,7 +1100,7 @@ const BKMC_2025_B = [
       "Posterior tibial artery"
     ],
     "answer": 2,
-    "explanation": "Tibialis anterior passes anterior to the ankle joint beneath the extensor retinaculum. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 14 of 20",
+    "explanation": "Tibialis anterior passes anterior to the ankle joint beneath the extensor retinaculum.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1184,7 +1184,7 @@ const BKMC_2025_B = [
       "None"
     ],
     "answer": 0,
-    "explanation": "From lateral to medial: Nerve (outside sheath), then inside sheath: Artery, Vein, Empty space/Lymphatics. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 15 of 20",
+    "explanation": "From lateral to medial: Nerve (outside sheath), then inside sheath: Artery, Vein, Empty space/Lymphatics.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1268,7 +1268,7 @@ const BKMC_2025_B = [
       "Superficial branch of median"
     ],
     "answer": 0,
-    "explanation": "Compression of the median nerve within the carpal tunnel impairs thenar muscles and palmar lateral 3½ digits. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 16 of 20",
+    "explanation": "Compression of the median nerve within the carpal tunnel impairs thenar muscles and palmar lateral 3½ digits.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1352,7 +1352,7 @@ const BKMC_2025_B = [
       "Necrotic debris"
     ],
     "answer": 0,
-    "explanation": "The soft (fibrocartilaginous) callus bridges the fracture gap before endochondral ossification converts it into a bony callus. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 17 of 20",
+    "explanation": "The soft (fibrocartilaginous) callus bridges the fracture gap before endochondral ossification converts it into a bony callus.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1436,7 +1436,7 @@ const BKMC_2025_B = [
       "Parietal layer of lateral plate mesoderm"
     ],
     "answer": 4,
-    "explanation": "Dorsal dermis comes from dermatomes; lateral/ventral body wall and limb dermis come from the parietal layer of lateral plate mesoderm. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 18 of 20",
+    "explanation": "Dorsal dermis comes from dermatomes; lateral/ventral body wall and limb dermis come from the parietal layer of lateral plate mesoderm.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1519,7 +1519,7 @@ const BKMC_2025_B = [
       "Cl− influx"
     ],
     "answer": 2,
-    "explanation": "Resting K+ leak channels drive K+ efflux, while the Na+/K+ pump maintains ion gradients. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 19 of 20",
+    "explanation": "Resting K+ leak channels drive K+ efflux, while the Na+/K+ pump maintains ion gradients.",
     "difficulty": "Medium",
     "subject": "Block B"
   },
@@ -1572,7 +1572,7 @@ const BKMC_2025_B = [
       "Myosin light chain phosphorylation"
     ],
     "answer": 1,
-    "explanation": "Ca2+ binding to troponin-C shifts tropomyosin, exposing myosin-binding sites on actin. BKMC Mardan — Block-II Paper-B (MSK 2025) Solved MCQs • medpro Page 20 of 20",
+    "explanation": "Ca2+ binding to troponin-C shifts tropomyosin, exposing myosin-binding sites on actin.",
     "difficulty": "Medium",
     "subject": "Block B"
   }
