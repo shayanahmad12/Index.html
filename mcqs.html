@@ -790,6 +790,73 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
   .msub-card:hover,.msub-card:focus-visible,.msub-cta:hover,.msub-cta:active,.msub-card:hover .msub-arrow,.msub-cta:hover i:last-child,.msub-chapter:hover i{transform:none!important}
   .msub-card:hover .msub-art img{transform:none!important}
 }
+/* ---------- Past papers section ---------- */
+.pp-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius-lg);padding:clamp(1.7rem,4vw,2.5rem) clamp(1.1rem,4vw,2.6rem) clamp(1.5rem,3.5vw,2.2rem);background:linear-gradient(130deg,#e7f7f6 0%,#f2fbfb 46%,#e6f4fd 100%);border:1.5px solid #d1ecf3;box-shadow:0 20px 44px -28px rgba(21,102,124,.4);margin-bottom:1.3rem}
+.pp-hero-kmu{background:linear-gradient(130deg,#eaf6ff 0%,#f4fbff 46%,#e9f7f4 100%);border-color:#d5e9fa}
+.pp-art{position:absolute;left:-14px;bottom:-10%;height:126%;width:auto;max-width:44%;object-fit:contain;mix-blend-mode:multiply;opacity:.96;z-index:1;pointer-events:none;-webkit-user-select:none;user-select:none}
+.pp-art-books{position:absolute;right:-14px;top:-16px;height:80%;width:auto;max-width:34%;object-fit:contain;mix-blend-mode:multiply;opacity:.9;z-index:0;pointer-events:none}
+.pp-core{position:relative;z-index:2;max-width:660px;margin-left:clamp(0px,17%,235px)}
+.pp-title{font:800 clamp(1.9rem,4.6vw,3rem)/1.08 var(--display);letter-spacing:-.02em;color:#0e2f4f;margin:0 0 .5rem}
+.pp-title span{background:linear-gradient(94deg,#0b7184 0%,#11a0a4 55%,#2ab5a9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.pp-sub{color:#3a5a74;font-size:clamp(.95rem,1.5vw,1.05rem);max-width:52ch;line-height:1.55;margin-bottom:1.15rem}
+.pp-pillrow{margin-bottom:.7rem!important}
+.pp-pillrow-last{margin-bottom:0!important}
+.pp-hero .college-pill,.pp-hero .module-tab{background:#fff;border-color:rgba(255,255,255,.95);color:#31505f;box-shadow:0 8px 18px -12px rgba(21,102,124,.5);padding:.55rem 1.15rem;font-size:.92rem}
+.pp-hero .college-pill:hover,.pp-hero .module-tab:hover{border-color:#11a0a4;color:#0b7184;transform:translateY(-2px)}
+.pp-hero .college-pill.active,.pp-hero .module-tab.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary);box-shadow:0 10px 22px -10px rgba(14,107,98,.55)}
+.pp-status{position:absolute;top:1.15rem;right:1.35rem;z-index:3;display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1.05rem;border-radius:99px;background:#fff;border:1.5px solid #d7ecf1;box-shadow:0 10px 24px -12px rgba(21,102,124,.55);color:#14414f;font:800 .86rem/1 var(--body);white-space:nowrap}
+.pp-status i{color:var(--success);font-size:.95rem}
+.pp-badge{position:absolute;top:1.15rem;right:1.35rem;z-index:3;display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1.1rem;border-radius:99px;background:#fff;border:1.5px solid #d7e9fa;box-shadow:0 10px 24px -12px rgba(21,78,138,.5);color:#123a63;font:800 .86rem/1 var(--display);white-space:nowrap}
+.pp-badge i{color:#11a0a4}
+/* Paper cards */
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(.8rem,1.5vw,1.15rem);margin-bottom:2.5rem;align-items:stretch}
+.pp-card{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.4rem .95rem;padding:1.05rem 1.1rem 1.5rem;border:1.5px solid var(--border-color);border-radius:20px;background:var(--bg-card);cursor:pointer;box-shadow:var(--shadow-md);transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s ease,border-color .2s ease}
+.pp-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--pp-accent)}
+.pp-ico{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--pp-soft);color:var(--pp-accent);font-size:1.3rem;flex-shrink:0}
+.pp-copy{min-width:0}
+.pp-copy h3{font:800 1.04rem/1.25 var(--display);color:var(--text-primary);letter-spacing:-.01em}
+.pp-meta{display:flex;align-items:center;gap:.45rem;font-size:.83rem;font-weight:600;color:var(--text-muted);margin-top:.3rem}
+.pp-done{display:flex;align-items:center;gap:.45rem;font-size:.83rem;font-weight:700;color:var(--success);margin-top:.3rem}
+.pp-arrow{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pp-soft);color:#12314f;font-size:.95rem;transition:transform .2s ease,background .2s ease,color .2s ease}
+.pp-card:hover .pp-arrow{transform:translateX(4px);background:var(--pp-accent);color:#fff}
+.pp-track{position:absolute;left:1.1rem;right:1.1rem;bottom:.9rem;height:8px;border-radius:99px;background:var(--bg-hover);overflow:hidden;display:block}
+.pp-fill{display:block;height:100%;border-radius:99px;background:var(--pp-accent);transition:width .5s ease}
+/* KMU year cards */
+.pp-card-kmu{grid-template-columns:minmax(0,1fr) auto;padding-bottom:1.15rem}
+.pp-card-kmu .pp-copy{display:flex;flex-direction:column;align-items:flex-start}
+.pp-start{display:inline-flex;align-items:center;gap:.5rem;margin-top:.75rem;padding:.62rem 1.2rem;border:0;border-radius:12px;background:linear-gradient(135deg,#0C3F3B 0%,#0E6B62 100%);color:#fff;font:700 .9rem var(--body);cursor:pointer;box-shadow:0 12px 24px -12px rgba(14,107,98,.6);transition:transform .18s ease,box-shadow .18s ease}
+.pp-start:hover{transform:translateY(-2px);box-shadow:0 16px 28px -12px rgba(14,107,98,.65)}
+.pp-start:active{transform:translateY(0) scale(.98)}
+.pp-start .pp-start-arrow{transition:transform .18s ease}
+.pp-start:hover .pp-start-arrow{transform:translateX(4px)}
+.pp-cal{display:block;min-width:68px;border-radius:14px;overflow:hidden;background:var(--bg-card);border:1.5px solid var(--border-color);box-shadow:0 8px 18px -12px rgba(15,42,74,.45);text-align:center;flex-shrink:0}
+.pp-cal-cap{display:flex;justify-content:center;gap:10px;padding:6px 0 5px;background:var(--cal)}
+.pp-cal-cap i{font-size:7px;color:#fff}
+.pp-cal b{display:block;padding:.35rem 0 .45rem;font:800 1.02rem/1 var(--display);color:#12314f;letter-spacing:.03em}
+/* Dark theme */
+html[data-theme="dark"] .pp-hero{background:linear-gradient(130deg,#0a2b33 0%,#0d2231 50%,#0a3040 100%);border-color:#1d4a5e;box-shadow:0 20px 44px -26px rgba(0,0,0,.65)}
+html[data-theme="dark"] .pp-hero-kmu{background:linear-gradient(130deg,#0a2634 0%,#0d2131 50%,#0a3240 100%)}
+html[data-theme="dark"] .pp-art,html[data-theme="dark"] .pp-art-books{display:none}
+html[data-theme="dark"] .pp-title{color:#eaf6ff}
+html[data-theme="dark"] .pp-title span{background:linear-gradient(94deg,#3fc2ae 0%,#5ad4c6 55%,#7ce4d4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme="dark"] .pp-sub{color:#a9c6d6}
+html[data-theme="dark"] .pp-status,html[data-theme="dark"] .pp-badge{background:rgba(255,255,255,.08);border-color:rgba(160,220,255,.3);color:#dcefff}
+html[data-theme="dark"] .pp-hero .college-pill,html[data-theme="dark"] .pp-hero .module-tab{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2);color:#cfe4ea}
+html[data-theme="dark"] .pp-hero .college-pill:hover,html[data-theme="dark"] .pp-hero .module-tab:hover{border-color:#5ad4c6;color:#7ce4d4}
+html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .pp-hero .module-tab.active{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+/* Responsive */
+@media (max-width:1080px){
+  .pp-art-books{display:none}
+  .pp-core{margin-left:clamp(0px,15%,200px)}
+}
+@media (max-width:900px){
+  .pp-art{display:none}
+  .pp-core{margin-left:0;max-width:none}
+  .pp-status,.pp-badge{position:static;margin:0 0 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .pp-card:hover,.pp-card:hover .pp-arrow,.pp-start:hover,.pp-start:active,.pp-start:hover .pp-start-arrow,.pp-hero .college-pill:hover,.pp-hero .module-tab:hover{transform:none!important}
+}
 /* ---------- Reduced-motion accessibility ---------- */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
@@ -1002,21 +1069,44 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
 
         <!-- VIEW 3: PAST PAPERS -->
         <section id="papersView" class="hidden">
-            <div class="section-header">
-                <h2>Past papers</h2>
-                <span style="font-size:0.88rem; color:var(--text-muted);" id="collegeCountLabel"></span>
-            </div>
-            <div id="collegePaperView">
-                <div class="college-pills" id="collegeTabs" role="tablist" aria-label="College"></div>
-                <div class="module-tabs" id="collegeBlockTabs" role="tablist" aria-label="Block"></div>
-                <div id="collegePapersByCollege"></div>
-            </div>
-            <div class="section-header" style="margin-top:2.5rem;">
-                <h2>KMU past papers</h2>
-                <span style="font-size:0.88rem; color:var(--text-muted);">Khyber Medical University</span>
-            </div>
-            <div class="module-tabs" id="kmuBlockTabs" role="tablist" aria-label="KMU paper block"></div>
-            <div class="kmu-cols" id="kmuCols"></div>
+            <!-- ===== Past papers hero ===== -->
+            <header class="pp-hero">
+                <div class="msub-deco" aria-hidden="true">
+                    <span class="msub-cross c1"></span>
+                    <span class="msub-cross c2"></span>
+                    <span class="msub-cross c3"></span>
+                    <svg class="msub-hex h1" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                    <svg class="msub-hex h2" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                </div>
+                <img class="pp-art" src="assets/papers/mcq-paper.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <img class="pp-art-books" src="assets/papers/books-stethoscope.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <span class="pp-status" id="collegeCountLabel"></span>
+                <div class="pp-core">
+                    <h2 class="pp-title">Past <span>papers</span></h2>
+                    <p class="pp-sub">Practice with previous papers and boost your exam confidence</p>
+                    <div class="college-pills pp-pillrow" id="collegeTabs" role="tablist" aria-label="College"></div>
+                    <div class="module-tabs pp-pillrow pp-pillrow-last" id="collegeBlockTabs" role="tablist" aria-label="Block"></div>
+                </div>
+            </header>
+            <div id="collegePapersByCollege"></div>
+
+            <!-- ===== KMU past papers hero ===== -->
+            <header class="pp-hero pp-hero-kmu">
+                <div class="msub-deco" aria-hidden="true">
+                    <span class="msub-cross c1"></span>
+                    <span class="msub-cross c2"></span>
+                    <span class="msub-cross c4"></span>
+                    <svg class="msub-hex h2" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                </div>
+                <img class="pp-art" src="assets/papers/kmu-clipboard.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <span class="pp-badge"><i class="fa-solid fa-graduation-cap"></i> Khyber Medical University</span>
+                <div class="pp-core">
+                    <h2 class="pp-title">KMU past <span>papers</span></h2>
+                    <p class="pp-sub">Prepare with KMU solved MCQs and smart practice</p>
+                    <div class="module-tabs pp-pillrow pp-pillrow-last" id="kmuBlockTabs" role="tablist" aria-label="KMU paper block"></div>
+                </div>
+            </header>
+            <div class="pp-grid" id="kmuCols"></div>
         </section>
 
         <!-- VIEW 4: PROGRESS -->
@@ -2075,6 +2165,12 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         $('statStreak').textContent = streak + (streak === 1 ? ' Day' : ' Days');
     }
 
+    const PP_ACCENTS = [
+        { accent: '#2F7BF6', soft: 'rgba(47,123,255,.14)' },
+        { accent: '#22B573', soft: 'rgba(34,181,115,.14)' },
+        { accent: '#8B5CF6', soft: 'rgba(139,92,246,.14)' },
+        { accent: '#F0854B', soft: 'rgba(240,133,75,.15)' }
+    ];
     let activeCollege = COLLEGES[0].id;
     let activeCollegeBlock = 'bA';
     function renderCollegePapers() {
@@ -2090,17 +2186,30 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         // Do not expose year grouping in the interface; each card opens its own paper data.
         const papers = ALL_COLLEGE_PAPERS.filter(p => p.collegeId === activeCollege && p.id.includes(`-${activeCollegeBlock}-`) && p.real)
             .sort((a, b) => b.yearKey.localeCompare(a.yearKey));
-        $('collegeCountLabel').textContent = `${COLLEGES.find(c => c.id === activeCollege).name} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]} · ${papers.length} uploaded`;
-        $('collegePapersByCollege').innerHTML = papers.length ? `<div class="subject-grid">${papers.map(p => {
+        const blockLabel = blocks.find(b => b[0] === activeCollegeBlock)[1];
+        $('collegeCountLabel').innerHTML = `<i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${COLLEGES.find(c => c.id === activeCollege).name} · ${blockLabel} · ${papers.length} uploaded`;
+        $('collegePapersByCollege').innerHTML = papers.length ? `<div class="pp-grid">${papers.map((p, index) => {
             const done = store.progress[p.id] || 0;
-            const pct = Math.round(done / p.questions.length * 100);
-            return `<div class="subject-card" tabindex="0" role="button" data-paper="${p.id}">
-                <div class="subject-icon"><i class="fa-solid ${p.icon}"></i></div>
-                <div><h3>${p.collegeName} · ${blocks.find(b => b[0] === activeCollegeBlock)[1]} paper</h3><p class="subject-meta">Uploaded paper · ${p.questions.length} MCQs, ${done} done</p></div>
-                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
-            </div>`;
-        }).join('')}</div>` : '<div class="placeholder-card">No uploaded paper for this college and block yet.</div>';
-        $('collegePapersByCollege').querySelectorAll('.subject-card').forEach(c => {
+            const total = p.questions.length;
+            const pct = total ? Math.round(done / total * 100) : 0;
+            const tint = PP_ACCENTS[index % PP_ACCENTS.length];
+            const status = total && done >= total
+                ? `<p class="pp-done"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Done</p>`
+                : done > 0
+                    ? `<p class="pp-meta"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i> ${done}/${total} done</p>`
+                    : `<p class="pp-meta"><i class="fa-regular fa-circle" aria-hidden="true"></i> Not started</p>`;
+            return `<article class="pp-card" tabindex="0" role="button" data-paper="${p.id}" aria-label="${p.collegeName} ${blockLabel} paper, ${total} MCQs" style="--pp-accent:${tint.accent};--pp-soft:${tint.soft}">
+                <span class="pp-ico" aria-hidden="true"><i class="fa-solid ${p.icon || 'fa-file-lines'}"></i></span>
+                <div class="pp-copy">
+                    <h3>${p.collegeName} · ${blockLabel} paper</h3>
+                    <p class="pp-meta"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Uploaded paper · ${total} MCQs</p>
+                    ${status}
+                </div>
+                <span class="pp-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                <span class="pp-track" aria-hidden="true"><span class="pp-fill" style="width:${pct}%"></span></span>
+            </article>`;
+        }).join('')}</div>` : `<div class="msub-empty"><i class="fa-regular fa-folder-open" aria-hidden="true"></i><div><strong>No uploaded paper yet</strong><span>${COLLEGES.find(c => c.id === activeCollege).name} · ${blockLabel} papers will appear here once uploaded.</span></div></div>`;
+        $('collegePapersByCollege').querySelectorAll('[data-paper]').forEach(c => {
             const open = () => openConfigModal(c.dataset.paper);
             c.onclick = open;
             c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
@@ -2161,12 +2270,20 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
                 { year: '2024', id: 'kmu-2024-block-c', count: 120 }
             ]
         }[activeKmuBlock];
-        $('kmuCols').innerHTML = availablePapers.length ? availablePapers.map(paper => `
-            <div class="kmu-col">
-                <h3>Block ${activeKmuBlock} · ${paper.year}</h3>
-                <p>KMU solved MCQs with answer key · ${paper.count} questions</p>
-                <button class="btn btn-primary btn-sm" style="margin-top:.65rem" onclick="openConfigModal('${paper.id}')"><i class="fa-solid fa-play"></i> Start quiz</button>
-            </div>`).join('') : `<div class="kmu-col"><h3>Block ${activeKmuBlock}</h3><p>Papers not added yet</p></div>`;
+        $('kmuCols').innerHTML = availablePapers.length ? availablePapers.map((paper, index) => {
+            const tint = PP_ACCENTS[index % PP_ACCENTS.length];
+            return `<article class="pp-card pp-card-kmu" style="--pp-accent:${tint.accent};--pp-soft:${tint.soft}">
+                <div class="pp-copy">
+                    <h3>Block ${activeKmuBlock} · ${paper.year}</h3>
+                    <p class="pp-meta">KMU solved MCQs with answer key · ${paper.count} questions</p>
+                    <button class="pp-start" type="button" onclick="openConfigModal('${paper.id}')"><i class="fa-solid fa-play" aria-hidden="true"></i> Start quiz <i class="fa-solid fa-arrow-right pp-start-arrow" aria-hidden="true"></i></button>
+                </div>
+                <span class="pp-cal" style="--cal:${tint.accent}" aria-hidden="true">
+                    <span class="pp-cal-cap"><i class="fa-solid fa-circle"></i><i class="fa-solid fa-circle"></i></span>
+                    <b>${paper.year}</b>
+                </span>
+            </article>`;
+        }).join('') : `<div class="msub-empty"><i class="fa-regular fa-calendar-xmark" aria-hidden="true"></i><div><strong>Block ${activeKmuBlock} papers not added yet</strong><span>They will appear here once uploaded.</span></div></div>`;
     }
 
     function renderHomeSection() {
