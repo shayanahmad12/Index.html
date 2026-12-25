@@ -184,7 +184,7 @@ body.collapsed .topbar{left:76px}
 .hsb-viewall i{transition:transform .18s ease}
 .hsb-viewall:hover i{transform:translateX(3px)}
 .home-block-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.home-block-card{position:relative;display:flex;align-items:center;gap:1rem;min-height:172px;padding:1.2rem 1.15rem 1.7rem;border:1.5px solid rgba(15,60,70,.07);border-radius:22px;background:#fff;color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:0 14px 32px -22px rgba(12,63,59,.55);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.home-block-card{position:relative;display:flex;align-items:center;gap:1rem;min-height:128px;padding:1.2rem 1.15rem 1.7rem;border:1.5px solid rgba(15,60,70,.07);border-radius:22px;background:#fff;color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:0 14px 32px -22px rgba(12,63,59,.55);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
 .home-block-card.hbc-a{--hbc-accent:#F43F5E;--hbc-accent-2:#FB7185;--hbc-soft:rgba(244,63,94,.12)}
 .home-block-card.hbc-b{--hbc-accent:#3B82F6;--hbc-accent-2:#60A5FA;--hbc-soft:rgba(59,130,246,.12)}
 .home-block-card.hbc-c{--hbc-accent:#8B5CF6;--hbc-accent-2:#A78BFA;--hbc-soft:rgba(139,92,246,.13)}
@@ -358,8 +358,6 @@ html[data-theme="dark"] .bk-card{background:linear-gradient(180deg,var(--bk-tint
 .bk-cover::after{content:"";position:absolute;right:0;top:0;bottom:0;width:4px;background:rgba(255,255,255,.35)}
 .bk-cover .bk-cov-author{font:700 .68rem var(--body);letter-spacing:.07em;text-transform:uppercase;opacity:.88;line-height:1.35}
 .bk-cover h4{font-size:1.04rem;line-height:1.22;letter-spacing:.01em;text-transform:uppercase;margin:.3rem 0}
-.bk-cover .bk-cov-icon{position:absolute;left:50%;bottom:2rem;transform:translateX(-50%);font-size:3rem;color:rgba(255,255,255,.92);filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
-.bk-cover .bk-cov-ed{position:absolute;right:.55rem;bottom:.5rem;background:rgba(0,0,0,.42);color:#fff;font:700 .6rem var(--body);padding:.22rem .5rem;border-radius:5px}
 .bk-cover.cov-anat{background:linear-gradient(165deg,#1D5FAF 0%,#123E7C 52%,#0C2A52 100%)}
 .bk-cover.cov-phys{background:radial-gradient(circle at 50% 78%,rgba(56,189,248,.55),transparent 46%),linear-gradient(165deg,#0B3D66,#061B3A 70%)}
 .bk-cover.cov-biochem{background:radial-gradient(circle at 72% 72%,rgba(96,165,250,.5),transparent 44%),linear-gradient(165deg,#1E3A8A,#0D1B3E 72%)}
@@ -745,7 +743,7 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
  .hsb-viewall{width:100%;justify-content:center}
  .hbc-art{width:84px;height:84px;flex-basis:84px}
  .hbc-art i,.hbc-art img{width:76px;height:76px}
- .home-block-card{min-height:150px;padding:1.05rem 1rem 1.6rem}
+ .home-block-card{min-height:118px;padding:1.05rem 1rem 1.6rem}
  .hsc-badge{width:52px;height:52px;flex-basis:52px;border-radius:16px;font-size:1.3rem}
  .home-welcome-row{align-items:flex-start;flex-direction:column}
  .home-welcome-row h2{font-size:1.65rem}
@@ -1503,7 +1501,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                         <svg class="hsb-ecg" viewBox="0 0 220 44"><path d="M4 26H80l7-1 6-13 7 26 6-16 5 4h105"/></svg>
                         <span class="hsb-cross c1"></span>
                         <span class="hsb-cross c2"></span>
-                        <img class="hsb-steth" src="assets/home/stethoscope.png" alt="" onerror="this.remove()">
                         <span class="hsb-heart"><i class="fa-solid fa-heart"></i><i class="fa-solid fa-plus"></i></span>
                     </div>
                     <div class="hsb-head">
@@ -1760,8 +1757,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <div class="bk-cover cov-anat" aria-hidden="true">
                         <p class="bk-cov-author">Snell</p>
                         <h4>Clinical Anatomy</h4>
-                        <i class="fa-solid fa-person bk-cov-icon"></i>
-                        <span class="bk-cov-ed">7th Edition</span>
                     </div>
                     <h3>Anatomy<span>by Snell</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-person"></i> Anatomy</span>
@@ -1777,8 +1772,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <div class="bk-cover cov-phys" aria-hidden="true">
                         <p class="bk-cov-author">Guyton and Hall</p>
                         <h4>Textbook of Medical Physiology</h4>
-                        <i class="fa-solid fa-heart-pulse bk-cov-icon"></i>
-                        <span class="bk-cov-ed">14th Edition</span>
                     </div>
                     <h3>Physiology<span>by Guyton and Hall</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-heart-pulse"></i> Physiology</span>
@@ -1794,8 +1787,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <div class="bk-cover cov-biochem" aria-hidden="true">
                         <p class="bk-cov-author">Chatterjea</p>
                         <h4>Human Biochemistry</h4>
-                        <i class="fa-solid fa-dna bk-cov-icon"></i>
-                        <span class="bk-cov-ed">10th Edition</span>
                     </div>
                     <h3>Biochemistry<span>by Chatterjea</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-flask"></i> Biochemistry</span>
@@ -1811,8 +1802,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <div class="bk-cover cov-histo" aria-hidden="true">
                         <p class="bk-cov-author">Laiq Hussain</p>
                         <h4>Histology</h4>
-                        <i class="fa-solid fa-microscope bk-cov-icon"></i>
-                        <span class="bk-cov-ed">7th Edition</span>
                     </div>
                     <h3>Histology<span>by Laiq Hussain</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-microscope"></i> Histology</span>
@@ -1828,8 +1817,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                     <div class="bk-cover cov-embryo" aria-hidden="true">
                         <p class="bk-cov-author">Langman&rsquo;s</p>
                         <h4>Medical Embryology</h4>
-                        <i class="fa-solid fa-baby bk-cov-icon"></i>
-                        <span class="bk-cov-ed">14th Edition</span>
                     </div>
                     <h3>Embryology<span>by Langman</span></h3>
                     <span class="bk-pill"><i class="fa-solid fa-baby"></i> Embryology</span>
@@ -2942,7 +2929,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             const pct = count ? Math.round(done / count * 100) : 0;
             const art = moduleArt[module.id] || { cls: '', img: '', icon: 'fa-book-open' };
             return `<button class="home-block-card ${art.cls}" type="button" data-home-module="${module.id}" aria-label="${module.name}: ${module.subjects.length} subjects, ${count.toLocaleString()} questions, ${pct}% practised">
-                <span class="hbc-art"><i class="fa-solid ${art.icon}" aria-hidden="true"></i><img src="${art.img}" alt="" loading="lazy" onerror="this.remove()"></span>
                 <span class="hbc-copy"><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span>
                 <span class="hbc-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
                 <span class="hbc-bar" role="img" aria-label="${pct}% of this block practised"><span class="hbc-bar-fill" style="width:${pct}%"></span></span>
