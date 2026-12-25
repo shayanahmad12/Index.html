@@ -696,7 +696,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
 .msub-note svg{display:block;margin:.2rem .15rem 0 auto;width:78%;min-width:130px;height:16px;overflow:visible}
 .msub-note path{fill:none;stroke:#1a4f92;stroke-width:3;stroke-linecap:round}
 /* Major subject cards */
-.msub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:clamp(.8rem,1.5vw,1.15rem);margin-bottom:1.15rem}
+.msub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:clamp(.8rem,1.5vw,1.15rem);align-items:start;margin-bottom:0}
 .msub-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:222px;padding:.9rem .95rem .95rem;border:1.5px solid rgba(255,255,255,.85);border-radius:20px;background:linear-gradient(158deg,var(--ms-a),var(--ms-b));cursor:pointer;text-align:left;box-shadow:0 10px 26px -18px rgba(15,42,74,.45);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
 .msub-card:hover,.msub-card:focus-visible{transform:translateY(-6px);border-color:var(--ms-accent);box-shadow:0 0 0 3.5px var(--ms-ring),0 20px 34px -18px rgba(15,42,74,.55)}
 .msub-bar{position:absolute;top:.85rem;right:.95rem;width:38px;height:7px;border-radius:99px;background:var(--ms-accent);opacity:.92;z-index:2}
@@ -715,7 +715,6 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
 .msub-card:hover .msub-arrow{transform:translateX(4px);background:var(--ms-accent)}
 /* Section footer: stats pills + CTA */
 .msub-foot-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin:.35rem 0 2rem}
-#msubBlocksHead{margin-top:1rem}
 .msub-pills{grid-column:1;justify-self:start;display:inline-flex;align-items:center;gap:.95rem;padding:.62rem 1.2rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:99px;box-shadow:var(--shadow-md);font:700 .88rem var(--body);color:var(--text-secondary);white-space:nowrap}
 .msub-pills span{display:inline-flex;align-items:center;gap:.5rem}
 .msub-pills .ok{color:var(--success)}
@@ -727,6 +726,31 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
 .msub-cta i:last-child{transition:transform .18s ease}
 .msub-cta:hover i:last-child{transform:translateX(4px)}
 .msub-eyebrow{font:800 .74rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:.15rem}
+/* Block groups inside the illustrated section */
+.msub-block{margin-bottom:1.8rem}
+.msub-block-head{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;margin-bottom:.95rem}
+.msub-block-chip{display:inline-flex;align-items:center;padding:.48rem 1.1rem;border-radius:99px;background:var(--blk);color:#fff;font:800 .88rem/1 var(--display);letter-spacing:.03em;box-shadow:0 10px 22px -12px var(--blk)}
+.msub-block-copy{min-width:0}
+.msub-block-copy h3{font:800 clamp(1.08rem,1.8vw,1.3rem)/1.25 var(--display);color:var(--text-primary);letter-spacing:-.01em}
+.msub-block-copy p{font-size:.85rem;font-weight:600;color:var(--text-muted)}
+.msub-empty{display:flex;align-items:center;gap:.95rem;padding:1.5rem 1.4rem;border:1.6px dashed var(--border-color);border-radius:20px;background:var(--bg-card)}
+.msub-empty i{font-size:1.5rem;color:var(--primary);flex-shrink:0}
+.msub-empty strong{display:block;color:var(--text-primary);font-size:1rem}
+.msub-empty span{font-size:.87rem;color:var(--text-muted)}
+/* Chapter-wise MCQ list inside an expanded card */
+.msub-chapters{margin-top:.7rem;padding:.6rem .55rem .65rem;border-radius:14px;background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.95);box-shadow:0 8px 18px -14px rgba(15,42,74,.55)}
+.msub-chapters-head{font:800 .7rem/1.3 var(--body);letter-spacing:.09em;text-transform:uppercase;color:#5a7186;margin:.15rem .2rem .45rem}
+.msub-chapter{display:flex;align-items:center;gap:.55rem;width:100%;padding:.58rem .5rem;border:0;border-radius:10px;background:none;text-align:left;cursor:pointer;color:#17324c;font-family:var(--body);transition:background .15s ease}
+.msub-chapter:hover{background:rgba(255,255,255,.95)}
+.msub-chapter:focus-visible{outline:2px solid var(--ms-accent);outline-offset:-2px}
+.msub-chapter-name{flex:1;min-width:0;font-weight:700;font-size:.87rem;line-height:1.3;overflow-wrap:anywhere}
+.msub-chapter-count{font-size:.76rem;font-weight:700;color:#5a7186;white-space:nowrap}
+.msub-chapter i{color:var(--ms-accent);font-size:.75rem;transition:transform .15s ease}
+.msub-chapter:hover i{transform:translateX(3px)}
+.msub-practice{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;margin-top:.55rem;padding:.58rem .8rem;border:0;border-radius:10px;background:#12314f;color:#fff;font:700 .84rem var(--body);cursor:pointer;transition:background .18s ease}
+.msub-practice:hover{background:var(--ms-accent)}
+.msub-card.expanded{border-color:var(--ms-accent);box-shadow:0 0 0 3.5px var(--ms-ring),0 20px 34px -18px rgba(15,42,74,.55)}
+.msub-card.expanded .msub-arrow{transform:rotate(90deg);background:var(--ms-accent)}
 /* Dark theme */
 html[data-theme="dark"] .msub-hero{background:linear-gradient(135deg,#0a2634 0%,#0d2131 50%,#0a3240 100%);border-color:#1d4a5e;box-shadow:0 20px 44px -26px rgba(0,0,0,.65)}
 html[data-theme="dark"] .msub-hero-figure{display:none}
@@ -763,7 +787,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
   .msub-cta{padding:.8rem 1.2rem;font-size:.95rem}
 }
 @media (prefers-reduced-motion:reduce){
-  .msub-card:hover,.msub-card:focus-visible,.msub-cta:hover,.msub-cta:active,.msub-card:hover .msub-arrow,.msub-cta:hover i:last-child{transform:none!important}
+  .msub-card:hover,.msub-card:focus-visible,.msub-cta:hover,.msub-cta:active,.msub-card:hover .msub-arrow,.msub-cta:hover i:last-child,.msub-chapter:hover i{transform:none!important}
   .msub-card:hover .msub-art img{transform:none!important}
 }
 /* ---------- Reduced-motion accessibility ---------- */
@@ -962,35 +986,18 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
                 </div>
             </header>
 
-            <!-- Major subject cards -->
-            <div class="msub-grid" id="msubGrid"></div>
+            <!-- Block sections: illustrated subjects with chapter-wise MCQs -->
+            <div id="msubBlocks"></div>
 
             <!-- Section footer: quick facts + view-all CTA -->
             <div class="msub-foot-bar" id="msubFootBar">
                 <div class="msub-pills">
-                    <span><i class="fa-solid fa-circle-check ok"></i> <b id="msubCount">5 Major Subjects</b></span>
+                    <span><i class="fa-solid fa-circle-check ok"></i> <b id="msubCount">10 Subjects · 3 Blocks</b></span>
                     <span class="sep" aria-hidden="true"></span>
                     <span><i class="fa-solid fa-book-open book"></i> Premium MCQs</span>
                 </div>
                 <button class="msub-cta" type="button" id="msubViewAll"><i class="fa-solid fa-grip"></i> View All Subjects <i class="fa-solid fa-arrow-right"></i></button>
             </div>
-
-            <!-- Module overview -->
-            <div class="section-header" id="msubBlocksHead">
-                <div><p class="msub-eyebrow">Study blocks</p><h2>Modules</h2></div>
-                <span class="section-note">Choose a block to browse its MCQs</span>
-            </div>
-            <div class="subject-grid" id="moduleOverviewGrid"></div>
-
-            <!-- Block-specific MCQ list -->
-            <div class="section-header">
-                <div><p class="msub-eyebrow">Question bank</p><h2>Block practice</h2></div>
-                <span class="section-note" id="subjectCountLabel"></span>
-            </div>
-            <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Modules"></div>
-            <div class="subject-filters" id="subjectFilters" role="tablist" aria-label="Filter subjects"></div>
-            <p class="module-desc" id="moduleDesc"></p>
-            <div class="subject-grid" id="subjectGrid"></div>
         </section>
 
         <!-- VIEW 3: PAST PAPERS -->
@@ -1523,7 +1530,8 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         { id: 'bC', name: 'Block C', desc: 'Respiratory and cardiovascular system', subjects: [] }
     ];
     MODULES.find(module => module.id === 'bA').subjects.forEach(subject => {
-        subject.questions = subject.questions.map(question => question.chapter ? question : Object.assign({}, question, { chapter: subject.chapter || `General ${subject.name}` }));
+        const fallbackChapter = subject.chapter || (/^General\s/i.test(subject.name) ? subject.name : `General ${subject.name}`);
+        subject.questions = subject.questions.map(question => question.chapter ? question : Object.assign({}, question, { chapter: fallbackChapter }));
     });
 
     const BASIC_META = [
@@ -1725,11 +1733,9 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
     const $ = id => document.getElementById(id);
     const qid = (sid, i) => sid + ':' + i;
 
-    let activeModule = MODULES[0].id;
-
     let searchTerm = '';
-    let activeSubjectFilter = 'all';
-    let expandedSubjectId = null;
+    let expandedMsubId = null;
+    let msubExpandAll = false;
     let cfgScope = 'ALL', cfgMode = 'tutor';
     let quiz = null, timerId = null;
 
@@ -1938,41 +1944,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         window.onresize = () => { if (notesPdfDocument && !$('notesReader').classList.contains('hidden')) renderNotesPdf(); };
     }
 
-    function renderModuleOverview() {
-        const icons = { bA: 'fa-droplet', bB: 'fa-bone', bC: 'fa-heart-pulse' };
-        $('moduleOverviewGrid').innerHTML = MODULES.map(m => `
-            <div class="subject-card" tabindex="0" role="button" data-overview-module="${m.id}" aria-label="Browse ${m.name} MCQs">
-                <div class="subject-icon"><i class="fa-solid ${icons[m.id] || 'fa-book-open'}"></i></div>
-                <div><h3>${m.name}</h3><p class="subject-meta">${m.desc}</p><p class="subject-meta">${m.subjects.length} MCQ subjects · Browse questions</p></div>
-            </div>`).join('');
-        $('moduleOverviewGrid').querySelectorAll('[data-overview-module]').forEach(card => {
-            const open = () => {
-                activeModule = card.dataset.overviewModule;
-                activeSubjectFilter = 'all';
-                expandedSubjectId = null;
-                searchTerm = '';
-                $('subjectSearch').value = '';
-                renderDashboard();
-                $('subjectGrid').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-            };
-            card.onclick = open;
-            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
-        });
-    }
-
-    function renderTabs() {
-        $('moduleTabs').innerHTML = MODULES.map(m => `
-            <button class="module-tab ${m.id === activeModule && !searchTerm ? 'active' : ''}" role="tab" aria-selected="${m.id === activeModule}" data-module="${m.id}">
-                ${m.name} <span class="tab-count">${m.subjects.length}</span>
-            </button>`).join('');
-        $('moduleTabs').querySelectorAll('.module-tab').forEach(b => b.onclick = () => {
-            activeModule = b.dataset.module; activeSubjectFilter = 'all'; expandedSubjectId = null; searchTerm = '';
-            $('subjectSearch').value = '';
-            renderDashboard();
-        });
-    }
-
-    // ---------- Subject Library: major subject cards ----------
+    // ---------- Subject Library: illustrated block sections ----------
     const MSUB_META = {
         anatomy:      { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' },
         physiology:   { a: '#FFEEF1', b: '#FFDBE3', accent: '#F2557A', ring: 'rgba(242,85,122,.30)' },
@@ -1981,91 +1953,116 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         embryo:       { a: '#FFF3EA', b: '#FFE7D9', accent: '#F0834E', ring: 'rgba(240,131,78,.30)' }
     };
     const MSUB_DEFAULT_META = { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' };
-    // Illustrated showcase — only these subjects appear as cards; all others are removed.
-    const MSUB_SHOWCASE = [
-        { id: 'anatomy', label: 'Anatomy' },
-        { id: 'physiology' },
-        { id: 'biochemistry' },
-        { id: 'histology' },
-        { id: 'embryo' }
-    ];
-    function renderMajorSubjects() {
-        const grid = $('msubGrid');
-        if (!grid) return;
-        grid.innerHTML = MSUB_SHOWCASE.map(entry => {
-            const s = ALL_SUBJECTS.find(x => x.id === entry.id);
-            if (!s) return '';
-            const m = MSUB_META[entry.id] || MSUB_DEFAULT_META;
-            const label = entry.label || s.name;
-            const n = s.questions.length;
-            return `<article class="msub-card" tabindex="0" role="button" data-msub="${s.id}" aria-label="Practice ${label} — ${n} MCQ${n === 1 ? '' : 's'}" style="--ms-a:${m.a};--ms-b:${m.b};--ms-accent:${m.accent};--ms-ring:${m.ring}">
-                <span class="msub-bar" aria-hidden="true"></span>
-                <div class="msub-art">
-                    <i class="fa-solid ${s.icon} msub-fb" aria-hidden="true"></i>
-                    <img src="assets/subjects/${entry.id}.jpg" alt="" loading="lazy" onerror="this.closest('.msub-art').classList.add('msub-art-fallback')">
-                </div>
-                <div class="msub-foot">
-                    <div class="msub-copy">
-                        <h3>${label}</h3>
-                        <p class="msub-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${n} MCQ${n === 1 ? '' : 's'}</p>
-                    </div>
-                    <span class="msub-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
-                </div>
-            </article>`;
-        }).join('');
-        const countLabel = $('msubCount');
-        if (countLabel) countLabel.textContent = MSUB_SHOWCASE.length + ' Major Subjects';
-        grid.querySelectorAll('[data-msub]').forEach(card => {
-            const open = () => openConfigModal(card.dataset.msub);
-            card.onclick = open;
-            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
-        });
+    // Map every block subject id to its base discipline (shared illustration + palette).
+    const MSUB_BASE = {
+        'histology': 'histology', 'physiology': 'physiology', 'embryo': 'embryo', 'anatomy': 'anatomy', 'biochemistry': 'biochemistry',
+        'gross-anatomy-b': 'anatomy', 'biochemistry-b': 'biochemistry', 'physiology-b': 'physiology', 'embryology-b': 'embryo', 'histology-b': 'histology'
+    };
+    const MSUB_LABEL = { anatomy: 'Anatomy' };
+    const MSUB_BLOCK_STYLE = { bA: '#2F7BF6', bB: '#8B5CF6', bC: '#F59E0B' };
+
+    function startChapterQuiz(subjectId, chapterIndex) {
+        const subject = ALL_SUBJECTS.find(item => item.id === subjectId);
+        if (!subject) return;
+        const chapter = [...new Set(subject.questions.map(question => question.chapter || 'General Questions'))][chapterIndex];
+        const pool = subject.questions
+            .map((question, index) => Object.assign({ subjectId: subject.id, subject: subject.name, id: qid(subject.id, index) }, question))
+            .filter(question => (question.chapter || 'General Questions') === chapter);
+        if (pool.length) beginQuiz(pool.sort(() => Math.random() - .5), 'tutor');
     }
 
-    function renderSubjects() {
-        // The major-subject showcase stays for browsing, but yields to search results.
-        $('msubGrid').classList.toggle('hidden', Boolean(searchTerm));
-        $('msubFootBar').classList.toggle('hidden', Boolean(searchTerm));
-        const mod = MODULES.find(m => m.id === activeModule);
-        let list = searchTerm
-            ? BLOCK_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm))
-            : BLOCK_SUBJECTS.filter(s => s.moduleId === mod.id);
-        const disciplines = [...new Set(list.map(subject => subject.name))];
-        if (!searchTerm && activeSubjectFilter !== 'all' && !disciplines.includes(activeSubjectFilter)) activeSubjectFilter = 'all';
-        $('subjectFilters').innerHTML = `<button class="subject-filter ${activeSubjectFilter === 'all' ? 'active' : ''}" role="tab" aria-selected="${activeSubjectFilter === 'all'}" data-discipline="all">All</button>` + disciplines.map(name => `<button class="subject-filter ${activeSubjectFilter === name ? 'active' : ''}" role="tab" aria-selected="${activeSubjectFilter === name}" data-discipline="${name}">${name}</button>`).join('');
-        $('subjectFilters').classList.toggle('hidden', !disciplines.length);
-        $('subjectFilters').querySelectorAll('[data-discipline]').forEach(button => button.onclick = () => { activeSubjectFilter = button.dataset.discipline; expandedSubjectId = null; renderSubjects(); });
-        if (!searchTerm && activeSubjectFilter !== 'all') list = list.filter(subject => subject.name === activeSubjectFilter);
-        $('moduleDesc').textContent = searchTerm ? 'Search results across all blocks' : mod.desc;
-        $('subjectCountLabel').textContent = list.length + (list.length === 1 ? ' Subject' : ' Subjects');
-        $('subjectGrid').innerHTML = list.length ? list.map(subject => {
-            const done = store.progress[subject.id] || 0;
-            const pct = subject.questions.length ? Math.round(done / subject.questions.length * 100) : 0;
-            const topics = [...new Set(subject.questions.map(question => question.chapter || 'General Questions'))];
-            const expanded = expandedSubjectId === subject.id;
-            const topicRows = topics.map((topic, index) => {
-                const count = subject.questions.filter(question => (question.chapter || 'General Questions') === topic).length;
-                return `<button class="subject-topic" type="button" data-topic-index="${index}" data-topic-subject="${subject.id}"><span class="subject-topic-name">${topic}</span><span class="subject-topic-count">${count} ${count === 1 ? 'Question' : 'Questions'}</span><i class="fa-solid fa-chevron-right subject-topic-chevron" aria-hidden="true"></i></button>`;
+    function renderSubjectBlocks() {
+        const wrap = $('msubBlocks');
+        if (!wrap) return;
+        const term = searchTerm;
+        let renderedSubjects = 0;
+        const blocks = MODULES.map(m => {
+            const subjects = m.subjects.filter(s => !term || (s.name + ' ' + m.name).toLowerCase().includes(term));
+            if (term && !subjects.length) return '';
+            renderedSubjects += subjects.length;
+            const chipColor = MSUB_BLOCK_STYLE[m.id] || '#2F7BF6';
+            const totalQ = subjects.reduce((sum, s) => sum + s.questions.length, 0);
+            const blockMeta = subjects.length
+                ? `${subjects.length} subject${subjects.length === 1 ? '' : 's'} · ${totalQ.toLocaleString()} chapter-wise MCQ${totalQ === 1 ? '' : 's'}`
+                : 'No MCQ subjects yet';
+            const cards = subjects.map(s => {
+                const base = MSUB_BASE[s.id] || s.id;
+                const colors = MSUB_META[base] || MSUB_DEFAULT_META;
+                const label = MSUB_LABEL[s.id] || s.name;
+                const n = s.questions.length;
+                const expanded = msubExpandAll || expandedMsubId === s.id;
+                const chapters = [...new Set(s.questions.map(question => question.chapter || 'General Questions'))];
+                const chapterRows = chapters.map((chapter, index) => {
+                    const count = s.questions.filter(question => (question.chapter || 'General Questions') === chapter).length;
+                    return `<button class="msub-chapter" type="button" data-msub-chapter="${index}" data-msub-subject="${s.id}">
+                        <span class="msub-chapter-name">${chapter}</span>
+                        <span class="msub-chapter-count">${count} MCQ${count === 1 ? '' : 's'}</span>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </button>`;
+                }).join('');
+                return `<article class="msub-card${expanded ? ' expanded' : ''}" tabindex="0" role="button" aria-expanded="${expanded}" aria-label="${label}, ${n} MCQs — show chapter-wise questions" data-msub-card="${s.id}" style="--ms-a:${colors.a};--ms-b:${colors.b};--ms-accent:${colors.accent};--ms-ring:${colors.ring}">
+                    <span class="msub-bar" aria-hidden="true"></span>
+                    <div class="msub-art">
+                        <i class="fa-solid ${s.icon} msub-fb" aria-hidden="true"></i>
+                        <img src="assets/subjects/${base}.jpg" alt="" loading="lazy" onerror="this.closest('.msub-art').classList.add('msub-art-fallback')">
+                    </div>
+                    <div class="msub-foot">
+                        <div class="msub-copy">
+                            <h3>${label}</h3>
+                            <p class="msub-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${n} MCQ${n === 1 ? '' : 's'} · ${chapters.length} chapter${chapters.length === 1 ? '' : 's'}</p>
+                        </div>
+                        <span class="msub-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    ${expanded ? `<div class="msub-chapters">
+                        <p class="msub-chapters-head">${label} · chapter-wise MCQs</p>
+                        ${chapterRows}
+                        <button class="msub-practice" type="button" data-msub-practice="${s.id}"><i class="fa-solid fa-play" aria-hidden="true"></i> Practice all ${n} MCQs</button>
+                    </div>` : ''}
+                </article>`;
             }).join('');
-            return `<article class="subject-card subject-group ${expanded ? 'expanded' : ''}">
-                <button class="subject-group-head" type="button" data-expand-subject="${subject.id}" aria-expanded="${expanded}">
-                    <span class="subject-icon"><i class="fa-solid ${subject.icon}"></i></span>
-                    <span><h3>${subject.name}${searchTerm ? ' · ' + subject.moduleName : ''}</h3><span class="subject-meta">${topics.length} ${topics.length === 1 ? 'Topic' : 'Topics'} · ${subject.questions.length} Questions</span></span>
-                    <span class="subject-meta">${done}/${subject.questions.length}</span><i class="fa-solid fa-chevron-right subject-chevron" aria-hidden="true"></i>
-                </button>
-                ${expanded ? `<div class="subject-topics"><div class="subject-topics-header"><h4>${subject.name}</h4><button class="btn btn-outline btn-sm" type="button" data-practice-all="${subject.id}"><i class="fa-solid fa-play"></i> Practice all</button></div>${topicRows}</div>` : ''}
-                <div class="progress-track" style="margin:0 1rem 1rem"><div class="progress-fill" style="width:${pct}%"></div></div>
-            </article>`;
-        }).join('') : '<div class="empty-state">No subjects match your search.</div>';
-        $('subjectGrid').querySelectorAll('[data-expand-subject]').forEach(button => button.onclick = () => { expandedSubjectId = expandedSubjectId === button.dataset.expandSubject ? null : button.dataset.expandSubject; renderSubjects(); });
-        $('subjectGrid').querySelectorAll('[data-practice-all]').forEach(button => button.onclick = () => openConfigModal(button.dataset.practiceAll));
-        $('subjectGrid').querySelectorAll('[data-topic-subject]').forEach(button => button.onclick = () => {
-            const subject = ALL_SUBJECTS.find(item => item.id === button.dataset.topicSubject);
-            if (!subject) return;
-            const topic = [...new Set(subject.questions.map(question => question.chapter || 'General Questions'))][+button.dataset.topicIndex];
-            const pool = subject.questions.map((question, index) => Object.assign({ subjectId: subject.id, subject: subject.name, id: qid(subject.id, index) }, question)).filter(question => (question.chapter || 'General Questions') === topic);
-            if (pool.length) beginQuiz(pool.sort(() => Math.random() - .5), 'tutor');
+            return `<section class="msub-block" data-block-id="${m.id}" aria-label="${m.name}">
+                <header class="msub-block-head">
+                    <span class="msub-block-chip" style="--blk:${chipColor}">${m.name}</span>
+                    <div class="msub-block-copy">
+                        <h3>${m.desc}</h3>
+                        <p>${blockMeta}</p>
+                    </div>
+                </header>
+                ${subjects.length ? `<div class="msub-grid">${cards}</div>` : `<div class="msub-empty"><i class="fa-solid fa-flask" aria-hidden="true"></i><div><strong>No MCQ subjects yet</strong><span>${m.name} MCQs will appear here once they are added.</span></div></div>`}
+            </section>`;
+        }).join('');
+        wrap.innerHTML = renderedSubjects
+            ? blocks
+            : `<div class="msub-empty"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><div><strong>No subjects match your search</strong><span>Try a different subject or block name.</span></div></div>`;
+        // Wire up cards, chapter rows and practice buttons.
+        wrap.querySelectorAll('[data-msub-card]').forEach(card => {
+            const toggle = () => {
+                const id = card.dataset.msubCard;
+                expandedMsubId = expandedMsubId === id ? null : id;
+                msubExpandAll = false;
+                renderSubjectBlocks();
+            };
+            card.onclick = e => { if (e.target.closest('[data-msub-chapter],[data-msub-practice]')) return; toggle(); };
+            card.onkeydown = e => {
+                if ((e.key === 'Enter' || e.key === ' ') && e.target === card) { e.preventDefault(); toggle(); }
+            };
         });
+        wrap.querySelectorAll('[data-msub-chapter]').forEach(button => button.onclick = e => {
+            e.stopPropagation();
+            startChapterQuiz(button.dataset.msubSubject, +button.dataset.msubChapter);
+        });
+        wrap.querySelectorAll('[data-msub-practice]').forEach(button => button.onclick = e => {
+            e.stopPropagation();
+            openConfigModal(button.dataset.msubPractice);
+        });
+        // Footer: counts + expand-all CTA (hidden while a search is active).
+        $('msubFootBar').classList.toggle('hidden', Boolean(term));
+        const countLabel = $('msubCount');
+        if (countLabel) countLabel.textContent = `${renderedSubjects} Subject${renderedSubjects === 1 ? '' : 's'} · ${MODULES.length} Blocks`;
+        const cta = $('msubViewAll');
+        if (cta) cta.innerHTML = msubExpandAll
+            ? '<i class="fa-solid fa-angles-up"></i> Collapse Subjects'
+            : '<i class="fa-solid fa-grip"></i> View All Subjects <i class="fa-solid fa-arrow-right"></i>';
     }
 
     function renderStats() {
@@ -2269,14 +2266,15 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
             return `<button class="home-block-card" type="button" data-home-module="${module.id}"><span class="home-block-icon"><i class="fa-solid ${moduleIcons[module.id] || 'fa-book-open'}"></i></span><span><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span><i class="fa-solid fa-arrow-right home-block-arrow"></i></button>`;
         }).join('');
         $('homeBlockCards').querySelectorAll('[data-home-module]').forEach(button => button.onclick = () => {
-            activeModule = button.dataset.homeModule;
-            activeSubjectFilter = 'all'; expandedSubjectId = null; searchTerm = '';
+            expandedMsubId = null; msubExpandAll = false; searchTerm = '';
             $('subjectSearch').value = '';
             showView('subjects');
+            const target = $('msubBlocks').querySelector(`[data-block-id="${button.dataset.homeModule}"]`);
+            if (target) target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
         });
     }
 
-    function renderDashboard() { renderMajorSubjects(); renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
+    function renderDashboard() { renderSubjectBlocks(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
     window.showView = function (v) {
@@ -2606,7 +2604,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
     const onSearch = e => {
         searchTerm = e.target.value.trim().toLowerCase();
         $('subjectSearch').value = e.target.value;
-        renderTabs(); renderSubjects();
+        renderSubjectBlocks();
         // typing in the search bar takes you to the Subjects page
         if (searchTerm) {
             const cur = MAIN_VIEWS.find(n => !$(n + 'View').classList.contains('hidden'));
@@ -2614,7 +2612,7 @@ html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#
         }
     };
     $('subjectSearch').oninput = onSearch;
-    $('msubViewAll').onclick = () => $('msubBlocksHead').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    $('msubViewAll').onclick = () => { msubExpandAll = !msubExpandAll; expandedMsubId = null; renderSubjectBlocks(); };
     $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
     $('fullPaperModal').onclick = e => { if (e.target === $('fullPaperModal')) closeFullPaperModal(); };
     document.addEventListener('keydown', e => {
