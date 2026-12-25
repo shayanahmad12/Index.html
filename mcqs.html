@@ -159,17 +159,48 @@ body.collapsed .topbar{left:76px}
 .home-platform-stat>span{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;background:var(--primary-soft);color:var(--primary);font-size:1.1rem}
 .home-platform-stat strong{display:block;font:800 1.32rem/1.2 var(--display)}
 .home-platform-stat small{color:var(--text-muted);font-size:.8rem}
-.home-block-section,.home-features-section{margin:2rem 0}
-.home-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:.85rem}
-.home-section-heading h2{font-size:1.5rem}
-.home-section-heading .home-eyebrow{margin-bottom:.3rem}
-.home-block-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
-.home-block-card{position:relative;display:flex;align-items:center;gap:.9rem;min-height:112px;padding:1rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:var(--shadow-md);transition:transform .16s,border-color .16s}
-.home-block-card:hover{transform:translateY(-2px);border-color:var(--primary)}
-.home-block-icon{width:52px;height:52px;flex:0 0 52px;display:grid;place-items:center;border-radius:16px;background:var(--primary-soft);color:var(--primary);font-size:1.3rem}
-.home-block-card h3{font-size:1.06rem}
-.home-block-card p{margin-top:.25rem;color:var(--text-muted);font-size:.83rem}
-.home-block-arrow{margin-left:auto;color:var(--primary)}
+/* ---------- Choose Your Study Block panel ---------- */
+.home-block-section{margin:2rem 0 1.4rem}
+.hsb-panel{position:relative;isolation:isolate;overflow:hidden;padding:clamp(1.4rem,3vw,2.3rem) clamp(1.1rem,3vw,2.3rem) clamp(1.5rem,3vw,2.3rem);border:1px solid #D8EDF3;border-radius:28px;background:linear-gradient(125deg,#E9F6FC 0%,#F2FBFA 46%,#E2F3F9 100%);box-shadow:0 20px 46px -30px rgba(13,84,104,.45)}
+.hsb-deco{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hsb-waves{position:absolute;top:-24px;right:-30px;width:min(560px,60%);height:74%;opacity:.9}
+.hsb-ecg{position:absolute;top:clamp(14px,2.4vw,26px);left:53%;width:min(170px,17%);height:42px;overflow:visible}
+.hsb-ecg path{fill:none;stroke:#25B5AE;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.hsb-cross{position:absolute;background:rgba(37,181,174,.3);clip-path:polygon(36% 0,64% 0,64% 36%,100% 36%,100% 64%,64% 64%,64% 100%,36% 100%,36% 64%,0 64%,0 36%,36% 36%)}
+.hsb-cross.c1{top:9%;left:31%;width:26px;height:26px}
+.hsb-cross.c2{top:19%;right:5.5%;width:20px;height:20px;transform:rotate(14deg);background:rgba(37,181,174,.24)}
+.hsb-steth{position:absolute;top:-14px;right:clamp(170px,20%,290px);width:clamp(140px,17vw,215px);mix-blend-mode:multiply;transform:rotate(4deg);opacity:.95;z-index:0}
+.hsb-heart{position:absolute;top:14px;right:26px;width:48px;height:48px;display:grid;place-items:center;color:#1FB5AC;font-size:2.55rem;line-height:1}
+.hsb-heart i+i{position:absolute;top:54%;left:50%;transform:translate(-50%,-50%);font-size:.95rem;color:#fff}
+.hsb-head{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem 1.5rem;margin-bottom:1.5rem}
+.hsb-copy{min-width:0;max-width:560px}
+.hsb-badge{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.05rem;border-radius:99px;background:rgba(255,255,255,.8);border:1px solid rgba(14,107,98,.16);color:#0C6B62;font-size:.83rem;font-weight:800;letter-spacing:.01em;box-shadow:0 8px 18px -14px rgba(12,63,59,.5)}
+.hsb-badge i{color:#12A3A0}
+.hsb-copy h2{margin:.85rem 0 .55rem;font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;letter-spacing:-.02em;line-height:1.08}
+.hsb-copy h2 span{background:linear-gradient(95deg,#0E6B62 0%,#12A3A0 55%,#2AB5A9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hsb-lead{color:var(--text-secondary);font-size:1rem;max-width:52ch}
+.hsb-viewall{display:inline-flex;align-items:center;gap:.55rem;padding:.72rem 1.35rem;border-radius:99px;background:#fff;border:1.5px solid #CFE3E8;color:#12262B;font:700 .95rem var(--body);cursor:pointer;box-shadow:0 10px 24px -18px rgba(12,63,59,.55);white-space:nowrap;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,color .18s ease}
+.hsb-viewall:hover{transform:translateY(-2px);border-color:#12A3A0;color:#0E6B62;box-shadow:0 14px 26px -16px rgba(14,107,98,.5)}
+.hsb-viewall i{transition:transform .18s ease}
+.hsb-viewall:hover i{transform:translateX(3px)}
+.home-block-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.home-block-card{position:relative;display:flex;align-items:center;gap:1rem;min-height:172px;padding:1.2rem 1.15rem 1.7rem;border:1.5px solid rgba(15,60,70,.07);border-radius:22px;background:#fff;color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:0 14px 32px -22px rgba(12,63,59,.55);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.home-block-card.hbc-a{--hbc-accent:#F43F5E;--hbc-accent-2:#FB7185;--hbc-soft:rgba(244,63,94,.12)}
+.home-block-card.hbc-b{--hbc-accent:#3B82F6;--hbc-accent-2:#60A5FA;--hbc-soft:rgba(59,130,246,.12)}
+.home-block-card.hbc-c{--hbc-accent:#8B5CF6;--hbc-accent-2:#A78BFA;--hbc-soft:rgba(139,92,246,.13)}
+.home-block-card:hover{transform:translateY(-3px);box-shadow:0 22px 42px -24px rgba(12,63,59,.55);border-color:var(--hbc-accent,rgba(14,107,98,.45))}
+.hbc-art{position:relative;width:100px;height:100px;flex:0 0 100px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 50% 46%,var(--hbc-soft,rgba(14,107,98,.1)),rgba(255,255,255,0) 72%)}
+.hbc-art i,.hbc-art img{grid-area:1/1;width:92px;height:92px}
+.hbc-art i{display:grid;place-items:center;font-size:2.5rem;color:var(--hbc-accent,var(--primary))}
+.hbc-art img{object-fit:contain;mix-blend-mode:multiply;transition:transform .22s ease}
+.home-block-card:hover .hbc-art img{transform:scale(1.06)}
+.hbc-copy{min-width:0}
+.hbc-copy h3{font-size:1.2rem;letter-spacing:-.01em}
+.hbc-copy p{margin-top:.3rem;color:var(--text-secondary);font-size:.88rem;font-weight:600}
+.hbc-go{margin-left:auto;width:46px;height:46px;flex:0 0 46px;border-radius:50%;display:grid;place-items:center;background:var(--hbc-soft,var(--primary-soft));color:var(--hbc-accent,var(--primary));font-size:1rem;transition:transform .2s ease}
+.home-block-card:hover .hbc-go{transform:translateX(3px)}
+.hbc-bar{position:absolute;left:1.15rem;right:1.15rem;bottom:1rem;height:8px;border-radius:99px;background:rgba(15,50,60,.08);overflow:hidden}
+.hbc-bar-fill{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--hbc-accent-2,var(--primary)),var(--hbc-accent,var(--primary)));transition:width .6s cubic-bezier(.2,.7,.3,1)}
 .home-features-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
 .home-feature-card{padding:1.1rem;border:1px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-card)}
 .home-feature-card>span{width:40px;height:40px;display:grid;place-items:center;margin-bottom:.8rem;border-radius:12px;background:var(--primary-soft);color:var(--primary)}
@@ -210,7 +241,7 @@ body.collapsed .topbar{left:76px}
 .week-day.today .week-dot{box-shadow:0 0 0 3px var(--primary-soft)}
 .home-metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin:1.2rem 0}
 .home-metric-card{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem;min-height:240px;padding:1.35rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);box-shadow:var(--shadow-md)}
-.home-metric-icon,.shortcut-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:var(--primary-soft);color:var(--primary);font-size:1.15rem;margin-bottom:.45rem}
+.home-metric-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:var(--primary-soft);color:var(--primary);font-size:1.15rem;margin-bottom:.45rem}
 .home-metric-card .home-eyebrow{margin:0}
 .home-metric-card>strong{font:800 2.2rem var(--display);line-height:1.15}
 .home-metric-note{color:var(--text-secondary);min-height:1.5em}
@@ -223,16 +254,32 @@ body.collapsed .topbar{left:76px}
 .home-community-banner p{color:var(--text-secondary)}
 .community-join{padding:.55rem 1.2rem;border:0;border-radius:99px;background:#188754;color:#fff;font:700 1rem var(--body)}
 .community-join:disabled{opacity:.75;cursor:not-allowed}
-.home-shortcuts-heading{margin:1.5rem 0 .75rem}
-.home-shortcuts-heading h2{font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
-.home-shortcuts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-bottom:1.5rem}
-.home-shortcut{display:flex;align-items:center;gap:.85rem;min-height:96px;padding:1rem 1.15rem;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:var(--bg-card);color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:var(--shadow-md)}
-.home-shortcut:hover:not(:disabled){border-color:var(--primary);transform:translateY(-1px)}
-.home-shortcut:disabled{cursor:not-allowed;opacity:.82}
-.home-shortcut .shortcut-icon{flex:0 0 48px;margin:0}
-.home-shortcut>span:last-child{display:grid;gap:.12rem}
-.home-shortcut strong{font:700 1.08rem var(--display)}
-.home-shortcut small{font-size:.86rem;color:var(--text-secondary)}
+/* ---------- Shortcuts panel ---------- */
+.home-shortcuts-section{position:relative;isolation:isolate;overflow:hidden;margin:0 0 2rem;padding:clamp(1.3rem,3vw,2rem) clamp(1.1rem,3vw,2.2rem) clamp(1.4rem,3vw,2rem);border:1px solid #DCEEF2;border-radius:28px;background:linear-gradient(130deg,#F4FAFD 0%,#F6FCFB 55%,#EFF8F4 100%);box-shadow:0 20px 46px -32px rgba(13,84,104,.4)}
+.hsc-deco{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hsc-waves{position:absolute;top:-30px;right:-40px;width:min(480px,52%);height:86%;opacity:.85}
+.hsc-head{position:relative;z-index:1;display:flex;align-items:center;gap:1.05rem;margin-bottom:1.25rem}
+.hsc-badge{width:60px;height:60px;flex:0 0 60px;border-radius:18px;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(160deg,#DAF7F0,#B7EEE4);color:#0E9384;box-shadow:0 14px 30px -18px rgba(14,147,132,.75)}
+.hsc-copy{min-width:0}
+.hsc-copy h2{font-size:clamp(1.55rem,2.7vw,2.2rem);letter-spacing:-.02em}
+.hsc-copy p{margin-top:.2rem;color:var(--text-secondary);font-size:.98rem}
+.hsc-ecg{position:absolute;right:clamp(16px,16%,240px);top:50%;transform:translateY(-50%);width:min(200px,24%);height:44px;overflow:visible;opacity:.85}
+.hsc-ecg path{fill:none;stroke:#25B5AE;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.home-shortcuts-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-bottom:.25rem}
+.home-shortcut{position:relative;display:flex;align-items:center;gap:1rem;min-height:106px;padding:1.1rem 1.2rem;border:1.5px solid rgba(15,60,70,.07);border-radius:22px;background:#fff;color:var(--text-primary);text-align:left;cursor:pointer;box-shadow:0 14px 32px -24px rgba(12,63,59,.5);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.home-shortcut:disabled{cursor:not-allowed;opacity:.9}
+.home-shortcut.sc-teal{--sc-accent:#0E9384;--sc-soft:rgba(14,147,132,.13)}
+.home-shortcut.sc-amber{--sc-accent:#D98E1C;--sc-soft:rgba(233,162,59,.17)}
+.home-shortcut.sc-violet{--sc-accent:#7C5CD6;--sc-soft:rgba(124,92,214,.13)}
+.home-shortcut.sc-green{--sc-accent:#1F9D5B;--sc-soft:rgba(31,157,91,.13)}
+.home-shortcut:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 22px 42px -26px rgba(12,63,59,.55);border-color:var(--sc-accent,rgba(14,107,98,.45))}
+.home-shortcut .shortcut-icon{width:58px;height:58px;flex:0 0 58px;margin:0;border-radius:17px;display:grid;place-items:center;font-size:1.4rem;background:var(--sc-soft,var(--primary-soft));color:var(--sc-accent,var(--primary));transition:transform .22s ease}
+.home-shortcut:hover:not(:disabled) .shortcut-icon{transform:scale(1.06)}
+.sc-copy{display:grid;gap:.15rem;min-width:0}
+.sc-copy strong{font:800 1.14rem var(--display);letter-spacing:-.01em}
+.sc-copy small{font-size:.87rem;color:var(--text-secondary);line-height:1.5}
+.sc-arrow{margin-left:auto;width:46px;height:46px;flex:0 0 46px;border-radius:50%;display:grid;place-items:center;font-size:1rem;background:var(--sc-soft,var(--primary-soft));color:var(--sc-accent,var(--primary));transition:transform .2s ease}
+.home-shortcut:hover:not(:disabled) .sc-arrow{transform:translateX(3px)}
 .sheet{background:var(--bg-card);color:var(--text-primary);border-radius:var(--radius-md);padding:1.3rem;box-shadow:var(--shadow-lg)}
 .sheet h2{font:700 1rem/1.55 var(--body);letter-spacing:0;margin-bottom:.9rem}
 .try-opt{display:flex;align-items:center;gap:.75rem;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--border-color);padding:.6rem .2rem;cursor:pointer;font-size:.97rem}
@@ -618,6 +665,16 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
  .home-features-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .home-section-heading{align-items:flex-start}
  .home-section-heading h2{font-size:1.25rem}
+ .hsb-panel,.home-shortcuts-section{border-radius:22px}
+ .hsb-steth,.hsb-heart,.hsb-cross.c2{display:none}
+ .hsb-ecg{left:auto;right:5%;width:140px}
+ .hsc-ecg{display:none}
+ .hsb-copy h2{font-size:clamp(1.55rem,6vw,2rem)}
+ .hsb-viewall{width:100%;justify-content:center}
+ .hbc-art{width:84px;height:84px;flex-basis:84px}
+ .hbc-art i,.hbc-art img{width:76px;height:76px}
+ .home-block-card{min-height:150px;padding:1.05rem 1rem 1.6rem}
+ .hsc-badge{width:52px;height:52px;flex-basis:52px;border-radius:16px;font-size:1.3rem}
  .home-welcome-row{align-items:flex-start;flex-direction:column}
  .home-welcome-row h2{font-size:1.65rem}
  .home-goal-card{align-items:flex-start;gap:1rem;padding:1.2rem;}
@@ -639,7 +696,7 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 .home-welcome-row h2{letter-spacing:-.02em}
 .home-eyebrow{color:var(--primary);opacity:.85}
 .home-block-card,.home-metric-card,.home-feature-card,.recent-card,.home-platform-stat,.home-shortcut,.subject-card,.home-goal-card,.stat-card{transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
-.home-block-card:hover,.home-metric-card:hover,.home-feature-card:hover,.recent-card:hover,.home-shortcut:hover:not(:disabled),.subject-card:hover,.home-platform-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.home-metric-card:hover,.home-feature-card:hover,.recent-card:hover,.subject-card:hover,.home-platform-stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
 .home-goal-card:hover{box-shadow:var(--shadow-lg)}
 .home-metric-card strong,.home-platform-stat strong{font-variant-numeric:tabular-nums}
 .home-feature-card>span,.home-metric-icon,.shortcut-icon,.home-block-icon{transition:transform .22s ease,background .22s ease}
@@ -970,6 +1027,29 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
 @media (prefers-reduced-motion:reduce){
   .pp-card:hover,.pp-card:hover .pp-arrow,.pp-start:hover,.pp-start:active,.pp-start:hover .pp-start-arrow,.pp-hero .college-pill:hover,.pp-hero .module-tab:hover{transform:none!important}
 }
+/* ---------- Home sections — dark theme ---------- */
+html[data-theme="dark"] .hsb-panel{background:linear-gradient(125deg,#0a2b33 0%,#0d2231 50%,#0a3040 100%);border-color:#1d4a5e;box-shadow:0 20px 46px -30px rgba(0,0,0,.6)}
+html[data-theme="dark"] .hsb-badge{background:rgba(255,255,255,.08);border-color:rgba(160,220,255,.3);color:#dcefff}
+html[data-theme="dark"] .hsb-badge i{color:#7fd6d0}
+html[data-theme="dark"] .hsb-copy h2{color:#eaf6ff}
+html[data-theme="dark"] .hsb-copy h2 span{background:linear-gradient(94deg,#3fc2ae 0%,#5ad4c6 55%,#7ce4d4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme="dark"] .hsb-lead{color:#a9c6d6}
+html[data-theme="dark"] .hsb-viewall{background:rgba(255,255,255,.06);border-color:rgba(160,220,255,.32);color:#dcefff}
+html[data-theme="dark"] .hsb-viewall:hover{border-color:#5ad4c6;color:#7ce4d4}
+html[data-theme="dark"] .hsb-steth,html[data-theme="dark"] .hsb-heart{display:none}
+html[data-theme="dark"] .hsb-waves{opacity:.38}
+html[data-theme="dark"] .hsb-cross{background:rgba(120,190,255,.18)}
+html[data-theme="dark"] .hsb-ecg path,html[data-theme="dark"] .hsc-ecg path{stroke:#5ad4c6;opacity:.6}
+html[data-theme="dark"] .home-shortcuts-section{background:linear-gradient(130deg,#0a2b33 0%,#0d2231 55%,#0a3040 100%);border-color:#1d4a5e}
+html[data-theme="dark"] .hsc-waves{opacity:.34}
+html[data-theme="dark"] .hsc-badge{background:linear-gradient(160deg,rgba(82,194,178,.3),rgba(82,194,178,.14));color:#7ce4d4;box-shadow:0 14px 30px -18px rgba(0,0,0,.7)}
+html[data-theme="dark"] .hsc-copy h2{color:#eaf6ff}
+html[data-theme="dark"] .hsc-copy p{color:#a9c6d6}
+html[data-theme="dark"] .home-block-card,html[data-theme="dark"] .home-shortcut{background:var(--bg-card);border-color:rgba(160,220,255,.16)}
+html[data-theme="dark"] .hbc-art img{display:none}
+html[data-theme="dark"] .hbc-bar{background:rgba(255,255,255,.1)}
+html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
+
 /* ---------- Reduced-motion accessibility ---------- */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
@@ -1139,17 +1219,72 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
                     <div class="dash-list" id="libraryList"></div>
                 </article>
             </div>
+            <!-- ============ Choose Your Study Block ============ -->
             <section class="home-block-section" aria-labelledby="homeBlocksTitle">
-                <div class="home-section-heading"><div><p class="home-eyebrow">FIND YOUR FOCUS</p><h2 id="homeBlocksTitle">Choose your study block</h2></div><button class="recent-view-all" type="button" onclick="showView('subjects')">View all subjects <i class="fa-solid fa-arrow-right"></i></button></div>
-                <div class="home-block-grid" id="homeBlockCards"></div>
+                <div class="hsb-panel">
+                    <div class="hsb-deco" aria-hidden="true">
+                        <svg class="hsb-waves" viewBox="0 0 600 300" preserveAspectRatio="none" fill="none">
+                            <path d="M600 0H210c140 54 196 140 168 300h222Z" fill="rgba(63,194,174,.30)"/>
+                            <path d="M600 64H330c118 62 152 138 134 236h136Z" fill="rgba(37,181,174,.38)"/>
+                            <path d="M600 150H452c72 48 96 106 88 150h60Z" fill="rgba(14,107,98,.30)"/>
+                        </svg>
+                        <svg class="hsb-ecg" viewBox="0 0 220 44"><path d="M4 26H80l7-1 6-13 7 26 6-16 5 4h105"/></svg>
+                        <span class="hsb-cross c1"></span>
+                        <span class="hsb-cross c2"></span>
+                        <img class="hsb-steth" src="assets/home/stethoscope.png" alt="" onerror="this.remove()">
+                        <span class="hsb-heart"><i class="fa-solid fa-heart"></i><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="hsb-head">
+                        <div class="hsb-copy">
+                            <span class="hsb-badge"><i class="fa-solid fa-bullseye"></i> Find Your Focus</span>
+                            <h2 id="homeBlocksTitle">Choose Your <span>Study Block</span></h2>
+                            <p class="hsb-lead">Select a subject area to start practicing MCQs and boost your performance.</p>
+                        </div>
+                        <button class="hsb-viewall" type="button" onclick="showView('subjects')">View all subjects <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <div class="home-block-grid" id="homeBlockCards"></div>
+                </div>
             </section>
-            <div class="section-header home-shortcuts-heading"><h2>Shortcuts</h2></div>
-            <div class="home-shortcuts-grid">
-                <button class="home-shortcut" onclick="startQuickFive()"><span class="shortcut-icon"><i class="fa-solid fa-bolt"></i></span><span><strong>Quick 5</strong><small>Five questions from across the available subjects.</small></span></button>
-                <button class="home-shortcut" onclick="showView('leaderboard')"><span class="shortcut-icon"><i class="fa-solid fa-trophy"></i></span><span><strong>Leaderboard</strong><small>See where you rank.</small></span></button>
-                <button class="home-shortcut" type="button" disabled><span class="shortcut-icon"><i class="fa-solid fa-sparkles"></i></span><span><strong>Flashcards</strong><small>Spaced review by subject · coming soon</small></span></button>
-                <button class="home-shortcut" onclick="showView('progress')"><span class="shortcut-icon"><i class="fa-solid fa-wave-square"></i></span><span><strong>Study Signal</strong><small>Review your accuracy and practice progress.</small></span></button>
-            </div>
+
+            <!-- ============ Shortcuts ============ -->
+            <section class="home-shortcuts-section" aria-labelledby="homeShortcutsTitle">
+                <div class="hsc-deco" aria-hidden="true">
+                    <svg class="hsc-waves" viewBox="0 0 600 300" preserveAspectRatio="none" fill="none">
+                        <path d="M600 0H300c118 56 158 140 136 300h164Z" fill="rgba(63,194,174,.22)"/>
+                        <path d="M600 96H420c78 60 104 132 90 204h90Z" fill="rgba(37,181,174,.26)"/>
+                    </svg>
+                </div>
+                <div class="hsc-head">
+                    <span class="hsc-badge" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+                    <div class="hsc-copy">
+                        <h2 id="homeShortcutsTitle">Shortcuts</h2>
+                        <p>Quick access to essential features for your study journey.</p>
+                    </div>
+                    <svg class="hsc-ecg" viewBox="0 0 220 44" aria-hidden="true"><path d="M4 26H80l7-1 6-13 7 26 6-16 5 4h105"/></svg>
+                </div>
+                <div class="home-shortcuts-grid">
+                    <button class="home-shortcut sc-teal" onclick="startQuickFive()">
+                        <span class="shortcut-icon"><i class="fa-solid fa-bolt"></i></span>
+                        <span class="sc-copy"><strong>Quick 5</strong><small>Five questions from across the available subjects.</small></span>
+                        <span class="sc-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="home-shortcut sc-amber" onclick="showView('leaderboard')">
+                        <span class="shortcut-icon"><i class="fa-solid fa-trophy"></i></span>
+                        <span class="sc-copy"><strong>Leaderboard</strong><small>See where you rank.</small></span>
+                        <span class="sc-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="home-shortcut sc-violet" type="button" disabled>
+                        <span class="shortcut-icon"><i class="fa-solid fa-layer-group"></i></span>
+                        <span class="sc-copy"><strong>Flashcards</strong><small>Spaced review by subject · coming soon</small></span>
+                        <span class="sc-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="home-shortcut sc-green" onclick="showView('progress')">
+                        <span class="shortcut-icon"><i class="fa-solid fa-chart-line"></i></span>
+                        <span class="sc-copy"><strong>Study Signal</strong><small>Review your accuracy and practice progress.</small></span>
+                        <span class="sc-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                </div>
+            </section>
         </section>
 
         <!-- VIEW 2: SUBJECTS -->
@@ -2562,10 +2697,23 @@ html[data-theme="dark"] .pp-hero .college-pill.active,html[data-theme="dark"] .p
             : '<p class="dash-empty">Bookmark questions during a quiz and they will show up here.</p>';
         $('libraryList').querySelectorAll('[data-library-review]').forEach(button => button.onclick = () => startBookmarksQuiz());
         // Block cards
-        const moduleIcons = { bA: 'fa-droplet', bB: 'fa-bone', bC: 'fa-heart-pulse' };
+        const moduleArt = {
+            bA: { cls: 'hbc-a', img: 'assets/home/block-a-heart.png', icon: 'fa-droplet' },
+            bB: { cls: 'hbc-b', img: 'assets/home/block-b-ribs.png', icon: 'fa-bone' },
+            bC: { cls: 'hbc-c', img: 'assets/home/block-c-brain.png', icon: 'fa-heart-pulse' }
+        };
         $('homeBlockCards').innerHTML = MODULES.map(module => {
             const count = module.subjects.reduce((sum, subject) => sum + subject.questions.length, 0);
-            return `<button class="home-block-card" type="button" data-home-module="${module.id}"><span class="home-block-icon"><i class="fa-solid ${moduleIcons[module.id] || 'fa-book-open'}"></i></span><span><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span><i class="fa-solid fa-arrow-right home-block-arrow"></i></button>`;
+            let done = 0;
+            module.subjects.forEach(subject => { done += Math.min(store.progress[subject.id] || 0, subject.questions.length); });
+            const pct = count ? Math.round(done / count * 100) : 0;
+            const art = moduleArt[module.id] || { cls: '', img: '', icon: 'fa-book-open' };
+            return `<button class="home-block-card ${art.cls}" type="button" data-home-module="${module.id}" aria-label="${module.name}: ${module.subjects.length} subjects, ${count.toLocaleString()} questions, ${pct}% practised">
+                <span class="hbc-art"><i class="fa-solid ${art.icon}" aria-hidden="true"></i><img src="${art.img}" alt="" loading="lazy" onerror="this.remove()"></span>
+                <span class="hbc-copy"><h3>${module.name}</h3><p>${module.subjects.length} subjects &middot; ${count.toLocaleString()} questions</p></span>
+                <span class="hbc-go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                <span class="hbc-bar" role="img" aria-label="${pct}% of this block practised"><span class="hbc-bar-fill" style="width:${pct}%"></span></span>
+            </button>`;
         }).join('');
         $('homeBlockCards').querySelectorAll('[data-home-module]').forEach(button => button.onclick = () => {
             expandedMsubId = null; msubExpandAll = false; searchTerm = '';
