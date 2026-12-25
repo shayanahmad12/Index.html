@@ -21,7 +21,7 @@
     <!-- FontAwesome 6 CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
     <style>
 :root{
  --bg-main:#F2F6F5;--bg-card:#FFFFFF;--bg-hover:#E7EFED;--bg-glass:rgba(242,246,245,.9);
@@ -670,6 +670,102 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
     .dash-ring-lg{width:172px;height:172px}
     .dash-big{font-size:2.2rem}
 }
+/* ---------- Subject Library section (MBBS Subjects) ---------- */
+.msub-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius-lg);padding:clamp(1.7rem,4vw,2.7rem) clamp(1.1rem,4vw,3rem) clamp(1.5rem,3.5vw,2.3rem);text-align:center;background:linear-gradient(135deg,#e9f3ff 0%,#f4faff 46%,#e6f4ff 100%);border:1.5px solid #d3e7fb;box-shadow:0 20px 44px -28px rgba(21,78,138,.4);margin-bottom:1.35rem}
+.msub-hero-core{position:relative;z-index:2;max-width:780px;margin:0 auto}
+.msub-hero-figure{position:absolute;left:-1.5%;bottom:-8%;height:138%;width:auto;max-width:none;object-fit:contain;mix-blend-mode:multiply;opacity:.92;z-index:1;pointer-events:none;-webkit-user-select:none;user-select:none}
+.msub-deco{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.msub-cross{position:absolute;background:rgba(47,123,255,.15);clip-path:polygon(36% 0,64% 0,64% 36%,100% 36%,100% 64%,64% 64%,64% 100%,36% 100%,36% 64%,0 64%,0 36%,36% 36%)}
+.msub-cross.c1{top:10%;left:5%;width:36px;height:36px}
+.msub-cross.c2{top:16%;right:7%;width:26px;height:26px;transform:rotate(12deg);background:rgba(47,123,255,.12)}
+.msub-cross.c3{bottom:14%;left:16%;width:22px;height:22px;transform:rotate(-8deg);background:rgba(47,123,255,.12)}
+.msub-cross.c4{top:46%;right:14%;width:34px;height:34px;transform:rotate(18deg);background:rgba(47,123,255,.09)}
+.msub-hex{position:absolute;width:64px;height:64px;fill:none;stroke:rgba(47,123,255,.18);stroke-width:4}
+.msub-hex.h1{top:-20px;right:26%;transform:rotate(8deg)}
+.msub-hex.h2{bottom:6%;right:4%;width:92px;height:92px;stroke:rgba(47,123,255,.14)}
+.msub-cap{position:absolute;right:3%;bottom:7%;font-size:clamp(48px,6vw,86px);color:rgba(18,64,120,.15);transform:rotate(-8deg);z-index:1}
+.msub-badge{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1.1rem;border-radius:99px;background:#fff;border:1.5px solid #cfe4fb;box-shadow:0 8px 20px -10px rgba(21,78,138,.45);color:#123a63;font:800 .92rem/1 var(--display);letter-spacing:.01em}
+.msub-badge i{color:#123a63;font-size:1rem}
+.msub-title{font:800 clamp(2.1rem,5.4vw,3.35rem)/1.06 var(--display);letter-spacing:-.02em;color:#0e2f4f;margin:.95rem 0 .55rem}
+.msub-title span{background:linear-gradient(94deg,#0b7184 0%,#11a0a4 55%,#2ab5a9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.msub-sub{color:#3a5a74;font-size:clamp(.95rem,1.5vw,1.06rem);max-width:58ch;margin:0 auto;line-height:1.55}
+.msub-ecg{display:block;width:min(330px,72%);height:40px;margin:.95rem auto 0;overflow:visible}
+.msub-ecg path{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.msub-note{position:absolute;top:clamp(.8rem,3vw,1.5rem);right:clamp(.9rem,3.5vw,2.2rem);z-index:2;text-align:right;color:#1a4f92;transform:rotate(-4deg);pointer-events:none;-webkit-user-select:none;user-select:none}
+.msub-note span{display:block;font:700 clamp(1.35rem,2.6vw,1.9rem)/1.12 'Caveat',cursive}
+.msub-note svg{display:block;margin:.2rem .15rem 0 auto;width:78%;min-width:130px;height:16px;overflow:visible}
+.msub-note path{fill:none;stroke:#1a4f92;stroke-width:3;stroke-linecap:round}
+/* Major subject cards */
+.msub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:clamp(.8rem,1.5vw,1.15rem);margin-bottom:1.15rem}
+.msub-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:222px;padding:.9rem .95rem .95rem;border:1.5px solid rgba(255,255,255,.85);border-radius:20px;background:linear-gradient(158deg,var(--ms-a),var(--ms-b));cursor:pointer;text-align:left;box-shadow:0 10px 26px -18px rgba(15,42,74,.45);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,border-color .22s ease}
+.msub-card:hover,.msub-card:focus-visible{transform:translateY(-6px);border-color:var(--ms-accent);box-shadow:0 0 0 3.5px var(--ms-ring),0 20px 34px -18px rgba(15,42,74,.55)}
+.msub-bar{position:absolute;top:.85rem;right:.95rem;width:38px;height:7px;border-radius:99px;background:var(--ms-accent);opacity:.92;z-index:2}
+.msub-art{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:114px;padding:.5rem .4rem .25rem}
+.msub-art img{max-height:120px;width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 10px 14px rgba(15,42,74,.16));transition:transform .25s ease}
+.msub-card:hover .msub-art img{transform:scale(1.07) rotate(-1.5deg)}
+.msub-fb{display:none;font-size:3.1rem;color:var(--ms-accent)}
+.msub-art.msub-art-fallback img{display:none}
+.msub-art.msub-art-fallback .msub-fb{display:block}
+.msub-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:.7rem;padding-top:.5rem;position:relative;z-index:1}
+.msub-copy{min-width:0}
+.msub-copy h3{font:800 1.06rem/1.2 var(--display);color:#10263f;letter-spacing:-.01em}
+.msub-count{display:flex;align-items:center;gap:.45rem;margin-top:.32rem;font:700 .85rem var(--body);color:#41576e}
+.msub-count i{color:var(--ms-accent);font-size:.92rem}
+.msub-arrow{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#12314f;color:#fff;font-size:.95rem;box-shadow:0 10px 18px -10px rgba(18,49,79,.75);transition:transform .2s ease,background .2s ease}
+.msub-card:hover .msub-arrow{transform:translateX(4px);background:var(--ms-accent)}
+/* Section footer: stats pills + CTA */
+.msub-foot-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin:.35rem 0 2rem}
+#msubBlocksHead{margin-top:1rem}
+.msub-pills{grid-column:1;justify-self:start;display:inline-flex;align-items:center;gap:.95rem;padding:.62rem 1.2rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:99px;box-shadow:var(--shadow-md);font:700 .88rem var(--body);color:var(--text-secondary);white-space:nowrap}
+.msub-pills span{display:inline-flex;align-items:center;gap:.5rem}
+.msub-pills .ok{color:var(--success)}
+.msub-pills .book{color:var(--primary)}
+.msub-pills .sep{width:1px;height:20px;background:var(--border-color);padding:0}
+.msub-cta{grid-column:2;justify-self:center;display:inline-flex;align-items:center;gap:.65rem;padding:.88rem 1.75rem;border:0;border-radius:16px;background:linear-gradient(135deg,#0e2f4f 0%,#16406b 58%,#1a4f85 100%);color:#fff;font:800 1rem var(--display);letter-spacing:.01em;cursor:pointer;box-shadow:0 16px 32px -14px rgba(14,47,79,.65);transition:transform .18s ease,box-shadow .18s ease}
+.msub-cta:hover{transform:translateY(-3px);box-shadow:0 22px 38px -14px rgba(14,47,79,.72)}
+.msub-cta:active{transform:translateY(0) scale(.98)}
+.msub-cta i:last-child{transition:transform .18s ease}
+.msub-cta:hover i:last-child{transform:translateX(4px)}
+.msub-eyebrow{font:800 .74rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin-bottom:.15rem}
+/* Dark theme */
+html[data-theme="dark"] .msub-hero{background:linear-gradient(135deg,#0a2634 0%,#0d2131 50%,#0a3240 100%);border-color:#1d4a5e;box-shadow:0 20px 44px -26px rgba(0,0,0,.65)}
+html[data-theme="dark"] .msub-hero-figure{display:none}
+html[data-theme="dark"] .msub-badge{background:rgba(255,255,255,.08);border-color:rgba(160,220,255,.3);color:#dcefff;box-shadow:0 8px 20px -12px rgba(0,0,0,.6)}
+html[data-theme="dark"] .msub-badge i{color:#7fd6d0}
+html[data-theme="dark"] .msub-title{color:#eaf6ff}
+html[data-theme="dark"] .msub-title span{background:linear-gradient(94deg,#3fc2ae 0%,#5ad4c6 55%,#7ce4d4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme="dark"] .msub-sub{color:#a9c6d6}
+html[data-theme="dark"] .msub-note{color:#8ec6ff}
+html[data-theme="dark"] .msub-note path{stroke:#8ec6ff}
+html[data-theme="dark"] .msub-cross{background:rgba(120,190,255,.16)}
+html[data-theme="dark"] .msub-hex{stroke:rgba(120,190,255,.22)}
+html[data-theme="dark"] .msub-cap{color:rgba(150,210,255,.14)}
+html[data-theme="dark"] .msub-cta{background:linear-gradient(135deg,#1a4f85 0%,#16406b 58%,#0e2f4f 100%);box-shadow:0 16px 32px -14px rgba(0,0,0,.7)}
+/* Responsive */
+@media (max-width:1024px){
+  .msub-hero-figure{display:none}
+  .msub-cross.c4{display:none}
+}
+@media (max-width:900px){
+  .msub-note{display:none}
+  .msub-foot-bar{grid-template-columns:1fr;justify-items:center;gap:.95rem}
+  .msub-pills{grid-column:1;justify-self:center;flex-wrap:wrap;justify-content:center;white-space:normal}
+  .msub-cta{grid-column:1;justify-self:stretch;justify-content:center}
+}
+@media (max-width:640px){
+  .msub-grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))}
+  .msub-card{min-height:196px;padding:.75rem .8rem .85rem}
+  .msub-art{min-height:92px}
+  .msub-art img{max-height:92px}
+  .msub-copy h3{font-size:.97rem}
+  .msub-arrow{width:36px;height:36px;flex-basis:36px;font-size:.85rem}
+  .msub-bar{width:30px;height:6px;top:.7rem;right:.75rem}
+  .msub-cta{padding:.8rem 1.2rem;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .msub-card:hover,.msub-card:focus-visible,.msub-cta:hover,.msub-cta:active,.msub-card:hover .msub-arrow,.msub-cta:hover i:last-child{transform:none!important}
+  .msub-card:hover .msub-art img{transform:none!important}
+}
 /* ---------- Reduced-motion accessibility ---------- */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
@@ -831,16 +927,64 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
 
         <!-- VIEW 2: SUBJECTS -->
         <section id="subjectsView" class="hidden">
+            <!-- Section logo: Subject Library hero -->
+            <header class="msub-hero">
+                <div class="msub-deco" aria-hidden="true">
+                    <span class="msub-cross c1"></span>
+                    <span class="msub-cross c2"></span>
+                    <span class="msub-cross c3"></span>
+                    <span class="msub-cross c4"></span>
+                    <svg class="msub-hex h1" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                    <svg class="msub-hex h2" viewBox="0 0 100 100"><polygon points="50 3 93 27 93 73 50 97 7 73 7 27"/></svg>
+                    <i class="fa-solid fa-graduation-cap msub-cap"></i>
+                </div>
+                <img class="msub-hero-figure" src="assets/subjects/hero-figure.jpg" alt="" aria-hidden="true" onerror="this.remove()">
+                <p class="msub-note" aria-hidden="true">
+                    <span>Study Smart...</span>
+                    <span>Score Higher!</span>
+                    <svg viewBox="0 0 160 18"><path d="M4 10 C42 17 118 3 156 11"/></svg>
+                </p>
+                <div class="msub-hero-core">
+                    <span class="msub-badge"><i class="fa-solid fa-graduation-cap"></i> Subject Library</span>
+                    <h2 class="msub-title">MBBS <span>Subjects</span></h2>
+                    <p class="msub-sub">Explore all major subjects with high-quality MCQs and detailed explanations</p>
+                    <svg class="msub-ecg" viewBox="0 0 320 40" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="msubEcgG" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0" stop-color="#5ec8c0" stop-opacity="0"/>
+                                <stop offset=".22" stop-color="#12a3a0"/>
+                                <stop offset=".78" stop-color="#12a3a0"/>
+                                <stop offset="1" stop-color="#5ec8c0" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M4 22 H112 l8 -1 l7 -14 l8 29 l7 -19 l6 5 H316" stroke="url(#msubEcgG)"/>
+                    </svg>
+                </div>
+            </header>
+
+            <!-- Major subject cards -->
+            <div class="msub-grid" id="msubGrid"></div>
+
+            <!-- Section footer: quick facts + view-all CTA -->
+            <div class="msub-foot-bar" id="msubFootBar">
+                <div class="msub-pills">
+                    <span><i class="fa-solid fa-circle-check ok"></i> <b id="msubCount">12 Major Subjects</b></span>
+                    <span class="sep" aria-hidden="true"></span>
+                    <span><i class="fa-solid fa-book-open book"></i> Premium MCQs</span>
+                </div>
+                <button class="msub-cta" type="button" id="msubViewAll"><i class="fa-solid fa-grip"></i> View All Subjects <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
             <!-- Module overview -->
-            <div class="section-header">
-                <h2>Modules</h2>
+            <div class="section-header" id="msubBlocksHead">
+                <div><p class="msub-eyebrow">Study blocks</p><h2>Modules</h2></div>
                 <span class="section-note">Choose a block to browse its MCQs</span>
             </div>
             <div class="subject-grid" id="moduleOverviewGrid"></div>
 
             <!-- Block-specific MCQ list -->
             <div class="section-header">
-                <h2>Block practice</h2>
+                <div><p class="msub-eyebrow">Question bank</p><h2>Block practice</h2></div>
                 <span class="section-note" id="subjectCountLabel"></span>
             </div>
             <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Modules"></div>
@@ -1828,7 +1972,57 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         });
     }
 
+    // ---------- Subject Library: major subject cards ----------
+    const MSUB_META = {
+        anatomy:       { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' },
+        physiology:    { a: '#FFEEF1', b: '#FFDBE3', accent: '#F2557A', ring: 'rgba(242,85,122,.30)' },
+        biochemistry:  { a: '#EEFAF3', b: '#DBF6E6', accent: '#22B573', ring: 'rgba(34,181,115,.30)' },
+        pathology:     { a: '#F4EFFF', b: '#E8E0FF', accent: '#8B5CF6', ring: 'rgba(139,92,246,.30)' },
+        pharmacology:  { a: '#FFF5E9', b: '#FFEDD7', accent: '#F59E0B', ring: 'rgba(245,158,11,.32)' },
+        microbiology:  { a: '#E9F9FB', b: '#D5F2F8', accent: '#0EA5B7', ring: 'rgba(14,165,183,.30)' },
+        forensic:      { a: '#EEF3FF', b: '#E1E9FF', accent: '#3B5BDB', ring: 'rgba(59,91,219,.30)' },
+        community:     { a: '#EEFBF3', b: '#DBF7E7', accent: '#2FBF71', ring: 'rgba(47,191,113,.30)' },
+        medicine:      { a: '#E9F7FB', b: '#D7F0F8', accent: '#17A2B8', ring: 'rgba(23,162,184,.30)' },
+        surgery:       { a: '#F3F0FF', b: '#E7E2FF', accent: '#7C6CF6', ring: 'rgba(124,108,246,.30)' },
+        ophthalmology: { a: '#FFF6E6', b: '#FFEDCF', accent: '#F59E0B', ring: 'rgba(245,158,11,.32)' },
+        ent:           { a: '#FFEFF4', b: '#FFE0E9', accent: '#EF5D86', ring: 'rgba(239,93,134,.30)' }
+    };
+    const MSUB_DEFAULT_META = { a: '#EAF3FF', b: '#D9E9FF', accent: '#2F7BF6', ring: 'rgba(47,123,255,.30)' };
+    function renderMajorSubjects() {
+        const grid = $('msubGrid');
+        if (!grid) return;
+        grid.innerHTML = LIBRARY.map(s => {
+            const slug = s.id.replace(/^lib-/, '');
+            const m = MSUB_META[slug] || MSUB_DEFAULT_META;
+            const n = s.questions.length;
+            return `<article class="msub-card" tabindex="0" role="button" data-msub="${s.id}" aria-label="Practice ${s.name} — ${n} MCQ${n === 1 ? '' : 's'}" style="--ms-a:${m.a};--ms-b:${m.b};--ms-accent:${m.accent};--ms-ring:${m.ring}">
+                <span class="msub-bar" aria-hidden="true"></span>
+                <div class="msub-art">
+                    <i class="fa-solid ${s.icon} msub-fb" aria-hidden="true"></i>
+                    <img src="assets/subjects/${slug}.jpg" alt="" loading="lazy" onerror="this.closest('.msub-art').classList.add('msub-art-fallback')">
+                </div>
+                <div class="msub-foot">
+                    <div class="msub-copy">
+                        <h3>${s.name}</h3>
+                        <p class="msub-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${n} MCQ${n === 1 ? '' : 's'}</p>
+                    </div>
+                    <span class="msub-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </article>`;
+        }).join('');
+        const countLabel = $('msubCount');
+        if (countLabel) countLabel.textContent = LIBRARY.length + ' Major Subjects';
+        grid.querySelectorAll('[data-msub]').forEach(card => {
+            const open = () => openConfigModal(card.dataset.msub);
+            card.onclick = open;
+            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+        });
+    }
+
     function renderSubjects() {
+        // The major-subject showcase stays for browsing, but yields to search results.
+        $('msubGrid').classList.toggle('hidden', Boolean(searchTerm));
+        $('msubFootBar').classList.toggle('hidden', Boolean(searchTerm));
         const mod = MODULES.find(m => m.id === activeModule);
         let list = searchTerm
             ? BLOCK_SUBJECTS.filter(s => (s.name + ' ' + s.moduleName).toLowerCase().includes(searchTerm))
@@ -2079,7 +2273,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         });
     }
 
-    function renderDashboard() { renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
+    function renderDashboard() { renderMajorSubjects(); renderModuleOverview(); renderTabs(); renderSubjects(); renderNotesSection(); renderCollegePapers(); renderKmuPapers(); renderStats(); renderHomeSection(); }
 
     const MAIN_VIEWS = ['home', 'subjects', 'papers', 'notes', 'books', 'progress', 'leaderboard', 'quiz', 'results'];
     window.showView = function (v) {
@@ -2417,6 +2611,7 @@ html[data-theme="dark"] .dash-insights-stage{background:linear-gradient(180deg,r
         }
     };
     $('subjectSearch').oninput = onSearch;
+    $('msubViewAll').onclick = () => $('msubBlocksHead').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     $('configModal').onclick = e => { if (e.target === $('configModal')) closeConfigModal(); };
     $('fullPaperModal').onclick = e => { if (e.target === $('fullPaperModal')) closeFullPaperModal(); };
     document.addEventListener('keydown', e => {
