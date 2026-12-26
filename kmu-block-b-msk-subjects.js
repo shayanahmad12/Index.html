@@ -1161,7 +1161,7 @@ const KMU_BLOCK_B_MSK = {
         "Fused at the knee"
       ],
       "answer": 1,
-      "explanation": "Clubfoot is twice as common in males and may be related to intrauterine positioning or neuromuscular abnormalities.",
+      "explanation": "A) Wrong: Dorsiflexed and everted describes talipes calcaneovalgus, a milder positional deformity.\nB) Correct: Congenital talipes equinovarus (clubfoot) presents with the foot fixed in plantarflexion (equinus), inversion (varus), and forefoot adduction.\nC) Wrong: Hyperextended only omits inversion and adduction.\nD) Wrong: Missing the calcaneus is a rare congenital skeletal aplasia, not typical clubfoot.\nE) Wrong: Fused at the knee describes congenital knee ankylosis, unrelated to clubfoot.\nKey concept: Twice as common in males, clubfoot may result from restricted intrauterine space, oligohydramnios, or underlying neuromuscular imbalance; early serial casting (Ponseti method) corrects most cases successfully. Memory trick: Remember 'CAVE' for Ponseti correction order of clubfoot: Cavus → Adductus → Varus → Equinus (Achilles tenotomy often last).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1175,7 +1175,7 @@ const KMU_BLOCK_B_MSK = {
         "Periosteal stripping"
       ],
       "answer": 1,
-      "explanation": "Hyaline cartilage models form in week 6, and primary ossification centers appear in diaphyses by week 8–12.",
+      "explanation": "A) Wrong: Intramembranous ossification forms the flat skull vault bones and most of the clavicular shaft.\nB) Correct: ALL long bones of the upper and lower limbs develop primarily by endochondral ossification from hyaline cartilage models.\nC) Wrong: Direct calcification of skin is pathological calcinosis cutis, not bone formation.\nD) Wrong: Appositional fibrous fusion does not form limb long bones.\nE) Wrong: Periosteal stripping is a traumatic injury, not an ossification mechanism.\nKey concept: Lateral plate mesoderm condenses during week 5–6 into hyaline cartilage templates; primary ossification centers appear in the diaphyses by weeks 8–12, while secondary centers appear in epiphyses around birth. Memory trick: Achondroplasia (FGFR3 gain-of-function mutation) impairs chondrocyte proliferation during endochondral ossification— causing short limbs with a normal-sized head (intramembranous vault spared).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1189,7 +1189,7 @@ const KMU_BLOCK_B_MSK = {
         "Internal jugular vein"
       ],
       "answer": 1,
-      "explanation": "Upper limb: cephalic (radial/preaxial), basilic (ulnar/postaxial).",
+      "explanation": "A) Wrong: Great saphenous vein develops from the preaxial marginal vein of the LOWER limb.\nB) Correct: The embryonic upper limb marginal vein gives rise to the cephalic vein radially (preaxial) and the basilic vein ulnarly (postaxial).\nC) Wrong: Femoral vein is a deep vein of the lower limb.\nD) Wrong: Azygos vein drains the posterior thoracic wall.\nE) Wrong: Internal jugular vein drains the head and neck.\nKey concept: As limb buds expand, blood drains via a peripheral marginal vein beneath the apical ectodermal ridge. Differential persistence produces the two major superficial veins of the adult upper limb. Memory trick: Limb venous homology: Preaxial = Cephalic (arm) / Great Saphenous (leg); Postaxial = Basilic (arm) / Small Saphenous (leg).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     }
@@ -1205,7 +1205,7 @@ const KMU_BLOCK_B_MSK = {
         "C3–C4 cervical plexus"
       ],
       "answer": 0,
-      "explanation": "Erb–Duchenne palsy involves the upper trunk (C5–C6), paralyzing deltoid, supraspinatus, biceps, brachialis, and supinator.",
+      "explanation": "A) Correct: Erb–Duchenne palsy injures the upper trunk (C5–C6) of the brachial plexus, producing the classic 'waiter's tip' posture.\nB) Wrong: C7 (middle trunk) primarily affects wrist/finger extensors rather than shoulder posture.\nC) Wrong: C8–T1 (lower trunk) causes Klumpke palsy with claw hand and possible Horner syndrome.\nD) Wrong: C5–T1 pan-plexus causes a completely flail, insensate arm.\nE) Wrong: C3–C4 cervical plexus supplies the diaphragm (phrenic) and neck/shoulder skin.\nKey concept: Shoulder dystocia widens the neck–shoulder angle and stretches C5–C6 roots, paralyzing abductors (deltoid, supraspinatus), lateral rotators (infraspinatus, teres minor), and elbow flexors/supinators (biceps, brachialis). Memory trick: In Erb palsy, palmar grasp remains preserved because finger flexors rely on intact C8–T1 roots.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1219,7 +1219,7 @@ const KMU_BLOCK_B_MSK = {
         "Musculocutaneous nerve and axillary artery"
       ],
       "answer": 1,
-      "explanation": "The axillary nerve and posterior circumflex humeral artery wrap around the surgical neck of the humerus inside the quadrangular space.",
+      "explanation": "A) Wrong: Radial nerve and profunda brachii artery travel around the MID-SHAFT spiral groove.\nB) Correct: Surgical neck humeral fracture threatens the axillary nerve and posterior circumflex humeral artery inside the quadrangular space.\nC) Wrong: Ulnar nerve and superior ulnar collateral artery lie behind the medial epicondyle.\nD) Wrong: Median nerve and brachial artery lie anteriorly in distal supracondylar fractures.\nE) Wrong: Musculocutaneous nerve and axillary artery are not wrapped around the surgical neck.\nKey concept: Wrapping directly around the bone just distal to the tubercles, both structures can be sheared during displaced proximal humeral fractures—causing flattened deltoid contour, weak abduction (15°–90°), and regimental badge numbness. Memory trick: High-yield pairing: Surgical neck = Axillary n. + PCHA; Mid-shaft = Radial n. + Profunda brachii a.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1233,7 +1233,7 @@ const KMU_BLOCK_B_MSK = {
         "Long thoracic nerve"
       ],
       "answer": 2,
-      "explanation": "Damage to the radial nerve in the spiral groove paralyzes the extensor compartment of the forearm, causing wrist drop.",
+      "explanation": "A) Wrong: Axillary nerve is injured proximally at the surgical neck.\nB) Wrong: Median nerve is injured distally at the supracondylar region or carpal tunnel.\nC) Correct: Mid-shaft humeral fracture injures the radial nerve in the spiral groove, causing wrist drop from extensor paralysis.\nD) Wrong: Ulnar nerve is injured behind the medial epicondyle or at Guyon canal.\nE) Wrong: Long thoracic nerve runs on the lateral chest wall.\nKey concept: Because the radial nerve hugs the posterior mid-shaft tightly against periosteum, spiral or transverse fractures commonly cause neuropraxia or laceration—eliminating wrist/MCP extension and first dorsal web sensation. Memory trick: Elbow extension (triceps) is often SPARED in mid-shaft fractures because long and medial head branches arise proximal to the spiral groove.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1247,7 +1247,7 @@ const KMU_BLOCK_B_MSK = {
         "Axillary nerve"
       ],
       "answer": 1,
-      "explanation": "The long thoracic nerve supplies the serratus anterior muscle, which holds the scapula flat against the thoracic wall.",
+      "explanation": "A) Wrong: Thoracodorsal nerve supplies latissimus dorsi (no scapular winging).\nB) Correct: Long thoracic nerve (C5–C7) injury during axillary lymph node dissection paralyzes serratus anterior, causing medial scapular winging.\nC) Wrong: Dorsal scapular nerve supplies rhomboids and levator scapulae (slight lateral winging).\nD) Wrong: Suprascapular nerve supplies supraspinatus and infraspinatus.\nE) Wrong: Axillary nerve supplies deltoid and teres minor.\nKey concept: Descending superficially on the lateral chest wall right over serratus anterior, the nerve is at classic iatrogenic risk during mastectomy/axillary clearance. Loss of scapular protraction makes the medial border protrude like a wing against a wall. Memory trick: Also check whether arm abduction above 90° is weak—without serratus anterior upward rotation, patients struggle to raise the arm overhead.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1261,7 +1261,7 @@ const KMU_BLOCK_B_MSK = {
         "Teres major"
       ],
       "answer": 1,
-      "explanation": "Supraspinatus (innervated by the suprascapular nerve) initiates abduction; deltoid continues it up to 90°.",
+      "explanation": "A) Wrong: Infraspinatus laterally rotates the shoulder.\nB) Correct: Supraspinatus initiates the first 0°–15° of shoulder abduction before the deltoid abducts the arm from 15° to 90°.\nC) Wrong: Teres minor laterally rotates the shoulder.\nD) Wrong: Subscapularis medially rotates the shoulder.\nE) Wrong: Teres major adducts and medially rotates the arm.\nKey concept: Innervated by the suprascapular nerve (C5–C6), supraspinatus creates the horizontal vector needed to seat the humeral head against the glenoid and lift the arm out of neutral adduction. Memory trick: Because supraspinatus has a relatively hypovascular 'critical zone' near its insertion, degenerative tears are extremely common after age 50.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1275,7 +1275,7 @@ const KMU_BLOCK_B_MSK = {
         "Deltoid"
       ],
       "answer": 3,
-      "explanation": "Subscapularis internally rotates the arm; infraspinatus and teres minor externally rotate it.",
+      "explanation": "A) Wrong: Supraspinatus initiates abduction.\nB) Wrong: Infraspinatus externally (laterally) rotates the humerus.\nC) Wrong: Teres minor externally (laterally) rotates the humerus.\nD) Correct: Subscapularis is the ONLY internal (medial) rotator among the four rotator cuff (SITS) muscles.\nE) Wrong: Deltoid is NOT one of the four rotator cuff muscles.\nKey concept: Attaching alone to the lesser tubercle of the humerus, subscapularis pulls the anterior humerus medially while reinforcing the anterior capsule against dislocation. Memory trick: Test subscapularis integrity with Gerber's lift-off test or the belly-press (Napoleon) test.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1289,7 +1289,7 @@ const KMU_BLOCK_B_MSK = {
         "Anterior interosseous nerve only"
       ],
       "answer": 1,
-      "explanation": "Carpal tunnel syndrome compresses the median nerve beneath the flexor retinaculum; the palmar cutaneous branch usually escapes as it passes superficially.",
+      "explanation": "A) Wrong: Ulnar nerve in Guyon's canal affects the medial 1½ digits (ring and little fingers) and hypothenar/interossei.\nB) Correct: Carpal tunnel syndrome compresses the median nerve beneath the flexor retinaculum, causing lateral 3½ palmar digit paresthesias and thenar atrophy.\nC) Wrong: Radial nerve in the anatomical snuffbox is purely sensory over the dorsoradial hand without thenar atrophy.\nD) Wrong: Musculocutaneous nerve in coracobrachialis weakens elbow flexion and causes lateral forearm numbness.\nE) Wrong: Anterior interosseous nerve only causes pure motor pinch weakness with zero sensory numbness.\nKey concept: Increased pressure inside the rigid carpal tunnel (repetitive typing, pregnancy edema, hypothyroidism, RA) compromises median nerve axons to the lateral 3½ fingers and thenar muscles, while usually sparing sensation over the central palm (superficial palmar cutaneous branch). Memory trick: Nighttime wrist paresthesias relieved by shaking out the hand ('flick sign') is one of the most sensitive symptoms of carpal tunnel syndrome.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1303,7 +1303,7 @@ const KMU_BLOCK_B_MSK = {
         "Musculocutaneous nerve"
       ],
       "answer": 2,
-      "explanation": "The ulnar nerve travels directly behind the medial epicondyle in the cubital tunnel (\"funny bone\").",
+      "explanation": "A) Wrong: Median nerve is endangered anteriorly in supracondylar fractures.\nB) Wrong: Radial nerve is endangered in mid-shaft humeral fractures.\nC) Correct: Fracture of the medial epicondyle of the humerus most commonly injures the ulnar nerve inside the cubital tunnel.\nD) Wrong: Axillary nerve is endangered at the surgical neck of the humerus.\nE) Wrong: Musculocutaneous nerve runs anteriorly in the proximal/mid arm.\nKey concept: Passing immediately posterior to the medial epicondyle in a shallow bony groove, the ulnar nerve is exposed to traction, laceration, or delayed tardy ulnar palsy after epicondylar fractures. Memory trick: Ulnar neuropathy produces numbness along the medial 1½ fingers (including the dorsal side if injured proximally at the elbow).",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1317,7 +1317,7 @@ const KMU_BLOCK_B_MSK = {
         "Triceps brachii"
       ],
       "answer": 1,
-      "explanation": "The floor of the cubital fossa is formed by the brachialis medially and supinator laterally.",
+      "explanation": "A) Wrong: Pronator teres forms the medial boundary and pronates the forearm.\nB) Correct: The muscular floor of the cubital fossa is formed by brachialis medially and supinator laterally.\nC) Wrong: Biceps brachii tendon passes through the fossa as a content rather than forming its floor.\nD) Wrong: Anconeus lies posteriorly on the elbow.\nE) Wrong: Triceps brachii lies posteriorly extending the elbow.\nKey concept: Bounded by pronator teres (medial) and brachioradialis (lateral), the cubital fossa rests directly on brachialis (elbow flexor) and supinator (forearm supinator wrapping the proximal radius). Memory trick: The bicipital aponeurosis (lacertus fibrosus) roofs the cubital fossa medially, shielding the brachial artery and median nerve during venipuncture.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1331,7 +1331,7 @@ const KMU_BLOCK_B_MSK = {
         "Superficial radial nerve"
       ],
       "answer": 1,
-      "explanation": "DAB: Dorsal interossei ABduct; PAD: Palmar interossei ADduct—all supplied by the deep branch of the ulnar nerve.",
+      "explanation": "A) Wrong: Median nerve innervates LOAF muscles, not interossei.\nB) Correct: The deep branch of the ulnar nerve supplies all dorsal interossei, which abduct (spread apart) the fingers ('DAB').\nC) Wrong: Posterior interosseous nerve supplies posterior forearm extensors.\nD) Wrong: Anterior interosseous nerve supplies deep anterior forearm flexors (FPL, lateral FDP, pronator quadratus).\nE) Wrong: Superficial radial nerve is purely sensory.\nKey concept: Entering the palm via Guyon canal, the deep motor branch of the ulnar nerve curves across the metacarpals beside the deep palmar arch to supply hypothenars, interossei, medial two lumbricals, and adductor pollicis. Memory trick: Remember: DAB = Dorsal ABduct; PAD = Palmar ADduct — ALL interossei are deep ulnar nerve.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1345,7 +1345,7 @@ const KMU_BLOCK_B_MSK = {
         "Hamate"
       ],
       "answer": 1,
-      "explanation": "The scaphoid's blood supply enters distally, so waist fractures frequently cause avascular necrosis of the proximal pole.",
+      "explanation": "A) Wrong: Lunate sits medially to the scaphoid and is most frequently dislocated rather than fractured.\nB) Correct: The scaphoid forms the floor of the anatomical snuffbox and is the most commonly fractured carpal bone after FOOSH, risking avascular necrosis.\nC) Wrong: Pisiform is a volar ulnar sesamoid outside the snuffbox.\nD) Wrong: Triquetrum sits on the ulnar side of the proximal carpal row.\nE) Wrong: Hamate sits on the ulnar side of the distal carpal row.\nKey concept: Because blood vessels enter the distal pole of the scaphoid and flow retrogradely proximally, waist fractures disrupt perfusion to the proximal pole—leading to nonunion, collapse, and wrist arthritis. Memory trick: Point tenderness in the anatomical snuffbox mandates thumb spica immobilization even if initial X-rays appear completely normal.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1359,7 +1359,7 @@ const KMU_BLOCK_B_MSK = {
         "Axillary nerve"
       ],
       "answer": 2,
-      "explanation": "Musculocutaneous nerve supplies coracobrachialis, biceps brachii, and brachialis, then continues as the lateral cutaneous nerve of the forearm.",
+      "explanation": "A) Wrong: Median nerve supplies no muscles in the upper arm.\nB) Wrong: Ulnar nerve supplies no muscles in the upper arm.\nC) Correct: The musculocutaneous nerve (C5–C7) pierces coracobrachialis, innervates all three anterior arm muscles ('BBC'), and ends as the lateral cutaneous nerve of forearm.\nD) Wrong: Radial nerve supplies the posterior extensor compartment of the arm (triceps).\nE) Wrong: Axillary nerve supplies deltoid and teres minor at the shoulder.\nKey concept: Continuing from the lateral cord of the brachial plexus, it descends between biceps brachii and brachialis—controlling elbow flexion and forearm supination—before emerging laterally to supply forearm skin. Memory trick: The biceps tendon reflex directly assesses the musculocutaneous nerve and spinal nerve roots C5–C6.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1373,7 +1373,7 @@ const KMU_BLOCK_B_MSK = {
         "Subclavian artery and phrenic nerve"
       ],
       "answer": 1,
-      "explanation": "Brachial artery injury can cause Volkmann's ischemic contracture of the forearm flexors.",
+      "explanation": "A) Wrong: Ulnar artery and nerve lie medially and distally (though posteromedial displacement can rarely stretch ulnar nerve).\nB) Correct: A pediatric supracondylar humeral fracture places the brachial artery and median nerve at highest risk.\nC) Wrong: Radial artery and nerve lie laterally/distally (AIN/median and brachial artery remain the classic pair).\nD) Wrong: Axillary artery and nerve lie proximally around the shoulder.\nE) Wrong: Subclavian artery and phrenic nerve sit at the root of the neck.\nKey concept: When a child falls onto an outstretched hand, posterior displacement of the distal humeral fragment forces the jagged proximal shaft forward into the cubital fossa contents—risking acute forearm ischemia and Volkmann ischemic contracture. Memory trick: Always check distal pulses and capillary refill in a child's hand both before and after reducing a supracondylar fracture.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1387,7 +1387,7 @@ const KMU_BLOCK_B_MSK = {
         "Musculocutaneous nerve"
       ],
       "answer": 1,
-      "explanation": "Anterior interosseous nerve palsy causes the \"pinch sign\" (inability to flex the IP joint of thumb and DIP joint of index finger).",
+      "explanation": "A) Wrong: Ulnar nerve is tested via Froment sign or finger abduction/adduction.\nB) Correct: The 'OK' sign specifically tests the anterior interosseous nerve (branch of median nerve), which innervates FPL and the index finger slip of FDP.\nC) Wrong: Posterior interosseous nerve supplies wrist/finger extensors.\nD) Wrong: Axillary nerve supplies shoulder abduction via deltoid.\nE) Wrong: Musculocutaneous nerve supplies elbow flexion.\nKey concept: With intact AIN function, thumb IP flexion (FPL) and index DIP flexion (lateral FDP) produce a crisp round 'O'. With AIN palsy, those tips flatten into a straight 'pinch sign' (Kiloh–Nevin sign). Memory trick: AIN syndrome (Kiloh–Nevin syndrome) is purely motor—patients have NO numbness anywhere in the hand.",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1401,7 +1401,7 @@ const KMU_BLOCK_B_MSK = {
         "Intertubercular sulcus"
       ],
       "answer": 1,
-      "explanation": "The cephalic vein enters the axillary vein inside the deltopectoral triangle.",
+      "explanation": "A) Wrong: Bicipital groove transmits the long head of biceps tendon on the proximal humerus.\nB) Correct: The cephalic vein ascends in the deltopectoral groove between the deltoid and pectoralis major before piercing the clavipectoral fascia to enter the axillary vein.\nC) Wrong: Radial groove lies posteriorly on the mid-shaft carrying the radial nerve.\nD) Wrong: Cubital tunnel lies behind the medial epicondyle carrying the ulnar nerve.\nE) Wrong: Intertubercular sulcus is another name for the bicipital groove.\nKey concept: Starting on the radial side of the dorsal venous arch, this long superficial vein stays consistently lateral across forearm and arm until diving deeply inside the deltopectoral triangle. Memory trick: Remember: Cephalic vein = Lateral (deltopectoral groove); Basilic vein = Medial (dives mid-arm to form axillary vein).",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1415,7 +1415,7 @@ const KMU_BLOCK_B_MSK = {
         "Lower trunk only"
       ],
       "answer": 2,
-      "explanation": "Mnemonic STAR for posterior cord: Subscapular (upper/lower), Thoracodorsal, Axillary, and Radial nerves.",
+      "explanation": "A) Wrong: Lateral cord gives off musculocutaneous, lateral pectoral, and lateral root of median.\nB) Wrong: Medial cord gives off ulnar, medial pectoral, medial cutaneous nerves, and medial root of median.\nC) Correct: The posterior cord of the brachial plexus gives rise to five branches ('STAR'): Upper/Lower Subscapular, Thoracodorsal, Axillary, and Radial nerves.\nD) Wrong: Upper trunk only forms suprascapular and nerve to subclavius.\nE) Wrong: Lower trunk only does not directly give off axillary or radial nerves.\nKey concept: Formed by the union of ALL three posterior divisions (upper, middle, and lower trunks), the posterior cord sits behind the second part of the axillary artery before ending as the axillary and radial nerves. Memory trick: A posterior cord lesion knocks out BOTH shoulder abduction beyond 15° (axillary) AND wrist/finger extension (radial).",
       "difficulty": "Medium",
       "chapter": "UPPER LIMB"
     },
@@ -1429,7 +1429,7 @@ const KMU_BLOCK_B_MSK = {
         "Obturator nerve"
       ],
       "answer": 1,
-      "explanation": "Superior gluteal nerve supplies gluteus medius, gluteus minimus, and tensor fasciae latae, which stabilize the pelvis during gait.",
+      "explanation": "A) Wrong: Inferior gluteal nerve supplies gluteus maximus (hip extension).\nB) Correct: A positive Trendelenburg sign results from injury to the superior gluteal nerve (L4–S1), paralyzing hip abductors (gluteus medius, minimus, TFL).\nC) Wrong: Sciatic nerve supplies hamstrings and leg muscles.\nD) Wrong: Femoral nerve supplies anterior thigh knee extensors.\nE) Wrong: Obturator nerve supplies medial thigh adductors.\nKey concept: Without strong ipsilateral abductor tension during single-leg stance, gravity pulls the unsupported contralateral side of the pelvis downward—producing a lurching/waddling gait. Memory trick: Mnemonic: 'Stand on your hurt leg, the OTHER side sags' = contralateral pelvic drop = ipsilateral superior gluteal nerve lesion.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1443,7 +1443,7 @@ const KMU_BLOCK_B_MSK = {
         "Femoral nerve"
       ],
       "answer": 1,
-      "explanation": "The common fibular nerve winds superficially around the neck of the fibula, making it vulnerable to casts and trauma.",
+      "explanation": "A) Wrong: Tibial nerve descends deeply in the posterior compartment (plantarflexors).\nB) Correct: Fracture of the fibular neck compresses the common fibular (peroneal) nerve, causing foot drop and dorsal foot numbness.\nC) Wrong: Saphenous nerve supplies medial leg skin only (purely sensory).\nD) Wrong: Sural nerve supplies posterolateral leg/lateral foot skin only (purely sensory).\nE) Wrong: Femoral nerve lies proximally in the anterior thigh.\nKey concept: Winding superficially around the lateral neck of the fibula directly against bone, the nerve splits into deep fibular (dorsiflexors + 1st web space) and superficial fibular (evertors + dorsal foot). Memory trick: High-stepping ('steppage') gait allows patients with foot drop to clear their drooping toes off the floor during the swing phase.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1457,7 +1457,7 @@ const KMU_BLOCK_B_MSK = {
         "Nerve – Vein – Artery"
       ],
       "answer": 1,
-      "explanation": "Mnemonic NAVEL (lateral to medial): Nerve, Artery, Vein, Empty space, Lymphatics.",
+      "explanation": "A) Wrong: Vein – Artery – Nerve reverses the true lateral-to-medial orientation (this would be medial-to- lateral).\nB) Correct: Inside the femoral triangle from lateral to medial: Nerve (outside sheath), Artery, Vein, Empty space/Lymphatics ('NAVEL').\nC) Wrong: Artery – Nerve – Vein misplaces the nerve between vessels.\nD) Wrong: Lymphatics – Vein – Artery runs medial-to-lateral rather than lateral-to-medial.\nE) Wrong: Nerve – Vein – Artery swaps the vein and artery positions.\nKey concept: Using this exact orientation allows safe femoral arterial blood draws (at the pulse) and femoral central venous catheterization (immediately medial to the pulse) while avoiding the lateral femoral nerve. Memory trick: Mnemonic 'NAVEL': going toward the bellybutton (medial), you move from Nerve → Artery → Vein → Empty space → Lymphatics.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1471,7 +1471,7 @@ const KMU_BLOCK_B_MSK = {
         "Sartorius muscle"
       ],
       "answer": 1,
-      "explanation": "The femoral canal lies medial to the femoral vein and allows expansion of the vein during increased venous return.",
+      "explanation": "A) Wrong: Lacunar ligament borders the femoral ring MEDIALLY, not laterally.\nB) Correct: The femoral vein sits immediately LATERAL to the femoral canal inside the femoral sheath.\nC) Wrong: Pectineal ligament borders the femoral ring posteriorly.\nD) Wrong: Inguinal ligament borders the femoral ring anteriorly/superiorly.\nE) Wrong: Sartorius muscle lies far laterally forming the outer femoral triangle border.\nKey concept: The femoral canal is the medial-most compartment of the femoral sheath, bounded medially by the sharp lacunar ligament and laterally by the compressible femoral vein. Memory trick: Because a femoral hernia sits tightly next to the femoral vein, deep venous compression can rarely accompany an incarcerated femoral hernia.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1485,7 +1485,7 @@ const KMU_BLOCK_B_MSK = {
         "Superior gluteal nerve"
       ],
       "answer": 1,
-      "explanation": "Femoral nerve (L2–L4) supplies knee extensors and terminates as the saphenous nerve.",
+      "explanation": "A) Wrong: Obturator nerve supplies medial thigh adductors.\nB) Correct: The femoral nerve (L2–L4) innervates the anterior thigh quadriceps femoris and mediates the patellar (knee-jerk) reflex (mostly L4).\nC) Wrong: Sciatic nerve supplies posterior thigh hamstrings and leg muscles.\nD) Wrong: Tibial nerve supplies posterior leg plantarflexors and Achilles reflex (S1).\nE) Wrong: Superior gluteal nerve supplies hip abductors.\nKey concept: Entering beneath the inguinal ligament lateral to the femoral artery, it provides motor supply to knee extensors and ends distally as the purely sensory saphenous nerve. Memory trick: Diminished knee-jerk reflex (L4) accompanies weakness in stair climbing/rising from seated position in femoral neuropathy or L4 radiculopathy.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1499,7 +1499,7 @@ const KMU_BLOCK_B_MSK = {
         "Oblique popliteal ligament"
       ],
       "answer": 1,
-      "explanation": "ACL injury is common in pivoting sports and often occurs with medial meniscus and MCL tears (\"unhappy triad\").",
+      "explanation": "A) Wrong: Posterior cruciate ligament (PCL) prevents posterior tibial translation.\nB) Correct: The anterior cruciate ligament (ACL) prevents anterior translation of the tibia relative to the femur, tested by anterior drawer and Lachman tests.\nC) Wrong: Fibular (lateral) collateral ligament resists varus stress.\nD) Wrong: Patellar ligament transmits quadriceps knee extension force.\nE) Wrong: Oblique popliteal ligament reinforces the posterior knee capsule.\nKey concept: Commonly injured during non-contact pivoting or rapid deceleration in soccer and basketball, ACL tears typically produce an audible 'pop' and rapid tense hemarthrosis within hours. Memory trick: Always suspect an ACL tear whenever an athlete develops rapid knee swelling (hemarthrosis) within 2–4 hours of a pivoting injury.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1513,7 +1513,7 @@ const KMU_BLOCK_B_MSK = {
         "Biceps femoris"
       ],
       "answer": 1,
-      "explanation": "Popliteus forms the floor of the popliteal fossa and initiates knee flexion by unlocking the joint.",
+      "explanation": "A) Wrong: Gastrocnemius plantarflexes the ankle and flexes the knee after unlocking.\nB) Correct: Popliteus 'unlocks' the fully extended knee by laterally rotating the femur on a fixed tibia to initiate knee flexion.\nC) Wrong: Soleus only plantarflexes the ankle.\nD) Wrong: Plantaris weakly assists knee flexion and plantarflexion.\nE) Wrong: Biceps femoris flexes the knee and laterally rotates the tibia.\nKey concept: Forming the deep muscular floor of the popliteal fossa and innervated by the tibial nerve, popliteus reverses the terminal 'screw-home' locking rotation achieved in full extension. Memory trick: If the tibia is non-weight-bearing (open chain), popliteus medially rotates the tibia instead of laterally rotating the femur.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1527,7 +1527,7 @@ const KMU_BLOCK_B_MSK = {
         "Central zone directly"
       ],
       "answer": 3,
-      "explanation": "The upper outer quadrant avoids the sciatic nerve, which typically emerges below the piriformis in the lower medial region.",
+      "explanation": "A) Wrong: Inferomedial quadrant lies directly over the sciatic nerve course.\nB) Wrong: Inferolateral quadrant is too low and risks nerve irritation.\nC) Wrong: Superomedial quadrant risks superior gluteal vessels and nearby sciatic origin.\nD) Correct: Safe gluteal intramuscular injections are placed in the superolateral (upper outer) quadrant to avoid the sciatic nerve.\nE) Wrong: Central zone directly risks hitting the thick sciatic nerve trunk.\nKey concept: The sciatic nerve descends through the lower medial gluteal region after exiting inferior to piriformis; targeting the upper outer quadrant stays strictly clear of both the sciatic nerve and major gluteal vessels. Memory trick: An inadvertent sciatic nerve injection can cause immediate shooting pain down the leg and permanent foot drop.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1541,7 +1541,7 @@ const KMU_BLOCK_B_MSK = {
         "Tibialis posterior"
       ],
       "answer": 1,
-      "explanation": "The dorsalis pedis artery is the continuation of the anterior tibial artery distal to the ankle joint.",
+      "explanation": "A) Wrong: Tibialis anterior lies further medially across the ankle.\nB) Correct: The dorsalis pedis pulse is palpated immediately lateral to the extensor hallucis longus (EHL) tendon on the dorsum of the foot.\nC) Wrong: Fibularis longus descends laterally behind the lateral malleolus.\nD) Wrong: Calcaneal (Achilles) tendon sits posteriorly at the heel.\nE) Wrong: Tibialis posterior sits medially inside the tarsal tunnel behind the medial malleolus.\nKey concept: As the anterior tibial artery crosses the ankle joint line, it becomes dorsalis pedis and runs superficially across the cuneiforms and first intermetatarsal space right beside the EHL tendon. Memory trick: Ask the patient to actively extend the big toe to make the EHL tendon pop sharply into view before palpating just lateral to it.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1555,7 +1555,7 @@ const KMU_BLOCK_B_MSK = {
         "Navicular tuberosity"
       ],
       "answer": 1,
-      "explanation": "The great saphenous vein runs anterior to the medial malleolus and drains into the femoral vein at the saphenous opening.",
+      "explanation": "A) Wrong: Lateral malleolus is passed posteriorly by the small saphenous vein and sural nerve.\nB) Correct: The great saphenous vein runs consistently anterior to the medial malleolus—a classic emergency site for venous cutdown.\nC) Wrong: Head of fibula is wrapped by the common fibular nerve.\nD) Wrong: Calcaneal tuberosity anchors the Achilles tendon.\nE) Wrong: Navicular tuberosity lies distally on the midfoot arch.\nKey concept: Ascending straight up the medial leg and thigh accompanied by the saphenous nerve, it empties into the femoral vein at the saphenous opening. Memory trick: In trauma resuscitation when peripheral IVs fail, a great saphenous venous cutdown anterior to the medial malleolus remains the classic rapid landmark procedure.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1569,7 +1569,7 @@ const KMU_BLOCK_B_MSK = {
         "Gluteal abductors"
       ],
       "answer": 1,
-      "explanation": "Obturator nerve supplies adductor longus, brevis, magnus (adductor part), gracilis, and obturator externus.",
+      "explanation": "A) Wrong: Anterior thigh (extensors) is supplied by the femoral nerve.\nB) Correct: The obturator nerve (L2–L4) innervates the medial (adductor) compartment of the thigh.\nC) Wrong: Posterior thigh (hamstrings) is supplied by the sciatic nerve.\nD) Wrong: Anterior leg (dorsiflexors) is supplied by the deep fibular nerve.\nE) Wrong: Gluteal abductors are supplied by the superior gluteal nerve.\nKey concept: Traveling through the obturator canal, it supplies adductor longus, adductor brevis, adductor part of adductor magnus, gracilis, and obturator externus plus a patch of medial thigh skin. Memory trick: Remember thigh compartments cleanly: Anterior = Femoral, Medial = Obturator, Posterior = Sciatic.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1583,7 +1583,7 @@ const KMU_BLOCK_B_MSK = {
         "Greater trochanter"
       ],
       "answer": 0,
-      "explanation": "Mnemonic \"Tom, Dick, And Very Nervous Harry\" orders structures behind the medial malleolus.",
+      "explanation": "A) Correct: The posterior tibial pulse is palpated posterior to the medial malleolus beneath the flexor retinaculum inside the tarsal tunnel.\nB) Wrong: Lateral malleolus is associated with fibular tendons and sural nerve.\nC) Wrong: Head of fibula is associated with the common fibular nerve.\nD) Wrong: Patella sits anteriorly over the knee joint.\nE) Wrong: Greater trochanter sits laterally on the proximal femur.\nKey concept: Lying between flexor digitorum longus tendon and the tibial nerve ('Tom, Dick, And Very Nervous Harry'), it provides key distal perfusion assessment for the foot. Memory trick: Always check the ankle-brachial index (ABI) comparing posterior tibial/dorsalis pedis systolic pressure to brachial pressure when evaluating peripheral artery disease.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1597,7 +1597,7 @@ const KMU_BLOCK_B_MSK = {
         "Patellar ligament"
       ],
       "answer": 1,
-      "explanation": "ATFL is the weakest of the three lateral collateral ankle ligaments and is most frequently injured in inversion sprains.",
+      "explanation": "A) Wrong: Deltoid (medial) ligament is extremely strong and torn only in severe eversion injuries.\nB) Correct: The anterior talofibular ligament (ATFL) is the weakest lateral ankle ligament and the most frequently torn ligament in inversion sprains.\nC) Wrong: Spring ligament supports the medial longitudinal arch beneath the talus.\nD) Wrong: Posterior cruciate ligament stabilizes the knee joint.\nE) Wrong: Patellar ligament links the patella to the tibial tuberosity.\nKey concept: Forced plantarflexion + inversion stresses the lateral ankle complex sequentially: ATFL fails first, followed by CFL in more severe sprains. Memory trick: Remember the Ottawa ankle rules to decide when X-rays are warranted (bone tenderness at posterior malleolar edge or inability to bear weight for 4 steps).",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1611,7 +1611,7 @@ const KMU_BLOCK_B_MSK = {
         "Iliac crest"
       ],
       "answer": 1,
-      "explanation": "All true hamstrings originate from the ischial tuberosity, cross both hip and knee, and are innervated by the tibial part of the sciatic nerve (except short head of biceps femoris).",
+      "explanation": "A) Wrong: ASIS is the origin of sartorius and tensor fasciae latae.\nB) Correct: All true hamstring muscles (long head of biceps femoris, semitendinosus, semimembranosus) originate together from the ischial tuberosity.\nC) Wrong: Pubic tubercle anchors the inguinal ligament.\nD) Wrong: Greater trochanter receives hip abductors and lateral rotators.\nE) Wrong: Iliac crest anchors abdominal wall and gluteal muscles.\nKey concept: Crossing both the hip and knee joints, they extend the hip and flex the knee while sharing tibial nerve innervation from the sciatic trunk. Memory trick: Sudden forceful hip flexion with knee extension (sprinting/water-skiing) can avulse the hamstring origin straight off the ischial tuberosity.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1625,7 +1625,7 @@ const KMU_BLOCK_B_MSK = {
         "Flexor hallucis longus"
       ],
       "answer": 0,
-      "explanation": "Tibialis anterior is supplied by the deep fibular (peroneal) nerve.",
+      "explanation": "A) Correct: Tibialis anterior (deep fibular nerve) is the primary dorsiflexor and invertor of the foot.\nB) Wrong: Fibularis (peroneus) longus everts and weakly plantarflexes the foot.\nC) Wrong: Gastrocnemius plantarflexes the ankle.\nD) Wrong: Soleus plantarflexes the ankle.\nE) Wrong: Flexor hallucis longus flexes the great toe and plantarflexes the ankle.\nKey concept: Inserting on the medial cuneiform and base of the 1st metatarsal, it lifts the toes clear of the ground during swing phase and supports the medial foot arch dynamically. Memory trick: Patients with L4 radiculopathy commonly show weak dorsiflexion/inversion (tibialis anterior) alongside a diminished patellar reflex.",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1639,7 +1639,7 @@ const KMU_BLOCK_B_MSK = {
         "Femoral nerve"
       ],
       "answer": 2,
-      "explanation": "Tibial nerve innervates gastrocnemius, soleus, and deep plantar flexors.",
+      "explanation": "A) Wrong: Common fibular nerve controls dorsiflexion and eversion.\nB) Wrong: Deep fibular nerve controls anterior leg dorsiflexors.\nC) Correct: The tibial nerve (L4–S3) innervates the posterior leg plantarflexors (gastrocnemius, soleus) and mediates the Achilles (ankle- jerk) reflex (S1–S2).\nD) Wrong: Obturator nerve controls medial thigh adductors.\nE) Wrong: Femoral nerve controls anterior thigh knee extensors and the L4 knee-jerk reflex.\nKey concept: Descending straight through the popliteal fossa and deep posterior leg, tibial nerve palsy eliminates plantarflexion—leaving patients unable to stand on tiptoes. Memory trick: Quick reflex screen: L4 = Patellar (femoral n.); S1 = Achilles (tibial n.).",
       "difficulty": "Medium",
       "chapter": "LOWER LIMB"
     },
@@ -1653,7 +1653,7 @@ const KMU_BLOCK_B_MSK = {
         "S5 vertebra"
       ],
       "answer": 1,
-      "explanation": "Below L1–L2, the dural sac contains only the cauda equina floating in CSF inside the lumbar cistern.",
+      "explanation": "A) Wrong: T12 is above the typical adult cord termination.\nB) Correct: In adults, the spinal cord terminates at the lower border of L1 (to L2), making L3–L4 or L4–L5 (supracristal plane) safe for lumbar puncture.\nC) Wrong: L4 is the safe LP target interspace level, well below the cord.\nD) Wrong: S2 is where the dural sac/subarachnoid space terminates.\nE) Wrong: S5 is the level of the sacral hiatus.\nKey concept: Because the dural sac extends down to S2, inserting a needle at L3–L4 or L4–L5 enters only the CSF-filled lumbar cistern containing floating cauda equina roots that slide safely away. Memory trick: Use 'To Keep The Cord Alive, Keep The Needle At L3–L4–L5'—never puncture above L2 in an adult.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1667,7 +1667,7 @@ const KMU_BLOCK_B_MSK = {
         "Interspinous ligament"
       ],
       "answer": 1,
-      "explanation": "Because the PLL is narrower laterally, intervertebral discs herniate most commonly posterolaterally.",
+      "explanation": "A) Wrong: Anterior longitudinal ligament lies anteriorly outside the canal.\nB) Correct: The posterior longitudinal ligament (PLL) runs along the posterior vertebral bodies inside the canal and is narrow laterally, permitting posterolateral disc herniation.\nC) Wrong: Ligamentum flavum connects adjacent laminae posteriorly.\nD) Wrong: Supraspinous ligament joins tips of spinous processes.\nE) Wrong: Interspinous ligament sits between adjacent spinous processes.\nKey concept: While the central midline PLL blocks straight posterior herniation, its narrow lateral taper leaves posterolateral quadrants vulnerable where herniating nucleus pulposus compresses nerve roots. Memory trick: Because the PLL contains nociceptors from the sinuvertebral nerve, central disc bulging causes axial low back pain even before hitting a nerve root.",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
@@ -1681,7 +1681,7 @@ const KMU_BLOCK_B_MSK = {
         "Erector spinae"
       ],
       "answer": 1,
-      "explanation": "Trapezius is supplied by CN XI (motor) and C3–C4 (proprioception).",
+      "explanation": "A) Wrong: Latissimus dorsi is supplied by the thoracodorsal nerve.\nB) Correct: Trapezius is innervated by the spinal accessory nerve (CN XI) for motor function and C3–C4 for proprioception.\nC) Wrong: Rhomboid major is supplied by the dorsal scapular nerve.\nD) Wrong: Levator scapulae is supplied by the dorsal scapular nerve.\nE) Wrong: Erector spinae is an intrinsic back group supplied by dorsal rami.\nKey concept: This broad diamond-shaped superficial extrinsic back muscle elevates (shrugs), retracts, and upwardly rotates the scapula— essential for abducting the arm above 90°. Memory trick: Test CN XI at the bedside by asking the patient to shrug both shoulders against resistance and turn the head against resistance (SCM).",
       "difficulty": "Medium",
       "chapter": "BACK — MUSCLES, VERTEBRAL COLUMN & SPINAL NERVE"
     },
