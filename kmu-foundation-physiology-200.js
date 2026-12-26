@@ -10,7 +10,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "−4.0"
     ],
     "answer": 3,
-    "explanation": "Gain = Correction / Residual Error. Here, Correction = 94 − 50 = +44 mmHg; Error = 94 − 100 = −6 mmHg (assuming normal baseline 100 mmHg), or relative to 70 mmHg baseline: Error = 94 − 70 = 24 mmHg. Wait: Guyton defines Correction = +44? No, Correction = final value with control minus value without control = 94 − 50? In Guyton's formula: Gain = Correction / Error. If control keeps it at 94 vs 50 (change of 44 from uncompensated 50), and final error from 100 is −6 mmHg, or if uncompensated is 50 and set point is 100, Correction = 94 − 50 = +44, Error = 94 − 114? Let's use exact Guyton numbers: Gain = (Correction)/(Error) = (94−50)/(94−114) = −2.2 (with baseline 100, if stimulus drops it by 50 without control and only by 6 with control, Correction = 44, Error = −6 → −7.3; closest standard exam key matching Guyton's baroreceptor gain is −2.0 to −2.2). Correct key: B or D — standard Guyton example of baroreceptor gain is −2.0 (correction +25, error −12.5).",
+    "explanation": "A) Wrong: -0.4 does not follow from the figures.\nB) Wrong: -1.5 does not follow from the figures.\nC) Wrong: -2.0 is Guyton's familiar baroreceptor example (correction 50, error 25), not these numbers.\nD) Correct: Feedback gain compares the correction made with the error left.\nE) Wrong: -4.0 does not follow from the figures.\nKey concept: Gain = correction / residual error, and it is negative in negative feedback. The stem does not give the normal pressure, which this formula needs, so the question is flawed; the keyed value comes from (94-50)/(70-50). Memory trick: In exams, find the set point first: error is what remains away from normal.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -24,7 +24,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Antagonistic hormonal regulation"
     ],
     "answer": 3,
-    "explanation": "In severe blood loss (>2 L), positive feedback loops (decreased CO → reduced coronary blood flow → weaker heart → further decreased CO) amplify the original disturbance instead of opposing it, resulting in fatal shock.",
+    "explanation": "A) Wrong: Feed-forward control anticipates a change before it happens.\nB) Wrong: Adaptive control adjusts future responses using past errors.\nC) Wrong: Negative feedback would oppose the fall, and the named phenomenon is the amplifying loop.\nD) Correct: A vicious cycle is positive feedback.\nE) Wrong: Antagonistic hormones provide opposing control, not self-amplification.\nKey concept: Falling cardiac output reduces coronary flow, which weakens the heart further. Each loop amplifies the original disturbance until death unless it is interrupted. Memory trick: Guyton: severe blood loss (about 2 L) can make the cycle irreversible.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -38,7 +38,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It decreases receptor sensitivity"
     ],
     "answer": 1,
-    "explanation": "Useful positive feedback mechanisms (childbirth, blood clotting, action potential generation) are self- limiting or terminate once the goal is achieved (delivery of the fetus stops cervical stretch).",
+    "explanation": "A) Wrong: Its gain is positive, not negative feedback.\nB) Correct: Useful positive feedback ends with a defined event.\nC) Wrong: It depends on the neuroendocrine Ferguson reflex.\nD) Wrong: Oxytocin comes from the hypothalamus via the posterior pituitary.\nE) Wrong: Uterine oxytocin receptors increase near term.\nKey concept: Cervical stretch releases oxytocin, which strengthens contractions and stretches the cervix more. Delivery removes the stimulus and ends the loop. Memory trick: Other useful examples: clotting, the LH surge and the Na+ upstroke.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -52,7 +52,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "42 L"
     ],
     "answer": 2,
-    "explanation": "In a standard 70-kg male, TBW = 60% of 70 kg = 42 L; ECF = 20% = 14 L; ICF = TBW − ECF = 42 − 14 = 28 L. Hematocrit and plasma volume calculate total blood volume (3 / [1 − 0.4] = 5 L).",
+    "explanation": "A) Wrong: 11 L approximates interstitial fluid.\nB) Wrong: 14 L is the ECF.\nC) Correct: TBW minus ECF gives ICF.\nD) Wrong: 39 L is TBW minus plasma.\nE) Wrong: 42 L is total body water.\nKey concept: In a 70-kg man TBW is about 42 L and ECF about 14 L. ICF cannot be measured directly and is calculated by subtraction. Memory trick: 60-40-20 rule: TBW, ICF and ECF as percentages of body weight.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -66,7 +66,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ICF osmolarity decreases; ECF osmolarity increases"
     ],
     "answer": 2,
-    "explanation": "Isotonic saline (0.9% NaCl, ~308 mOsm/L) adds water and NaCl to the ECF without changing ECF osmolarity. No osmotic gradient forms across cell membranes, so water remains strictly in the ECF.",
+    "explanation": "A) Wrong: ICF does not expand without an osmotic gradient.\nB) Wrong: ICF does not shrink and osmolarity does not rise.\nC) Correct: Isotonic saline stays in the ECF.\nD) Wrong: Neither compartment decreases.\nE) Wrong: Osmolarities stay equal and unchanged.\nKey concept: Na+ is largely kept outside cells by the Na+-K+ pump. Since osmolarity does not change, no net water enters cells. Memory trick: About one quarter of infused saline remains in plasma.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -80,7 +80,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ECF volume increases more than ICF volume"
     ],
     "answer": 0,
-    "explanation": "Pure water dilutes the ECF first, lowering ECF osmolarity. Water then moves by osmosis into the ICF until osmolarities equalize. Both compartments expand (roughly 2/3 into ICF, 1/3 into ECF) at a lower osmolarity.",
+    "explanation": "A) Correct: Free water spreads through all compartments.\nB) Wrong: ECF cannot expand alone without retained solute.\nC) Wrong: ECF volume does not fall.\nD) Wrong: ICF and ECF osmolarities remain equal at steady state.\nE) Wrong: ICF receives more of the water because it is larger.\nKey concept: Water lowers ECF osmolarity and then moves into cells until the two are equal. Both volumes rise and both osmolarities fall. Memory trick: Water distributes about 2/3 ICF, 1/3 ECF.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -94,7 +94,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Hypo-osmotic volume contraction"
     ],
     "answer": 3,
-    "explanation": "Excess water retention expands both ECF and ICF volumes while diluting plasma Na+ and decreasing osmolarity (hypo-osmotic volume expansion).",
+    "explanation": "A) Wrong: Water loss causes hyperosmotic contraction.\nB) Wrong: Salt gain causes hyperosmotic expansion.\nC) Wrong: Isotonic fluid loss causes iso-osmotic contraction.\nD) Correct: SIADH causes hypo-osmotic volume expansion.\nE) Wrong: Na+ loss causes hypo-osmotic contraction.\nKey concept: Excess ADH retains water without solute. ECF and ICF expand while osmolarity falls. Memory trick: Look for hyponatraemia with inappropriately concentrated urine.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -108,7 +108,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Increased ECF osmolarity, decreased ICF osmolarity"
     ],
     "answer": 1,
-    "explanation": "Sweat is hypotonic. Losing more water than salt raises ECF osmolarity, pulling water out of the ICF. Thus, both ECF and ICF shrink, and both osmolarities increase (hyperosmotic volume contraction).",
+    "explanation": "A) Wrong: ECF does not increase with fluid loss.\nB) Correct: Sweating is a hypotonic loss.\nC) Wrong: ICF also falls because water shifts out.\nD) Wrong: ECF must fall because fluid is lost from it.\nE) Wrong: Osmolarities equalize, so ICF cannot fall while ECF rises.\nKey concept: More water than salt is lost, so ECF osmolarity rises. Water leaves cells, shrinking both compartments. Memory trick: Sweat is hypotonic to plasma.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -122,7 +122,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Radioactive sodium (22Na)"
     ],
     "answer": 3,
-    "explanation": "125I-albumin (and Evans blue dye, which binds albumin) cannot readily cross the capillary endothelium and stays confined to the plasma volume.",
+    "explanation": "A) Wrong: D2O measures total body water.\nB) Wrong: Inulin measures ECF.\nC) Wrong: Iothalamate measures ECF.\nD) Correct: Labelled albumin measures plasma volume.\nE) Wrong: 22Na estimates ECF-related sodium space.\nKey concept: Albumin is large and largely retained in the circulation. Evans blue works by binding albumin. Memory trick: Interstitial fluid = ECF - plasma. Albumin leaks slowly, so \"strictly\" is approximate.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -136,7 +136,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ECF increases, ICF decreases, osmolarity unchanged"
     ],
     "answer": 0,
-    "explanation": "Diarrhea produces iso-osmotic volume contraction. Because osmolarity does not change, no water shifts across cell membranes; only ECF volume decreases.",
+    "explanation": "A) Correct: Isotonic loss comes only from ECF.\nB) Wrong: ICF and osmolarity do not change.\nC) Wrong: Water does not move into cells.\nD) Wrong: ECF volume must decrease.\nE) Wrong: ECF does not expand.\nKey concept: Fluid lost has the same osmolarity as plasma. No gradient develops, so cells keep their water. Memory trick: Treat hypovolaemia with isotonic fluid; watch for K+ and HCO3- loss.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -150,7 +150,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Potassium (K+)"
     ],
     "answer": 4,
-    "explanation": "Intracellular K+ is approximately 140 mEq/L, compared to ~4 mEq/L in the ECF, maintained by the Na+-K+ ATPase pump.",
+    "explanation": "A) Wrong: Na+ is higher outside.\nB) Wrong: Cl- is higher outside.\nC) Wrong: HCO3- is higher outside.\nD) Wrong: Free cytosolic Ca2+ is extremely low.\nE) Correct: K+ is the main intracellular cation.\nKey concept: Intracellular K+ is about 140 mEq/L against about 4 mEq/L outside. The Na+-K+ pump maintains this. Memory trick: Pump ratio: 3 Na+ out, 2 K+ in.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -164,7 +164,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ICF increases; ECF osmolarity decreases"
     ],
     "answer": 1,
-    "explanation": "Hypertonic saline increases ECF osmolarity, drawing water out of cells into the ECF. ECF expands, ICF shrinks, and both compartments settle at a higher osmolarity.",
+    "explanation": "A) Wrong: ICF does not expand.\nB) Correct: Hypertonic saline pulls water out of cells.\nC) Wrong: ECF osmolarity does not fall.\nD) Wrong: ICF cannot stay unchanged with an osmotic gradient.\nE) Wrong: Neither change occurs.\nKey concept: Added NaCl stays in the ECF and raises its osmolarity. Water moves from ICF to ECF. Memory trick: Correct chronic hyponatraemia slowly to avoid osmotic demyelination.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -178,7 +178,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Antidiuretic hormone system"
     ],
     "answer": 2,
-    "explanation": "The arterial baroreceptor reflex acts within seconds via autonomic nervous system adjustments to stabilize acute blood pressure fluctuations.",
+    "explanation": "A) Wrong: RAAS takes minutes to hours.\nB) Wrong: Renal-body fluid control takes hours to days.\nC) Correct: The baroreflex is the fastest pressure controller.\nD) Wrong: Capillary fluid shift takes minutes to hours.\nE) Wrong: ADH's volume effect is slower.\nKey concept: Stretch receptors in the carotid sinus and aortic arch alter autonomic output within seconds. It buffers acute changes. Memory trick: Carotid sinus signals travel in CN IX, aortic in CN X.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -192,7 +192,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Servomechanism"
     ],
     "answer": 2,
-    "explanation": "Feed-forward control anticipates a physiological disturbance before arterial gases or pH actually change.",
+    "explanation": "A) Wrong: Negative feedback responds after a detected change.\nB) Wrong: Positive feedback amplifies a change.\nC) Correct: Anticipatory breathing is feed-forward control.\nD) Wrong: Delayed feedback acts after the event.\nE) Wrong: A servomechanism relies on error correction.\nKey concept: The brain increases ventilation before blood gases change. This reduces the expected disturbance. Memory trick: Cephalic-phase insulin release is another example.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -206,7 +206,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Higher hematocrit"
     ],
     "answer": 1,
-    "explanation": "Adipose tissue contains very little water compared to skeletal muscle. Thus, higher fat percentage decreases TBW as a fraction of body weight.",
+    "explanation": "A) Wrong: Plasma volume does not explain the difference.\nB) Correct: Fat holds little water.\nC) Wrong: Interstitial compliance is not the cause.\nD) Wrong: Intracellular protein is not raised in this way.\nE) Wrong: Haematocrit does not determine TBW percentage.\nKey concept: Muscle is about three quarters water, while adipose tissue contains little. Age reduces muscle and obesity adds fat. Memory trick: Dehydration risk is higher in the elderly.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -220,7 +220,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Synovial fluid"
     ],
     "answer": 2,
-    "explanation": "Of the ~14 L of ECF in a 70-kg man, ~11 L (~78%) is interstitial fluid and ~3 L (~22%) is plasma.",
+    "explanation": "A) Wrong: Plasma is about one fifth to one quarter.\nB) Wrong: Transcellular fluid is small, about 1-2 L.\nC) Correct: Most ECF is interstitial.\nD) Wrong: CSF is only about 150 mL.\nE) Wrong: Synovial fluid is tiny.\nKey concept: Of about 14 L ECF, about 11 L is interstitial and 3 L plasma. It bathes the cells. Memory trick: ECF: roughly 3/4 interstitial, 1/4 plasma.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -234,7 +234,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Hyperosmotic volume expansion"
     ],
     "answer": 0,
-    "explanation": "Loss of Na+ without equivalent water lowers ECF osmolarity, causing water to shift into the ICF. ECF contracts while osmolarity falls (hypo-osmotic volume contraction).",
+    "explanation": "A) Correct: Na+ loss causes hypo-osmotic contraction.\nB) Wrong: Hyperosmotic contraction follows water loss.\nC) Wrong: Iso-osmotic expansion follows isotonic saline.\nD) Wrong: Hypo-osmotic expansion follows water gain.\nE) Wrong: Hyperosmotic expansion follows salt gain.\nKey concept: Aldosterone lack wastes salt. ECF osmolarity falls, water enters cells and ECF shrinks. Memory trick: Addison: low Na+, high K+, hyperpigmentation.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -248,7 +248,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Total body water"
     ],
     "answer": 1,
-    "explanation": "Tight junctions protect brain interstitial fluid composition. Disruption allows solutes and water to leak from plasma into the brain interstitium, causing cerebral edema.",
+    "explanation": "A) Wrong: Plasma would lose rather than gain fluid.\nB) Correct: Opening the blood-brain barrier enlarges brain interstitial fluid.\nC) Wrong: Red cell ICF is not directly affected.\nD) Wrong: The peritoneum is unrelated.\nE) Wrong: A redistribution does not change total body water.\nKey concept: Leaky tight junctions let solutes and water enter the brain's extracellular space. This is vasogenic oedema. Memory trick: Vasogenic oedema mainly affects white matter.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -262,7 +262,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "420 mOsm/L"
     ],
     "answer": 2,
-    "explanation": "Normal plasma osmolarity is ~280–295 mOsm/L (commonly estimated by 2[Na+] + Glucose/18 + BUN/2.8).",
+    "explanation": "A) Wrong: 140 is about the Na+ concentration in mEq/L.\nB) Wrong: 210 is markedly hypo-osmolar.\nC) Correct: Normal plasma osmolarity is about 280-295 mOsm/L.\nD) Wrong: 350 is markedly hyperosmolar.\nE) Wrong: 420 is extreme.\nKey concept: It is determined mainly by Na+ and its anions. Hypothalamic osmoreceptors keep it tightly controlled. Memory trick: Estimate: 2 x Na+ + glucose/18 + BUN/2.8.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -276,7 +276,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "3.6 L"
     ],
     "answer": 2,
-    "explanation": "Plasma volume = Blood volume × (1 − Hct) = 4.5 × (1 − 0.40) = 2.7 L.",
+    "explanation": "A) Wrong: 1.8 L is the red cell volume.\nB) Wrong: 2.25 L would need a haematocrit of 50%.\nC) Correct: Plasma volume = blood volume x (1 - haematocrit).\nD) Wrong: 3.0 L would need about 33%.\nE) Wrong: 3.6 L would need 20%.\nKey concept: Haematocrit is the red cell fraction. The remainder is essentially plasma. Memory trick: Blood volume = plasma volume / (1 - Hct).",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -290,7 +290,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "The indicator must be lipid-soluble for plasma volume measurement"
     ],
     "answer": 2,
-    "explanation": "Accurate measurement requires that the indicator distributes uniformly only throughout the target compartment and is neither metabolized nor excreted during mixing.",
+    "explanation": "A) Wrong: Rapid metabolism would distort the result.\nB) Wrong: Bone binding would remove indicator.\nC) Correct: An indicator must mix evenly in its compartment only.\nD) Wrong: It must not disturb fluid distribution.\nE) Wrong: Plasma markers need not be lipid soluble.\nKey concept: Volume equals the amount given (less losses) divided by final concentration. Unequal mixing or escape gives errors. Memory trick: Leakage of indicator overestimates volume.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -304,7 +304,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Shrinks ICF volume"
     ],
     "answer": 2,
-    "explanation": "Although D5W is isotonic in the bag, cells rapidly take up and metabolize glucose, leaving pure free water behind, which distributes across both ICF and ECF.",
+    "explanation": "A) Wrong: Saline keeps solute in the ECF, unlike D5W.\nB) Wrong: It is not hypertonic in effect.\nC) Correct: D5W behaves as free water after metabolism.\nD) Wrong: Water does not stay in plasma.\nE) Wrong: Cells swell rather than shrink.\nKey concept: It is near iso-osmotic in the bag. Once glucose is taken up, water distributes to ICF and ECF. Memory trick: D5W is not a resuscitation fluid.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -318,7 +318,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Charles Sherrington"
     ],
     "answer": 1,
-    "explanation": "Claude Bernard introduced \"milieu intérieur\"; Walter Cannon later coined the term \"homeostasis.\"",
+    "explanation": "A) Wrong: Cannon coined \"homeostasis\".\nB) Correct: Claude Bernard described the milieu intérieur.\nC) Wrong: Guyton is known for circulatory physiology and his textbook.\nD) Wrong: Hodgkin studied the action potential.\nE) Wrong: Sherrington studied reflexes and the synapse.\nKey concept: Cells live in a stable extracellular environment. Cannon later coined the term homeostasis. Memory trick: Bernard = milieu; Cannon = homeostasis.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -332,7 +332,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Increased interstitial oncotic pressure"
     ],
     "answer": 1,
-    "explanation": "Loss of albumin reduces plasma oncotic pressure, decreasing net reabsorption at the venous end of capillaries and causing fluid accumulation in the interstitium.",
+    "explanation": "A) Wrong: Hydrostatic rise is typical of heart failure, not protein loss itself.\nB) Correct: Low albumin lowers oncotic pressure.\nC) Wrong: More lymph flow would reduce oedema.\nD) Wrong: Lower permeability would reduce filtration.\nE) Wrong: Raised interstitial oncotic pressure is not the main defect here.\nKey concept: Plasma proteins hold water inside capillaries. When they are lost, filtration into the interstitium rises. Memory trick: Periorbital oedema in the morning is classic.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -346,7 +346,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "350 mOsm/L"
     ],
     "answer": 2,
-    "explanation": "Osmolarity = 2(130) + (720/18) + (28/2.8) = 260 + 40 + 10 = 310 mOsm/L.",
+    "explanation": "A) Wrong: 260 counts sodium salts only.\nB) Wrong: 290 is a normal value and omits the excess.\nC) Correct: Calculated osmolarity is about 310 mOsm/L.\nD) Wrong: 330 overestimates.\nE) Wrong: 350 overestimates further.\nKey concept: Osmolarity = 2 x Na+ + glucose/18 + BUN/2.8. Here 260 + 40 + 10 = 310. Memory trick: Ketones add to the osmolar gap.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -360,7 +360,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Skeletal muscle shivering"
     ],
     "answer": 2,
-    "explanation": "The error signal is the deviation between the desired set point and the measured controlled variable.",
+    "explanation": "A) Wrong: Sweat glands are effectors.\nB) Wrong: Thermoreceptors are sensors.\nC) Correct: The error signal is set point minus actual value.\nD) Wrong: Room temperature is a disturbance.\nE) Wrong: Shivering is an effector response.\nKey concept: A sensor reports temperature to the hypothalamic comparator. The difference drives the effectors. Memory trick: Fever raises the set point.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -374,7 +374,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "They immediately divide"
     ],
     "answer": 2,
-    "explanation": "Although 300 mOsm/L urea is isosmotic, urea freely penetrates RBC membranes, making it effectively hypotonic (zero tonicity). Water enters the cell until lysis occurs.",
+    "explanation": "A) Wrong: Crenation needs a hypertonic solution.\nB) Wrong: Volume would be stable with 300 mOsm of non-penetrating solute.\nC) Correct: A permeant solute does not provide tonicity.\nD) Wrong: The membrane stays water permeable.\nE) Wrong: Red cells have no nucleus and cannot divide.\nKey concept: Urea enters the cells and equalizes across the membrane. Water then follows the trapped intracellular solutes. Memory trick: Iso-osmotic is not always isotonic.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -388,7 +388,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "They are mathematically identical units"
     ],
     "answer": 1,
-    "explanation": "Osmolarity = mOsm/L of solution; Osmolality = mOsm/kg of water (independent of temperature and solute volume).",
+    "explanation": "A) Wrong: This reverses the definitions.\nB) Correct: Osmolarity is per litre; osmolality per kg water.\nC) Wrong: Both count all solute particles.\nD) Wrong: Osmolarity depends on temperature through volume.\nE) Wrong: They are not identical.\nKey concept: Volume changes with temperature while mass does not. In body fluids the two values are close. Memory trick: Laboratories measure osmolality by freezing point depression.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -402,7 +402,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Potassium"
     ],
     "answer": 3,
-    "explanation": "Sodium and its anions account for over 90% of extracellular fluid osmolarity.",
+    "explanation": "A) Wrong: Glucose gives about 5 mOsm/L.\nB) Wrong: Urea gives about 5 mOsm/L.\nC) Wrong: Albumin gives under 1 mOsm/L despite its oncotic role.\nD) Correct: Na+ salts dominate plasma osmolarity.\nE) Wrong: K+ concentration is low in plasma.\nKey concept: Na+ with Cl- and HCO3- gives about 270 mOsm/L. Glucose and urea add only about 10 together. Memory trick: Plasma Na+ reflects water balance.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -416,7 +416,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It only works during exercise"
     ],
     "answer": 1,
-    "explanation": "Because Correction/Error divides by an error of 0 at final equilibrium, the renal-body fluid mechanism has infinite gain.",
+    "explanation": "A) Wrong: It is slow, not millisecond control.\nB) Correct: The renal-body fluid system corrects pressure completely.\nC) Wrong: It is negative feedback.\nD) Wrong: It works through the kidney, but that does not define infinite gain.\nE) Wrong: It operates continuously.\nKey concept: Pressure natriuresis continues until salt and water output equals intake at the set pressure. Residual error falls to zero. Memory trick: Gain = correction / error; error zero gives infinity.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -430,7 +430,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Erythrocyte cytosol"
     ],
     "answer": 3,
-    "explanation": "Transcellular fluids (1–2 L total) are specialized fluids separated by epithelial layers, including CSF, pleural, peritoneal, synovial, and intraocular fluids.",
+    "explanation": "A) Wrong: Plasma is intravascular ECF.\nB) Wrong: Interstitial fluid surrounds cells.\nC) Wrong: Hepatocyte fluid is ICF.\nD) Correct: CSF is transcellular fluid.\nE) Wrong: Red cell cytosol is ICF.\nKey concept: Transcellular fluids are secreted across epithelium into specialized spaces. Examples include synovial and pleural fluid. Memory trick: Large collections are called third spacing.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -444,7 +444,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Salivary glands"
     ],
     "answer": 2,
-    "explanation": "Under normal conditions, urine accounts for ~1,400 mL/day out of ~2,300 mL total daily output.",
+    "explanation": "A) Wrong: Sweat is small at rest.\nB) Wrong: Lung loss is about 350 mL.\nC) Correct: Urine is the largest water loss at rest.\nD) Wrong: Faecal loss is about 100 mL.\nE) Wrong: Saliva is mostly reabsorbed.\nKey concept: Daily urine is about 1.4 L. Obligatory urine is needed to excrete solute. Memory trick: Obligatory urine volume is about 0.5 L/day.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -458,7 +458,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "~66%"
     ],
     "answer": 0,
-    "explanation": "3 L / 42 L ≈ 7.1% of total body water.",
+    "explanation": "A) Correct: Plasma is about 7% of total body water.\nB) Wrong: 14% does not match 3/42.\nC) Wrong: 20% approximates plasma as a share of ECF.\nD) Wrong: 33% approximates ECF as a share of TBW.\nE) Wrong: 66% approximates ICF share.\nKey concept: TBW is about 42 L in a 70-kg man. Plasma is 3 L of this. Memory trick: Check the denominator: TBW, ECF or body weight.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -472,7 +472,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "High plasma hydrostatic pressure"
     ],
     "answer": 1,
-    "explanation": "Capillary endothelial pores restrict large plasma proteins (albumin, globulins) from escaping into the interstitial space.",
+    "explanation": "A) Wrong: Endothelial pumps do not maintain this gradient.\nB) Correct: Capillaries restrict protein movement.\nC) Wrong: Donnan effects follow from the protein gradient rather than create it.\nD) Wrong: Rapid interstitial destruction is not the reason.\nE) Wrong: Hydrostatic pressure drives filtration out.\nKey concept: Large proteins cross the wall poorly. Small solutes pass freely. Memory trick: Liver and kidney glomeruli differ greatly in protein permeability.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -486,7 +486,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "RBCs contain no potassium"
     ],
     "answer": 0,
-    "explanation": "Negatively charged impermeable plasma proteins attract positively charged diffusible ions (Na+) and repel anions (Cl−), producing a slight (~2%) elevation in plasma Na+ and osmolarity.",
+    "explanation": "A) Correct: Donnan effect raises plasma diffusible cations slightly.\nB) Wrong: Plasma has abundant Cl-.\nC) Wrong: Interstitial fluid has less protein.\nD) Wrong: Intracellular Na+ is much lower than extracellular.\nE) Wrong: Red cells contain K+.\nKey concept: Negatively charged plasma proteins hold cations and repel some anions. The difference is small. Memory trick: The interstitium has slightly more Cl-.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -500,7 +500,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cells lyse immediately"
     ],
     "answer": 2,
-    "explanation": "Isotonic saline stays in the ECF and causes no net osmotic movement across cell membranes.",
+    "explanation": "A) Wrong: No osmotic gradient exists to shrink cells.\nB) Wrong: Nor to expand them.\nC) Correct: Isotonic saline leaves ICF unchanged.\nD) Wrong: Osmolarity does not halve.\nE) Wrong: Lysis needs marked hypotonicity.\nKey concept: It expands ECF without changing osmolarity. No net water crosses cell membranes. Memory trick: Saline promotes Ca2+ excretion by increasing Na+ delivery.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -514,7 +514,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Starling forces"
     ],
     "answer": 0,
-    "explanation": "Adaptive control uses delayed feedback from sensory organs to adjust motor commands on subsequent attempts.",
+    "explanation": "A) Correct: Learning from errors is adaptive control.\nB) Wrong: Positive feedback amplifies change.\nC) Wrong: A simple reflex does not learn a movement plan.\nD) Wrong: Osmotic equilibrium concerns water.\nE) Wrong: Starling forces govern capillary filtration.\nKey concept: The nervous system uses feedback from a movement to correct the next one. The cerebellum is central. Memory trick: Cerebellar lesions cause dysmetria.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -528,7 +528,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Osmotically optimal"
     ],
     "answer": 1,
-    "explanation": "A reflection coefficient of 0 means the membrane is completely permeable to the solute, so it exerts zero effective osmotic pressure (tonicity = 0).",
+    "explanation": "A) Wrong: Hypertonicity needs effective impermeant solute.\nB) Correct: Reflection coefficient 0 means freely permeant.\nC) Wrong: Isotonicity needs adequate impermeant solute.\nD) Wrong: Sigma 0 means it does diffuse.\nE) Wrong: This is not a physiological category.\nKey concept: Sigma ranges from 0 (freely crosses) to 1 (cannot cross). A permeant solute exerts no effective osmotic pressure. Memory trick: Urea on red cells behaves this way.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -542,7 +542,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It opens Na+ channels in astrocytes"
     ],
     "answer": 1,
-    "explanation": "Mannitol is an impermeable osmotic solute (reflection coefficient ≈ 1) that stays in the ECF/plasma and draws water out of swollen brain tissue.",
+    "explanation": "A) Wrong: It does not freely enter neurons.\nB) Correct: Mannitol draws water out of the brain.\nC) Wrong: Lowering blood pressure is not its purpose.\nD) Wrong: ADH stimulation would not treat oedema.\nE) Wrong: It does not open astrocyte Na+ channels.\nKey concept: It stays outside cells and largely does not cross an intact blood-brain barrier. Raised plasma osmolarity extracts water. Memory trick: Also an osmotic diuretic; caution in heart failure.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -556,7 +556,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Osmolarity remains elevated"
     ],
     "answer": 0,
-    "explanation": "Absorbed water dilutes the ECF, lowering plasma osmolarity and inhibiting hypothalamic osmoreceptors, thereby suppressing ADH release.",
+    "explanation": "A) Correct: Water loading lowers osmolarity and suppresses ADH.\nB) Wrong: Osmolarity falls rather than rises.\nC) Wrong: Haematocrit does not double.\nD) Wrong: Water enters both ECF and ICF.\nE) Wrong: Osmolarity does not stay elevated.\nKey concept: Absorbed water dilutes plasma. Osmoreceptors reduce ADH, and water diuresis follows. Memory trick: Peak water diuresis takes about 45-60 minutes.",
     "difficulty": "Medium",
     "chapter": "Homeostasis, Control Systems & Body Fluid Compartments"
   },
@@ -570,7 +570,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Pinocytosis of small droplets"
     ],
     "answer": 2,
-    "explanation": "SGLT1 relies on the low intracellular Na+ gradient maintained by the basolateral Na+-K+ ATPase pump. Blocking the pump collapses this gradient and stops glucose cotransport.",
+    "explanation": "A) Wrong: O2 diffusion needs no Na+ gradient.\nB) Wrong: Aquaporin osmosis is not directly coupled to the pump.\nC) Correct: Blocking the Na+ pump stops Na+-coupled glucose uptake.\nD) Wrong: GLUT5 moves fructose down its own gradient.\nE) Wrong: Pinocytosis does not use the Na+ gradient.\nKey concept: The basolateral pump keeps intracellular Na+ low. SGLT1 uses that Na+ gradient, so it fails as the gradient runs down. Memory trick: Secondary active transport dies when the primary pump stops.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -584,7 +584,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Independence from carrier proteins"
     ],
     "answer": 1,
-    "explanation": "Facilitated diffusion uses carrier proteins with a finite number of binding sites, so the transport rate plateaus at Vmax when all carriers are saturated.",
+    "explanation": "A) Wrong: Linear rise is typical of simple diffusion.\nB) Correct: Facilitated diffusion saturates.\nC) Wrong: No direct ATP is used.\nD) Wrong: Movement is down the gradient.\nE) Wrong: It depends on carrier proteins.\nKey concept: A limited number of carriers bind the solute. Once all are occupied, rate reaches Vmax. Memory trick: Also shows specificity and competition.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -598,7 +598,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Decreasing molecular weight"
     ],
     "answer": 2,
-    "explanation": "Diffusion rate is inversely proportional to membrane thickness. Doubling thickness halves the diffusion rate.",
+    "explanation": "A) Wrong: A larger gradient doubles the rate.\nB) Wrong: More area doubles the rate.\nC) Correct: Thicker membranes slow diffusion.\nD) Wrong: Higher temperature slightly raises it.\nE) Wrong: Smaller molecules diffuse faster.\nKey concept: Fick's law: rate rises with area, gradient and permeability and falls with thickness. Doubling thickness halves the rate. Memory trick: Pulmonary fibrosis impairs diffusion this way.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -612,7 +612,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Aquaporin-2 channel"
     ],
     "answer": 1,
-    "explanation": "CFTR is a cAMP-regulated chloride channel. Its dysfunction impairs Cl− secretion, leading to thick, dehydrated mucus.",
+    "explanation": "A) Wrong: The Na+ pump is not encoded by CFTR.\nB) Correct: CFTR is an ATP-gated, cAMP-regulated Cl- channel.\nC) Wrong: H+-K+ ATPase is gastric.\nD) Wrong: Ca2+ channels are not CFTR.\nE) Wrong: Aquaporin-2 is the ADH-regulated renal water channel.\nKey concept: PKA phosphorylation and ATP binding open it. Failure gives thick airway secretions. Memory trick: Sweat chloride is raised in cystic fibrosis.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -626,7 +626,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Ryanodine receptors"
     ],
     "answer": 1,
-    "explanation": "Digoxin blocks the Na+-K+ ATPase, increasing intracellular Na+. This reduces the driving force for the Na+-Ca2+ exchanger (NCX), leaving more Ca2+ inside the cell for stronger contraction.",
+    "explanation": "A) Wrong: SERCA is not inhibited.\nB) Correct: Digoxin inhibits the Na+-K+ ATPase.\nC) Wrong: Na+ channels are targets of class I antiarrhythmics.\nD) Wrong: L-type channels are targets of Ca2+ blockers.\nE) Wrong: Ryanodine receptors are not the target.\nKey concept: Intracellular Na+ rises, so NCX removes less Ca2+. More Ca2+ is stored and released. Memory trick: Hypokalaemia increases digoxin toxicity.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -640,7 +640,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It operates without ATP"
     ],
     "answer": 1,
-    "explanation": "Moving 3 positive charges out and 2 in leaves a net deficit of positive ions inside the cell, directly contributing ~−4 mV to the resting membrane potential.",
+    "explanation": "A) Wrong: The pump is not voltage gated.\nB) Correct: 3 Na+ out and 2 K+ in gives net charge movement.\nC) Wrong: It does not move Cl-.\nD) Wrong: It does not generate action potentials.\nE) Wrong: It requires ATP.\nKey concept: Each cycle exports one net positive charge. This makes the inside slightly more negative. Memory trick: Electrogenic contribution is only a few mV.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -654,7 +654,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Potassium-only tablets"
     ],
     "answer": 1,
-    "explanation": "SGLT1 (Na+-glucose cotransporter) remains completely functional in cholera. Absorbing Na+ and glucose creates an osmotic gradient that pulls water back into the body.",
+    "explanation": "A) Wrong: Plain water lacks the solute carrier and Na+.\nB) Correct: Na+-glucose cotransport survives in cholera.\nC) Wrong: Lipids do not drive Na+ uptake.\nD) Wrong: Hypertonic urea would not help.\nE) Wrong: K+ alone does not restore fluid.\nKey concept: cAMP drives Cl- secretion but SGLT1 remains functional. Na+, glucose and water are absorbed together. Memory trick: ORS is among the most important medical advances.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -668,7 +668,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Albumin"
     ],
     "answer": 2,
-    "explanation": "O2 is small, nonpolar, and highly lipid-soluble, allowing rapid simple diffusion through the hydrophobic core of the bilayer.",
+    "explanation": "A) Wrong: Glucose needs transporters.\nB) Wrong: Na+ is charged.\nC) Correct: Small nonpolar gases cross fastest.\nD) Wrong: Urea is polar and crosses more slowly.\nE) Wrong: Albumin is too large.\nKey concept: O2 dissolves readily in the lipid core. Charged and large molecules need proteins or vesicles. Memory trick: CO2 also crosses rapidly.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -682,7 +682,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Na+-K+-2Cl− cotransporter"
     ],
     "answer": 1,
-    "explanation": "Primary active transport of H+ into the gastric lumen against a massive concentration gradient is driven by the H+-K+ ATPase pump.",
+    "explanation": "A) Wrong: Na+-K+ ATPase is the glycoside target.\nB) Correct: PPIs inhibit the gastric H+-K+ ATPase.\nC) Wrong: The anion exchanger is basolateral in parietal cells.\nD) Wrong: SGLT2 is renal.\nE) Wrong: NKCC is the loop diuretic target.\nKey concept: The pump secretes H+ into the lumen in exchange for K+. Irreversible binding lasts until new pumps are made. Memory trick: Take before meals.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -696,7 +696,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Peripheral actin"
     ],
     "answer": 1,
-    "explanation": "Cholesterol inserts between phospholipid fatty acid tails to stabilize membrane fluidity across physiological temperature ranges.",
+    "explanation": "A) Wrong: Glycoproteins mainly act as receptors and markers.\nB) Correct: Cholesterol buffers membrane fluidity.\nC) Wrong: The glycocalyx is the carbohydrate coat.\nD) Wrong: Spectrin supports cell shape.\nE) Wrong: Actin is cytoskeletal.\nKey concept: It restrains phospholipid movement when warm and prevents tight packing when cold. Memory trick: Cholesterol also lowers permeability to water-soluble molecules.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -710,7 +710,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Lysosome"
     ],
     "answer": 1,
-    "explanation": "The smooth ER lacks ribosomes and specializes in lipid synthesis, steroidogenesis, Ca2+ storage, and detoxification.",
+    "explanation": "A) Wrong: Rough ER makes proteins.\nB) Correct: Smooth ER makes lipids and detoxifies.\nC) Wrong: Golgi modifies and sorts.\nD) Wrong: Peroxisomes handle very long chain fats and H2O2.\nE) Wrong: Lysosomes digest.\nKey concept: It contains enzymes for phospholipid and steroid synthesis and cytochrome P450. Memory trick: Abundant in liver and steroid-secreting cells.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -724,7 +724,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Smooth ER"
     ],
     "answer": 2,
-    "explanation": "I-cell disease results from failure of the Golgi apparatus to phosphorylate mannose residues, causing lysosomal hydrolases to be secreted instead of targeted to lysosomes.",
+    "explanation": "A) Wrong: Mitochondria do not add it.\nB) Wrong: The nucleus does not.\nC) Correct: I-cell disease is a Golgi tagging defect.\nD) Wrong: Peroxisomes do not.\nE) Wrong: Smooth ER does not.\nKey concept: Lysosomal enzymes lack mannose-6-phosphate and are secreted instead. Lysosomes fill with undigested material. Memory trick: Deficient enzyme: GlcNAc-phosphotransferase.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -738,7 +738,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Ribosome"
     ],
     "answer": 1,
-    "explanation": "Peroxisomes handle β-oxidation of very-long-chain fatty acids and detoxify H2O2 using catalase.",
+    "explanation": "A) Wrong: Lysosomes contain acid hydrolases.\nB) Correct: Peroxisomes make and destroy H2O2.\nC) Wrong: Proteasomes degrade proteins.\nD) Wrong: The nucleolus makes rRNA.\nE) Wrong: Ribosomes make protein.\nKey concept: Their oxidases produce H2O2 and catalase removes it. They shorten very long chain fatty acids. Memory trick: Zellweger syndrome: failed peroxisome biogenesis.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -752,7 +752,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Attaches ribosomes to the membrane"
     ],
     "answer": 1,
-    "explanation": "Clathrin forms coated pits that invaginate around bound receptor-ligand complexes to pinch off intracellular vesicles.",
+    "explanation": "A) Wrong: It does not hydrolyse LDL.\nB) Correct: Clathrin coats and shapes the pit.\nC) Wrong: It does not pump Na+.\nD) Wrong: It does not synthesize cholesterol.\nE) Wrong: It does not attach ribosomes.\nKey concept: Triskelions assemble on the cytoplasmic face. The lattice bends the membrane inward. Memory trick: Dynamin then pinches off the vesicle.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -766,7 +766,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Osmosis"
     ],
     "answer": 1,
-    "explanation": "Without functional LDL receptors, cells cannot internalize LDL particles via clathrin-coated pits, leading to severe hypercholesterolemia.",
+    "explanation": "A) Wrong: Cholesterol diffusion is not receptor based.\nB) Correct: Familial hypercholesterolaemia impairs LDL uptake.\nC) Wrong: Phagocytosis of bacteria is separate.\nD) Wrong: Bile exocytosis is not the step.\nE) Wrong: Osmosis concerns water.\nKey concept: LDL receptors normally take LDL in by endocytosis. Defects raise plasma LDL. Memory trick: Tendon xanthomas and early coronary disease.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -780,7 +780,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Desmin"
     ],
     "answer": 2,
-    "explanation": "Microtubules provide polarized tracks for anterograde (kinesin) and retrograde (dynein) transport and form the mitotic spindle.",
+    "explanation": "A) Wrong: Actin supports contraction and shape.\nB) Wrong: Intermediate filaments give tensile strength.\nC) Correct: Microtubules form the spindle and transport tracks.\nD) Wrong: Spectrin supports membranes.\nE) Wrong: Desmin is a muscle intermediate filament.\nKey concept: Tubulin polymers support kinesin and dynein movement. Memory trick: Kinesin: anterograde; dynein: retrograde.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -794,7 +794,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Integrin"
     ],
     "answer": 2,
-    "explanation": "Kartagener syndrome (primary ciliary dyskinesia) is caused by a defect in the dynein arms that slide microtubules past each other in cilia and flagella.",
+    "explanation": "A) Wrong: Myosin II drives muscle contraction.\nB) Wrong: Kinesin transports cargo.\nC) Correct: Ciliary beating needs axonemal dynein.\nD) Wrong: Tropomyosin regulates actin.\nE) Wrong: Integrin is an adhesion receptor.\nKey concept: Dynein arms slide microtubule doublets. Defects cause recurrent infection. Memory trick: Kartagener: situs inversus, sinusitis, bronchiectasis.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -808,7 +808,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Store glycogen"
     ],
     "answer": 0,
-    "explanation": "The glycocalyx carries a net negative charge that repels negatively charged objects (like proteins) and mediates immune recognition and cell adhesion.",
+    "explanation": "A) Correct: The glycocalyx is negatively charged and recognizes.\nB) Wrong: ATP is made in mitochondria and cytosol.\nC) Wrong: ER Ca2+ is pumped by SERCA.\nD) Wrong: mRNA is made in the nucleus.\nE) Wrong: Glycogen is stored in cytoplasm.\nKey concept: Its carbohydrate coat repels anions and takes part in adhesion, receptors and immunity. Memory trick: Glomerular charge barrier relies on similar anions.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -822,7 +822,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Adherens junction"
     ],
     "answer": 2,
-    "explanation": "Gap junctions formed by connexin proteins allow rapid spread of action potentials so the heart contracts as a functional syncytium.",
+    "explanation": "A) Wrong: Tight junctions seal.\nB) Wrong: Desmosomes give strength.\nC) Correct: Gap junctions couple cells.\nD) Wrong: Hemidesmosomes attach to matrix.\nE) Wrong: Adherens junctions link actin.\nKey concept: Connexons form pores between cytoplasms. Cardiac action potentials spread through them. Memory trick: Intercalated disc: gap junctions, desmosomes, fascia adherens.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -836,7 +836,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Focal adhesion"
     ],
     "answer": 1,
-    "explanation": "Tight junctions seal the apical borders between epithelial cells, maintaining membrane polarity and preventing paracellular diffusion.",
+    "explanation": "A) Wrong: Gap junctions allow passage between cells.\nB) Correct: Tight junctions seal the paracellular path.\nC) Wrong: Desmosomes are mechanical.\nD) Wrong: Hemidesmosomes bind matrix.\nE) Wrong: Focal adhesions bind matrix through actin.\nKey concept: Claudins and occludin join neighbouring membranes. They also separate apical and basolateral domains. Memory trick: Leakiness varies between epithelia.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -850,7 +850,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Simple diffusion"
     ],
     "answer": 1,
-    "explanation": "NCX moves 3 Na+ INTO the cell down its gradient to drive 1 Ca2+ OUT against its gradient (antiport/counter-transport).",
+    "explanation": "A) Wrong: It uses no ATP directly.\nB) Correct: NCX is an antiporter.\nC) Wrong: Symport moves solutes together.\nD) Wrong: It is not merely facilitated diffusion.\nE) Wrong: Ions cannot simply diffuse across.\nKey concept: Three Na+ enter as one Ca2+ leaves. The Na+ gradient powers it. Memory trick: Basis of digoxin's inotropy.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -864,7 +864,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Endocytosis"
     ],
     "answer": 1,
-    "explanation": "SGLT2 couples downhill Na+ entry to uphill glucose uptake (symport).",
+    "explanation": "A) Wrong: SGLT2 does not hydrolyse ATP.\nB) Correct: SGLT2 uses the Na+ gradient.\nC) Wrong: Uphill movement cannot be simple diffusion.\nD) Wrong: Osmotic drag is not the mechanism.\nE) Wrong: Endocytosis is not used.\nKey concept: Na+ moves downhill and carries glucose uphill. The basolateral pump maintains the gradient. Memory trick: SGLT2 inhibitors treat diabetes and heart failure.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -878,7 +878,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Increased Na+-K+ ATPase activity"
     ],
     "answer": 1,
-    "explanation": "Blocking ATP-sensitive K+ channels prevents K+ efflux, depolarizing the β-cell membrane, opening voltage-gated Ca2+ channels, and triggering insulin exocytosis.",
+    "explanation": "A) Wrong: Closing K+ channels does not hyperpolarize.\nB) Correct: Sulfonylureas close K+ channels and release insulin.\nC) Wrong: Lysis does not occur.\nD) Wrong: ATP fall is not the effect.\nE) Wrong: Pump activity does not drive this.\nKey concept: Their target is the ATP-sensitive K+ channel, not a voltage-gated one as the stem says. Closure depolarizes, opens Ca2+ channels and releases insulin. Memory trick: Main adverse effect: hypoglycaemia.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -892,7 +892,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Water cannot cross membranes without ATP"
     ],
     "answer": 1,
-    "explanation": "Water crosses membranes rapidly via simple diffusion and aquaporin channels, whereas Na+ is effectively impermeable except through gated channels.",
+    "explanation": "A) Wrong: Water is not slower.\nB) Correct: Water crosses far faster than Na+.\nC) Wrong: Rates are not equal.\nD) Wrong: Na+ barely crosses pure lipid.\nE) Wrong: Water needs no ATP.\nKey concept: It is small and uses aquaporins. Na+ needs channels or transporters. Memory trick: ADH inserts aquaporin-2.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -906,7 +906,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Channels use ATP to kick Na+ out"
     ],
     "answer": 0,
-    "explanation": "The selectivity filter carbonyl oxygens precisely mimic the hydration shell of K+, making dehydration energetically favorable for K+ but not for smaller Na+ ions.",
+    "explanation": "A) Correct: K+ filter carbonyl oxygens replace K+ water shell.\nB) Wrong: Charge would not separate two cations this way.\nC) Wrong: Hydrated Na+ is larger, but the option states the reverse.\nD) Wrong: K+ does not bind covalently.\nE) Wrong: Channels use no ATP.\nKey concept: Dehydrated K+ fits them precisely. Smaller Na+ cannot be stabilized well, although the stem loosely calls this a residue. Memory trick: Selectivity filter motif: TVGYG.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -920,7 +920,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "No change in O2 consumption"
     ],
     "answer": 1,
-    "explanation": "Uncouplers (like thermogenin/UCP-1 or dinitrophenol) collapse the proton gradient across the inner mitochondrial membrane, stopping ATP synthase while releasing energy as heat.",
+    "explanation": "A) Wrong: ATP cannot rise.\nB) Correct: Proton leak uncouples respiration.\nC) Wrong: Heat does not fall.\nD) Wrong: Both do not rise.\nE) Wrong: Oxygen consumption changes.\nKey concept: Protons bypass ATP synthase. Oxygen use rises and energy is released as heat. Memory trick: Brown fat uses thermogenin (UCP1).",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -934,7 +934,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Peroxisomes"
     ],
     "answer": 1,
-    "explanation": "Cytochrome c release triggers apoptosome formation and activates initiator/executioner caspases for controlled cell dismantling without inflammation.",
+    "explanation": "A) Wrong: The Na+ pump is not activated.\nB) Correct: Cytochrome c triggers caspases.\nC) Wrong: Aquaporins are water channels.\nD) Wrong: MLCK is for contraction.\nE) Wrong: Peroxisomes are organelles.\nKey concept: It binds Apaf-1 to form the apoptosome, activating caspase-9. Effector caspases follow. Memory trick: Bcl-2 opposes this release.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -948,7 +948,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Facilitated diffusion"
     ],
     "answer": 1,
-    "explanation": "Dynamin wraps around the neck of the invaginated coated pit and uses GTP hydrolysis to sever the vesicle.",
+    "explanation": "A) Wrong: Diffusion forms no vesicle.\nB) Correct: Dynamin cuts the vesicle neck.\nC) Wrong: Osmosis forms none.\nD) Wrong: Active transport uses carriers.\nE) Wrong: Facilitated diffusion uses proteins, not vesicles.\nKey concept: It assembles around the neck of a coated pit and uses GTP to separate it. Memory trick: Clathrin shapes; dynamin snips.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -962,7 +962,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Lysosome"
     ],
     "answer": 1,
-    "explanation": "All enzymes of the Krebs cycle (except succinate dehydrogenase, bound to the inner membrane) reside in the mitochondrial matrix.",
+    "explanation": "A) Wrong: The cytosol hosts glycolysis.\nB) Correct: The Krebs cycle is in the mitochondrial matrix.\nC) Wrong: The intermembrane space collects H+.\nD) Wrong: Smooth ER makes lipids.\nE) Wrong: Lysosomes digest.\nKey concept: Acetyl-CoA is oxidized there to produce NADH and FADH2. Memory trick: Succinate dehydrogenase sits in the inner membrane.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -976,7 +976,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "SGLT1"
     ],
     "answer": 3,
-    "explanation": "Insulin stimulates translocation of intracellular vesicles containing GLUT4 transporters to the plasma membrane in muscle and fat cells.",
+    "explanation": "A) Wrong: GLUT1 gives basal uptake.\nB) Wrong: GLUT2 is in liver and beta cells.\nC) Wrong: GLUT3 is neuronal.\nD) Correct: GLUT4 is insulin dependent.\nE) Wrong: SGLT1 is intestinal.\nKey concept: Insulin moves stored GLUT4 to the membrane in muscle and fat. Memory trick: Exercise recruits GLUT4 without insulin.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -990,7 +990,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cardiac myocytes during insulin surge"
     ],
     "answer": 0,
-    "explanation": "Neurons and erythrocytes rely on insulin-independent transporters (GLUT3 and GLUT1, respectively).",
+    "explanation": "A) Correct: Neurons and red cells do not need GLUT4.\nB) Wrong: Resting muscle relies largely on GLUT4.\nC) Wrong: White fat does too.\nD) Wrong: Brown fat also uses GLUT4.\nE) Wrong: Insulin surge recruits cardiac GLUT4.\nKey concept: They use GLUT1 and GLUT3 for insulin-independent uptake. The stem is poorly worded. Memory trick: Red cells cannot use ketones.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1004,7 +1004,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cl− influx"
     ],
     "answer": 2,
-    "explanation": "Gq activates phospholipase C, cleaving PIP2 into IP3 (releases ER Ca2+) and DAG (activates PKC).",
+    "explanation": "A) Wrong: cAMP is altered by Gs and Gi.\nB) Wrong: cGMP follows guanylyl cyclase.\nC) Correct: Gq raises IP3 and DAG.\nD) Wrong: K+ efflux is not the second messenger here.\nE) Wrong: Cl- influx is not either.\nKey concept: Phospholipase C splits PIP2. IP3 releases Ca2+ and DAG activates PKC. Memory trick: Gs: cAMP up; Gi: cAMP down.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1018,7 +1018,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Pinocytosis uses no actin"
     ],
     "answer": 1,
-    "explanation": "Pinocytosis (\"cell drinking\") internalizes extracellular fluid; phagocytosis (\"cell eating\") internalizes large particulate matter and is restricted mainly to macrophages and neutrophils.",
+    "explanation": "A) Wrong: It reverses the roles.\nB) Correct: Pinocytosis drinks; phagocytosis eats.\nC) Wrong: Pinocytosis needs energy.\nD) Wrong: Only some cells phagocytose.\nE) Wrong: Actin is involved in vesicle formation.\nKey concept: Pinocytosis takes small droplets in most cells. Phagocytosis takes large particles, mainly in specialized cells. Memory trick: Neutrophils and macrophages are professional phagocytes.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1032,7 +1032,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "By increasing membrane stiffness"
     ],
     "answer": 1,
-    "explanation": "Because impermeable intracellular proteins attract positive ions, the Na+-K+ pump expels 3 Na+ for every 2 K+ imported, preventing net solute gain and osmotic swelling/lysis.",
+    "explanation": "A) Wrong: It does not pump water.\nB) Correct: The Na+ pump prevents swelling.\nC) Wrong: It does not block aquaporins.\nD) Wrong: It does not degrade proteins.\nE) Wrong: It does not stiffen membranes.\nKey concept: Trapped proteins draw in water. Pumping out Na+ offsets this osmotic pull. Memory trick: Ischaemia causes cell swelling through pump failure.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1046,7 +1046,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Glucose"
     ],
     "answer": 1,
-    "explanation": "Primary active transport directly hydrolyzes ATP to ADP + Pi.",
+    "explanation": "A) Wrong: GTP mainly serves signalling and protein synthesis.\nB) Correct: ATP powers primary pumps.\nC) Wrong: cAMP is a messenger.\nD) Wrong: NADH supplies electrons.\nE) Wrong: Glucose is fuel, not direct currency.\nKey concept: Hydrolysis changes pump shape and moves ions uphill. Memory trick: Neurons spend much ATP on the Na+ pump.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1060,7 +1060,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Eliminates integral proteins"
     ],
     "answer": 1,
-    "explanation": "Kinks in unsaturated fatty acid tails prevent tight packing, increasing membrane fluidity.",
+    "explanation": "A) Wrong: Fluidity rises, not falls.\nB) Correct: Unsaturation increases fluidity.\nC) Wrong: Diffusion continues.\nD) Wrong: The bilayer remains.\nE) Wrong: Proteins remain.\nKey concept: Cis double bonds kink tails and prevent tight packing. Memory trick: Saturated fats stiffen membranes.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1074,7 +1074,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Mitochondria"
     ],
     "answer": 1,
-    "explanation": "Ribosomes bound to the rough ER translate proteins destined for secretion, lysosomes, or membrane insertion.",
+    "explanation": "A) Wrong: Free ribosomes make mainly cytosolic proteins.\nB) Correct: Rough ER makes secretory and membrane proteins.\nC) Wrong: Smooth ER makes lipids.\nD) Wrong: Peroxisomes oxidize.\nE) Wrong: Mitochondria make ATP.\nKey concept: Ribosomes on it feed new chains into the ER. Golgi processing follows. Memory trick: Plasma cells have abundant rough ER.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1088,7 +1088,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Nuclear pores"
     ],
     "answer": 0,
-    "explanation": "Colchicine binds tubulin and inhibits microtubule assembly, impairing neutrophil migration and phagocytosis of urate crystals.",
+    "explanation": "A) Correct: Colchicine blocks microtubules.\nB) Wrong: The Na+ pump is not the target.\nC) Wrong: Muscle actin is not the target.\nD) Wrong: Tight junctions are unaffected.\nE) Wrong: Nuclear pores are unaffected.\nKey concept: It binds tubulin, so neutrophil migration and phagocytosis fall. Memory trick: Diarrhoea is the common early toxicity.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1102,7 +1102,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Hydrolyzes acetylcholine"
     ],
     "answer": 1,
-    "explanation": "SERCA uses ATP to sequester cytosolic Ca2+ back into the sarcoplasmic reticulum against its concentration gradient.",
+    "explanation": "A) Wrong: Ryanodine receptors release Ca2+.\nB) Correct: SERCA refills the SR.\nC) Wrong: The Na+ pump moves Na+.\nD) Wrong: SERCA does not fire action potentials.\nE) Wrong: AChE hydrolyses ACh.\nKey concept: It uses ATP to pump Ca2+ into the lumen, producing relaxation. Memory trick: Phospholamban regulates cardiac SERCA.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1116,7 +1116,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "12,000 mmHg"
     ],
     "answer": 3,
-    "explanation": "Total plasma osmotic pressure (all solutes) is ~5,400 mmHg (~19.3 mmHg per mOsm/L × 282 mOsm/L). By contrast, colloid osmotic (oncotic) pressure from proteins alone is ~28 mmHg.",
+    "explanation": "A) Wrong: 25 mmHg is near oncotic pressure.\nB) Wrong: 120 is far too low.\nC) Wrong: 500 is too low.\nD) Correct: Total plasma osmotic pressure is about 5,400 mmHg.\nE) Wrong: 12,000 is too high.\nKey concept: Each mOsm/L exerts about 19.3 mmHg. Near 282 mOsm/L gives about 5,400 mmHg. Memory trick: Oncotic pressure is under 1% of the total.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1130,7 +1130,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It is hydrophilic on the inside"
     ],
     "answer": 1,
-    "explanation": "The hydrophobic core prevents free ion flow, allowing the membrane to act as a biological capacitor storing separated electrical charges.",
+    "explanation": "A) Wrong: It conducts poorly.\nB) Correct: The lipid bilayer is an insulator.\nC) Wrong: It does not freely pass K+.\nD) Wrong: It does not make ATP.\nE) Wrong: Its core is hydrophobic.\nKey concept: It separates charge and acts as a capacitor. Ions cross through proteins. Memory trick: Capacitance is about 1 microfarad per cm2.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1144,7 +1144,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Kinesin"
     ],
     "answer": 1,
-    "explanation": "Hemidesmosomes use integrins to attach basal epithelial cells to the underlying basement membrane.",
+    "explanation": "A) Wrong: Connexin forms gap junctions.\nB) Correct: Hemidesmosome integrins anchor epithelium.\nC) Wrong: Claudin is in tight junctions.\nD) Wrong: Occludin is too.\nE) Wrong: Kinesin is a motor.\nKey concept: They link keratin filaments to the basement membrane. Failure of this attachment causes blisters. Memory trick: Bullous pemphigoid targets hemidesmosomes.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1158,7 +1158,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Capillary filtration"
     ],
     "answer": 1,
-    "explanation": "Energy stored in the ion gradient (usually Na+) created by a primary pump drives the uphill movement of the second solute.",
+    "explanation": "A) Wrong: The cotransporter does not hydrolyse ATP.\nB) Correct: Secondary transport borrows a gradient.\nC) Wrong: Gravity is irrelevant.\nD) Wrong: Protein synthesis is not the source.\nE) Wrong: Filtration is unrelated.\nKey concept: A primary pump creates the gradient, and cotransporters spend it. Memory trick: Usually the Na+ gradient.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1172,7 +1172,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "4 Na+ out : 1 K+ in"
     ],
     "answer": 1,
-    "explanation": "3 Na+ exported and 2 K+ imported per molecule of ATP.",
+    "explanation": "A) Wrong: 3 K+ in: This reverses the numbers.\nB) Correct: The pump ratio is 3 Na+ out, 2 K+ in.\nC) Wrong: 1 K+ in: 1:1 would be electroneutral.\nD) Wrong: 2 K+ out: The directions are reversed.\nE) Wrong: 1 K+ in: 4:1 is incorrect.\nKey concept: One ATP powers one cycle and produces a net outward charge. Memory trick: Ouabain blocks it.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1186,7 +1186,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Urea binds water"
     ],
     "answer": 1,
-    "explanation": "Negatively charged plasma proteins attract extra diffusible cations (Na+), amplifying their effective osmotic pull via the Donnan effect.",
+    "explanation": "A) Wrong: Glucose binding is not the reason.\nB) Correct: The Donnan effect raises oncotic pressure.\nC) Wrong: Plasma proteins are net negative.\nD) Wrong: Cells do not set this value.\nE) Wrong: Urea is not effective across capillaries.\nKey concept: Anionic proteins hold extra Na+, adding osmotically active particles. Memory trick: Albumin gives most of the oncotic pressure.",
     "difficulty": "Medium",
     "chapter": "Cell Physiology, Membrane Transport & Osmolarity"
   },
@@ -1200,7 +1200,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Stops K+ conductance completely"
     ],
     "answer": 1,
-    "explanation": "Raising extracellular K+ reduces the K+ concentration gradient across the membrane, making EK less negative and depolarizing the RMP.",
+    "explanation": "A) Wrong: It does not hyperpolarize.\nB) Correct: Hyperkalaemia depolarizes.\nC) Wrong: RMP changes.\nD) Wrong: It does not reverse to +60 mV.\nE) Wrong: K+ conductance persists.\nKey concept: A smaller K+ gradient makes EK less negative. Prolonged depolarization inactivates Na+ channels. Memory trick: Peaked T waves; give Ca2+ for cardiac protection.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1214,7 +1214,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "+120 mV"
     ],
     "answer": 3,
-    "explanation": "ENa = −61 × log10(14 / 140) = −61 × (−1) = +61 mV.",
+    "explanation": "A) Wrong: -90 is near EK.\nB) Wrong: -61 has the wrong sign.\nC) Wrong: 0 needs equal concentrations.\nD) Correct: ENa is about +61 mV.\nE) Wrong: +120 needs a hundredfold gradient.\nKey concept: E = 61 log(outside/inside) for a monovalent cation. Log 10 is 1. Memory trick: Ca2+ uses half the factor because of valence 2.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1228,7 +1228,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Fick’s law"
     ],
     "answer": 1,
-    "explanation": "The GHK equation weights each ion’s contribution to RMP by its relative membrane permeability.",
+    "explanation": "A) Wrong: Nernst handles one ion.\nB) Correct: The GHK equation includes permeability.\nC) Wrong: Poiseuille describes flow.\nD) Wrong: Starling describes filtration.\nE) Wrong: Fick describes diffusion.\nKey concept: It weights each ion's gradient by permeability. Memory trick: The most permeant ion dominates Vm.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1242,7 +1242,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "K+ cannot leave the cell"
     ],
     "answer": 1,
-    "explanation": "K+ leak channels dominate resting conductance, pulling the RMP close to EK.",
+    "explanation": "A) Wrong: Na+ is low inside.\nB) Correct: Resting K+ permeability dominates.\nC) Wrong: Cl- pumps do not set RMP.\nD) Wrong: Na+ channels are not destroyed.\nE) Wrong: K+ does leave.\nKey concept: Leak channels make K+ permeability far greater than Na+, so Vm lies near EK. Memory trick: K2P channels provide the leak.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1256,7 +1256,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Ca2+ leaves the cell"
     ],
     "answer": 1,
-    "explanation": "Depolarization to threshold triggers rapid opening of voltage-gated Na+ activation (m) gates, driving Vm toward ENa.",
+    "explanation": "A) Wrong: K+ channels open later.\nB) Correct: Na+ entry makes the upstroke.\nC) Wrong: The pump does not reverse.\nD) Wrong: Cl- efflux is not the event.\nE) Wrong: Ca2+ efflux is not either.\nKey concept: Activation gates open quickly, and more depolarization opens more channels. Memory trick: This is positive feedback.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1270,7 +1270,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myelination breakdown"
     ],
     "answer": 1,
-    "explanation": "No stimulus, regardless of strength, can initiate a new action potential while voltage-gated Na+ channels remain inactivated.",
+    "explanation": "A) Wrong: ATP is not depleted.\nB) Correct: Inactivated Na+ channels cause absolute refractoriness.\nC) Wrong: K+ channels are open, not permanently closed.\nD) Wrong: External Na+ excess is irrelevant.\nE) Wrong: Demyelination is not the cause.\nKey concept: The h gates remain shut until repolarization. Memory trick: Limits firing frequency.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1284,7 +1284,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Temperature drops to 0°C"
     ],
     "answer": 1,
-    "explanation": "Some Na+ channels have recovered from inactivation, but the membrane is hyperpolarized due to lingering K+ efflux, requiring a larger depolarizing stimulus.",
+    "explanation": "A) Wrong: A weaker one fails.\nB) Correct: Relative refractoriness needs a bigger stimulus.\nC) Wrong: Zero Ca2+ is not required.\nD) Wrong: Myelination is irrelevant.\nE) Wrong: Freezing blocks conduction.\nKey concept: Some Na+ channels have recovered while K+ conductance remains high. Memory trick: The second spike may be smaller.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1298,7 +1298,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Enhancing myelination"
     ],
     "answer": 1,
-    "explanation": "Lidocaine crosses the membrane in its uncharged form and blocks the inner vestibule of voltage-gated Na+ channels, preventing action potential propagation.",
+    "explanation": "A) Wrong: It does not work by opening leak channels.\nB) Correct: Lidocaine blocks Na+ channels from inside.\nC) Wrong: It does not target the pump.\nD) Wrong: ACh receptors are not the main target.\nE) Wrong: It does not add myelin.\nKey concept: It crosses uncharged, then binds in charged form. Active channels are blocked preferentially. Memory trick: Use-dependent block.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1312,7 +1312,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It destroys myelin sheaths"
     ],
     "answer": 0,
-    "explanation": "Less extracellular Ca2+ reduces positive surface charge screening on Na+ channels, making them open at less depolarized voltages.",
+    "explanation": "A) Correct: Low Ca2+ lowers Na+ channel threshold.\nB) Wrong: Hyperpolarization would lower excitability.\nC) Wrong: More K+ conductance would too.\nD) Wrong: AChE is not blocked.\nE) Wrong: Myelin is intact.\nKey concept: Ca2+ screens surface charge. Without it channels activate near rest. Memory trick: Alkalosis lowers ionized Ca2+.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1326,7 +1326,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "GABA-A Cl− channel"
     ],
     "answer": 1,
-    "explanation": "TTX blocks the outer pore of voltage-gated Na+ channels, eliminating the action potential upstroke.",
+    "explanation": "A) Wrong: TEA blocks K+ channels.\nB) Correct: TTX blocks voltage-gated Na+ channels.\nC) Wrong: Ca2+ channels are not the target.\nD) Wrong: Nicotinic receptors are blocked by curare.\nE) Wrong: GABA-A is not the target.\nKey concept: It plugs the outer pore, preventing action potentials and causing paralysis. Memory trick: Saxitoxin acts similarly.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1340,7 +1340,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Stops Na+ influx"
     ],
     "answer": 1,
-    "explanation": "Delayed rectifier K+ channels drive repolarization and undershoot; blocking them prolongs the action potential.",
+    "explanation": "A) Wrong: The upstroke persists.\nB) Correct: K+ blockade prolongs the spike.\nC) Wrong: RMP does not move to -120 mV.\nD) Wrong: Velocity does not rise.\nE) Wrong: Na+ influx continues.\nKey concept: Na+ entry is unaffected but repolarization relies on slower routes. The afterhyperpolarization disappears. Memory trick: 4-aminopyridine is used to aid walking in MS.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1354,7 +1354,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Nodes of Ranvier disappear"
     ],
     "answer": 1,
-    "explanation": "Loss of myelin reduces insulation (resistance) and increases capacitance, causing local currents to dissipate before reaching the next node.",
+    "explanation": "A) Wrong: Capacitance increases rather than decreases.\nB) Correct: Demyelination lets current leak.\nC) Wrong: The pump does not stop generally.\nD) Wrong: Spikes are not hyperpolarized.\nE) Wrong: Nodes are not the primary loss.\nKey concept: Internodal resistance falls and capacitance rises, so current may not bring the next node to threshold. Memory trick: Heat worsens symptoms (Uhthoff).",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1368,7 +1368,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Post-ganglionic sympathetic fibers"
     ],
     "answer": 2,
-    "explanation": "Conduction velocity increases with both axon diameter (lower internal resistance) and myelination (saltatory conduction).",
+    "explanation": "A) Wrong: C fibres are slowest.\nB) Wrong: A-delta are smaller.\nC) Correct: A-alpha fibres are fastest.\nD) Wrong: B fibres are slower.\nE) Wrong: Postganglionic sympathetics are C fibres.\nKey concept: Large diameter lowers internal resistance and myelin allows saltation. Memory trick: A-alpha: up to about 120 m/s.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1382,7 +1382,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ATP is present only at the terminal"
     ],
     "answer": 1,
-    "explanation": "The refractory zone prevents retrograde re-excitation.",
+    "explanation": "A) Wrong: Na+ channels lie along the axon.\nB) Correct: Refractoriness keeps conduction one way.\nC) Wrong: Myelin has no chemical direction.\nD) Wrong: K+ flow is not one-sided.\nE) Wrong: ATP is throughout.\nKey concept: The just-fired segment cannot immediately fire again. Memory trick: Stimulated mid-axon, spikes travel both ways.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1396,7 +1396,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It requires myelination"
     ],
     "answer": 1,
-    "explanation": "Graded potentials are proportional to stimulus strength, can summate, and decay over short distances.",
+    "explanation": "A) Wrong: All-or-none is for action potentials.\nB) Correct: Graded potentials decay with distance.\nC) Wrong: They have no absolute refractory period.\nD) Wrong: They need not reach +35 mV.\nE) Wrong: Myelin is not required.\nKey concept: They vary with stimulus size, can summate and spread passively. Memory trick: EPSPs and EPPs are examples.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1410,7 +1410,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Subthreshold depolarization"
     ],
     "answer": 1,
-    "explanation": "Overshoot refers to the reversal of polarity above 0 mV during the peak of Na+ influx.",
+    "explanation": "A) Wrong: Below resting is the undershoot.\nB) Correct: Overshoot is the part above 0 mV.\nC) Wrong: Rest is negative.\nD) Wrong: Threshold is negative.\nE) Wrong: Subthreshold changes do not cross zero.\nKey concept: Na+ influx briefly makes the inside positive. Memory trick: The peak approaches ENa.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1424,7 +1424,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "RMP collapses to 0 mV"
     ],
     "answer": 0,
-    "explanation": "Slow closure of voltage-gated K+ channels temporarily keeps K+ permeability above resting levels, driving Vm closer to EK.",
+    "explanation": "A) Correct: The undershoot reflects open K+ channels.\nB) Wrong: Cl- pumps do not reverse.\nC) Wrong: Na+ channels are inactivated.\nD) Wrong: Ca2+ opening is not the cause.\nE) Wrong: RMP does not collapse.\nKey concept: K+ channels close slowly, so Vm moves toward EK. The stem asks role but the option gives the cause. Memory trick: It helps Na+ channels recover.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1438,7 +1438,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "90%"
     ],
     "answer": 0,
-    "explanation": "Only a minuscule number of ions cross the membrane per action potential, so thousands of action potentials can fire before Na+-K+ ATPase is needed to restore bulk gradients.",
+    "explanation": "A) Correct: One spike barely changes ion concentration.\nB) Wrong: 10% is far too large.\nC) Wrong: 25% is too large.\nD) Wrong: 50% is too large.\nE) Wrong: 90% is impossible for one spike.\nKey concept: Only a tiny amount of charge must cross the membrane. Memory trick: Thin axons change proportionally more than large ones.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1452,7 +1452,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Ependymal cell"
     ],
     "answer": 1,
-    "explanation": "Schwann cells myelinate single PNS axons; oligodendrocytes myelinate multiple CNS axons.",
+    "explanation": "A) Wrong: Oligodendrocytes myelinate the CNS.\nB) Correct: Schwann cells myelinate the PNS.\nC) Wrong: Astrocytes support and buffer K+.\nD) Wrong: Microglia are immune cells.\nE) Wrong: Ependyma lines ventricles.\nKey concept: Each forms one internode on one axon. Memory trick: Guillain-Barré attacks PNS myelin.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1466,7 +1466,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Schwann cell nucleus"
     ],
     "answer": 1,
-    "explanation": "Action potentials \"jump\" from node to node, increasing conduction speed and conserving metabolic energy.",
+    "explanation": "A) Wrong: Internodes have few channels.\nB) Correct: Na+ channels cluster at nodes.\nC) Wrong: The soma is not the site.\nD) Wrong: Mitochondria lack them.\nE) Wrong: The Schwann nucleus is irrelevant.\nKey concept: Current jumps between nodes, raising speed and saving energy. Memory trick: Nodes repeat about every 1-3 mm.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1480,7 +1480,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Action potentials stop halfway down the axon"
     ],
     "answer": 1,
-    "explanation": "Stimulus intensity is coded by firing FREQUENCY, not by action potential amplitude.",
+    "explanation": "A) Wrong: Larger stimuli do not make taller spikes.\nB) Correct: Threshold produces a full spike.\nC) Wrong: Subthreshold stimuli give graded responses.\nD) Wrong: It applies to unmyelinated fibres too.\nE) Wrong: Propagation normally completes.\nKey concept: Above threshold, size does not depend on stimulus strength. The option is cut off in your file after \"regardless of\". Memory trick: Intensity is coded by frequency.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1494,7 +1494,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It destroys myelin"
     ],
     "answer": 1,
-    "explanation": "Slow depolarization permits inactivation of Na+ channels before enough open simultaneously to hit threshold.",
+    "explanation": "A) Wrong: Threshold does not fall to -90 mV.\nB) Correct: Slow depolarization causes accommodation.\nC) Wrong: Velocity does not rise.\nD) Wrong: Spike height does not double.\nE) Wrong: Myelin is unaffected.\nKey concept: Na+ channels inactivate and K+ channels open before enough channels activate. Memory trick: Rate of rise matters as well as size.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1508,7 +1508,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "HCO3−"
     ],
     "answer": 1,
-    "explanation": "EK is approximately −94 mV.",
+    "explanation": "A) Wrong: ENa is positive.\nB) Correct: EK is nearest the muscle RMP.\nC) Wrong: ECa is strongly positive.\nD) Wrong: EMg is not near -90 mV.\nE) Wrong: EHCO3 is much less negative.\nKey concept: High resting K+ permeability pulls Vm toward about -95 mV. Memory trick: In muscle ECl is also close to RMP.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1522,7 +1522,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Infinite"
     ],
     "answer": 2,
-    "explanation": "At the equilibrium potential (Vm = Eion), the electrical and chemical forces exactly balance, so net flux is zero.",
+    "explanation": "A) Wrong: Inward flow needs Vm below ENa.\nB) Wrong: Outward needs Vm above it.\nC) Correct: At ENa there is no net Na+ force.\nD) Wrong: Cl- does not set Na+ force.\nE) Wrong: It is not infinite.\nKey concept: Electrical and concentration forces balance. Memory trick: Driving force = Vm - E ion.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1536,7 +1536,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "C"
     ],
     "answer": 2,
-    "explanation": "Thinly myelinated Aδ fibers conduct fast sharp pain; unmyelinated C fibers carry slow, dull, aching pain.",
+    "explanation": "A) Wrong: A-alpha serves motor and proprioception.\nB) Wrong: A-beta serves touch.\nC) Correct: A-delta carries first pain.\nD) Wrong: B fibres are preganglionic.\nE) Wrong: C fibres carry slow burning pain.\nKey concept: Thin myelinated fibres give fast, sharp, localized pain. Memory trick: Pressure blocks A fibres first.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1550,7 +1550,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Requiring ATP transport"
     ],
     "answer": 1,
-    "explanation": "Local anesthetics cross the membrane uncharged, then become protonated inside the axoplasm to block the channel from within. (In acidic infected tissue, more drug is ionized outside, reducing efficacy.)",
+    "explanation": "A) Wrong: Charged forms cross poorly.\nB) Correct: Uncharged anaesthetic crosses membranes.\nC) Wrong: High weight hinders.\nD) Wrong: Albumin binding lowers free drug.\nE) Wrong: No ATP transport is needed.\nKey concept: Lipid solubility permits entry; the charged form then binds the channel. Memory trick: Acidic infected tissue weakens the block.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1564,7 +1564,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Temperature drops"
     ],
     "answer": 0,
-    "explanation": "λ = √(Rm / Ri). Myelination increases Rm; larger diameter decreases Ri.",
+    "explanation": "A) Correct: High Rm and low Ri lengthen lambda.\nB) Wrong: The reverse shortens it.\nC) Wrong: Smaller diameter raises Ri.\nD) Wrong: Demyelination lowers Rm.\nE) Wrong: Cooling does not lengthen it in this way.\nKey concept: Lambda is proportional to the square root of Rm/Ri. Current spreads farther. Memory trick: Longer lambda aids spatial summation.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1578,7 +1578,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Soma center"
     ],
     "answer": 1,
-    "explanation": "The axon initial segment has the highest density of voltage-gated Na+ channels.",
+    "explanation": "A) Wrong: Dendritic spines mainly receive input.\nB) Correct: The initial segment fires first.\nC) Wrong: The nucleus does not fire.\nD) Wrong: Myelin is insulation.\nE) Wrong: Soma has a higher threshold.\nKey concept: Its high Na+ channel density gives the lowest threshold. Memory trick: The axon integrates EPSPs and IPSPs there.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1592,7 +1592,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "+15 mV"
     ],
     "answer": 2,
-    "explanation": "Diffusion potentials (mainly K+ and slight Na+ leak) account for −86 mV; the Na+-K+ pump directly adds −4 mV (total −90 mV).",
+    "explanation": "A) Wrong: -90 is the whole potential.\nB) Wrong: -60 is too large.\nC) Correct: The pump adds about -4 mV directly.\nD) Wrong: 0 ignores electrogenicity.\nE) Wrong: +15 has the wrong sign.\nKey concept: Its unequal ion movement is small; diffusion potentials provide most of RMP. Memory trick: The pump's main role is keeping gradients.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1606,7 +1606,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Complete Na+ loss"
     ],
     "answer": 0,
-    "explanation": "Lower extracellular K+ steepens the outward K+ gradient, making EK more negative and hyperpolarizing the membrane.",
+    "explanation": "A) Correct: Hypokalaemia hyperpolarizes muscle.\nB) Wrong: It does not depolarize to zero in this model.\nC) Wrong: Spontaneous firing is not expected in skeletal muscle.\nD) Wrong: RMP changes.\nE) Wrong: Na+ is not completely lost.\nKey concept: A larger K+ gradient makes EK more negative, farther from threshold. Memory trick: ECG: U waves and flat T.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1620,7 +1620,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Albumin"
     ],
     "answer": 1,
-    "explanation": "Resting K+ permeability is set as the reference (1.0), compared to ~0.01–0.05 for Na+.",
+    "explanation": "A) Wrong: Na+ is far lower at rest.\nB) Correct: K+ permeability is the reference value 1.0.\nC) Wrong: Ca2+ is very low.\nD) Wrong: Mg2+ is very low.\nE) Wrong: Albumin does not permeate.\nKey concept: Resting permeabilities are expressed relative to K+. Memory trick: Permeability ratios change during the spike.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1634,7 +1634,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Synaptic fatigue"
     ],
     "answer": 1,
-    "explanation": "A stronger current reaches threshold faster during the relative refractory period, raising firing frequency.",
+    "explanation": "A) Wrong: Saltation concerns speed.\nB) Correct: Intensity is coded by frequency.\nC) Wrong: Accommodation reduces firing.\nD) Wrong: The all-or-none law still holds.\nE) Wrong: Synaptic fatigue lowers output.\nKey concept: Stronger input reaches threshold again earlier, during relative refractoriness. Memory trick: Recruitment also codes intensity.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1648,7 +1648,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Complete channel closure"
     ],
     "answer": 0,
-    "explanation": "The prolonged plateau (~250 ms) creates a long absolute refractory period, preventing tetanic contraction of the heart.",
+    "explanation": "A) Correct: The plateau balances Ca2+ in and K+ out.\nB) Wrong: Na+ influx causes phase 0.\nC) Wrong: Cl- is not the main current.\nD) Wrong: The pump does not reverse.\nE) Wrong: Channels are not all closed.\nKey concept: L-type Ca2+ entry offsets repolarizing K+ current, prolonging the refractory period. Memory trick: Prevents cardiac tetany.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1662,7 +1662,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Time of the refractory period"
     ],
     "answer": 1,
-    "explanation": "Chronaxie is a standard measure of excitability; shorter chronaxie indicates higher excitability.",
+    "explanation": "A) Wrong: Minimum current describes rheobase.\nB) Correct: Chronaxie is duration at twice rheobase.\nC) Wrong: RMP is a voltage.\nD) Wrong: Overshoot is a voltage.\nE) Wrong: Refractory time is different.\nKey concept: It measures excitability; more excitable tissues have shorter values. Memory trick: Nerve has a shorter chronaxie than muscle.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1676,7 +1676,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Repolarization slope"
     ],
     "answer": 0,
-    "explanation": "Below rheobase, no action potential occurs even with infinitely long stimulation.",
+    "explanation": "A) Correct: Rheobase is the minimum effective current.\nB) Wrong: Twice rheobase is used for chronaxie.\nC) Wrong: Spike duration is separate.\nD) Wrong: Velocity is separate.\nE) Wrong: Repolarization slope is separate.\nKey concept: With a very long stimulus, this is the weakest current that excites. Memory trick: Below rheobase, no duration excites.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1690,7 +1690,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Only in myelinated fibers"
     ],
     "answer": 2,
-    "explanation": "Because neither side is refractory at the start, depolarization spreads in both directions.",
+    "explanation": "A) Wrong: Terminal-only is incomplete.\nB) Wrong: Cell-body-only is incomplete.\nC) Correct: Mid-axon stimulation spreads both ways.\nD) Wrong: The axon is excitable, so conduction occurs.\nE) Wrong: Unmyelinated axons do this too.\nKey concept: Neither side has been refractory yet, so local currents excite both neighbouring segments. Memory trick: Antidromic impulses stop at synapses going backwards.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1704,7 +1704,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Becomes negative"
     ],
     "answer": 0,
-    "explanation": "Higher membrane resistance increases τ, allowing graded potentials to summate more easily over time (temporal summation).",
+    "explanation": "A) Correct: Higher Rm lengthens the time constant.\nB) Wrong: It cannot decrease.\nC) Wrong: It is not zero.\nD) Wrong: It does change.\nE) Wrong: It cannot be negative.\nKey concept: Tau is Rm x Cm. The membrane charges and discharges more slowly. Memory trick: A longer tau favours temporal summation.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1718,7 +1718,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Aquaporin"
     ],
     "answer": 0,
-    "explanation": "K+ efflux returns the membrane potential toward baseline.",
+    "explanation": "A) Correct: Voltage-gated K+ channels repolarize muscle.\nB) Wrong: Na+ channels depolarize.\nC) Wrong: Nicotinic receptors produce the EPP.\nD) Wrong: RyR releases SR Ca2+.\nE) Wrong: Aquaporins carry water.\nKey concept: They open with a delay as Na+ channels inactivate, letting K+ leave. Memory trick: Myotonia can follow Cl- channel defects, which also affect muscle repolarization.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1732,7 +1732,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It stops action potentials"
     ],
     "answer": 1,
-    "explanation": "Far fewer Na+ and K+ ions cross the membrane per meter of conduction in myelinated fibers.",
+    "explanation": "A) Wrong: Myelin does not store ATP.\nB) Correct: Myelin saves pump energy.\nC) Wrong: It does not abolish all leak.\nD) Wrong: It does not make glucose.\nE) Wrong: It speeds rather than stops impulses.\nKey concept: Ion exchange is confined to nodes, so less Na+ and K+ must be pumped back. Memory trick: Saltation gives speed and economy.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1746,7 +1746,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Active water pumping"
     ],
     "answer": 0,
-    "explanation": "Both bulk ECF and ICF are electrically neutral; only an infinitesimally thin layer of excess charge lines the membrane capacitor.",
+    "explanation": "A) Correct: Bulk fluid is electroneutral.\nB) Wrong: Na+ and K+ are not equal inside.\nC) Wrong: Cl- is present outside.\nD) Wrong: Cell proteins are largely anionic.\nE) Wrong: Water pumping does not occur.\nKey concept: Only a very thin layer of separated charge at the membrane creates the potential. Memory trick: Few ions make a large voltage.",
     "difficulty": "Medium",
     "chapter": "Resting Membrane Potential & Action Potentials"
   },
@@ -1760,7 +1760,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Mutation in ryanodine receptors"
     ],
     "answer": 1,
-    "explanation": "Myasthenia gravis involves autoantibodies targeting postsynaptic nicotinic ACh receptors (NM) at the motor end plate, reducing the safety factor for neuromuscular transmission.",
+    "explanation": "A) Wrong: Presynaptic Ca2+ antibodies give Lambert-Eaton.\nB) Correct: Fatigable weakness improving with edrophonium is myasthenia.\nC) Wrong: Demyelination is not the defect.\nD) Wrong: Dystrophin loss is a myopathy of boys.\nE) Wrong: RyR mutations give malignant hyperthermia.\nKey concept: Antibodies reduce nicotinic receptors at the end plate. AChE inhibition raises ACh. Memory trick: Ice pack test helps with ptosis.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1774,7 +1774,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Malignant hyperthermia — RyR1 defect"
     ],
     "answer": 1,
-    "explanation": "Lambert-Eaton syndrome (often associated with small cell lung cancer) causes antibodies against presynaptic Ca2+ channels. Repeated stimulation accumulates presynaptic Ca2+, temporarily improving ACh release and strength.",
+    "explanation": "A) Wrong: Myasthenia worsens with use.\nB) Correct: Improvement with exercise suggests Lambert-Eaton.\nC) Wrong: Botulism is an acute descending paralysis.\nD) Wrong: Duchenne presents in childhood.\nE) Wrong: Malignant hyperthermia follows anaesthetics.\nKey concept: Antibodies reduce presynaptic Ca2+ entry. Repetition builds up terminal Ca2+. Memory trick: Search for small cell lung cancer.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1788,7 +1788,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Destroying sarcoplasmic reticulum"
     ],
     "answer": 1,
-    "explanation": "Botulinum toxin prevents fusion of ACh-containing vesicles with the presynaptic membrane.",
+    "explanation": "A) Wrong: Receptor blockade is curare's action.\nB) Correct: Botulinum toxin cleaves SNAREs.\nC) Wrong: AChE inhibition causes excess ACh.\nD) Wrong: It does not open Na+ channels.\nE) Wrong: It does not destroy SR.\nKey concept: ACh vesicles cannot fuse, producing flaccid paralysis. Memory trick: Also reduces sweating through cholinergic block.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1802,7 +1802,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Contraction occurs"
     ],
     "answer": 0,
-    "explanation": "MEPPs represent random spontaneous exocytosis of individual ACh vesicles and are far below threshold to trigger a muscle action potential.",
+    "explanation": "A) Correct: A MEPP is one quantum.\nB) Wrong: It is subthreshold.\nC) Wrong: It is depolarizing.\nD) Wrong: Not all vesicles empty.\nE) Wrong: No contraction follows.\nKey concept: A single vesicle releases spontaneously and depolarizes slightly. Memory trick: MEPP frequency reflects presynaptic activity.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1816,7 +1816,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "SERCA"
     ],
     "answer": 1,
-    "explanation": "Inhibiting AChE causes excess ACh accumulation at both nicotinic and muscarinic synapses, producing fasciculations, depolarizing block, and parasympathetic overdrive.",
+    "explanation": "A) Wrong: ChAT synthesizes ACh.\nB) Correct: Organophosphates inhibit AChE.\nC) Wrong: MAO degrades monoamines.\nD) Wrong: The Na+ pump is not the target.\nE) Wrong: SERCA is not the target.\nKey concept: They phosphorylate the enzyme, so ACh accumulates. Memory trick: Low red cell cholinesterase supports diagnosis.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1830,7 +1830,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It opens only at +30 mV"
     ],
     "answer": 1,
-    "explanation": "Because driving force on Na+ is much greater than on K+ at −90 mV, net inward Na+ current rapidly depolarizes the end plate.",
+    "explanation": "A) Wrong: It does not pass only Cl-.\nB) Correct: Nicotinic receptors are cation channels.\nC) Wrong: No G protein is used.\nD) Wrong: It does not split ATP.\nE) Wrong: It is not opened by voltage.\nKey concept: Two ACh molecules open a pore for Na+ and K+. Na+ entry dominates. Memory trick: Five subunits, two alpha.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1844,7 +1844,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ACh release"
     ],
     "answer": 1,
-    "explanation": "Unlike cardiac muscle (which requires extracellular Ca2+ influx), skeletal muscle DHP receptors are mechanically coupled to RyR1 channels in the terminal cisternae.",
+    "explanation": "A) Wrong: CICR is mainly cardiac.\nB) Correct: DHPR and RyR1 are mechanically coupled.\nC) Wrong: cAMP is not the link.\nD) Wrong: Gap junctions are not involved.\nE) Wrong: ACh acts at the surface end plate.\nKey concept: T-tubule voltage moves DHPR, which opens RyR1. Memory trick: Works without extracellular Ca2+.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1858,7 +1858,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Titin"
     ],
     "answer": 1,
-    "explanation": "Ca2+ binding to troponin C shifts tropomyosin away from active binding sites on actin filaments.",
+    "explanation": "A) Wrong: Calmodulin serves smooth muscle.\nB) Correct: Troponin C binds Ca2+.\nC) Wrong: Tropomyosin blocks sites.\nD) Wrong: Actin binds myosin.\nE) Wrong: Titin is elastic.\nKey concept: Binding shifts tropomyosin and exposes actin sites. Memory trick: Troponin C has four Ca2+ sites in fast muscle.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1872,7 +1872,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Binds tropomyosin"
     ],
     "answer": 1,
-    "explanation": "Without fresh ATP to detach myosin from actin, the muscle remains rigidly locked in rigor mortis.",
+    "explanation": "A) Wrong: Power stroke follows Pi release.\nB) Correct: ATP detaches the head.\nC) Wrong: Ca2+ release is by RyR.\nD) Wrong: ATP does not make troponin here.\nE) Wrong: It does not target tropomyosin.\nKey concept: Binding lowers actin affinity, ending the rigor state. Memory trick: No ATP gives rigor.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1886,7 +1886,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Activates SERCA"
     ],
     "answer": 1,
-    "explanation": "Malignant hyperthermia is due to hyperactive RyR1 channels flooding the cytosol with Ca2+; dantrolene stops this release.",
+    "explanation": "A) Wrong: Nicotinic block does not stop SR leak.\nB) Correct: Dantrolene blocks RyR1.\nC) Wrong: AChE inhibition is irrelevant.\nD) Wrong: K+ channel opening is not its action.\nE) Wrong: It does not activate SERCA.\nKey concept: It reduces SR Ca2+ release, ending hypermetabolism. Memory trick: Give early and cool the patient.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1900,7 +1900,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Blocking SERCA"
     ],
     "answer": 0,
-    "explanation": "Competitive antagonism can be reversed by increasing synaptic ACh with an AChE inhibitor (e.g., neostigmine).",
+    "explanation": "A) Correct: Curare competitively blocks Nm receptors.\nB) Wrong: Presynaptic Ca2+ block is not the main action.\nC) Wrong: It does not inhibit AChE.\nD) Wrong: T-tubules are unaffected.\nE) Wrong: SERCA is unaffected.\nKey concept: It prevents ACh binding without depolarizing. Memory trick: Reversed by neostigmine.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1914,7 +1914,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Blocks K+ channels"
     ],
     "answer": 1,
-    "explanation": "Unlike ACh, succinylcholine is not rapidly degraded by AChE, keeping the end plate depolarized until Na+ channels inactivate.",
+    "explanation": "A) Wrong: It does not stop ACh release.\nB) Correct: Succinylcholine keeps the end plate depolarized.\nC) Wrong: It does not inhibit RyR1.\nD) Wrong: It does not activate AChE.\nE) Wrong: K+ block is not the mechanism.\nKey concept: Nearby Na+ channels stay inactivated, giving flaccidity. Memory trick: Avoid in burns and denervation.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1928,7 +1928,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ACh is synthesized"
     ],
     "answer": 1,
-    "explanation": "Release of Pi/ADP drives the conformational lever arm swing that pulls actin toward the M-line.",
+    "explanation": "A) Wrong: ATP binding detaches.\nB) Correct: Pi and ADP release accompanies the stroke.\nC) Wrong: Ca2+ pumping relaxes.\nD) Wrong: Covering actin prevents contraction.\nE) Wrong: ACh synthesis is in nerves.\nKey concept: The attached head tilts and pulls actin. Memory trick: Pi release starts the stroke.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1942,7 +1942,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "M-line"
     ],
     "answer": 1,
-    "explanation": "Filaments slide past each other; filament lengths (A-band) stay constant while the I-band and H-zone narrow.",
+    "explanation": "A) Wrong: A-band stays constant.\nB) Correct: I-band and H-zone shorten.\nC) Wrong: Thick filaments do not shorten.\nD) Wrong: Thin filaments do not shorten.\nE) Wrong: The M-line does not shorten.\nKey concept: Filaments slide while keeping their lengths. Memory trick: Mnemonic: HI shrink.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1956,7 +1956,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Actinin"
     ],
     "answer": 1,
-    "explanation": "Titin acts as a molecular spring keeping myosin centered in the sarcomere.",
+    "explanation": "A) Wrong: Dystrophin is subsarcolemmal.\nB) Correct: Titin anchors thick filaments.\nC) Wrong: Nebulin follows thin filaments.\nD) Wrong: Tropomyosin covers actin.\nE) Wrong: Actinin anchors actin at Z-discs.\nKey concept: It extends from Z-disc to M-line and acts as a spring. Memory trick: Titin mutations cause cardiomyopathy.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1970,7 +1970,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Muscle contracts without nerves"
     ],
     "answer": 0,
-    "explanation": "This high margin ensures that every normal nerve action potential reliably triggers a skeletal muscle contraction.",
+    "explanation": "A) Correct: The EPP exceeds threshold several-fold.\nB) Wrong: Impulses normally cross 1:1.\nC) Wrong: ACh is degraded.\nD) Wrong: Ca2+ is essential.\nE) Wrong: Nerve input is required.\nKey concept: Surplus ACh and receptors ensure transmission. Memory trick: Lost in myasthenia.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1984,7 +1984,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Mg2+"
     ],
     "answer": 2,
-    "explanation": "Ca2+ enters through voltage-gated channels, binds synaptotagmin, and triggers vesicle fusion.",
+    "explanation": "A) Wrong: Na+ drives the spike.\nB) Wrong: K+ repolarizes.\nC) Correct: Ca2+ triggers exocytosis.\nD) Wrong: Cl- is not the trigger.\nE) Wrong: Mg2+ opposes release.\nKey concept: Entry through voltage-gated channels activates synaptotagmin. Memory trick: Mg2+ is used clinically with care for this reason.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -1998,7 +1998,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myosin degradation"
     ],
     "answer": 1,
-    "explanation": "Lowering cytosolic Ca2+ causes Ca2+ to dissociate from troponin C, allowing tropomyosin to re-cover actin binding sites.",
+    "explanation": "A) Wrong: Passive efflux is minor.\nB) Correct: SERCA causes relaxation.\nC) Wrong: Actin is not destroyed.\nD) Wrong: ATP depletion causes rigidity.\nE) Wrong: Myosin is not degraded.\nKey concept: Ca2+ returns to the SR, and tropomyosin covers actin. Memory trick: Relaxation costs ATP.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2012,7 +2012,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Actin"
     ],
     "answer": 1,
-    "explanation": "Dystrophin links intracellular actin to the extracellular matrix via the dystroglycan complex, stabilizing the sarcolemma during contraction.",
+    "explanation": "A) Wrong: Titin is not the gene.\nB) Correct: Dystrophin is missing in Duchenne.\nC) Wrong: Troponin I is not.\nD) Wrong: Desmin is not.\nE) Wrong: Actin is not.\nKey concept: Its loss makes the membrane fragile. Memory trick: Becker: reduced or abnormal dystrophin.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2026,7 +2026,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "One actin and two myosin filaments"
     ],
     "answer": 0,
-    "explanation": "Located at the A-I junction, triads rapidly transmit surface depolarization deep into the fiber.",
+    "explanation": "A) Correct: A triad is one T-tubule and two cisternae.\nB) Wrong: The arrangement is reversed.\nC) Wrong: Mitochondria do not form it.\nD) Wrong: Z-discs do not.\nE) Wrong: Filaments do not.\nKey concept: It couples excitation to Ca2+ release at A-I junctions. Memory trick: Cardiac muscle has diads.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2040,7 +2040,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "RyR1 activation"
     ],
     "answer": 0,
-    "explanation": "Choline reuptake is the rate-limiting step in ACh synthesis.",
+    "explanation": "A) Correct: Hemicholinium depletes ACh.\nB) Wrong: Release falls, not rises.\nC) Wrong: Contraction is not permanent.\nD) Wrong: It does not inhibit AChE.\nE) Wrong: It does not activate RyR1.\nKey concept: Without choline uptake, synthesis falls. Memory trick: Effect appears with repeated firing.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2054,7 +2054,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "0 mV"
     ],
     "answer": 2,
-    "explanation": "Similar to large myelinated nerve fibers (−80 to −90 mV).",
+    "explanation": "A) Wrong: -30 is depolarized.\nB) Wrong: -50 is depolarized.\nC) Correct: Muscle RMP is -80 to -90 mV.\nD) Wrong: +20 is spike range.\nE) Wrong: 0 is no potential.\nKey concept: K+ permeability and Cl- conductance stabilize it. Memory trick: High Cl- conductance adds stability.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2068,7 +2068,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Sarcolemma"
     ],
     "answer": 1,
-    "explanation": "Thin filaments attach to α-actinin at the Z-disc.",
+    "explanation": "A) Wrong: The M-line holds myosin.\nB) Correct: Z-discs anchor actin.\nC) Wrong: H-zone is a region.\nD) Wrong: SR lumen stores Ca2+.\nE) Wrong: Sarcolemma is the membrane.\nKey concept: Sarcomeres extend from one Z-disc to the next. Memory trick: Alpha-actinin does the anchoring.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2082,7 +2082,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "0.01 ms"
     ],
     "answer": 0,
-    "explanation": "Skeletal muscle APs are very brief (1–5 ms), allowing rapid tetanus via summation; cardiac APs last ~250 ms.",
+    "explanation": "A) Correct: Muscle spikes last 1-5 ms.\nB) Wrong: 250 ms is cardiac.\nC) Wrong: 1 s is too long.\nD) Wrong: 5 s is too long.\nE) Wrong: 0.01 ms is too short.\nKey concept: There is no plateau. Memory trick: The twitch far outlasts the spike.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2096,7 +2096,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cl− leak channel"
     ],
     "answer": 2,
-    "explanation": "Skeletal muscle can contract briefly in Ca2+-free extracellular fluid because its SR Ca2+ release is mechanically coupled.",
+    "explanation": "A) Wrong: Na+ channels are needed.\nB) Wrong: K+ channels repolarize.\nC) Correct: Skeletal muscle needs no external Ca2+ entry.\nD) Wrong: Nicotinic receptors start excitation.\nE) Wrong: Cl- channels are present.\nKey concept: DHPR acts as a sensor rather than a needed Ca2+ source. Memory trick: The option is a process rather than a channel.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2110,7 +2110,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Stabilize T-tubules"
     ],
     "answer": 0,
-    "explanation": "Calsequestrin increases the Ca2+ storage capacity of the SR up to 40-fold.",
+    "explanation": "A) Correct: Calsequestrin stores SR Ca2+.\nB) Wrong: It does not bind actin.\nC) Wrong: It does not degrade ACh.\nD) Wrong: It pumps nothing.\nE) Wrong: It does not stabilize T-tubules.\nKey concept: It binds Ca2+ in terminal cisternae. Memory trick: High capacity, low affinity.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2124,7 +2124,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "At the nucleus"
     ],
     "answer": 1,
-    "explanation": "Central placement ensures near-simultaneous activation of the entire fiber length.",
+    "explanation": "A) Wrong: Tendons are at the ends.\nB) Correct: The end plate lies near mid-fibre.\nC) Wrong: It is not at Z-discs.\nD) Wrong: It is on the surface.\nE) Wrong: It is not at a nucleus as such.\nKey concept: Spikes then travel to both ends for near-synchronous contraction. Memory trick: Motor points guide nerve blocks and EMG.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2138,7 +2138,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Adenylyl cyclase"
     ],
     "answer": 1,
-    "explanation": "Rapid clearance by AChE prevents continuous re-excitation.",
+    "explanation": "A) Wrong: ChAT makes ACh.\nB) Correct: AChE splits ACh.\nC) Wrong: Phospholipase C makes IP3.\nD) Wrong: ATPase splits ATP.\nE) Wrong: Adenylyl cyclase makes cAMP.\nKey concept: It acts very rapidly in the cleft. Memory trick: One of the fastest enzymes.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2152,7 +2152,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Blocks AChE"
     ],
     "answer": 1,
-    "explanation": "Hypermagnesemia causes muscle weakness/loss of deep tendon reflexes by competing with Ca2+ at presynaptic terminals.",
+    "explanation": "A) Wrong: It does not increase.\nB) Correct: High Mg2+ lowers the EPP.\nC) Wrong: It does change.\nD) Wrong: It does not cause tetanus.\nE) Wrong: It does not block AChE.\nKey concept: It competes with Ca2+ at the terminal, reducing release. Memory trick: Caution in myasthenia.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2166,7 +2166,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Beta-2 adrenergic"
     ],
     "answer": 1,
-    "explanation": "Pentameric NM receptors reside at the skeletal muscle motor end plate.",
+    "explanation": "A) Wrong: M2 is cardiac.\nB) Correct: The NMJ has Nm receptors.\nC) Wrong: Nn is ganglionic.\nD) Wrong: Alpha-1 is vascular.\nE) Wrong: Beta-2 is mainly smooth muscle.\nKey concept: They are ligand-gated cation channels. Memory trick: Curare prefers Nm.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2180,7 +2180,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myosin ATPase"
     ],
     "answer": 0,
-    "explanation": "Choline acetyltransferase combines acetyl-CoA and choline to form ACh.",
+    "explanation": "A) Correct: ChAT synthesizes ACh.\nB) Wrong: AChE degrades it.\nC) Wrong: RyR1 releases Ca2+.\nD) Wrong: SERCA pumps Ca2+.\nE) Wrong: Myosin ATPase powers contraction.\nKey concept: It joins choline with acetyl-CoA in the terminal. Memory trick: Choline supply limits synthesis.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2194,7 +2194,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Glycogen storage"
     ],
     "answer": 0,
-    "explanation": "ATP hydrolysis energizes (\"cocks\") the myosin head before cross-bridge attachment.",
+    "explanation": "A) Correct: Ca2+ binding and a cocked head precede sliding.\nB) Wrong: ACh synthesis is remote.\nC) Wrong: The Na+ pump is not the trigger.\nD) Wrong: K+ efflux repolarizes.\nE) Wrong: Glycogen storage is unrelated.\nKey concept: Exposed actin then binds the energized head. Memory trick: Both Ca2+ and ATP are needed.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2208,7 +2208,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Calsequestrin"
     ],
     "answer": 0,
-    "explanation": "Tropomyosin wraps along the F-actin groove and blocks binding sites in the resting state.",
+    "explanation": "A) Correct: Tropomyosin lies along actin with troponin.\nB) Wrong: Titin supports myosin.\nC) Wrong: Dystrophin is membrane linked.\nD) Wrong: Myosin is the thick filament.\nE) Wrong: Calsequestrin is in SR.\nKey concept: It helps position the regulatory complex. Memory trick: One tropomyosin spans seven actins.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2222,7 +2222,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "A triad"
     ],
     "answer": 1,
-    "explanation": "Small motor units (extraocular muscles) allow fine control; large ones (gastrocnemius) generate high force.",
+    "explanation": "A) Wrong: A single fibre is only part.\nB) Correct: A motor unit is a neuron plus its fibres.\nC) Wrong: All spinal neurons form pools, not a unit.\nD) Wrong: A sarcomere is within a fibre.\nE) Wrong: A triad is a membrane structure.\nKey concept: They contract as one. Memory trick: EMG studies motor unit potentials.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2236,7 +2236,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Nernst principle"
     ],
     "answer": 0,
-    "explanation": "Smaller motor neurons have higher input resistance and reach threshold first.",
+    "explanation": "A) Correct: Recruitment follows size.\nB) Wrong: Starling concerns cardiac or capillary behaviour.\nC) Wrong: All-or-none concerns single spikes.\nD) Wrong: Fick concerns diffusion.\nE) Wrong: Nernst concerns potentials.\nKey concept: Small neurons reach threshold first. Memory trick: Allows fine control at low force.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2250,7 +2250,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Atrophy"
     ],
     "answer": 0,
-    "explanation": "Elevated residual cytosolic Ca2+ allows force from the second twitch to add onto the first.",
+    "explanation": "A) Correct: Restimulation gives summation.\nB) Wrong: Accommodation is a nerve excitability effect.\nC) Wrong: Myasthenia is disease.\nD) Wrong: Rigor is post-mortem.\nE) Wrong: Atrophy is wasting.\nKey concept: Ca2+ remains raised, so force adds. Memory trick: Leads to tetanus at high frequency.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2264,7 +2264,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Treppe"
     ],
     "answer": 0,
-    "explanation": "During the brief latent period (~2–5 ms), excitation-contraction coupling occurs prior to measurable tension.",
+    "explanation": "A) Correct: The latent period comes before tension.\nB) Wrong: Contraction shows rising tension.\nC) Wrong: Relaxation shows falling.\nD) Wrong: Tetanus is sustained.\nE) Wrong: Treppe is successive increase.\nKey concept: Excitation-contraction coupling occurs then. Memory trick: About a few ms.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2278,7 +2278,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Decrease in sarcomere length permanently"
     ],
     "answer": 0,
-    "explanation": "Likely due to slight warming and increased availability of cytosolic Ca2+ with each successive twitch.",
+    "explanation": "A) Correct: Treppe is warm-up rise in twitch force.\nB) Wrong: Fatigue lowers force.\nC) Wrong: It is not paralysis.\nD) Wrong: It is not a tear.\nE) Wrong: Sarcomeres do not permanently shorten.\nKey concept: Ca2+ availability increases over early twitches. Memory trick: Also seen in cardiac muscle.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2292,7 +2292,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Desmosomes"
     ],
     "answer": 0,
-    "explanation": "T-tubules are continuous with the extracellular space and carry the action potential rapidly inward.",
+    "explanation": "A) Correct: T-tubules are sarcolemmal invaginations.\nB) Wrong: SR is internal membrane.\nC) Wrong: Caveolae are small smooth muscle pits.\nD) Wrong: Gap junctions couple cells.\nE) Wrong: Desmosomes anchor cells.\nKey concept: They carry spikes inward. Memory trick: Continuous with ECF.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2306,7 +2306,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Calmodulin"
     ],
     "answer": 0,
-    "explanation": "Tropomyosin physically occludes the actin active sites in the absence of Ca2+.",
+    "explanation": "A) Correct: Tropomyosin blocks actin sites.\nB) Wrong: Troponin C binds Ca2+.\nC) Wrong: Titin is elastic.\nD) Wrong: Dystrophin anchors.\nE) Wrong: Calmodulin is a sensor.\nKey concept: Ca2+-troponin moves it. Memory trick: Relaxation restores cover.",
     "difficulty": "Medium",
     "chapter": "Neuromuscular Junction & Excitation–Contraction Coupling"
   },
@@ -2320,7 +2320,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "0.5 μm"
     ],
     "answer": 1,
-    "explanation": "At 2.0–2.2 μm, the maximum number of myosin cross-bridges can interact with actin binding sites.",
+    "explanation": "A) Wrong: 1.2 um is compressed.\nB) Correct: Optimal length is 2.0-2.2 um.\nC) Wrong: 3.5 um has little overlap.\nD) Wrong: 4.0 um has none.\nE) Wrong: 0.5 um is implausible.\nKey concept: Cross-bridge number is maximal. Memory trick: In vivo resting length is near optimum.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2334,7 +2334,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Ca2+ leaves the cell"
     ],
     "answer": 0,
-    "explanation": "Zero filament overlap means zero cross-bridge formation is possible.",
+    "explanation": "A) Correct: No overlap means no active force.\nB) Wrong: Titin does not break.\nC) Wrong: ATP remains.\nD) Wrong: Z-discs do not fuse.\nE) Wrong: Ca2+ does not leave.\nKey concept: At about 3.6 um heads cannot reach actin. Memory trick: Passive tension persists.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2348,7 +2348,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myoepithelial"
     ],
     "answer": 0,
-    "explanation": "Type I fibers rely on oxidative phosphorylation and sustain prolonged low-force contractions.",
+    "explanation": "A) Correct: Type I is red and fatigue-resistant.\nB) Wrong: IIa is fast.\nC) Wrong: IIb is white and fatigable.\nD) Wrong: Smooth is not this fibre type.\nE) Wrong: Myoepithelium is contractile epithelium.\nKey concept: Oxidative metabolism supports endurance. Memory trick: One slow red ox.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2362,7 +2362,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Smaller motor units"
     ],
     "answer": 1,
-    "explanation": "Type IIb fibers rely on anaerobic glycolysis and fatigue quickly.",
+    "explanation": "A) Wrong: They have fewer mitochondria.\nB) Correct: IIb fibres are built for power.\nC) Wrong: They relax faster.\nD) Wrong: They fatigue readily.\nE) Wrong: Their motor units are large.\nKey concept: They are large with fast ATPase, ample SR and glycogen. Memory trick: Sprinters rely on them.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2376,7 +2376,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Smooth"
     ],
     "answer": 1,
-    "explanation": "Eccentric contractions produce high force and are a common cause of delayed-onset muscle soreness (DOMS).",
+    "explanation": "A) Wrong: Concentric shortens.\nB) Correct: Lengthening contraction is eccentric.\nC) Wrong: Isometric holds length.\nD) Wrong: Tetanic describes frequency.\nE) Wrong: Smooth is a muscle type.\nKey concept: Load exceeds force. Memory trick: Braking muscles work eccentrically.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2390,7 +2390,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Shortening velocity increases indefinitely"
     ],
     "answer": 0,
-    "explanation": "As afterload increases, fewer cross-bridges can cycle rapidly, lowering shortening velocity.",
+    "explanation": "A) Correct: Velocity falls with load.\nB) Wrong: Heavy loads move slower.\nC) Wrong: Velocity depends on load.\nD) Wrong: Isometric velocity is zero.\nE) Wrong: It is finite.\nKey concept: It is maximal unloaded and zero at maximal load. Memory trick: Hyperbolic (Hill) curve.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2404,7 +2404,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myosin light-chain kinase (MLCK)"
     ],
     "answer": 2,
-    "explanation": "Smooth muscle uses Ca2+-calmodulin to activate MLCK, which phosphorylates the myosin regulatory light chain.",
+    "explanation": "A) Wrong: Actin is present.\nB) Wrong: Myosin is present.\nC) Correct: Smooth muscle lacks troponin.\nD) Wrong: Calmodulin is present.\nE) Wrong: MLCK is present.\nKey concept: Calmodulin and MLCK provide regulation. Memory trick: Thick-filament regulation.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2418,7 +2418,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Gap junction closure"
     ],
     "answer": 1,
-    "explanation": "This allows vascular and sphincter smooth muscles to sustain tonic contraction for hours economically.",
+    "explanation": "A) Wrong: It is not rapid high-ATP cycling.\nB) Correct: Latch bridges sustain tone cheaply.\nC) Wrong: It is not rigor mortis.\nD) Wrong: Ca2+ is needed to initiate.\nE) Wrong: Gap junction closure is unrelated.\nKey concept: Dephosphorylated attached heads detach slowly. The option is cut off in your file after \"very little\". Memory trick: Sphincters use it.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2432,7 +2432,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Phospholipase C"
     ],
     "answer": 1,
-    "explanation": "Nitric oxide (via cGMP/PKG) activates MLCP to relax vascular smooth muscle.",
+    "explanation": "A) Wrong: MLCK phosphorylates.\nB) Correct: MLCP relaxes smooth muscle.\nC) Wrong: SERCA pumps Ca2+.\nD) Wrong: Adenylyl cyclase makes cAMP.\nE) Wrong: PLC makes IP3.\nKey concept: It dephosphorylates the light chain. Memory trick: Activated by cGMP pathway.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2446,7 +2446,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Myoepithelial"
     ],
     "answer": 1,
-    "explanation": "Single-unit smooth muscle displays spontaneous pacemaker slow waves and electrical coupling via gap junctions.",
+    "explanation": "A) Wrong: Multi-unit acts separately.\nB) Correct: Unitary muscle is a syncytium.\nC) Wrong: Skeletal fibres are insulated.\nD) Wrong: Extraocular muscle is skeletal.\nE) Wrong: Myoepithelium surrounds glands.\nKey concept: Gap junctions synchronize cells. Memory trick: Pacemaker activity is common.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2460,7 +2460,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Voluntary muscle"
     ],
     "answer": 1,
-    "explanation": "Multi-unit smooth muscle fibers are individually innervated with few gap junctions for precise, graded control.",
+    "explanation": "A) Wrong: Single-unit is visceral.\nB) Correct: Iris and piloerectors are multi-unit.\nC) Wrong: They are not skeletal.\nD) Wrong: They are not cardiac.\nE) Wrong: They are involuntary.\nKey concept: Each cell group has nerve control. Memory trick: Ciliary muscle too.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2474,7 +2474,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Sarcomeres"
     ],
     "answer": 1,
-    "explanation": "Dense bodies dispersed in the cytoplasm and along the membrane anchor actin filaments.",
+    "explanation": "A) Wrong: M-lines anchor myosin.\nB) Correct: Dense bodies anchor actin.\nC) Wrong: T-tubules are absent.\nD) Wrong: Triads are absent.\nE) Wrong: Sarcomeres are absent.\nKey concept: They transmit force like Z-discs. Memory trick: Hence no striations.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2488,7 +2488,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Glycogen breakdown"
     ],
     "answer": 0,
-    "explanation": "Smooth muscle lacks T-tubules and uses small membrane invaginations called caveolae.",
+    "explanation": "A) Correct: Caveolae are rudimentary T-tubules.\nB) Wrong: They do not make ATP.\nC) Wrong: They do not replicate DNA.\nD) Wrong: They do not make myelin.\nE) Wrong: They do not break glycogen.\nKey concept: They organize Ca2+ entry near SR. Memory trick: Rich in signalling proteins.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2502,7 +2502,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It converts into skeletal muscle"
     ],
     "answer": 1,
-    "explanation": "Plasticity allows hollow organs like the bladder and stomach to accommodate increasing volume without excessive pressure spikes.",
+    "explanation": "A) Wrong: Tension does not stay zero.\nB) Correct: Smooth muscle relaxes after stretch.\nC) Wrong: It does not rupture.\nD) Wrong: It can still contract.\nE) Wrong: It does not transform.\nKey concept: Tension rises then returns toward baseline. The option is cut off in your file after \"tension while\". Memory trick: Bladder filling.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2516,7 +2516,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Mg2+"
     ],
     "answer": 1,
-    "explanation": "Slow Ca2+ channels also directly supply Ca2+ for contraction.",
+    "explanation": "A) Wrong: Na+ plays a lesser role.\nB) Correct: Ca2+ drives the upstroke.\nC) Wrong: K+ repolarizes.\nD) Wrong: Cl- is not primary.\nE) Wrong: Mg2+ is not the carrier.\nKey concept: L-type channels open slowly. Memory trick: Target of Ca2+ blockers.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2530,7 +2530,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ACh binding to M3"
     ],
     "answer": 0,
-    "explanation": "PKA phosphorylates and inactivates MLCK, reducing sensitivity to Ca2+ and producing bronchodilation.",
+    "explanation": "A) Correct: Beta-2 uses Gs and cAMP.\nB) Wrong: Gq contracts.\nC) Wrong: Gi lowers cAMP.\nD) Wrong: Na+ influx is excitatory.\nE) Wrong: M3 contracts.\nKey concept: PKA lowers MLCK activity. Memory trick: Salmeterol is long acting.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2544,7 +2544,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Protein catabolism"
     ],
     "answer": 0,
-    "explanation": "Creatine kinase transfers high-energy phosphate from phosphocreatine to ADP almost instantaneously.",
+    "explanation": "A) Correct: Phosphocreatine is fastest.\nB) Wrong: Fat oxidation is slow.\nC) Wrong: Glucose oxidation is slower.\nD) Wrong: Gluconeogenesis uses ATP.\nE) Wrong: Protein is a minor fuel.\nKey concept: One enzyme step rebuilds ATP. Memory trick: Lasts about 10 seconds.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2558,7 +2558,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Elongation of bones"
     ],
     "answer": 1,
-    "explanation": "Adult skeletal muscle fibers generally cannot divide; hypertrophy occurs through increased myofibril synthesis.",
+    "explanation": "A) Wrong: Hyperplasia is minor.\nB) Correct: Hypertrophy enlarges fibres.\nC) Wrong: Fat is not muscle growth.\nD) Wrong: Mitochondrial loss is not the cause.\nE) Wrong: Bones do not explain it.\nKey concept: Myofibrils are added. Memory trick: Satellite cells donate nuclei.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2572,7 +2572,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Increased strength"
     ],
     "answer": 0,
-    "explanation": "The ubiquitin-proteasome pathway accelerates protein breakdown when mechanical load is removed.",
+    "explanation": "A) Correct: Immobility degrades contractile protein.\nB) Wrong: No hyperplasia occurs.\nC) Wrong: No cardiac conversion.\nD) Wrong: Mitochondria fall.\nE) Wrong: Strength falls.\nKey concept: Proteolysis exceeds synthesis. Memory trick: Early physiotherapy matters.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2586,7 +2586,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Loss of troponin"
     ],
     "answer": 1,
-    "explanation": "Eventually, lysosomal autolysis degrades the proteins and rigor mortis resolves.",
+    "explanation": "A) Wrong: It is not flaccidity.\nB) Correct: Rigor is ATP depletion contracture.\nC) Wrong: Nerves do not keep firing.\nD) Wrong: ACh excess is not the cause.\nE) Wrong: Troponin loss is not.\nKey concept: Heads remain bound to actin. The option is cut off in your file after \"myosin-actin\". Memory trick: Starts in small muscles first clinically.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2600,7 +2600,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Striations"
     ],
     "answer": 0,
-    "explanation": "Side-polar myosin filaments pull actin in opposite directions simultaneously along the length of the filament.",
+    "explanation": "A) Correct: Side-polar filaments allow great shortening.\nB) Wrong: Troponin is absent.\nC) Wrong: ATP use is low.\nD) Wrong: Myelin is for nerves.\nE) Wrong: It lacks striations.\nKey concept: No rigid Z-discs limit sliding. Memory trick: Vital for emptying organs.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2614,7 +2614,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Increasing heart rate directly"
     ],
     "answer": 0,
-    "explanation": "Less Ca2+ entry reduces calmodulin-MLCK activation, lowering peripheral vascular resistance.",
+    "explanation": "A) Correct: Amlodipine dilates arterioles.\nB) Wrong: It does not stimulate MLCK.\nC) Wrong: cGMP degradation would constrict.\nD) Wrong: K+ channel closure depolarizes.\nE) Wrong: It does not directly raise rate.\nKey concept: Less Ca2+ enters vascular muscle. Memory trick: Reflex tachycardia can occur.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2628,7 +2628,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Nitric oxide"
     ],
     "answer": 0,
-    "explanation": "Parasympathetic ACh acts on M3 receptors to increase IP3/Ca2+ and stimulate GI motility.",
+    "explanation": "A) Correct: ACh contracts gut via M3.\nB) Wrong: Norepinephrine usually relaxes gut.\nC) Wrong: Epinephrine usually relaxes it.\nD) Wrong: Dopamine is not this transmitter.\nE) Wrong: NO relaxes.\nKey concept: Gq raises IP3 and Ca2+. Memory trick: Atropine slows motility.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2642,7 +2642,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Accommodation"
     ],
     "answer": 0,
-    "explanation": "Increased preload stretches sarcomeres toward optimal length, increasing actin-myosin overlap and Ca2+ sensitivity.",
+    "explanation": "A) Correct: Starling reflects length-tension.\nB) Wrong: Summation concerns frequency.\nC) Wrong: Tetanus does too.\nD) Wrong: Treppe is repetition.\nE) Wrong: Accommodation is nerve.\nKey concept: More filling stretches fibres and raises force, partly by greater Ca2+ sensitivity. Memory trick: Cardiac muscle works on the ascending limb.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2656,7 +2656,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "It uses troponin I"
     ],
     "answer": 0,
-    "explanation": "This protects the heart’s pumping cycle by guaranteeing diastolic filling time between beats.",
+    "explanation": "A) Correct: Long refractoriness prevents tetanus.\nB) Wrong: It has actin.\nC) Wrong: It has SR.\nD) Wrong: It is rich in mitochondria.\nE) Wrong: Troponin I does not prevent summation.\nKey concept: The plateau keeps the cell unexcitable during most of contraction. Memory trick: Protects filling.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2670,7 +2670,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Piloerector muscle"
     ],
     "answer": 0,
-    "explanation": "The heart cannot rely on anaerobic glycolysis for sustained pumping.",
+    "explanation": "A) Correct: Cardiac muscle is richest in mitochondria.\nB) Wrong: IIb has few.\nC) Wrong: Smooth has fewer.\nD) Wrong: Extraocular is high but lower in this comparison.\nE) Wrong: Piloerectors are smooth muscle.\nKey concept: It depends continuously on oxidation. Memory trick: Why the heart is ischaemia-sensitive.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2684,7 +2684,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Nuclei"
     ],
     "answer": 0,
-    "explanation": "Alternating dark A-bands and light I-bands produce striations.",
+    "explanation": "A) Correct: Sarcomeres create striations.\nB) Wrong: Dense bodies belong to smooth muscle.\nC) Wrong: Lipid does not form bands.\nD) Wrong: Caveolae do not.\nE) Wrong: Nuclei do not.\nKey concept: Aligned filaments give alternating bands. Memory trick: A dark, I light.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2698,7 +2698,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ATP"
     ],
     "answer": 0,
-    "explanation": "Lower pH interferes with Ca2+ binding to troponin and slows cross-bridge cycling.",
+    "explanation": "A) Correct: H+ and lactate accompany fatigue.\nB) Wrong: Oxygen is not in excess.\nC) Wrong: Creatine phosphate falls.\nD) Wrong: Glycogen falls.\nE) Wrong: ATP does not accumulate.\nKey concept: Anaerobic glycolysis raises them. Pi accumulation also matters. Memory trick: Lactate itself is also a fuel.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2712,7 +2712,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Distance between Z-discs"
     ],
     "answer": 0,
-    "explanation": "The A-band equals the fixed length of the thick myosin filament.",
+    "explanation": "A) Correct: A-band stays constant.\nB) Wrong: I-band shortens.\nC) Wrong: H-zone shortens.\nD) Wrong: Sarcomere shortens.\nE) Wrong: Z distance shortens.\nKey concept: It equals thick filament length. Memory trick: A = Always the same.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2726,7 +2726,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cartilage"
     ],
     "answer": 0,
-    "explanation": "Ca2+ entering via L-type channels triggers RyR2 opening on the SR.",
+    "explanation": "A) Correct: Cardiac muscle uses CICR.\nB) Wrong: Skeletal coupling is mechanical.\nC) Wrong: Multi-unit muscle is not the classic answer.\nD) Wrong: Tendon does not contract.\nE) Wrong: Cartilage does not.\nKey concept: L-type Ca2+ entry triggers RyR2. Memory trick: Depends on extracellular Ca2+.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2740,7 +2740,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Hemoglobin breakdown"
     ],
     "answer": 0,
-    "explanation": "The liver converts lactate back to glucose via the Cori cycle.",
+    "explanation": "A) Correct: EPOC repays recovery costs.\nB) Wrong: It is not sweat loss.\nC) Wrong: Breathing stays raised.\nD) Wrong: CO2 in bone is unrelated.\nE) Wrong: It is not haemoglobin breakdown.\nKey concept: Oxygen rebuilds stores and supports lactate handling. Memory trick: Larger after intense work.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2754,7 +2754,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Neither affects strength"
     ],
     "answer": 0,
-    "explanation": "LMN lesions directly denervate the muscle fibers.",
+    "explanation": "A) Correct: UMN is spastic; LMN flaccid.\nB) Wrong: LMN does not cause spasticity.\nC) Wrong: Fasciculations are LMN signs.\nD) Wrong: UMN raises reflexes.\nE) Wrong: Both affect strength.\nKey concept: UMN loss releases reflexes. LMN loss denervates muscle. The option is cut off in your file after \"severe\". Memory trick: Babinski sign: UMN.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2768,7 +2768,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "ATP doubles"
     ],
     "answer": 0,
-    "explanation": "Extrajunctional ACh receptors upregulate in an attempt to respond to lost neural input.",
+    "explanation": "A) Correct: Receptors spread after denervation.\nB) Wrong: AChE does not surge.\nC) Wrong: Myosin does not vanish.\nD) Wrong: T-tubules do not fuse.\nE) Wrong: ATP does not double.\nKey concept: Loss of nerve activity increases extrajunctional Nm receptors. Memory trick: Succinylcholine hyperkalaemia risk.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2782,7 +2782,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Smooth muscle cannot maintain tone"
     ],
     "answer": 0,
-    "explanation": "Smooth muscle consumes 1/10 to 1/300 as much ATP as skeletal muscle to maintain equivalent tonic force.",
+    "explanation": "A) Correct: Latch-bridged muscle is cheaper.\nB) Wrong: The ratio is reversed.\nC) Wrong: Use is not identical.\nD) Wrong: Skeletal muscle uses ATP.\nE) Wrong: Smooth muscle maintains tone.\nKey concept: Skeletal cross-bridges cycle faster and use more ATP. Memory trick: Visceral tone costs little.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   },
@@ -2796,7 +2796,7 @@ const KMU_FOUNDATION_PHYSIOLOGY_200 = [
       "Cardiac muscle requires somatic motor nerves to beat"
     ],
     "answer": 0,
-    "explanation": "This synthesis integrates the foundational structural, electrical, and biochemical distinctions across all three muscle types tested in KMU Block A.",
+    "explanation": "A) Correct: Skeletal is neurogenic; cardiac myogenic.\nB) Wrong: Smooth muscle lacks troponin\nC) Wrong: All three have actin.\nD) Wrong: Smooth muscle lacks T-tubules and Z-discs.\nE) Wrong: The heart beats without somatic nerves.\nKey concept: Both use troponin, while smooth muscle uses calmodulin. The option is cut off in your file. Memory trick: Sensor: troponin for striated, calmodulin for smooth.",
     "difficulty": "Medium",
     "chapter": "Skeletal & Smooth Muscle Mechanics & Clinical Correlations"
   }
