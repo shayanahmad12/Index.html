@@ -563,6 +563,10 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 
 .quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:1.25rem;align-items:start}
 .quiz-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+#quizView:fullscreen{background:var(--bg-main);overflow-y:auto;padding:clamp(.8rem,2.5vw,1.6rem)}
+#quizView:fullscreen .quiz-topbar,#quizView:fullscreen .quiz-layout{max-width:1160px;margin-inline:auto}
+#quizView:fullscreen .quiz-topbar{margin-bottom:1rem}
+#quizView:-webkit-full-screen{background:var(--bg-main);overflow-y:auto;padding:clamp(.8rem,2.5vw,1.6rem)}
 .timer-pill{display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .85rem;border-radius:99px;background:var(--bg-hover);font-weight:700;font-variant-numeric:tabular-nums}
 .timer-pill.urgent{background:var(--error-soft);color:var(--error)}
 .question-card,.palette-card,.results-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg)}
@@ -1894,6 +1898,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                 </div>
                 <div style="display:flex; align-items:center; gap:0.75rem;">
                     <span class="timer-pill hidden" id="timerPill"><i class="fa-regular fa-clock"></i> <span id="timerText">00:00</span></span>
+                    <button class="btn btn-outline btn-sm" id="fsToggleBtn" onclick="toggleQuizFullscreen()" title="Toggle full screen" aria-label="Toggle full screen"><i class="fa-solid fa-expand"></i></button>
                     <button class="btn btn-primary btn-sm" onclick="finishQuiz()">Finish Quiz</button>
                 </div>
             </div>
@@ -3106,6 +3111,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         }
         showView('quiz');
         renderQuestion();
+        enterQuizFullscreen();
     };
     window.toggleMobileMenu = () => {
         $('sidebar').classList.toggle('open');
@@ -3138,6 +3144,27 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         };
         save();
     }
+    // ---------- Full screen quiz ----------
+    function enterQuizFullscreen() {
+        const el = $('quizView');
+        if (!el || document.fullscreenElement) return;
+        try {
+            const p = el.requestFullscreen ? el.requestFullscreen() : (el.webkitRequestFullscreen && el.webkitRequestFullscreen());
+            if (p && p.catch) p.catch(() => { /* browser blocked it; the toggle button can retry */ });
+        } catch (_) { /* unsupported: quiz still runs windowed */ }
+    }
+    function exitQuizFullscreen() {
+        if (!document.fullscreenElement) return;
+        try { const p = document.exitFullscreen(); if (p && p.catch) p.catch(() => {}); } catch (_) { /* ignore */ }
+    }
+    window.toggleQuizFullscreen = function () {
+        if (document.fullscreenElement) exitQuizFullscreen(); else enterQuizFullscreen();
+    };
+    document.addEventListener('fullscreenchange', () => {
+        const btn = $('fsToggleBtn');
+        if (btn) btn.innerHTML = `<i class="fa-solid fa-${document.fullscreenElement ? 'compress' : 'expand'}"></i>`;
+    });
+
     function beginQuiz(questions, mode) {
         stopTimer();
         quiz = { questions, mode, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
@@ -3152,6 +3179,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         }
         showView('quiz');
         renderQuestion();
+        enterQuizFullscreen();
     }
     function tick() {
         const t = Math.max(quiz.timeLeft, 0);
@@ -3293,10 +3321,11 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         at > -1 ? store.bookmarks.splice(at, 1) : store.bookmarks.push(id);
         save(); renderQuestion();
     };
-    window.confirmExitQuiz = function () { persistActiveQuiz(); showView('home'); };
+    window.confirmExitQuiz = function () { exitQuizFullscreen(); persistActiveQuiz(); showView('home'); };
 
     window.finishQuiz = function (timeUp) {
         if (!quiz) return;
+        exitQuizFullscreen();
         stopTimer();
         const total = quiz.questions.length, per = {};
         const todayKey = new Date().toDateString();
@@ -3502,7 +3531,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
 
     window.addEventListener('beforeunload', persistActiveQuiz);
     window.addEventListener('popstate', () => {
-        if (!$('quizView').classList.contains('hidden')) { persistActiveQuiz(); showView('home'); }
+        if (!$('quizView').classList.contains('hidden')) { exitQuizFullscreen(); persistActiveQuiz(); showView('home'); }
     });
     renderDashboard();
     if (!sb) { hideSplash(); enterTrialSection(); }
