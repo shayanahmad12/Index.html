@@ -11,7 +11,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Estrogen withdrawal"
       ],
       "answer": 1,
-      "explanation": "OMI arrests primary oocytes in prophase I; the preovulatory LH surge resumes meiosis I, arresting the secondary oocyte in metaphase II until fertilization.",
+      "explanation": "A) Wrong: Resumes meiosis I and triggers ovulation rather than maintaining arrest.\nB) Correct: Oocyte maturation inhibitor (OMI) secreted by follicular granulosa cells arrests primary oocytes in diplotene of prophase I until puberty.\nC) Wrong: Placental hormone maintaining the corpus luteum after implantation.\nD) Wrong: Sperm enzyme that digests the corona radiata during fertilization.\nE) Wrong: Triggers menstrual endometrial shedding rather than meiotic arrest.\nKey concept: All primary oocytes begin meiosis I during fetal life and enter prolonged arrest in the diplotene stage of prophase I—a quiescent state maintained for 12–50 years by follicular OMI (and high intra-oocyte cAMP). Each month after puberty, the preovulatory LH surge overrides OMI, triggering resumption and completion of meiosis I to yield a secondary oocyte that arrests again in metaphase II until fertilization. Memory trick: Two female meiotic arrests: Prophase I (diplotene) until ovulation; Metaphase II until fertilization.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -25,7 +25,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "2 haploid spermatids"
       ],
       "answer": 2,
-      "explanation": "One primary spermatocyte (2n) yields 4 spermatids (n), which undergo spermiogenesis to form 4 mature spermatozoa.",
+      "explanation": "A) Wrong: Confuses spermatogenesis with oogenesis, which undergoes unequal cytokinesis.\nB) Wrong: Polar bodies never form during spermatogenesis.\nC) Correct: One diploid primary spermatocyte (2n) divides via meiosis I and II to yield 4 equal haploid spermatids (n).\nD) Wrong: Meiosis halves ploidy to haploid (n) and yields 4 cells, not 8 diploid cells.\nE) Wrong: Represents only half the total output of meiosis II.\nKey concept: Spermatogenesis occurs continuously in the seminiferous tubules starting at puberty. Each primary spermatocyte (46,XY) completes meiosis I to produce two secondary spermatocytes (23,X or 23,Y), which rapidly complete meiosis II to produce four equal-sized haploid spermatids. Spermiogenesis then remodels these round spermatids into streamlined motile spermatozoa (acrosome formation, condensation, tail growth). Memory trick: Output comparison: 1 primary spermatocyte → 4 equal sperm; 1 primary oocyte → 1 ovum + 2–3 polar bodies.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -39,7 +39,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Implantation"
       ],
       "answer": 1,
-      "explanation": "Capacitation lasts ~7 hours in the uterus and uterine tubes and enables the acrosome reaction upon binding the zona pellucida.",
+      "explanation": "A) Wrong: Oocyte enzyme release after sperm entry that hardens the zona pellucida to block polyspermy.\nB) Correct: Capacitation is the ~7-hour conditioning process in the female reproductive tract that strips glycoprotein coats off the sperm acrosome.\nC) Wrong: Rapid mitotic divisions of the zygote into blastomeres without growth in total size.\nD) Wrong: Tightening of 8-cell stage blastomeres via E-cadherin into a compact morula.\nE) Wrong: Blastocyst invasion into maternal endometrium around day 6–7.\nKey concept: Freshly ejaculated sperm are motile but functionally incompetent to fertilize an oocyte. During transit through the uterus and uterine tubes (~7 hours), epithelial secretions trigger capacitation—removing seminal plasma proteins and glycoprotein coats covering the acrosomal membrane and altering membrane fluidity/Ca2+ permeability. Only capacitated sperm can undergo the acrosome reaction upon binding ZP3 on the zona pellucida. Memory trick: Capacitation occurs strictly in the female genital tract (or artificially in vitro during IVF); without it, the acrosome reaction cannot proceed.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -53,7 +53,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Cervix"
       ],
       "answer": 1,
-      "explanation": "The ampulla is the widest portion of the fallopian tube and the most common site of fertilization.",
+      "explanation": "A) Wrong: Narrower medial segment connecting ampulla to uterus; less common site of fertilization/ ectopic.\nB) Correct: Fertilization normally occurs in the ampulla of the uterine (fallopian) tube within 12–24 hours after ovulation.\nC) Wrong: Shortest, narrowest segment inside uterine myometrium; rare ectopic site with severe rupture risk.\nD) Wrong: Normal site of blastocyst implantation, not fertilization.\nE) Wrong: Lower fibromuscular outlet; rare ectopic site, never normal fertilization site.\nKey concept: The uterine tube has four segments from lateral to medial: infundibulum (with fimbriae), ampulla, isthmus, and intramural (interstitial) part. The ampulla is the widest and longest portion, offering optimal mucosal folds and fluid currents to meet the ovulated secondary oocyte and ascending capacitated sperm. Because it is also the site where delayed transport causes entrapment, it is the commonest site of ectopic pregnancy. Memory trick: Normal fertilization AND most common ectopic pregnancy site = Ampulla of the fallopian tube (~95% of ectopics are tubal).",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -67,7 +67,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Trophoblast invasion"
       ],
       "answer": 0,
-      "explanation": "Lysosomal enzymes released from cortical granules alter sperm receptor sites (ZP3) in the zona pellucida to block additional sperm.",
+      "explanation": "A) Correct: The cortical (zona) reaction releases lysosomal enzymes from oocyte cortical granules to modify ZP3 and prevent polyspermy.\nB) Wrong: Begins in week 2 from syncytiotrophoblast to preserve the corpus luteum.\nC) Wrong: Initiates gastrulation in week 3, far after fertilization.\nD) Wrong: Occurs prior to zona penetration and does not stop extra sperm.\nE) Wrong: Occurs during implantation around days 6–12.\nKey concept: As soon as one spermatozoon fuses with the secondary oocyte plasma membrane, a wave of intracellular Ca2+ triggers exocytosis of cortical granules beneath the oolemma. These enzymes cross-link and harden the zona pellucida and cleave ZP3 sperm- binding receptors (slow block to polyspermy), permanently excluding extra sperm while triggering completion of oocyte meiosis II. Memory trick: Failure of the cortical reaction permits dispermy (two sperm fertilizing one ovum), causing lethal triploidy (69,XXX / 69,XXY) or partial hydatidiform mole.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -81,7 +81,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Extraembryonic reticulum"
       ],
       "answer": 1,
-      "explanation": "The embryoblast gives rise to the embryo proper, while the trophoblast forms the fetal contribution to the placenta.",
+      "explanation": "A) Wrong: Forms extraembryonic placental tissues (cytotrophoblast/syncytiotrophoblast), not the embryo.\nB) Correct: The inner cell mass (embryoblast) forms the embryo proper, while the outer cell mass (trophoblast) forms the fetal placenta.\nC) Wrong: Acellular glycoprotein shell shed ('hatching') prior to implantation.\nD) Wrong: Multinucleated invasive outer trophoblast secreting hCG.\nE) Wrong: Loose transient mesh lining the primary yolk sac/chorionic cavity.\nKey concept: As the solid morula enters the uterine cavity (~day 4), fluid seeps in to carve out the blastocoel cavity, polarizing cells into two distinct lineages. The inner cell mass (embryoblast) clusters at one embryonic pole and later differentiates into epiblast and hypoblast → all three germ layers of the embryo proper. The flattened outer trophoblast invades the endometrium to form chorionic villi and placental membranes. Memory trick: Blastocyst rule: Inner cell mass = Inside baby (embryo); Trophoblast = To feed (placenta).",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -95,7 +95,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Amnioblasts"
       ],
       "answer": 1,
-      "explanation": "The multinucleated syncytiotrophoblast erodes maternal endometrium and secretes hCG starting in the second week.",
+      "explanation": "A) Wrong: Inner proliferative cellular layer that feeds cells into the syncytiotrophoblast; does not secrete hCG.\nB) Correct: The multinucleated syncytiotrophoblast erodes maternal endometrium and secretes hCG starting in week 2 to rescue the corpus luteum.\nC) Wrong: Forms the amniotic cavity floor and all three definitive germ layers.\nD) Wrong: Forms the roof of the primary yolk sac.\nE) Wrong: Thin cells derived from epiblast lining the amniotic cavity.\nKey concept: As the blastocyst implants, the outer trophoblast splits into an inner mitotically active cytotrophoblast and an outer invasive multinucleated syncytiotrophoblast. The syncytiotrophoblast invades maternal spiral arteries and glands via proteolytic enzymes while secreting human chorionic gonadotropin (hCG). hCG mimics LH to sustain corpus luteum progesterone output, preventing menstruation until the placenta takes over around weeks 8–10. Memory trick: Serum β-hCG becomes detectable roughly 8–9 days post-fertilization (urine ~12–14 days) and normally doubles every ~48 hours in early pregnancy.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -109,7 +109,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Heart tube and septum transversum"
       ],
       "answer": 0,
-      "explanation": "In week 2, the embryoblast forms 2 layers (epiblast & hypoblast), trophoblast forms 2 layers, and 2 cavities form (amniotic cavity & yolk sac).",
+      "explanation": "A) Correct: Week 2 is the 'week of twos': 2 embryoblast layers (epiblast & hypoblast), 2 trophoblast layers, and 2 cavities (amniotic & yolk sac).\nB) Wrong: Appear during week 3 (gastrulation and early neurulation).\nC) Wrong: Differentiate starting in week 3–4.\nD) Wrong: Three definitive germ layers form in week 3 ('week of threes').\nE) Wrong: Develop prominently in week 3–4.\nKey concept: During the second week of development, the inner cell mass splits into the bilaminar embryonic disc: tall columnar epiblast (dorsal) and small cuboidal hypoblast (ventral). Simultaneously, the trophoblast splits into cytotrophoblast and syncytiotrophoblast, two cavities form (amniotic cavity and primary yolk sac), and extraembryonic mesoderm splits into somatic and splanchnic layers. Memory trick: Weeks summary: Week 2 = twos (bilaminar disc); Week 3 = threes (trilaminar disc: ecto/meso/endoderm via gastrulation).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -123,7 +123,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Umbilical vein"
       ],
       "answer": 1,
-      "explanation": "Remnants of pluripotent cells from the primitive streak give rise to sacrococcygeal teratoma, the most common tumor in newborns.",
+      "explanation": "A) Wrong: Persistent remnants cause chordoma (clivus or sacrum in adults), not teratoma.\nB) Correct: Persistence of pluripotent remnants of the primitive streak causes sacrococcygeal teratoma—the most common neoplasm in newborns.\nC) Wrong: Remnant persists as the urachus (median umbilical ligament).\nD) Wrong: Remnant causes Meckel's diverticulum of the ileum.\nE) Wrong: Obliterates to form the ligamentum teres hepatis (round ligament of liver).\nKey concept: Normally, the primitive streak regresses caudally during week 4 and disappears completely. If remnants of its pluripotent epiblast-derived stem cells persist in the sacrococcygeal region, they differentiate chaotically into derivatives of all three germ layers (hair, teeth, bone, cartilage, neural tissue). Sacrococcygeal teratomas occur ~3–4× more often in female infants and carry malignant risk if resection is delayed. Memory trick: Compare two caudal midline tumors: Sacrococcygeal teratoma (newborns, primitive streak); Chordoma (adults, notochord).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -137,7 +137,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Extraembryonic somatic mesoderm"
       ],
       "answer": 1,
-      "explanation": "Epiblast cells migrate through the primitive streak; the first displace hypoblast to form endoderm, middle form mesoderm, and remaining form ectoderm.",
+      "explanation": "A) Wrong: Displaced entirely by incoming epiblast; contributes no cells to the embryo proper.\nB) Correct: During week 3 gastrulation, the epiblast gives rise to ALL three definitive germ layers (ectoderm, mesoderm, and endoderm).\nC) Wrong: Forms placental membranes rather than embryonic germ layers.\nD) Wrong: Multinucleated invasive outer placental layer secreting hCG.\nE) Wrong: Lines the chorion and outer amniotic cavity outside the embryo proper.\nKey concept: Gastrulation transforms the bilaminar disc into a trilaminar disc via the primitive streak. Epiblast cells invaginate through the primitive groove: the first wave displaces the hypoblast to form definitive endoderm; the second wave spreads between layers to form intraembryonic mesoderm; and cells remaining in the epiblast become definitive ectoderm. The hypoblast contributes only to extraembryonic yolk sac lining. Memory trick: One-line exam truth: Hypoblast = displaced & gone; Epiblast = ALL three germ layers.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -151,7 +151,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Spinal cord central canal"
       ],
       "answer": 1,
-      "explanation": "The notochord defines the primordial axis, induces neurulation, and persists in adults only as the nucleus pulposus.",
+      "explanation": "A) Wrong: Tough outer fibrocartilage ring derived from sclerotome (paraxial mesoderm).\nB) Correct: The nucleus pulposus of the intervertebral disc is the ONLY normal adult remnant of the embryonic notochord.\nC) Wrong: Elastic ligament connecting adjacent vertebral laminae.\nD) Wrong: Fibrous band derived from surrounding paraxial mesoderm.\nE) Wrong: Lumen of the neural tube (neuroectoderm).\nKey concept: Formed by cranial migration of epiblast cells through the primitive node, the notochord defines the body's primordial axial skeleton and secretes signals (noggin, chordin) inducing neural plate formation. As vertebral bodies condense from surrounding sclerotome mesenchyme, the notochord degenerates between vertebrae—persisting strictly as the gelatinous shock-absorbing nucleus pulposus inside each intervertebral disc. Memory trick: Intervertebral disc dual origin: Nucleus pulposus = notochord; Annulus fibrosus = sclerotome (paraxial mesoderm).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -165,7 +165,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Prechordal plate"
       ],
       "answer": 1,
-      "explanation": "Chordomas are rare tumors arising from remnants of the notochord, most commonly at the cranial base or sacrum.",
+      "explanation": "A) Wrong: Gives rise to melanoma, pheochromocytoma, neuroblastoma, and schwannoma.\nB) Correct: Chordomas are rare slow-growing malignant tumors arising from embryonic notochord remnants, classically at the clivus or sacrum.\nC) Wrong: Lateral plate mesoderm + ectoderm forming the ventrolateral body wall.\nD) Wrong: Persisting remnants cause neonatal sacrococcygeal teratoma.\nE) Wrong: Endoderm-ectoderm organizer anterior to the notochord forming forebrain/head structures.\nKey concept: When small islands of notochordal tissue fail to involute completely along the axial midline, they may undergo malignant transformation decades later into a chordoma. The two classic sites are the clivus (base of skull/spheno-occipital synchondrosis) and the sacrococcygeal region. Histologically, chordomas feature diagnostic bubbly, vacuolated cells called physaliphorous cells. Memory trick: Chordoma histology buzzword: physaliphorous cells (bubbly, mucin-filled vacuolated cells) positive for brachyury and S100.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -179,7 +179,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Prechordal mesoderm"
       ],
       "answer": 0,
-      "explanation": "Paraxial mesoderm forms somites; intermediate mesoderm forms the urogenital system; lateral plate mesoderm forms body wall and serous membranes.",
+      "explanation": "A) Correct: Paraxial mesoderm segments cranio-caudally into paired somites, dividing into sclerotome, myotome, and dermatome.\nB) Wrong: Forms the nephrogenic cord and gonadal ridges (urogenital system).\nC) Wrong: Forms heart, limbs, serous cavities, and ventrolateral body wall.\nD) Wrong: Contributes to chorion, umbilical cord, and yolk sac wall outside the embryo.\nE) Wrong: Unsegmented cranial head mesoderm forming extraocular muscles.\nKey concept: Intraembryonic mesoderm flanking the notochord organizes into three mediolateral columns: (1) paraxial mesoderm (forming paired somites: bone, skeletal muscle, dorsal dermis), (2) intermediate mesoderm (forming urogenital structures: kidneys, gonads, ducts), and (3) lateral plate mesoderm (splitting around the intraembryonic coelom to form body wall, limbs, and serous membranes). Memory trick: Mesoderm columns left-to-right from notochord: Paraxial (somites/skeleton) → Intermediate (urogenital) → Lateral plate (body wall/heart).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -193,7 +193,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Lateral plate mesoderm"
       ],
       "answer": 1,
-      "explanation": "Neural crest cells migrate extensively from the lateral edges of the neural folds to give rise to diverse craniofacial, PNS, and endocrine structures.",
+      "explanation": "A) Wrong: Forms epidermis, hair, nails, lens, enamel, and anterior pituitary (Rathke's pouch).\nB) Correct: Neural crest cells ('fourth germ layer') form dorsal root ganglia, adrenal medulla, melanocytes, and enteric ganglia.\nC) Wrong: Forms the CNS (brain, spinal cord, retina, posterior pituitary).\nD) Wrong: Forms epithelial linings of the GI/respiratory tracts and liver/pancreas parenchyma.\nE) Wrong: Forms adrenal cortex (not medulla), heart, limbs, and serous membranes.\nKey concept: As the neural plate folds into the neural tube, neuroectodermal cells along the lateral fold borders detach and migrate extensively throughout the body. These multipotent neural crest cells differentiate into PNS sensory/autonomic ganglia (DRG, sympathetic chain, enteric plexus), Schwann cells, chromaffin cells of the adrenal medulla, melanocytes, craniofacial cartilage/bone, and aorticopulmonary septum. Memory trick: Defective neural crest migration into the distal colon causes Hirschsprung disease (aganglionic megacolon); adrenal cortex = mesoderm, medulla = neural crest.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -207,7 +207,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "DiGeorge syndrome"
       ],
       "answer": 1,
-      "explanation": "Cranial neuropore closure occurs on day 25 (failure = anencephaly); caudal neuropore closure occurs on day 28 (failure = spina bifida).",
+      "explanation": "A) Wrong: Mild caudal defect where vertebral arch fails to fuse without neural exposure.\nB) Correct: Failure of the anterior (cranial) neuropore to close (~day 25) causes anencephaly, incompatible with prolonged extrauterine life.\nC) Wrong: Ventral abdominal wall defect into the umbilical cord covered by peritoneum/amnion.\nD) Wrong: Paraumbilical abdominal wall defect lacking a covering membrane.\nE) Wrong: 22q11.2 deletion impairing 3rd/4th pharyngeal pouch development.\nKey concept: Primary neurulation zips the neural tube shut centrally first, progressing toward both ends. The cranial (anterior) neuropore closes around day 25, and the caudal (posterior) neuropore closes around day 28. Failure of cranial closure leaves developing brain tissue exposed to amniotic fluid, destroying the cerebral hemispheres and cranial vault (anencephaly), accompanied by polyhydramnios and markedly elevated maternal AFP. Memory trick: Neuropore timing: Anterior/Cranial = Day 25 (anencephaly); Posterior/Caudal = Day 28 (spina bifida).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -221,7 +221,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Postnatal period"
       ],
       "answer": 1,
-      "explanation": "Organogenesis peaks during weeks 3–8; insults during weeks 1–2 typically cause either embryonic death or complete recovery.",
+      "explanation": "A) Wrong: Insults typically cause either miscarriage or complete recovery without organ malformations.\nB) Correct: Weeks 3–8 (embryonic period / organogenesis) represent the window of maximum susceptibility to teratogen-induced major malformations.\nC) Wrong: Fetal period; insults mainly cause growth restriction or CNS functional impairment.\nD) Wrong: Late fetal growth period; structural organogenesis is largely complete.\nE) Wrong: Cannot cause congenital structural malformations of organogenesis.\nKey concept: Teratogen sensitivity follows three clear phases: Weeks 1–2 follow an 'all-or-none' rule (severe damage causes spontaneous abortion; minor damage allows full stem-cell recovery). Weeks 3–8 encompass active organogenesis, when each developing organ system undergoes rapid morphogenesis and is maximally vulnerable to structural birth defects. Week 9 to birth (fetal period) generally yields functional deficits or growth restriction rather than gross malformations. Memory trick: Always remember: Weeks 3–8 = maximum structural teratogen risk (e.g., thalidomide limb buds in weeks 4–6).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -235,7 +235,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Patau syndrome (trisomy 13)"
       ],
       "answer": 1,
-      "explanation": "Elevated AFP occurs in open NTDs, omphalocele, and gastroschisis; decreased AFP is associated with trisomy 21 and trisomy 18.",
+      "explanation": "A) Wrong: Typically presents with decreased MSAFP (alongside low estriol, high hCG/inhibin A).\nB) Correct: Elevated maternal serum AFP (MSAFP) at 16 weeks points strongly to open neural tube defects or ventral abdominal wall defects.\nC) Wrong: Associated with decreased MSAFP, estriol, and hCG.\nD) Wrong: Twins can mildly raise AFP, but open NTDs and wall defects are the classic pathological cause.\nE) Wrong: Not classically associated with markedly elevated MSAFP.\nKey concept: Alpha-fetoprotein (AFP) is a major fetal plasma protein synthesized initially by the yolk sac and subsequently by the fetal liver. When an open neural tube defect (anencephaly, myelomeningocele) or ventral wall defect (omphalocele, gastroschisis) breaks the fetal skin barrier, AFP leaks generously into amniotic fluid and crosses into maternal serum. By contrast, decreased MSAFP is characteristic of trisomies 21 and 18. Memory trick: Distinguish open NTD vs. wall defect using amniotic acetylcholinesterase (AChE): positive strictly in open NTDs.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -249,7 +249,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Meconium aspiration only"
       ],
       "answer": 1,
-      "explanation": "Fetal urine maintains amniotic fluid volume in late gestation; renal agenesis leads to oligohydramnios and mechanical compression of the fetus.",
+      "explanation": "A) Wrong: Excess amniotic fluid (e.g., esophageal atresia, anencephaly, maternal diabetes).\nB) Correct: Oligohydramnios (severely reduced amniotic fluid) causes Potter sequence: pulmonary hypoplasia, limb deformities, and flattened facies.\nC) Wrong: Pathologic fetal fluid accumulation in ≥2 body cavities (edema, ascites, effusions).\nD) Wrong: Cannot produce compressive Potter deformities.\nE) Wrong: Acute intrapartum airway obstruction, unrelated to bilateral renal agenesis.\nKey concept: From the second trimester onward, fetal urine is the principal source of amniotic fluid. Bilateral renal agenesis, posterior urethral valves, or chronic amniotic fluid leakage precipitates severe oligohydramnios. Without adequate fluid cushioning, the uterine wall compresses the fetus mechanically (flat nose, recessed chin, clubfeet) and prevents fetal breathing movements needed for lung maturation (pulmonary hypoplasia—the usual cause of death). Memory trick: Potter sequence mnemonic (POTTER): Pulmonary hypoplasia, Oligohydramnios, Twisted skin/wrinkled facies, Twisted face (flat), Extremity defects (clubfeet), Renal agenesis.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -263,7 +263,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Anomaly scan at 20 weeks"
       ],
       "answer": 1,
-      "explanation": "CVS is done at 10–12 weeks; amniocentesis is typically performed at 15–20 weeks.",
+      "explanation": "A) Wrong: Performed later (15–20 weeks) to sample shed fetal cells and measure AFP/AChE.\nB) Correct: Chorionic villus sampling (CVS) is performed at 10–12 weeks' gestation for early karyotyping; amniocentesis is done at 15–20 weeks.\nC) Wrong: Performed much later (>18–20 weeks) with higher miscarriage risk.\nD) Wrong: Non-invasive blood screen (15–20 weeks), cannot directly obtain fetal tissue for karyotyping.\nE) Wrong: Non-invasive ultrasound imaging rather than tissue karyotyping.\nKey concept: CVS biopsies placental chorionic villi transcervically or transabdominally as early as 10–12 weeks, providing rapid chromosomal/ DNA results in the first trimester. Performing CVS before 10 weeks carries an elevated risk of limb reduction defects and oromandibular hypoplasia due to vascular disruption. Unlike amniocentesis, CVS cannot measure amniotic fluid AFP to detect open neural tube defects. Memory trick: CVS (10–12 wks) = rapid first-trimester DNA/karyotype, NO AFP; Amniocentesis (15–20 wks) = karyotype + AFP/AChE.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -277,7 +277,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Vitamin K"
       ],
       "answer": 1,
-      "explanation": "Daily folic acid supplementation prevents up to 70% of neural tube defects; excess vitamin A is teratogenic.",
+      "explanation": "A) Wrong: Excess vitamin A (e.g., isotretinoin) is a potent teratogen causing craniofacial/cardiac defects.\nB) Correct: Preconception folic acid (vitamin B9) supplementation prevents up to 70% of neural tube defects.\nC) Wrong: Required for collagen hydroxylation; does not prevent NTDs.\nD) Wrong: Regulates calcium homeostasis and bone mineralization.\nE) Wrong: Required for γ-carboxylation of clotting factors II, VII, IX, and X.\nKey concept: Folic acid provides one-carbon methyl donors indispensable for purine, thymidine, and DNA synthesis during rapid cell proliferation of the closing neural plate (weeks 3–4). Because the neural tube closes before many women realize they are pregnant (days 25– 28), daily supplementation (400 μg/day standard; 4 mg/day for high-risk prior NTD) must begin at least 1 month before conception. Memory trick: Anticonvulsants valproic acid and carbamazepine antagonize folate metabolism and significantly raise neural tube defect risk.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -291,7 +291,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Nucleus"
       ],
       "answer": 1,
-      "explanation": "The Golgi apparatus forms the acrosome containing hydrolytic enzymes (acrosin, hyaluronidase) required for penetrating the zona pellucida.",
+      "explanation": "A) Wrong: Coil around the middle piece to power flagellar motility.\nB) Correct: During spermiogenesis, the Golgi apparatus condenses into the enzyme-filled acrosomal cap over the anterior sperm head.\nC) Wrong: Forms the basal body and axial microtubule flagellum (tail).\nD) Wrong: Shed largely inside the residual body during cytoplasmic stripping.\nE) Wrong: Condenses internally beneath the acrosome to carry paternal haploid DNA.\nKey concept: Spermiogenesis transforms round haploid spermatids into mature streamlined spermatozoa without further cell division. Key remodeling steps include: Golgi apparatus → acrosome (packed with acrosin and hyaluronidase for zona penetration); nucleus → compact condensed head (protamines replace histones); mitochondria → helical middle-piece sheath (ATP supply); and centriole → flagellar axoneme. Memory trick: Spermiogenesis organelles: Golgi = Acrosome; Mitochondria = Midpiece; Centriole = Tail.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -305,7 +305,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Interphase"
       ],
       "answer": 1,
-      "explanation": "Meiosis II completes only if the secondary oocyte is fertilized by a spermatozoon.",
+      "explanation": "A) Wrong: Stage of arrest for the primary oocyte from fetal life until the LH surge.\nB) Correct: At ovulation, the released secondary oocyte is arrested in metaphase II and completes meiosis II only if fertilized.\nC) Wrong: Transient phase completed rapidly just prior to ovulation.\nD) Wrong: Reached only after successful fertilization triggers meiosis II completion.\nE) Wrong: Resting non-dividing stage, not the ovulated meiotic arrest point.\nKey concept: Roughly 36 hours after the LH surge, the primary oocyte finishes meiosis I (releasing the 1st polar body) and immediately enters meiosis II, halting at metaphase II roughly 3 hours before ovulation. If a spermatozoon enters, intracellular Ca2+ waves resume meiosis II, releasing the 2nd polar body to yield a mature haploid ovum and pronuclei. Without fertilization, the oocyte degenerates within ~24 hours. Memory trick: Oocyte timeline: Birth → puberty = Prophase I; Ovulation → fertilization = Metaphase II.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -319,7 +319,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Neurula"
       ],
       "answer": 1,
-      "explanation": "The morula enters the uterine cavity, where fluid influx transforms it into a hollow blastocyst.",
+      "explanation": "A) Wrong: Single diploid fertilized cell (day 1).\nB) Correct: The morula is the solid 16-blastomere sphere formed around day 3 post-fertilization before cavitation into a blastocyst.\nC) Wrong: Hollow fluid-filled stage formed ~day 4–5 after the morula enters the uterus.\nD) Wrong: Trilaminar embryonic disc stage during week 3.\nE) Wrong: Embryo undergoing neural tube formation during weeks 3–4.\nKey concept: Rapid mitotic cleavage divisions partition the large zygote into progressively smaller blastomeres without increasing overall diameter (confined inside the zona pellucida). By ~day 3, the 16-cell solid sphere resembles a mulberry (morula). As it enters the uterine cavity (~day 4), active fluid pumping creates a cavity (blastocoel), converting it into the hollow blastocyst. Memory trick: Cleavage progression: Zygote (Day 1) → Morula (Day 3, 16 cells) → Blastocyst (Day 4–5) → Implantation (Day 6).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -333,7 +333,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Abdominal cavity"
       ],
       "answer": 1,
-      "explanation": "Over 95% of ectopic pregnancies occur in the uterine tube, most commonly in the ampulla.",
+      "explanation": "A) Wrong: Very rare ectopic site (<1–3%).\nB) Correct: Over 95% of ectopic pregnancies implant in the uterine (fallopian) tube, most commonly in the ampulla.\nC) Wrong: Rare (<1%); carries high hemorrhage risk.\nD) Wrong: Rare abdominal ectopic site.\nE) Wrong: Least common (<1%), usually secondary to tubal abortion.\nKey concept: Risk factors that scar or slow tubal cilia transport—such as prior pelvic inflammatory disease (PID), chlamydia, endometriosis, or previous tubal surgery—delay the blastocyst inside the fallopian tube until it hatches and implants prematurely. The ampulla accounts for the vast majority of tubal ectopics. Classic triad: amenorrhea + lower abdominal pain + vaginal bleeding (plus positive β-hCG and empty uterus on ultrasound). Memory trick: Emergency red flag: Positive pregnancy test + empty uterus + free pelvic fluid/severe pain = ruptured ectopic pregnancy until proven otherwise.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -347,7 +347,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Abdominal and pelvic cavities"
       ],
       "answer": 1,
-      "explanation": "The epiblast forms the floor of the amniotic cavity; the hypoblast forms the roof of the yolk sac.",
+      "explanation": "A) Wrong: Develop from the intraembryonic coelom during weeks 4–5.\nB) Correct: During week 2, the two primary cavities formed are the amniotic cavity (above epiblast) and the primary yolk sac (below hypoblast).\nC) Wrong: Develop around the CNS later in embryogenesis.\nD) Wrong: Form during facial/palatal development in weeks 5–10.\nE) Wrong: Derived from the lower intraembryonic coelom later in development.\nKey concept: As the inner cell mass differentiates into the bilaminar disc in week 2, fluid accumulates dorsally inside the epiblast to form the amniotic cavity (lined by amnioblasts). Ventrally, Heuser's (exocoelomic) membrane extends from the hypoblast to enclose the primary yolk sac (exocoelomic cavity). Soon after, the secondary (definitive) yolk sac pinches off. Memory trick: Week 2 floors & roofs: Epiblast = floor of amniotic cavity; Hypoblast = roof of yolk sac.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -361,7 +361,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Notochord"
       ],
       "answer": 1,
-      "explanation": "Incomplete obliteration of the urachus can produce a urachal fistula, cyst, or sinus.",
+      "explanation": "A) Wrong: Connects midgut/ileum to yolk sac (Meckel's diverticulum).\nB) Correct: The urachus (remnant of the allantois) links the fetal bladder dome to the umbilicus and obliterates into the median umbilical ligament.\nC) Wrong: Becomes ligamentum teres hepatis (round ligament of liver).\nD) Wrong: Shunts oxygenated blood past liver; becomes ligamentum venosum.\nE) Wrong: Persists strictly as the nucleus pulposus.\nKey concept: The allantois extends from the posterior wall of the yolk sac into the connecting stalk. Its intraembryonic portion connects the apex of the developing urinary bladder to the umbilicus (urachus). After birth, it normally fibroses into the midline median umbilical ligament. Failed closure yields a urachal fistula (urine leaking from umbilicus), urachal cyst (midline mass), or sinus. Memory trick: Clinical clue: Clear fluid (urine) draining from a newborn's umbilicus = patent urachus; fecal matter/gas = patent vitelline duct.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -375,7 +375,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Neural crest"
       ],
       "answer": 3,
-      "explanation": "Endoderm forms the epithelial linings of the GI tract, respiratory tract, bladder, and associated glands (liver, pancreas).",
+      "explanation": "A) Wrong: Forms epidermis, lens, hair, nails, tooth enamel, and anterior pituitary.\nB) Wrong: Forms CNS (brain, spinal cord, retina, posterior pituitary).\nC) Wrong: Forms muscle, bone, cartilage, blood, heart, kidneys, and serous membranes.\nD) Correct: Endoderm forms the epithelial lining of the GI tract, respiratory tract, and the parenchyma of liver, pancreas, and thyroid.\nE) Wrong: Forms PNS ganglia, adrenal medulla, melanocytes, and craniofacial cartilage.\nKey concept: As craniocaudal and lateral embryonic folding rolls the flat disc into a cylinder, the dorsal roof of the yolk sac is pinched inside to form the primitive gut tube lined by endoderm. From this tube bud the respiratory diverticulum (trachea, bronchi, alveoli), liver, gallbladder, pancreas, thyroid, thymus, and parathyroids—giving endoderm dominance over mucosal epithelia and visceral glands. Memory trick: Classic rule: Inside tube linings (GI/lungs) = Endoderm; Outside skin/brain = Ectoderm; Middle meat (muscle/bone/ blood) = Mesoderm.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -389,7 +389,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "At fertilization"
       ],
       "answer": 2,
-      "explanation": "Later splitting (days 8–12) yields monochorionic, monoamniotic twins; splitting at days 1–3 yields dichorionic, diamniotic twins.",
+      "explanation": "A) Wrong: Produces dichorionic, diamniotic twins (two separate placentas and sacs).\nB) Wrong: Produces monochorionic, diamniotic twins (one placenta, two sacs).\nC) Correct: Monozygotic twins sharing one placenta and one amniotic sac (MCMA) arise from splitting AFTER amniotic cavity formation (days 8–12).\nD) Wrong: Too late; incomplete division >day 13 results in conjoined twins.\nE) Wrong: Fertilization of two separate eggs yields dizygotic twins (always DCDA).\nKey concept: Placental and amniotic membranes of identical (monozygotic) twins depend strictly on the timing of embryonic splitting: Days 1–3 (before trophoblast splits) = dichorionic, diamniotic (DCDA); Days 4–8 (inner cell mass splits, single trophoblast) = monochorionic, diamniotic (MCDA, most common ~70%); Days 8–12 (after amnion forms) = monochorionic, monoamniotic (MCMA); >Day 13 = conjoined twins. Memory trick: Memorize split days: 1–3 (DCDA) | 4–8 (MCDA, commonest) | 8–12 (MCMA, cord entanglement risk) | >13 (Conjoined).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -403,7 +403,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Klinefelter syndrome (47,XXY)"
       ],
       "answer": 1,
-      "explanation": "Edwards syndrome (trisomy 18) presents with rocker-bottom feet, prominent occiput, overlapping fingers, and severe cardiac defects.",
+      "explanation": "A) Wrong: Features flat facial profile, epicanthal folds, single palmar crease, and duodenal atresia.\nB) Correct: Edwards syndrome (trisomy 18) presents classically with rocker-bottom feet, overlapping clenched fingers, micrognathia, and low- set ears.\nC) Wrong: Features midline defects (cleft lip/palate, holoprosencephaly), polydactyly, and cutis aplasia.\nD) Wrong: Female with webbed neck, shield chest, streak ovaries, and aortic coarctation.\nE) Wrong: Tall male with small testes, gynecomastia, and infertility.\nKey concept: Edwards syndrome (47,XX/XY,+18) is the second most common autosomal trisomy after Down syndrome. Severe congenital malformations include prominent occiput, micrognathia, low-set malformed ears, clenched hands with overlapping fingers (2nd over 3rd, 5th over 4th), rocker-bottom feet, and major congenital heart defects (VSD). Quad screen shows low AFP, low estriol, low hCG, normal inhibin A. Memory trick: Study tip: 18 = Election (average age 18): clenched overlapping hands + rocker-bottom feet; 13 = Puberty: midline clefts + polydactyly.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -417,7 +417,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "One artery and one vein"
       ],
       "answer": 0,
-      "explanation": "Remember AVA: 2 umbilical Arteries (carry deoxygenated blood away from fetus) and 1 umbilical Vein (carries oxygenated blood to fetus).",
+      "explanation": "A) Correct: The normal umbilical cord contains TWO umbilical arteries (deoxygenated) and ONE umbilical vein (oxygenated) cushioned in Wharton's jelly.\nB) Wrong: Reverses physiology—the umbilical vein carries oxygenated blood.\nC) Wrong: Incorrect ratio (normal is 2 arteries, 1 vein).\nD) Wrong: Abnormal; normal count is exactly two arteries.\nE) Wrong: Represents a single umbilical artery anomaly linked to congenital defects.\nKey concept: Remember AVA: two thick-walled Arteries carry deoxygenated, waste-rich blood Away from the fetus to the placenta, while one thin-walled Vein returns oxygenated, nutrient-rich blood back to the fetus (via the ductus venosus into the IVC). Finding only a single umbilical artery (SUA) on prenatal ultrasound warrants screening for associated renal or cardiac anomalies. Memory trick: Postnatal remnants: Umbilical vein → ligamentum teres hepatis; Umbilical arteries → medial umbilical ligaments.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -431,7 +431,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Notochord"
       ],
       "answer": 1,
-      "explanation": "PGCs arrive at the gonadal ridges by week 5; failure to migrate normally can result in extragonadal germ cell tumors.",
+      "explanation": "A) Wrong: Develops in cardiogenic splanchnic mesoderm; PGCs do not colonize it.\nB) Correct: Primordial germ cells (PGCs) arise in the yolk sac wall (week 4) and migrate along the dorsal mesentery to colonize the genital ridges.\nC) Wrong: Forms CNS neuroectoderm.\nD) Wrong: Mesodermal mass forming the central tendon of diaphragm and liver stroma.\nE) Wrong: Axial signaling rod persisting as nucleus pulposus.\nKey concept: Derived originally from the epiblast, PGCs become recognizable in the extraembryonic wall of the yolk sac near the allantois during week 4. Using amoeboid movement guided by chemotactic factors, they migrate through the hindgut wall and dorsal mesentery to reach the paired genital (gonadal) ridges by week 5–6, inducing formation of testes or ovaries. Memory trick: Stray PGCs that arrest along the midline during migration can form extragonadal germ cell tumors (mediastinal or retroperitoneal).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -445,7 +445,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "DiGeorge syndrome"
       ],
       "answer": 1,
-      "explanation": "Risk of meiotic nondisjunction increases sharply with advancing maternal age (>35 years).",
+      "explanation": "A) Wrong: Monosomy X due to loss of a sex chromosome (often paternal).\nB) Correct: Meiotic nondisjunction (chiefly maternal meiosis I) accounts for ~95% of Down syndrome (trisomy 21) cases.\nC) Wrong: Extra X chromosome nondisjunction, not chromosome 21.\nD) Wrong: Microdeletion of short arm of chromosome 5p.\nE) Wrong: Microdeletion of 22q11.2.\nKey concept: When homologous chromosomes fail to separate properly during anaphase of maternal meiosis I, one gamete inherits two copies of chromosome 21. Fertilization by a normal haploid sperm yields trisomy 21 (47,XX/XY,+21). Risk climbs sharply with advancing maternal age (>35 years). Less common causes include Robertsonian translocation (~4%) and post-zygotic mosaicism (~1%). Memory trick: Down syndrome classic associations: endocardial cushion defect (AV septal defect), duodenal atresia (double bubble), Hirschsprung disease, and early Alzheimer's.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -459,7 +459,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Gastrulation"
       ],
       "answer": 1,
-      "explanation": "Binding to ZP3 triggers the acrosome reaction, releasing enzymes that digest a path through the zona pellucida.",
+      "explanation": "A) Wrong: Post-fertilization mitotic division of the zygote.\nB) Correct: Immediately following capacitation, binding to ZP3 triggers the acrosome reaction, releasing acrosin and hyaluronidase to penetrate the zona.\nC) Wrong: Blastocyst embedding into the endometrium ~day 6.\nD) Wrong: Week 3–4 folding of neural plate into neural tube.\nE) Wrong: Week 3 formation of three definitive germ layers.\nKey concept: Once a capacitated sperm passes between cumulus cells of the corona radiata, it binds specifically to ZP3 glycoproteins on the zona pellucida. This triggers Ca2+ influx and fusion of the outer acrosomal membrane with the sperm plasma membrane (acrosome reaction), discharging hydrolytic enzymes (acrosin, hyaluronidase) that digest a narrow tunnel to reach the oocyte membrane. Memory trick: Exact fertilization sequence: Capacitation → Corona radiata penetration → ZP3 binding & Acrosome reaction → Fusion → Cortical reaction.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -473,7 +473,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Day 28"
       ],
       "answer": 1,
-      "explanation": "Hatching from the zona pellucida is required so trophoblast cells can adhere to the uterine epithelium.",
+      "explanation": "A) Wrong: Fertilization/zygote stage inside the fallopian tube ampulla.\nB) Correct: The blastocyst hatches out of the zona pellucida and initiates endometrial implantation around day 6 post-fertilization.\nC) Wrong: Appearance of the primitive streak (start of gastrulation) and end of week 2.\nD) Wrong: Week 3/early somite stage; implantation completed over a week earlier.\nE) Wrong: Closure of the caudal neuropore.\nKey concept: While traveling down the fallopian tube, the tough acellular zona pellucida prevents premature implantation inside the tubal wall (ectopic pregnancy). Around day 5–6, once inside the uterine cavity, enzymatic digestion and rhythmic expansion cause the blastocyst to hatch from the zona, allowing exposed trophoblast cells to adhere to receptive secretory endometrium and begin implantation (days 6–12). Memory trick: If the blastocyst hatches too early while still in the uterine tube, it implants prematurely causing an ectopic pregnancy.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -487,7 +487,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Allantois"
       ],
       "answer": 1,
-      "explanation": "Syncytiotrophoblast erodes maternal endometrial sinusoids, filling lacunar networks with maternal blood.",
+      "explanation": "A) Wrong: Fluid-filled protective sac surrounding the embryo; free of maternal blood.\nB) Correct: Primitive uteroplacental circulation begins in week 2 when maternal blood enters eroded trophoblastic lacunae.\nC) Wrong: Site of early embryonic hematopoiesis, never entered by maternal blood.\nD) Wrong: Dorsal neuroectodermal fold forming the future CNS.\nE) Wrong: Diverticulum entering the connecting stalk forming the urachus.\nKey concept: During days 9–12, vacuoles inside the expanding syncytiotrophoblast coalesce into interconnected lacunae. As the syncytiotrophoblast erodes adjacent maternal endometrial capillaries (sinusoids), oxygenated maternal blood floods directly into these lacunar networks. This establishes the earliest primitive uteroplacental circulation before true tertiary chorionic villi mature in week 3. Memory trick: Because maternal blood directly bathes fetal trophoblast, human placentation is classified as hemochorial.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -501,7 +501,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Chorion"
       ],
       "answer": 1,
-      "explanation": "Signaling from the notochord (e.g., noggin, chordin) inhibits BMP4, inducing neuroectoderm formation.",
+      "explanation": "A) Wrong: Conduit for gastrulation migration; does not directly induce the overlying neural plate.\nB) Correct: The notochord induces the overlying midline ectoderm to thicken into the neural plate, launching neurulation.\nC) Wrong: Nutritive and early hematopoietic extraembryonic vesicle.\nD) Wrong: Inner proliferative layer of placental trophoblast.\nE) Wrong: Outermost fetal membrane formed by trophoblast plus extraembryonic somatic mesoderm.\nKey concept: During week 3, signaling molecules (noggin, chordin, follistatin) secreted by the notochord diffuse upward and inhibit BMP4 in overlying ectoderm. Freed from BMP4 signaling, these ectodermal cells elongate into pseudostratified columnar neuroectoderm (neural plate), which then curls upward into neural folds and fuses into the neural tube. Memory trick: Remember SHH (Sonic hedgehog) from the notochord also induces the ventral (motor) floor plate of the neural tube.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -515,7 +515,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Epidermis, hair, and nails"
       ],
       "answer": 1,
-      "explanation": "Sclerotome forms vertebrae and ribs, myotome forms skeletal muscle, and dermatome forms dorsal dermis.",
+      "explanation": "A) Wrong: Derived from intermediate mesoderm.\nB) Correct: Each somite differentiates into sclerotome (vertebrae/ribs), myotome (skeletal muscle), and dermatome (dorsal dermis).\nC) Wrong: Derived from lateral plate mesoderm (heart) and endoderm (lung/liver epithelium).\nD) Wrong: Derived from neuroectoderm.\nE) Wrong: Derived from surface ectoderm.\nKey concept: Starting around day 20, paraxial mesoderm segments cranio-caudally into paired blocks called somites (~3 pairs/day, allowing accurate estimation of embryonic age). Signals from the notochord and neural tube subdivide each somite into ventromedial sclerotome (bone/cartilage of axial skeleton), myotome (axial and limb skeletal muscles), and dermatome (dermis of the back). Memory trick: Each myotome carries its own segmental spinal nerve with it during migration—explaining clinical myotome and dermatome maps.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -529,7 +529,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Trophoblast"
       ],
       "answer": 1,
-      "explanation": "Mesoderm forms connective tissue, bone, muscle, cardiovascular structures, and the urogenital system.",
+      "explanation": "A) Wrong: Gives rise to skin epidermis and nervous system.\nB) Correct: Mesoderm gives rise to the cardiovascular system, kidneys, spleen, connective tissue, and all muscle types (skeletal, smooth, cardiac).\nC) Wrong: Gives rise to GI/respiratory epithelial linings and visceral glands (liver, pancreas).\nD) Wrong: Extraembryonic layer displaced during gastrulation.\nE) Wrong: Forms the fetal placenta, not embryonic organs.\nKey concept: The middle germ layer—mesoderm—forms nearly all structural, vascular, muscular, and urogenital machinery of the body. Specifically: blood, lymph, bone, cartilage, dermis, heart, vessels, spleen, adrenal cortex, kidneys, gonads, and skeletal/smooth/ cardiac muscle. Memory trick: Unique exception to remember: Adrenal cortex = mesoderm, while adrenal medulla = neural crest (ectoderm).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -543,7 +543,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Cleft palate"
       ],
       "answer": 1,
-      "explanation": "Maternal folic acid supplementation before conception drastically reduces neural tube defects.",
+      "explanation": "A) Wrong: Caused by failed cranial (anterior) neuropore closure (~day 25).\nB) Correct: Failure of the caudal (posterior) neuropore to close (~day 28) causes spina bifida (occulta, meningocele, or myelomeningocele).\nC) Wrong: May accompany myelomeningocele (Chiari II malformation), but is not the primary closure defect itself.\nD) Wrong: Ventral abdominal wall defect involving midgut return.\nE) Wrong: Failure of lateral palatine shelves to fuse in weeks 7–10.\nKey concept: Incomplete fusion of the distal neural tube and overlying vertebral arches leaves a lumbosacral defect of varying severity: occulta (bony gap only, normal skin/tuft of hair, normal AFP), meningocele (CSF-filled meninges herniate out), or myelomeningocele (both meninges and spinal cord herniate out, high AFP and neurological deficits). Memory trick: A tuft of hair or dimple over the lumbosacral spine in a newborn flags spina bifida occulta.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -557,7 +557,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Iron supplements"
       ],
       "answer": 1,
-      "explanation": "Thalidomide disrupts limb bud angiogenesis during weeks 4–6 of development.",
+      "explanation": "A) Wrong: Protective vitamin preventing neural tube defects.\nB) Correct: Thalidomide exposure during weeks 4–6 disrupts limb bud angiogenesis and causes phocomelia ('seal limbs') and amelia.\nC) Wrong: Generally considered safe in pregnancy at standard doses.\nD) Wrong: Essential cofactor for DNA synthesis and myelin; not teratogenic.\nE) Wrong: Routine prenatal therapy preventing maternal anemia.\nKey concept: Originally marketed as an anti-nausea sedative in the late 1950s, thalidomide proved to be one of the most devastating human teratogens ever documented. Exposure during the critical limb-bud window (weeks 4–6) inhibits angiogenesis and induces oxidative stress, producing severe limb-reduction malformations (phocomelia—hands/feet attached close to trunk—or amelia— total limb absence). Memory trick: High-yield teratogen link: Thalidomide = limb defects (phocomelia); Isotretinoin = craniofacial/cardiac/thymic; Warfarin = nasal hypoplasia/stippled epiphyses.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -571,7 +571,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Congenital rubella"
       ],
       "answer": 1,
-      "explanation": "Fetal hyperinsulinemia acts as a growth factor causing macrosomia; poor glycemic control increases cardiac and neural tube defects.",
+      "explanation": "A) Wrong: Associated with fetal alcohol syndrome, Zika virus, or congenital CMV/toxoplasmosis.\nB) Correct: Maternal diabetes mellitus causes fetal macrosomia (via fetal hyperinsulinemia) and markedly increases risk of caudal regression syndrome.\nC) Wrong: Diabetes actually tends to cause polyhydramnios (fetal osmotic polyuria).\nD) Wrong: Classic association of thalidomide.\nE) Wrong: Caused strictly by maternal Rubella virus infection.\nKey concept: Maternal glucose crosses the placenta freely, whereas maternal insulin does not. Chronic maternal hyperglycemia forces the fetal pancreas into hyperplasia and hyperinsulinemia; because insulin is a potent anabolic growth hormone in utero, infants become abnormally large (macrosomia), risking shoulder dystocia and postnatal hypoglycemia. Poor periconceptional control also elevates risk of caudal regression syndrome (sacral agenesis) and cardiac transposition (TGA). Memory trick: Infant of a diabetic mother post-delivery risk: sudden severe neonatal hypoglycemia (high fetal insulin continues after umbilical glucose stops).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -585,7 +585,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Treponema pallidum"
       ],
       "answer": 1,
-      "explanation": "Congenital rubella triad: cataracts, deafness, and PDA.",
+      "explanation": "A) Wrong: Classic triad of chorioretinitis, hydrocephalus, and intracranial calcifications (diffuse).\nB) Correct: Congenital rubella syndrome triad: cataracts, sensorineural deafness, and patent ductus arteriosus (PDA).\nC) Wrong: Causes periventricular calcifications, microcephaly, hearing loss, and blueberry muffin rash (no PDA/ cataract triad).\nD) Wrong: Causes mucocutaneous vesicles, keratoconjunctivitis, and temporal lobe encephalitis.\nE) Wrong: Congenital syphilis presents with snuffles, Hutchinson teeth, saber shins, and saddle nose.\nKey concept: Maternal Rubella virus infection during the first trimester crosses the placenta and disrupts active fetal organogenesis. Classic features include the triad of cataracts (absent red reflex), sensorineural deafness, and congenital heart defects (most classically PDA), often accompanied by a 'blueberry muffin' purpuric rash (extramedullary hematopoiesis) and hepatosplenomegaly. Memory trick: Board-exam comparison: Rubella = cataract + deafness + PDA; Toxo = diffuse calcifications + chorioretinitis; CMV = periventricular calcifications.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -599,7 +599,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Hydrocele"
       ],
       "answer": 1,
-      "explanation": "Omphalocele is a failure of physiological herniated midgut loops to return to the abdominal cavity and is covered by a membrane; gastroschisis is uncovered.",
+      "explanation": "A) Wrong: Extrusion of bowel uncovered by any membrane, typically through a defect right of the umbilicus.\nB) Correct: Omphalocele is herniation of abdominal viscera through the umbilical ring into the cord base, covered by an amnion–peritoneum sac.\nC) Wrong: Posterior neural tube/vertebral arch defect, not anterior abdominal herniation.\nD) Wrong: Herniation of abdominal viscera into the thorax through the pleuroperitoneal foramen (Bochdalek).\nE) Wrong: Fluid collection inside the tunica vaginalis surrounding the testis.\nKey concept: During weeks 6–10, rapidly growing midgut loops undergo physiological herniation into the umbilical cord. If they fail to return properly to the peritoneal cavity by week 10, an omphalocele results—always midline and enclosed in a glistening two-layer sac of peritoneum and amnion. It carries strong associations with trisomies 18/13 and cardiac defects. By contrast, gastroschisis lies right of the midline with no covering sac. Memory trick: Omphalocele = On midline, Out into cord, covered by membrane (Overcoat); Gastroschisis = Guts hanging out uncovered on the right.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -613,7 +613,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "46,XX"
       ],
       "answer": 1,
-      "explanation": "Turner syndrome (monosomy X) is also associated with coarctation of the aorta and cystic hygroma.",
+      "explanation": "A) Wrong: Defines Klinefelter syndrome in tall hypogonadal males.\nB) Correct: Turner syndrome (45,X) is monosomy X in females presenting with short stature, webbed neck, shield chest, and streak ovaries.\nC) Wrong: Triple X syndrome (tall females, usually fertile and mild/normal phenotype).\nD) Wrong: Male karyotype for Down syndrome (trisomy 21).\nE) Wrong: Normal female karyotype.\nKey concept: Loss of one X chromosome (most often paternal) produces 45,X monosomy with zero Barr bodies. Lymphatic obstruction in utero causes cystic hygroma and classic webbed neck (pterygium colli) plus neonatal hand/foot lymphedema. Gonadal dysgenesis leads to fibrous streak ovaries, primary amenorrhea, and elevated FSH/LH. Major cardiac risks include bicuspid aortic valve and coarctation of the aorta. Memory trick: Turner syndrome is the most common genetic cause of primary amenorrhea; remember 0 Barr bodies and coarctation of the aorta.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -627,7 +627,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "46,XY"
       ],
       "answer": 1,
-      "explanation": "Presence of an extra X chromosome causes seminiferous tubule dysgenesis and hypogonadism.",
+      "explanation": "A) Wrong: Defines Turner syndrome (short females with streak ovaries).\nB) Correct: Klinefelter syndrome (47,XXY) presents in males with tall stature, long limbs, gynecomastia, small firm testes, and infertility.\nC) Wrong: Edwards syndrome (rocker-bottom feet, overlapping fingers).\nD) Wrong: Patau syndrome (midline clefts, holoprosencephaly, polydactyly).\nE) Wrong: Normal male karyotype.\nKey concept: Presence of an extra X chromosome alongside a Y chromosome causes progressive hyalinization and fibrosis of seminiferous tubules, severely impairing spermatogenesis (azoospermia/infertility) and testosterone output. Unopposed estrogen-to-androgen ratio produces gynecomastia and eunuchoid long-limbed proportions. Patients have 1 Barr body despite being phenotypically male, with markedly elevated FSH and LH. Memory trick: A phenotypic male showing 1 Barr body on buccal smear = Klinefelter syndrome (47,XXY).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -641,7 +641,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "High AFP and high estriol only"
       ],
       "answer": 1,
-      "explanation": "Elevated hCG and inhibin A with reduced AFP and estriol strongly suggest trisomy 21.",
+      "explanation": "A) Wrong: Opposite of the trisomy 21 pattern.\nB) Correct: Second-trimester quad screen for Down syndrome (trisomy 21): LOW AFP, LOW estriol, HIGH hCG, HIGH inhibin A.\nC) Wrong: High AFP flags open NTDs or ventral wall defects, not Down syndrome.\nD) Wrong: Incompatible with a viable second-trimester pregnancy.\nE) Wrong: Does not fit Down syndrome screening criteria.\nKey concept: Screening maternal serum at 15–20 weeks assesses four fetoplacental markers. In trisomy 21, immature fetal liver and adrenal output depress AFP and unconjugated estriol, while placental hyperplasia elevates β-hCG and inhibin A (~2× normal). First- trimester screening also reveals increased nuchal translucency and absent nasal bone on ultrasound. Memory trick: Quad screen shortcut: Down (T21) has HI values (hCG & inhibin A UP); Edwards (T18) has ALL LOW (AFP, estriol, hCG down; inhibin A normal).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -655,7 +655,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Chronic placental insufficiency"
       ],
       "answer": 1,
-      "explanation": "Normal swallowing by the fetus balances amniotic fluid production by fetal urine.",
+      "explanation": "A) Wrong: Halts urine output, causing oligohydramnios (Potter sequence).\nB) Correct: Polyhydramnios (excess amniotic fluid) results classically from impaired fetal swallowing, such as esophageal atresia or anencephaly.\nC) Wrong: Obstructs urinary outflow in male fetuses, causing oligohydramnios.\nD) Wrong: Prevents urine from entering the amniotic sac (oligohydramnios).\nE) Wrong: Shunts blood away from fetal kidneys, reducing urine and causing oligohydramnios.\nKey concept: Amniotic fluid volume reflects equilibrium between production (primarily fetal urine) and removal (primarily fetal swallowing into the GI tract). Structural anomalies blocking GI transit (esophageal atresia, duodenal atresia) or disabling the neural swallowing reflex (anencephaly) cause fluid to accumulate rapidly (polyhydramnios). Maternal diabetes also causes polyhydramnios via fetal osmotic polyuria. Memory trick: Simple fluid rule: Can't swallow (esophageal/duodenal atresia, anencephaly) = Polyhydramnios; Can't pee (renal agenesis, PUV) = Oligohydramnios.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -669,7 +669,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Notochord"
       ],
       "answer": 1,
-      "explanation": "Fetal and maternal blood do not normally mix across the placental barrier.",
+      "explanation": "A) Wrong: Cushions the fetus in fluid; not the vascular gas-exchange organ.\nB) Correct: The chorionic villus projecting into the maternal blood-filled intervillous space is the functional exchange unit of the placenta.\nC) Wrong: Site of early hematopoiesis (week 3), involuting later.\nD) Wrong: Forms the urachus/median umbilical ligament.\nE) Wrong: Axial embryonic signaling rod.\nKey concept: Mature tertiary chorionic villi contain fetal capillary loops bathed externally by maternal blood circulating through the intervillous space. Gases (O2, CO2), nutrients, electrolytes, and maternal IgG antibodies cross the thin placental membrane (syncytiotrophoblast, minimal cytotrophoblast, basement membrane, fetal endothelium) by diffusion or active transport—while fetal and maternal blood normally never mix. Memory trick: Only IgG (among immunoglobulins) crosses the placental barrier via FcRn receptors to provide passive neonatal immunity.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -683,7 +683,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Absorb nutrients from blood"
       ],
       "answer": 1,
-      "explanation": "Vernix caseosa is a waxy, whitish substance secreted by fetal sebaceous glands.",
+      "explanation": "A) Wrong: Gas exchange occurs strictly across chorionic villi in the placenta.\nB) Correct: Vernix caseosa is a white, cheesy lipid coating secreted by fetal sebaceous glands that protects fetal skin from amniotic fluid maceration.\nC) Wrong: Driven by oxytocin and prostaglandins, not vernix.\nD) Wrong: Produced solely by the syncytiotrophoblast.\nE) Wrong: Fetal skin absorbs nothing from maternal blood.\nKey concept: Beginning around week 20, fetal sebaceous glands mixed with desquamated periderm/epidermal cells produce a waxy, hydrophobic biofilm called vernix caseosa. It coats the skin in utero to prevent prolonged exposure to aqueous amniotic fluid from macerating the developing epidermis, while also providing minor antimicrobial and thermal-insulating benefits during birth. Memory trick: Fine downy fetal hair called lanugo helps anchor the waxy vernix caseosa securely onto the skin.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -697,7 +697,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Polydactyly"
       ],
       "answer": 1,
-      "explanation": "Lateral folding brings the left and right body walls together ventrally around the umbilical ring.",
+      "explanation": "A) Wrong: Caused by failed cranial neuropore closure (dorsal midline).\nB) Correct: Failure of lateral embryonic body wall folds to meet ventrally causes ventral wall defects such as ectopia cordis, gastroschisis, or omphalocele.\nC) Wrong: Failed closure of dorsal vertebral arches.\nD) Wrong: Failure of maxillary and medial nasal prominences to fuse.\nE) Wrong: Extra digits from limb-bud signaling abnormalities (SHH/ZPA).\nKey concept: During weeks 3–4, the flat trilaminar disc folds craniocaudally (bringing head and tail ventrally) and laterally (rolling the left and right body margins around to fuse at the ventral midline around the umbilical ring). Defective lateral body wall folding leaves anterior thoracic or abdominal viscera exposed externally—causing ectopia cordis (thorax), omphalocele/gastroschisis (abdomen), or bladder exstrophy (pelvis). Memory trick: Compare folding defects: Lateral folding failure = ventral wall defects (ectopia cordis, bladder exstrophy, omphalocele).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     }
@@ -1415,7 +1415,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Smooth muscle actin filaments"
       ],
       "answer": 1,
-      "explanation": "Hematoxylin is a basic dye that binds negatively charged (acidic) nucleic acids in DNA and RNA.",
+      "explanation": "A) Wrong: Extracellular collagen is positively charged and acidophilic, staining pink with eosin.\nB) Correct: Hematoxylin is a basic (cationic) dye that binds negatively charged nucleic acids, staining nuclei and rough ER blue-purple (basophilic).\nC) Wrong: Protein-rich mitochondria are eosinophilic and stain pink rather than blue-purple.\nD) Wrong: Neutral lipids dissolve in alcohol/xylene during routine processing, leaving empty unstained vacuoles.\nE) Wrong: Contractile proteins are cationic and bind eosin, appearing pink on H&E.\nKey concept: In routine H&E staining, basophilic structures carry abundant anionic phosphate groups—chiefly DNA in heterochromatin and ribosomal RNA in free ribosomes or rough endoplasmic reticulum (RER). Acidophilic structures, such as cytoplasmic proteins and collagen, bind the acidic dye eosin and stain pink-red. Clinically, intense cytoplasmic basophilia signals active protein synthesis, as seen in plasma cells and pancreatic acinar cells. Memory trick: Basophilic = Blue = Basic dye (hematoxylin) binding acidic DNA/RNA; Eosinophilic = Pink = Acidic dye (eosin) binding basic proteins.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1429,7 +1429,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Sudan black"
       ],
       "answer": 1,
-      "explanation": "PAS oxidizes 1,2-glycol groups in carbohydrates to aldehydes, which react with Schiff reagent to produce a magenta color.",
+      "explanation": "A) Wrong: This stain differentiates collagen (blue/green) from muscle and cytoplasm (red), not glycogen.\nB) Correct: Periodic acid–Schiff (PAS) stains glycogen, neutral mucins, and basement membranes bright magenta.\nC) Wrong: Orcein selectively stains elastic fibers dark brown-purple rather than carbohydrates.\nD) Wrong: Silver impregnation demonstrates argyrophilic reticular fibers (Type III collagen) as black threads.\nE) Wrong: Sudan dyes are lipophilic stains used on frozen sections to demonstrate intracellular lipids.\nKey concept: Periodic acid oxidizes adjacent 1,2-glycol groups in carbohydrates into aldehyde groups. These aldehydes then react with colorless Schiff reagent to yield an insoluble bright magenta-purple precipitate. PAS is essential in diagnostic pathology for highlighting glomerular basement membranes, goblet-cell mucin, fungal cell walls, and intracellular glycogen. Memory trick: To prove PAS positivity is specifically due to glycogen (rather than mucin), run a PAS–diastase control: diastase digests glycogen and abolishes staining.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1443,7 +1443,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "ATP synthesis via oxidative phosphorylation"
       ],
       "answer": 1,
-      "explanation": "SER specializes in lipid/steroid synthesis, calcium storage, and enzymatic detoxification of drugs and alcohol.",
+      "explanation": "A) Wrong: Exporting proteins is the function of rough endoplasmic reticulum studded with ribosomes.\nB) Correct: Smooth endoplasmic reticulum (SER) proliferation in hepatocytes represents adaptive upregulation of cytochrome P450 detoxification enzymes.\nC) Wrong: Ribosomal subunits are assembled in the nucleolus, not the smooth ER.\nD) Wrong: Mannose-6-phosphate tagging of lysosomal hydrolases takes place in the Golgi apparatus.\nE) Wrong: Oxidative phosphorylation occurs across the inner mitochondrial membrane cristae.\nKey concept: Hepatocyte SER houses the cytochrome P450 monooxygenase system responsible for phase I biotransformation of ethanol, barbiturates, and xenobiotics. Chronic exposure induces enzymatic hypertrophy and visible expansion of SER membranes. SER also mediates lipid and steroid hormone synthesis, glycogen metabolism, and calcium storage in muscle (sarcoplasmic reticulum). Memory trick: Abundant SER is also a hallmark of steroid-secreting cells (adrenal cortex, Leydig cells, corpus luteum), giving them pale, eosinophilic, foamy cytoplasm.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1457,7 +1457,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Nucleolus"
       ],
       "answer": 1,
-      "explanation": "The large juxtanuclear Golgi apparatus appears pale next to the intensely basophilic RER-filled cytoplasm in immunoglobulin-secreting plasma cells.",
+      "explanation": "A) Wrong: Lysosomes are small, scattered acidic vesicles that do not form a prominent perinuclear clear zone.\nB) Correct: The pale perinuclear halo (Hof) of a plasma cell is occupied by its large juxtanuclear Golgi apparatus.\nC) Wrong: Peroxisomes are tiny oxidative organelles dispersed in cytoplasm, prominent mainly in hepatocytes and renal tubules.\nD) Wrong: Mitochondria are eosinophilic organelles distributed throughout the cytoplasm to supply ATP, not concentrated as a pale halo.\nE) Wrong: The nucleolus resides inside the nucleus and stains intensely basophilic, not as a perinuclear cytoplasmic clearing.\nKey concept: Plasma cells are terminally differentiated B-lymphocytes specialized for mass production of immunoglobulins. Their cytoplasm is intensely basophilic because it is packed with RER translating antibody chains. Immediately adjacent to the eccentric clock-face nucleus sits an expansive Golgi complex that modifies, packages, and ships antibodies, appearing as a clear unstained crescent (Hof) on H&E. Memory trick: Classic plasma cell triad on exam slides: eccentric clock-face (cartwheel) nucleus, intensely basophilic cytoplasm, and pale perinuclear Golgi Hof.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1471,7 +1471,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Glial fibrillary acidic protein (GFAP)"
       ],
       "answer": 2,
-      "explanation": "Intermediate filaments are tissue-specific: cytokeratin marks epithelium, vimentin marks mesenchyme, and desmin marks muscle.",
+      "explanation": "A) Wrong: Vimentin marks mesenchymal cells and is positive in sarcomas, not carcinomas.\nB) Wrong: Desmin is a muscle-specific intermediate filament found in skeletal, cardiac, and smooth muscle tumors.\nC) Correct: Cytokeratin intermediate filaments are the immunohistochemical hallmark of epithelial tissues and carcinomas.\nD) Wrong: Neurofilaments are restricted to neurons and identify tumors of neuronal origin.\nE) Wrong: GFAP selectively marks astrocytes and astroglial CNS neoplasms such as glioblastoma.\nKey concept: Intermediate filaments (~10 nm) provide mechanical stability and display strict tissue specificity, making them indispensable diagnostic markers in surgical pathology. Antibodies against cytokeratin confirm carcinoma (epithelial origin), even in poorly differentiated metastases. By contrast, sarcomas express vimentin, muscle tumors express desmin, and glial tumors express GFAP. Memory trick: High-yield IHC map: Cytokeratin = Carcinoma, Vimentin = Sarcoma, Desmin = Muscle, GFAP = Astrocytes, Neurofilament = Neurons.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1485,7 +1485,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Centrosome"
       ],
       "answer": 1,
-      "explanation": "Lysosomes house acid hydrolases maintained at low pH by membrane proton pumps (H+ ATPase).",
+      "explanation": "A) Wrong: Peroxisomes perform β-oxidation of VLCFAs and break down H2O2 using catalase at neutral pH, not acid hydrolases.\nB) Correct: Lysosomes contain acid hydrolases active at pH ~5.0 and mediate autophagy and intracellular digestion.\nC) Wrong: Proteasomes are non-membranous barrel complexes that degrade ubiquitin-tagged cytosolic proteins at neutral pH.\nD) Wrong: SER handles lipid synthesis, detoxification, and calcium storage rather than acid hydrolysis.\nE) Wrong: The centrosome organizes microtubules and mitotic spindle poles without digestive enzymes.\nKey concept: Lysosomes are membrane-bound organelles packed with over 40 hydrolytic enzymes (proteases, lipases, nucleases, glycosidases) tagged with mannose-6-phosphate in the Golgi. Vacuolar H+-ATPase proton pumps maintain the acidic luminal pH (~4.5–5.0) required for enzyme activation while protecting the cytosol if leakage occurs. They digest phagocytosed microbes (heterophagy) and senescent organelles (autophagy). Memory trick: Failure to add mannose-6-phosphate in the Golgi causes I-cell disease (inclusion cell disease), diverting lysosomal enzymes out into the extracellular space.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1499,7 +1499,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Absent nuclear pores"
       ],
       "answer": 1,
-      "explanation": "Cilia have a 9+2 microtubule axoneme; dynein arms drive sliding between adjacent doublets to produce beating motion.",
+      "explanation": "A) Wrong: Actin forms the core of microvilli and stereocilia, whereas motile cilia have a microtubule axoneme.\nB) Correct: Primary ciliary dyskinesia (Kartagener syndrome) results from absent or defective dynein arms on the 9+2 microtubule axoneme.\nC) Wrong: Basal bodies (9+0 triplets) anchor cilia at the apex; Kartagener classically disrupts axonemal dynein arms.\nD) Wrong: Desmosomes provide intercellular adhesion and are unrelated to ciliary motility.\nE) Wrong: Nuclear pores control nucleocytoplasmic transport and have no role in ciliary beating.\nKey concept: Motile cilia and sperm flagella share a 9+2 axonemal architecture: nine peripheral microtubule doublets encircling a central singlet pair. ATP-dependent dynein motor arms project from each outer doublet to walk along the adjacent doublet, converting chemical energy into ciliary bending. Defective dynein impairs mucociliary clearance (sinusitis, bronchiectasis), sperm motility (infertility), and embryonic nodal flow (situs inversus). Memory trick: Kartagener syndrome triad: Bronchiectasis, Chronic sinusitis, and Situs inversus (plus male infertility from immotile sperm flagella).",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -1513,7 +1513,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Simple columnar with microvilli"
       ],
       "answer": 2,
-      "explanation": "Urothelium lines the urinary tract and features specialized apical plaques (uroplakins) that protect against hypertonic urine and allow distension.",
+      "explanation": "A) Wrong: Lines dry skin (epidermis) with anucleate flattened surface cells, not umbrella cells.\nB) Wrong: Lines the trachea and conducting airways with motile cilia and goblet cells.\nC) Correct: Transitional epithelium (urothelium) lines the urinary tract and features dome-shaped superficial umbrella cells.\nD) Wrong: Single layer of cube-shaped cells lining thyroid follicles and small ducts, lacking umbrella cells.\nE) Wrong: Single layer of absorptive cells with a brush border lining the small intestine.\nKey concept: Urothelium lines the renal calyces, pelvis, ureters, urinary bladder, and proximal urethra. Its superficial dome-shaped umbrella cells contain specialized apical membrane plaques (uroplakins) that act as an impermeable barrier against hypertonic urine. As the bladder fills and stretches, the epithelial layer flattens and thins from 5–7 layers down to 2–3 layers without tearing. Memory trick: In the urinary bladder, umbrella cells are often binucleated and feature rigid apical plaques (uroplakins) that unfold during distension.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1527,7 +1527,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Focal adhesion"
       ],
       "answer": 1,
-      "explanation": "Tight junctions form a circumferential belt sealing apical intercellular spaces via claudins and occludins.",
+      "explanation": "A) Wrong: Desmosomes resist mechanical shear stress via cadherins and keratin, but do not form a watertight seal.\nB) Correct: Tight junctions (zonula occludens) seal the apical intercellular space using claudins and occludins to prevent paracellular leakage.\nC) Wrong: Gap junctions create connexin channels for direct ionic and metabolic coupling between cells.\nD) Wrong: Hemidesmosomes anchor basal epithelial cells to the underlying basement membrane via integrins.\nE) Wrong: Focal adhesions link intracellular actin filaments to extracellular matrix proteins during migration.\nKey concept: The apical junctional complex locks adjacent epithelial cells together, with the zonula occludens positioned most apically. Transmembrane proteins (claudins and occludins) fuse outer leaflets of neighboring plasma membranes into a circumferential belt. This prevents unwanted paracellular fluid movement and maintains apical-basolateral membrane polarity by restricting lipid and protein diffusion. Memory trick: Cholera toxin and Clostridioides difficile toxins disrupt tight junctions, leading to severe paracellular fluid loss and secretory diarrhea.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1541,7 +1541,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Desmosomes"
       ],
       "answer": 1,
-      "explanation": "Stereocilia are unusually long microvilli that increase absorptive surface area in the male reproductive tract and act in mechanosensation in the inner ear.",
+      "explanation": "A) Wrong: Motile projections containing a 9+2 microtubule axoneme and dynein arms, found in respiratory tract and fallopian tubes.\nB) Correct: Stereocilia are exceptionally long, non-motile, actin-cored microvilli found in the epididymis, vas deferens, and inner ear.\nC) Wrong: Long, singular motile microtubule-based whip-like appendages driving sperm locomotion.\nD) Wrong: Basolateral membrane pleats containing mitochondria that drive active ion transport (e.g., renal tubules, striated ducts).\nE) Wrong: Spot-weld intercellular junctions resisting mechanical shear, not apical projections.\nKey concept: Despite their misleading name, stereocilia are structurally unrelated to motile cilia—they lack microtubules and a basal body. Instead, they are elongated, sometimes branching apical microvilli supported by cross-linked actin filaments. In the male reproductive tract (epididymis and vas deferens), they maximize fluid absorption; in the inner ear hair cells, they serve as mechanosensors for hearing and balance. Memory trick: Do not get trapped by the name: stereocilia = ACTIN (non-motile); kinocilia/flagella = MICROTUBULES (motile).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1555,7 +1555,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Pseudostratified columnar"
       ],
       "answer": 1,
-      "explanation": "Simple squamous epithelium lining vessels is endothelium; lining serous body cavities is mesothelium.",
+      "explanation": "A) Wrong: Lines closed serous cavities (pleural, pericardial, peritoneal), not vascular lumens.\nB) Correct: Endothelium is the simple squamous epithelium lining blood vessels, lymphatic vessels, and heart chambers.\nC) Wrong: Lines thyroid follicles, ovarian surface, and small exocrine/renal ducts.\nD) Wrong: Forms a durable two-layer lining inside sweat and large salivary gland ducts.\nE) Wrong: Lines conducting respiratory airways with cilia and goblet cells.\nKey concept: Simple squamous epithelium minimizes barrier thickness and provides a frictionless surface. When lining the interior of the cardiovascular and lymphatic systems, it is termed endothelium; when lining serous body cavities (pleura, pericardium, peritoneum), it is termed mesothelium. Endothelial cells also actively secrete vasoactive factors (nitric oxide, endothelin-1) and antithrombotic molecules. Memory trick: Endothelium = vascular lumen (produces vWF, Weibel-Palade bodies, CD31); Mesothelium = serous body cavities (calretinin positive).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1569,7 +1569,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Paracrine"
       ],
       "answer": 2,
-      "explanation": "In holocrine secretion, the entire cell fills with product and ruptures; merocrine uses exocytosis; apocrine pinches off apical cytoplasm.",
+      "explanation": "A) Wrong: Releases vesicles via exocytosis while leaving the cell completely intact (e.g., eccrine sweat, parotid glands).\nB) Wrong: Sheds an apical pinch of membrane-bound cytoplasm along with the secretion (e.g., milk fat globules in lactating breast).\nC) Correct: Holocrine secretion destroys the entire secretory cell as it fills with product and ruptures, classically in sebaceous glands.\nD) Wrong: Ductless glands secreting hormones directly into the bloodstream rather than onto a surface.\nE) Wrong: Local signaling where secreted mediators act on immediately adjacent cells.\nKey concept: Exocrine glands release products by three mechanisms: merocrine (exocytosis with intact cell), apocrine (pinching off apical cytoplasm), and holocrine (complete cell disintegration). In sebaceous glands of the skin and tarsal (Meibomian) glands of the eyelid, basal stem cells continuously proliferate to replace cells lost during sebum release. Clinically, androgen-driven overactivity of sebaceous glands contributes to acne vulgaris. Memory trick: Memory aid: Holocrine = Whole cell dies (sebaceous & Meibomian glands); Apocrine = Apex pinches off; Merocrine = Membrane intact.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1583,7 +1583,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Brunner's glands"
       ],
       "answer": 1,
-      "explanation": "Serous demilunes are characteristic of mixed (seromucous) salivary glands such as the submandibular and sublingual glands.",
+      "explanation": "A) Wrong: Concentric whorls of Type VI epithelial reticular cells located exclusively in the thymic medulla.\nB) Correct: Serous demilunes (of Giannuzzi) are crescent-shaped caps of serous cells overlying pale mucous acini in mixed salivary glands.\nC) Wrong: Aggregated lymphoid nodules found in the lamina propria and submucosa of the ileum.\nD) Wrong: Pale endocrine cell clusters scattered inside the pancreas secreting insulin, glucagon, and somatostatin.\nE) Wrong: Alkaline mucus-secreting coiled glands situated in the submucosa of the duodenum.\nKey concept: Mixed (seromucous) salivary glands—specifically the submandibular and sublingual glands—contain both mucous and serous secretory cells. In routine paraffin-processed sections, mucous cells swell and appear pale and foamy, pushing the denser, basophilic serous cells into crescentic caps (demilunes) at the periphery. Serous secretions travel through narrow intercellular canaliculi between mucous cells to reach the acinar lumen. Memory trick: Salivary gland guide: Parotid = pure Serous; Submandibular = mixed (Serous > mucous); Sublingual = mixed (Mucous > serous).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1597,7 +1597,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Macrophage"
       ],
       "answer": 1,
-      "explanation": "Myoepithelial cells are contractile epithelial-derived cells containing actin and myosin located between secretory cells and the basement membrane.",
+      "explanation": "A) Wrong: Connective tissue cell responsible for synthesizing extracellular matrix fibers and ground substance.\nB) Correct: Myoepithelial cells wrap around the basal aspect of exocrine acini and contract to expel secretions into ducts.\nC) Wrong: Resident immune cell storing histamine and heparin granules involved in Type I hypersensitivity.\nD) Wrong: Unicellular intraepithelial exocrine gland filled with PAS-positive mucigen granules.\nE) Wrong: Monocyte-derived phagocytic antigen-presenting cell in connective tissue.\nKey concept: Myoepithelial (basket) cells are specialized epithelial-derived cells positioned between the secretory epithelium and the basal lamina of salivary, sweat, lacrimal, and mammary glands. They express smooth muscle actin, myosin, and epithelial cytokeratin. Upon autonomic stimulation (or oxytocin in the breast), their radiating processes contract around acini to propel secretions toward the ductal system. Memory trick: In the mammary gland, oxytocin triggers myoepithelial cell contraction around alveoli to cause the milk let-down reflex.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1611,7 +1611,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Type V"
       ],
       "answer": 0,
-      "explanation": "Type I collagen forms thick tensile fibers in bone, tendon, fascia, and dermis; Type II is in cartilage; Type III is reticular; Type IV is basement membrane.",
+      "explanation": "A) Correct: Type I collagen is the most abundant collagen (~90% of body collagen), providing high tensile strength in bone, dermis, and tendons.\nB) Wrong: Found primarily in hyaline and elastic cartilage, nucleus pulposus, and vitreous humor.\nC) Wrong: Forms delicate argyrophilic reticular fibers in lymphoid organs, liver, blood vessels, and granulation tissue.\nD) Wrong: Forms a non-fibrillar sheet-like meshwork in the basal lamina of basement membranes.\nE) Wrong: A minor fibrillar collagen found in cornea, placenta, and cell surfaces alongside Type I.\nKey concept: Collagens are triple-helical structural proteins classified by tissue distribution. Type I collagen forms thick, cross-linked fibrils resisting stretching in bone, tendon, fascia, dentin, and the reticular dermis. Mutations in Type I collagen cause osteogenesis imperfecta (brittle bones, blue sclerae), whereas classic and vascular Ehlers–Danlos syndromes typically involve Type V or Type III collagen defects. Memory trick: Mnemonic Be So Totally Cool, Read Books: Type I (Bone, Skin, Tendon), Type II (Cartilage), Type III (Reticulin/vessels), Type IV (Basement membrane).",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1625,7 +1625,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Vitamin K"
       ],
       "answer": 1,
-      "explanation": "Vitamin C is an essential cofactor for prolyl and lysyl hydroxylases required to stabilize the collagen triple helix.",
+      "explanation": "A) Wrong: Essential for rhodopsin visual pigment and epithelial differentiation; deficiency causes night blindness and xerophthalmia.\nB) Correct: Vitamin C (ascorbic acid) is a mandatory cofactor for prolyl and lysyl hydroxylases needed to stabilize the collagen triple helix.\nC) Wrong: Regulates intestinal calcium/phosphate absorption and bone mineralization; deficiency causes rickets or osteomalacia.\nD) Wrong: Lipid-soluble antioxidant protecting cell membranes from free-radical peroxidation.\nE) Wrong: Cofactor for γ-carboxylation of clotting factors II, VII, IX, X, and proteins C and S.\nKey concept: Inside the rough ER, proline and lysine residues on newly synthesized procollagen α-chains must be hydroxylated to allow stable hydrogen bonding and cross-linking of the triple helix. Prolyl and lysyl hydroxylases require reduced iron (Fe2+) maintained by vitamin C. Deficiency causes scurvy—characterized by fragile capillaries, perifollicular hemorrhage, bleeding gums, corkscrew hairs, and impaired wound healing. Memory trick: Stepwise collagen defects: Vitamin C deficiency = failed hydroxylation (scurvy); Copper deficiency = failed lysyl oxidase cross-linking.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1639,7 +1639,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Osteocyte"
       ],
       "answer": 1,
-      "explanation": "Mast cells contain metachromatic cytoplasmic granules rich in histamine, heparin, and proteases involved in Type I hypersensitivity.",
+      "explanation": "A) Wrong: Synthesizes collagen, elastin, and ground substance; does not store histamine or bind IgE.\nB) Correct: Mast cells are resident connective tissue cells that release preformed histamine and heparin upon IgE receptor (FcεRI) cross- linking.\nC) Wrong: Stores triglycerides for energy insulation and secretes adipokines like leptin.\nD) Wrong: Cartilage cell housed in lacunae that synthesizes Type II collagen and proteoglycans.\nE) Wrong: Mature bone cell embedded in mineralized matrix lacunae that maintains bone homeostasis.\nKey concept: Mast cells originate from bone marrow precursors and mature inside connective tissue, especially near blood vessels, mucosa, and skin. Their cytoplasm is packed with metachromatic granules containing preformed histamine, heparin, neutral proteases (tryptase), and eosinophil chemotactic factor. During Type I hypersensitivity (anaphylaxis), allergen binding cross-links surface IgE, triggering rapid degranulation, vasodilation, and bronchospasm. Memory trick: Serum tryptase elevation confirms acute systemic mast cell degranulation in suspected anaphylaxis.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1653,7 +1653,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Myofibril"
       ],
       "answer": 1,
-      "explanation": "Argyrophilic (silver-staining) reticular fibers are composed of Type III collagen and provide structural scaffolding in hematopoietic and lymphoid tissues.",
+      "explanation": "A) Wrong: Composed of elastin and fibrillin-1; stains dark brown-black with orcein or Verhoeff stain, not silver.\nB) Correct: Reticular fibers (Type III collagen) form a delicate argyrophilic scaffolding in lymphoid organs, liver, and bone marrow.\nC) Wrong: Thick, unbranching eosinophilic bundles conferring tensile strength in tendons and bone.\nD) Wrong: Polymerized clotting protein formed temporarily during hemostasis and acute exudative inflammation.\nE) Wrong: Intracellular contractile rod composed of actin and myosin sarcomeres inside muscle fibers.\nKey concept: Reticular fibers consist of thin bundles of Type III collagen heavily coated with glycoproteins and proteoglycans. Because of this carbohydrate coating, they stain poorly with routine H&E but avidly bind silver salts (argyrophilia), turning jet black, and stain magenta with PAS. They create flexible, open 3D meshworks that support soft parenchymal organs including lymph nodes, spleen, red bone marrow, and liver sinusoids. Memory trick: Argyrophilic (silver-loving) = Reticular fibers (Type III collagen) in soft hematopoietic/lymphoid organs and hepatocyte plates.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1667,7 +1667,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Absence of blood capillaries"
       ],
       "answer": 1,
-      "explanation": "Brown fat is richly vascularized and packed with mitochondria expressing thermogenin (UCP-1), which uncouples oxidative phosphorylation to produce heat.",
+      "explanation": "A) Wrong: This signet-ring appearance describes unilocular white adipocytes.\nB) Correct: Brown adipocytes contain multilocular lipid droplets, a central round nucleus, and abundant mitochondria expressing UCP-1 (thermogenin).\nC) Wrong: Brown adipocytes actually contain abundant eosinophilic, mitochondria-rich cytoplasm.\nD) Wrong: Describes skeletal muscle fibers and osteoclasts, not brown adipocytes.\nE) Wrong: Brown fat is richly vascularized to rapidly distribute generated heat into systemic circulation.\nKey concept: Brown adipose tissue is specialized for non-shivering thermogenesis in neonates and hibernating mammals, located around the scapulae, neck, and great vessels. Its cells contain multiple small lipid droplets (multilocular), a central nucleus, and dense iron- rich mitochondria that impart a brown gross color. Thermogenin (UCP-1) sits in the inner mitochondrial membrane, allowing protons to bypass ATP synthase and dissipate energy directly as heat. Memory trick: UCP-1 (thermogenin) uncouples oxidative phosphorylation—decreasing ATP synthesis while generating heat and increasing oxygen consumption.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1681,7 +1681,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Reticular connective tissue"
       ],
       "answer": 1,
-      "explanation": "Dense regular connective tissue (tendons, ligaments, aponeuroses) resists high tensile forces directed along one axis.",
+      "explanation": "A) Wrong: Features abundant ground substance, loosely arranged fibers, and diverse immune cells beneath epithelia.\nB) Correct: Dense regular connective tissue features tightly packed, parallel collagen bundles with flattened fibroblast nuclei, typifying tendons and ligaments.\nC) Wrong: Collagen bundles run in random orientations to resist multidirectional stress (e.g., reticular dermis).\nD) Wrong: Rich in hyaluronic acid ground substance with sparse stellate cells (e.g., Wharton's jelly).\nE) Wrong: Delicate branching network of Type III collagen supporting lymphoid organs.\nKey concept: Connective tissue proper is divided by fiber density and orientation. In dense regular connective tissue, thick Type I collagen bundles align strictly parallel along the line of mechanical pull, compressing quiescent fibroblast (tendinocyte) nuclei into thin, elongated dark spindles between bundles. This gives tendons, ligaments, and aponeuroses extraordinary unidirectional tensile strength, though low vascularity limits healing speed. Memory trick: Because tendons are dense regular CT with scarce blood supply, healing after rupture is slow and often requires surgical repair.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1695,7 +1695,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Acetone at 60°C"
       ],
       "answer": 0,
-      "explanation": "Formalin cross-links proteins, halting enzymatic autolysis and bacterial putrefaction.",
+      "explanation": "A) Correct: 10% neutral buffered formalin is the universal routine fixative for light microscopy, preserving structure via protein cross-linking.\nB) Wrong: Hypotonic water lyses cells via osmotic swelling rather than preserving tissue.\nC) Wrong: Keeps tissue temporarily moist but does not halt enzymatic autolysis or bacterial decay.\nD) Wrong: Freezes tissue for rapid cryosectioning/lipid stains but is not the routine chemical fixative.\nE) Wrong: Causes severe tissue shrinkage, denaturation, and distortion unfit for routine morphology.\nKey concept: Tissue fixation immediately halts enzymatic autolysis and bacterial decomposition after biopsy or excision. Formalin (formaldehyde in buffered aqueous solution) forms methylene cross-links between lysine amino groups of adjacent proteins, stabilizing tissue architecture for paraffin embedding. Buffered neutral pH prevents the formation of dark brown acid formalin pigment artifact. Memory trick: For electron microscopy, use glutaraldehyde (followed by osmium tetroxide postfixation) rather than 10% formalin.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1709,7 +1709,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Fragmented karyorrhexis"
       ],
       "answer": 1,
-      "explanation": "Euchromatin is actively transcribed DNA; a prominent nucleolus reflects active rRNA synthesis and ribosome assembly.",
+      "explanation": "A) Wrong: Indicates metabolically inactive, transcriptionally silent DNA (e.g., resting small lymphocyte).\nB) Correct: Dispersed, pale-staining euchromatin paired with a prominent nucleolus marks a transcriptionally active cell.\nC) Wrong: Represents irreversible nuclear condensation characteristic of cell death (necrosis or apoptosis).\nD) Wrong: Would block mRNA export and prevent protein synthesis entirely.\nE) Wrong: Refers to nuclear fragmentation during irreversible cellular injury and death.\nKey concept: Nuclear chromatin exists in two functional states: transcriptionally active, uncoiled euchromatin (pale on H&E) and condensed, inactive heterochromatin (dark clumps). Highly synthetic cells such as neurons, hepatocytes, and active fibroblasts show large open-faced euchromatic nuclei with a distinct nucleolus driving rRNA transcription and ribosome assembly. By contrast, dying or quiescent cells display dark, shrunken nuclei. Memory trick: Think of motor neurons ('owl's eye' nucleus): huge pale euchromatic nucleus + prominent dark central nucleolus = maximum synthetic activity.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1723,7 +1723,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Basement membrane folds"
       ],
       "answer": 1,
-      "explanation": "Microvilli dramatically increase the apical surface area for absorption and house membrane-bound digestive enzymes.",
+      "explanation": "A) Wrong: Longer microtubule-based projections that beat to sweep mucus across airways.\nB) Correct: The brush border of the small intestine and proximal convoluted tubule consists of densely packed, actin-cored microvilli.\nC) Wrong: Unusually long, branching non-motile microvilli found in the epididymis and inner ear, not intestinal brush border.\nD) Wrong: Singular whip-like motile appendages powering sperm swimming.\nE) Wrong: Lie at the basal aspect of cells, not on the luminal absorptive border.\nKey concept: Microvilli are short (~1 μm), finger-like, non-motile apical extensions that increase absorptive surface area roughly 20- to 30-fold. Each microvillus contains a bundled core of cross-linked actin filaments (villin, fimbrin) anchored into the terminal web. On the intestinal enterocyte, their glycocalyx houses brush-border enzymes (disaccharidases, peptidases) for final nutrient digestion before absorption. Memory trick: Intestinal brush border = striated border; renal proximal convoluted tubule = brush border (both are microvilli).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1737,7 +1737,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Transitional epithelium"
       ],
       "answer": 2,
-      "explanation": "All cells rest on the basement membrane, though nuclei lie at different heights, giving a false appearance of stratification.",
+      "explanation": "A) Wrong: Lines terminal alveoli for rapid gas exchange, lacking cilia and goblet cells.\nB) Wrong: Lines distal bronchioles (non-ciliated Clara/club cells), not the trachea.\nC) Correct: Pseudostratified ciliated columnar epithelium with goblet cells ('respiratory epithelium') lines the trachea and most upper airways.\nD) Wrong: Lines the vocal cords, epiglottis tip, and esophagus where friction is high.\nE) Wrong: Strictly lines the urinary tract (calyces through proximal urethra).\nKey concept: Every cell in pseudostratified epithelium rests directly on the basement membrane, so it is technically a simple epithelium. However, cells vary in height—short basal reserve cells do not reach the lumen—putting nuclei at staggered levels that mimic stratification. Mucus from goblet cells traps inhaled particulates while coordinated beating of apical cilia sweeps them upward (the mucociliary escalator). Memory trick: Chronic cigarette smoking triggers squamous metaplasia of respiratory epithelium, replacing ciliated cells with stratified squamous cells and disabling the mucociliary escalator.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1751,7 +1751,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Focal adhesion"
       ],
       "answer": 1,
-      "explanation": "Desmosomes link adjacent cells via cadherins (desmoglein/desmocollin) anchored to intermediate filaments.",
+      "explanation": "A) Wrong: Seals apical paracellular space using claudins and occludins; not targeted in pemphigus.\nB) Correct: Pemphigus vulgaris targets desmoglein-1 and -3 within desmosomes (macula adherens), causing intraepidermal acantholysis.\nC) Wrong: Attaches basal cells to the basement membrane; disrupted in bullous pemphigoid, not pemphigus vulgaris.\nD) Wrong: Connexin pores enabling intercellular ion communication.\nE) Wrong: Dynamic integrin-actin sites linking cells to matrix during migration.\nKey concept: Desmosomes act as strong spot-welds uniting adjacent epithelial cells against mechanical shear. Transmembrane cadherins (desmoglein and desmocollin) bridge the intercellular space and anchor intracellularly via plakoglobin/desmoplakin to keratin intermediate filaments. In pemphigus vulgaris, IgG autoantibodies destroy desmogleins, detaching keratinocytes (acantholysis) into flaccid, fragile intraepidermal blisters with a positive Nikolsky sign. Memory trick: Direct immunofluorescence in pemphigus vulgaris shows a classic fishnet (reticular) IgG pattern outlining individual keratinocytes.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1765,7 +1765,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Goblet cells"
       ],
       "answer": 1,
-      "explanation": "Hemidesmosomes attach the basal epithelial cell surface to the basal lamina via integrins.",
+      "explanation": "A) Wrong: Channel junctions for direct ionic coupling, uninvolved in dermoepidermal blistering.\nB) Correct: Bullous pemphigoid targets hemidesmosomes (BP180/BP230), detaching the basal epidermis from the basement membrane to produce tense blisters.\nC) Wrong: Apical sealing belts formed by claudins and occludins.\nD) Wrong: Cell-to-cell junctions disrupted in pemphigus vulgaris (flaccid intraepidermal blisters).\nE) Wrong: Mucus-secreting intestinal/respiratory cells absent from epidermis.\nKey concept: Hemidesmosomes anchor basal epithelial cells to the underlying basal lamina via integrins (α6β4) and bullous pemphigoid antigens (BP180/BP230) connected internally to keratin. Autoantibodies against these components trigger complement activation and eosinophil recruitment at the dermoepidermal junction. Because the entire intact epidermis lifts off the dermis, bullae are tense, deep, and Nikolsky-negative. Memory trick: Compare Pemphigus vulgaris (desmosomes, flaccid, oral lesions, Nikolsky +, fishnet IF) vs. Bullous pemphigoid (hemidesmosomes, tense, spared mucosa, Nikolsky −, linear IF).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1779,7 +1779,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Autocrine"
       ],
       "answer": 1,
-      "explanation": "In apocrine secretion, membrane-bound apical cytoplasm is shed along with the secretory product.",
+      "explanation": "A) Wrong: Vesicular exocytosis releasing contents with zero loss of cytoplasm or membrane.\nB) Correct: Apocrine secretion releases product enclosed within a pinched-off portion of apical cytoplasm, exemplified by milk fat globules.\nC) Wrong: Complete cell rupture releasing the entire degenerated cell as the secretion (sebaceous glands).\nD) Wrong: Ductless hormonal secretion directly into blood capillaries.\nE) Wrong: Signaling where a cell responds to chemical messengers it secretes itself.\nKey concept: In apocrine exocrine secretion, lipid or secretory material accumulates near the luminal surface of the cell. The apical plasma membrane then buds off, enclosing the secretion inside a thin rim of cytoplasm while the basal portion of the cell remains viable and regenerates. Lactating mammary gland alveoli secrete lipid droplets by apocrine release (while milk proteins exit by merocrine exocytosis). Memory trick: Lactating mammary gland uses both modes: apocrine for milk lipids and merocrine for milk proteins (casein).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1793,7 +1793,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Brunner's gland"
       ],
       "answer": 1,
-      "explanation": "The parotid gland and exocrine pancreas are purely serous; sublingual is predominantly mucous.",
+      "explanation": "A) Wrong: Predominantly mucous gland composed largely of pale, foamy mucous acini with scattered serous demilunes.\nB) Correct: The parotid gland and exocrine pancreas are purely serous glands with basal basophilia and apical eosinophilic zymogen granules.\nC) Wrong: Holocrine lipid-secreting gland composed of pale foamy sebocytes without zymogen granules.\nD) Wrong: Unicellular mucin-secreting epithelial cell appearing pale and vacuolated.\nE) Wrong: Coiled duodenal submucosal gland secreting pale alkaline mucus.\nKey concept: Purely serous acinar cells synthesize and export enzymatic proteins. Their basal region contains dense stacks of rough ER producing intense basophilia (purple), while the apical region accumulates eosinophilic (pink) zymogen granules ready for exocytosis. The parotid gland (containing numerous adipocytes and intercalated/striated ducts) and the exocrine pancreas (containing islets of Langerhans and centroacinar cells) share this classic two-toned appearance. Memory trick: Distinguish parotid vs. pancreas: Parotid has striated ducts + adipose tissue; Pancreas has centroacinar cells + islets of Langerhans (no striated ducts).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1807,7 +1807,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Dystrophin"
       ],
       "answer": 1,
-      "explanation": "Fibrillin-1 forms microfibrils around which elastin is deposited to build elastic fibers in the aorta and lens suspensory ligaments.",
+      "explanation": "A) Wrong: Defects cause osteogenesis imperfecta (fragile bones, blue sclerae), not Marfan syndrome.\nB) Correct: Marfan syndrome results from an autosomal dominant mutation in fibrillin-1 (FBN1), the glycoprotein scaffold for elastic fibers.\nC) Wrong: Non-collagenous adhesion glycoprotein in the basement membrane; not the Marfan gene.\nD) Wrong: Epithelial intermediate filament mutated in epidermolysis bullosa simplex.\nE) Wrong: Muscle cytoskeletal protein linking actin to sarcolemma; mutated in Duchenne/Becker muscular dystrophy.\nKey concept: Elastic fibers consist of an amorphous elastin core surrounded by microfibrils built from fibrillin-1. Without functional fibrillin-1, elastic fibers lose structural integrity and dysregulated TGF-β signaling weakens connective tissues. Clinically, patients develop tall stature, arachnodactyly, pectus deformities, upward lens subluxation (ectopia lentis), and life-threatening aortic root dilation/ dissection. Memory trick: Marfan = upward lens dislocation; Homocystinuria = downward lens dislocation (both cause tall stature and arachnodactyly).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1821,7 +1821,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Keratin filaments"
       ],
       "answer": 1,
-      "explanation": "Type IV collagen forms a sheet-like meshwork in the basal lamina, binding laminin and anchoring epithelia.",
+      "explanation": "A) Wrong: Major tensile and elastic fibers of dermis and connective tissue proper, not basement membrane.\nB) Correct: The basement membrane is built chiefly from Type IV collagen, laminin, entactin (nidogen), and heparan sulfate proteoglycans.\nC) Wrong: Restricted to cartilage, vitreous humor, and nucleus pulposus.\nD) Wrong: Intracellular contractile cytoskeletal filaments.\nE) Wrong: Intracellular intermediate filaments of epithelial cells.\nKey concept: The basement membrane separates epithelia from underlying connective tissue, anchoring cells and functioning as a selective filtration barrier (notably in renal glomeruli). Its epithelium-derived basal lamina contains non-fibrillar sheet-forming Type IV collagen linked to laminin via entactin/nidogen, alongside negatively charged proteoglycans (perlecan). Beneath this lies the fibroblast-derived reticular lamina rich in Type III collagen. Memory trick: Goodpasture syndrome produces autoantibodies against the α3 chain of Type IV collagen, damaging both glomerular and alveolar basement membranes.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -1835,7 +1835,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Mounting"
       ],
       "answer": 1,
-      "explanation": "Dehydration uses ascending alcohols (70% to 100%) before clearing in xylene and infiltration with paraffin wax.",
+      "explanation": "A) Wrong: Cross-links proteins (e.g., 10% formalin) to prevent autolysis before water removal.\nB) Correct: Dehydration removes water from fixed tissue using ascending graded concentrations of ethanol (70% → 100%).\nC) Wrong: Uses xylene to replace ethanol and render tissue translucent for paraffin miscibility.\nD) Wrong: Encasing infiltrated tissue inside a solid paraffin block for microtome sectioning.\nE) Wrong: Sealing stained sections on a glass slide under a coverslip with mounting medium.\nKey concept: Because molten paraffin wax is hydrophobic and immiscible with water, fixed tissue must pass through a strict processing sequence before embedding: fixation → dehydration → clearing → infiltration → embedding. Ascending ethanol baths progressively replace tissue water while minimizing osmotic shrinkage. Afterward, clearing (xylene) displaces ethanol so paraffin can permeate uniformly. Memory trick: Exact histology processing order: Fixation → Dehydration (alcohol) → Clearing (xylene) → Infiltration/Embedding (paraffin) → Sectioning.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1849,7 +1849,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Removing lipids permanently for EM"
       ],
       "answer": 1,
-      "explanation": "Xylene is miscible with both ethanol and molten paraffin, making the tissue translucent.",
+      "explanation": "A) Wrong: Performed earlier using 10% neutral buffered formalin.\nB) Correct: Xylene performs clearing during tissue processing by displacing ethanol and making tissue miscible with molten paraffin.\nC) Wrong: Performed after sectioning using hematoxylin.\nD) Wrong: Done mechanically with a steel blade on a microtome.\nE) Wrong: Electron microscopy uses osmium tetroxide to preserve and stain lipids rather than extracting them.\nKey concept: Ethanol and paraffin wax do not mix directly. A clearing agent (most commonly xylene, toluene, or citrus-based substitutes) is miscible with both absolute ethanol and liquid paraffin. As xylene replaces ethanol, it raises the tissue's refractive index so the specimen becomes translucent ('cleared'), ensuring complete paraffin infiltration. Memory trick: Why do adipocytes appear empty on H&E? Alcohol (dehydration) and xylene (clearing) dissolve neutral triglycerides out of the tissue.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1863,7 +1863,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Silver nitrate"
       ],
       "answer": 1,
-      "explanation": "Eosin is an anionic (acidic) dye that imparts a pink-red color to cytoplasmic proteins and extracellular fibers.",
+      "explanation": "A) Wrong: A basic (cationic) dye that stains negatively charged DNA/RNA blue-purple.\nB) Correct: Eosin is an acidic (anionic) dye that binds positively charged cytoplasmic proteins and collagen, staining them pink-red.\nC) Wrong: A basic metachromatic dye turning mast cell granules purple-red.\nD) Wrong: A basic nuclear and bacterial stain appearing blue.\nE) Wrong: An inorganic salt that stains reticular fibers and nerve processes black.\nKey concept: Routine H&E staining pairs two dyes of opposite electrical charge. Eosin Y is a negatively charged (acidic) xanthene dye drawn to cationic amino acid residues (lysine, arginine) found in cytoplasmic filaments, mitochondria, and extracellular collagen. Structures showing strong affinity for eosin are termed eosinophilic or acidophilic. Memory trick: Classic intensely eosinophilic cells on exams: parietal cells, hepatocytes, proximal tubular cells, and cardiac myocytes (all packed with mitochondria).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1877,7 +1877,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Centrosome"
       ],
       "answer": 1,
-      "explanation": "Inner mitochondrial membrane folds (cristae) increase surface area for the electron transport chain and ATP synthase.",
+      "explanation": "A) Wrong: Contains acid hydrolases for intracellular digestion and autophagy.\nB) Correct: Mitochondria generate cellular ATP via oxidative phosphorylation across the folded inner membrane (cristae).\nC) Wrong: Performs VLCFA β-oxidation and catalase-mediated detoxification of hydrogen peroxide.\nD) Wrong: Modifies, sorts, and packages secretory and lysosomal proteins.\nE) Wrong: Serves as the microtubule-organizing center during interphase and mitosis.\nKey concept: Mitochondria are double-membraned organelles possessing their own circular DNA and ribosomes. The inner membrane is deeply folded into cristae (tubular in steroid-secreting cells, shelf-like in most others) to massively expand surface area for electron transport chain complexes and ATP synthase. Highly active cells like cardiomyocytes and renal tubular epithelial cells contain abundant mitochondria. Memory trick: Mitochondrial DNA is inherited exclusively maternally; shelf-like cristae = protein/ATP cells, tubular cristae = steroid-secreting cells.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1891,7 +1891,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Extracellular collagen"
       ],
       "answer": 1,
-      "explanation": "Free ribosomes produce cytosolic proteins; RER-bound ribosomes translate secreted, membrane, and lysosomal proteins.",
+      "explanation": "A) Wrong: Translated on RER-bound ribosomes and processed through the Golgi.\nB) Correct: Free polyribosomes synthesize cytosolic and nuclear proteins retained for intracellular use.\nC) Wrong: Synthesized on RER and tagged with mannose-6-phosphate in the Golgi.\nD) Wrong: Inserted cotranslationally across the rough ER membrane.\nE) Wrong: Exported procollagen synthesized exclusively on rough ER.\nKey concept: Cells partition protein synthesis based on final destination. Free polyribosomes floating in the cytosol translate mRNAs lacking a signal peptide, producing structural proteins (actin, tubulin), glycolytic enzymes, and hemoglobin (seen as basophilic erythroblasts). By contrast, ribosomes docked to rough ER translate proteins carrying an N-terminal signal peptide destined for secretion, membranes, or lysosomes. Memory trick: Example: Developing erythroblasts are packed with free ribosomes to synthesize intracellular hemoglobin, whereas plasma cells use RER to export antibodies.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1905,7 +1905,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Desmin"
       ],
       "answer": 2,
-      "explanation": "Actin microfilaments support cell shape, locomotion, cytokinesis, and the core of microvilli.",
+      "explanation": "A) Wrong: Hollow 25 nm tubulin cylinders forming mitotic spindles, cilia, and intracellular transport tracks.\nB) Wrong: 10 nm rope-like fibers (cytokeratin, vimentin, desmin) conferring tensile strength.\nC) Correct: Microfilaments (F-actin) measure 6–7 nm in diameter and form the supportive contractile core of microvilli.\nD) Wrong: ~15 nm contractile filaments interacting with actin in sarcomeres, not microvilli cores.\nE) Wrong: A 10 nm muscle-specific intermediate filament anchoring Z-discs.\nKey concept: The cytoskeleton comprises three main filament classes ordered by thickness: microfilaments (~6–7 nm, actin), intermediate filaments (~10 nm, tissue-specific), and microtubules (~25 nm, tubulin). Actin filaments drive cell motility, amoeboid migration, cleavage furrow formation during cytokinesis, and structural reinforcement of microvilli and stereocilia. They associate with myosin motor proteins to generate contractile force. Memory trick: Size ladder: Microfilaments (6 nm) < Intermediate filaments (10 nm) < Microtubules (25 nm).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1919,7 +1919,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Transitional epithelium"
       ],
       "answer": 0,
-      "explanation": "Thin, flattened cells minimize the diffusion distance across alveolar and glomerular barriers.",
+      "explanation": "A) Correct: Simple squamous epithelium lines pulmonary alveoli and Bowman's capsule to minimize diffusion distance.\nB) Wrong: Thicker cells suited for secretion and active ion transport (thyroid follicles, renal tubules).\nC) Wrong: Tall cells adapted for nutrient absorption and heavy mucus secretion (GI tract).\nD) Wrong: Multilayered protective barrier against friction and abrasion, far too thick for gas exchange.\nE) Wrong: Distensible multilayered urothelium restricted to the urinary tract.\nKey concept: Simple squamous epithelium consists of a single layer of thin, flattened polygonal cells whose oval nuclei bulge slightly into the lumen. This minimal thickness makes it ideal for passive gas exchange across alveoli, plasma filtration across Bowman's capsule, and frictionless lining of vessels (endothelium) and serous cavities (mesothelium). Memory trick: Alveolar Type I pneumocytes are simple squamous cells covering ~95% of the alveolar surface area for gas diffusion; Type II produce surfactant.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1933,7 +1933,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Transitional"
       ],
       "answer": 1,
-      "explanation": "Superficial cells retain their nuclei and moisture, protecting against friction without forming a dry keratin layer.",
+      "explanation": "A) Wrong: Forms dry skin (epidermis) with anucleate keratin-filled surface scales preventing desiccation.\nB) Correct: Stratified squamous non-keratinized epithelium lines moist, friction-prone surfaces including the esophagus, oral cavity, and vagina.\nC) Wrong: Single absorptive/secretory layer (stomach, intestines) poorly resistant to abrasive trauma.\nD) Wrong: Ciliated respiratory airway lining lacking multilayered abrasion resistance.\nE) Wrong: Stretchy urothelium limited to the urinary tract.\nKey concept: Multiple cell layers protect underlying tissues from mechanical abrasion caused by food boluses or physical contact. Because these surfaces are kept continuously moist by saliva, mucus, or secretions, the uppermost flattened cells retain viable nuclei and do not accumulate a dry, waterproof stratum corneum. Basal stem cells constantly divide to replenish sloughed superficial cells. Memory trick: At the gastroesophageal junction (Z-line), stratified squamous non-keratinized epithelium abruptly transitions to simple columnar epithelium.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1947,7 +1947,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Zonula adherens"
       ],
       "answer": 2,
-      "explanation": "Gap junctions consist of connexin channels (connexons) forming hydrophilic pores between cells.",
+      "explanation": "A) Wrong: Blocks paracellular movement via claudins/occludins without creating cytoplasmic pores.\nB) Wrong: Mechanical spot-weld linking keratin filaments across cells without direct channel communication.\nC) Correct: Gap junctions (nexuses) are connexin channels allowing direct passage of ions and small molecules between coupled cells.\nD) Wrong: Anchors basal epithelial cells to the basement membrane.\nE) Wrong: Actin-linked adhesive belt (E-cadherin) stabilizing cell sheets structurally.\nKey concept: Each gap junction channel (connexon) is assembled from six connexin protein subunits docking across a narrow 2 nm intercellular gap with a matching connexon on the neighboring cell. This creates a hydrophilic pore permitting molecules under ~1–1.5 kDa (Ca2+, cAMP, ATP, ions) to flow directly between cytosols. Gap junctions electrically synchronize cardiac muscle at intercalated discs and coordinate smooth muscle peristalsis. Memory trick: Mutations in connexin-26 disrupt inner ear gap junctions and are the leading genetic cause of congenital sensorineural deafness.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1961,7 +1961,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Adipocyte"
       ],
       "answer": 1,
-      "explanation": "Goblet cells have a narrow basal stem and an apical cytoplasm distended with mucigen granules that stain positively with PAS.",
+      "explanation": "A) Wrong: Exocrine cell at the base of intestinal crypts secreting eosinophilic antimicrobial lysozyme and defensins.\nB) Correct: Goblet cells are unicellular exocrine glands dispersed among columnar and pseudostratified epithelia that secrete PAS-positive mucin.\nC) Wrong: Connective tissue resident immune cell containing histamine and heparin granules.\nD) Wrong: Antibody-secreting B-cell derivative located in connective tissue lamina propria.\nE) Wrong: Mesenchymal lipid-storage cell forming adipose tissue.\nKey concept: Goblet cells resemble a wine goblet: a narrow basal stem housing the nucleus and rough ER widens into an apical dome bloated with mucigen granules. Because mucin dissolves or stains poorly in routine H&E, the apex looks pale and foamy, whereas PAS stains it bright magenta. They protect and lubricate mucosal linings throughout the small intestine, colon, and respiratory tract. Memory trick: Goblet cell density increases steadily along the GI tract, reaching peak abundance in the colon/rectum to lubricate feces.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1975,7 +1975,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Autocrine"
       ],
       "answer": 2,
-      "explanation": "Merocrine secretion is the most common mode of exocrine release in the human body.",
+      "explanation": "A) Wrong: Disintegrates the entire mature cell to discharge oily sebum.\nB) Wrong: Pinches off a portion of apical cytoplasm with the secretory droplet.\nC) Correct: Merocrine (eccrine) secretion uses vesicle exocytosis with zero loss of cell cytoplasm, as seen in salivary and eccrine sweat glands.\nD) Wrong: Secretes hormones directly into bloodstream without ducts.\nE) Wrong: Local self-signaling where secreted factors act on the same cell.\nKey concept: Merocrine release is the most common mode of exocrine secretion. Secretory products are packaged inside membrane-bound vesicles in the Golgi, transported along microtubules to the apex, and fused with the plasma membrane to release contents into the lumen. The cell remains intact and can secrete continuously without requiring rapid cellular replacement. Memory trick: Examples of merocrine secretion: eccrine sweat glands, parotid gland, and exocrine pancreas acinar cells.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -1989,7 +1989,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Are derived only from mesoderm"
       ],
       "answer": 1,
-      "explanation": "Endocrine glands are richly vascularized with fenestrated capillaries to absorb secreted hormones.",
+      "explanation": "A) Wrong: Characteristic of compound exocrine glands (e.g., parotid, pancreas).\nB) Correct: Endocrine glands lack excretory ducts and secrete hormones directly into surrounding fenestrated capillaries.\nC) Wrong: Endocrine glands release peptide, amine, or steroid hormones—never mucus.\nD) Wrong: Endocrine cells primarily use merocrine exocytosis or simple diffusion (steroids).\nE) Wrong: Endocrine glands derive from all three germ layers (e.g., anterior pituitary ectoderm, thyroid endoderm, adrenal cortex mesoderm).\nKey concept: While both endocrine and exocrine glands arise from surface epithelial invaginations, exocrine glands retain ductal continuity with the surface. Endocrine glands lose their connecting duct during embryogenesis and become surrounded by a dense network of fenestrated capillaries. Hormones diffuse across the basement membrane directly into the systemic bloodstream to act on distant target organs. Memory trick: Fenestrated capillaries are characteristic of endocrine organs, GI mucosa, and renal glomeruli to facilitate rapid molecular exchange.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2003,7 +2003,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Adipocyte"
       ],
       "answer": 2,
-      "explanation": "Plasma cells synthesize and secrete antibodies (immunoglobulins) and have abundant RER.",
+      "explanation": "A) Wrong: Elongated spindle cell with pale oval nucleus synthesizing collagen and ground substance.\nB) Wrong: Filled with dense purple metachromatic granules obscuring a central round nucleus.\nC) Correct: Plasma cells derive from B-lymphocytes and feature an eccentric 'clock-face' (cartwheel) nucleus with abundant RER.\nD) Wrong: Monocyte-derived phagocyte with an indented bean-shaped nucleus and foamy cytoplasm.\nE) Wrong: Signet-ring cell dominated by a large clear triglyceride vacuole.\nKey concept: Upon antigen activation, B lymphocytes differentiate into oval plasma cells specialized for antibody production. Clumped heterochromatin arranges symmetrically along the inner nuclear envelope like spokes of a wheel or numbers on a clock face, pushed eccentrically by an expansive pale Golgi Hof. The remaining cytoplasm stains intensely blue-purple with hematoxylin due to stacked rough ER synthesizing immunoglobulins. Memory trick: Neoplastic proliferation of plasma cells causes multiple myeloma, often producing eosinophilic cytoplasmic immunoglobulin inclusions called Russell bodies.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2017,7 +2017,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Chondrocyte"
       ],
       "answer": 1,
-      "explanation": "Macrophages are part of the mononuclear phagocyte system and also act as antigen-presenting cells.",
+      "explanation": "A) Wrong: Mesenchymal cell synthesizing extracellular matrix fibers.\nB) Correct: Macrophages (histiocytes) differentiate from circulating blood monocytes to phagocytose debris and present antigens.\nC) Wrong: Tissue granulocyte storing histamine and heparin for immediate hypersensitivity.\nD) Wrong: Energy-storing lipid cell of connective tissue.\nE) Wrong: Cartilage matrix-producing cell inside lacunae.\nKey concept: As key members of the mononuclear phagocyte system, blood monocytes migrate across capillary walls into connective tissue and differentiate into macrophages. They carry specialized organ-specific names—Kupffer cells (liver), microglia (CNS), alveolar dust cells (lung), and osteoclasts (bone). Macrophages phagocytose pathogens/apoptotic cells, secrete inflammatory cytokines (IL-1, TNF-α), and display processed peptides on MHC class II to activate CD4+ helper T cells. Memory trick: Mononuclear phagocyte family: Monocyte (blood) → Macrophage (CT) / Kupffer (liver) / Microglia (CNS) / Dust cell (lung) / Osteoclast (bone).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2031,7 +2031,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Neutrophil"
       ],
       "answer": 1,
-      "explanation": "Active fibroblasts have pale, oval nuclei and basophilic cytoplasm; quiescent fibrocytes are smaller and spindle-shaped.",
+      "explanation": "A) Wrong: Mediates allergic degranulation via histamine and heparin release.\nB) Correct: Fibroblasts are the principal connective tissue cells synthesizing collagen, elastin, reticular fibers, and ground substance.\nC) Wrong: Differentiated B-cell producing immunoglobulins.\nD) Wrong: Phagocytic and antigen-presenting immune cell derived from monocytes.\nE) Wrong: First-responder circulating granulocyte targeting acute bacterial infection.\nKey concept: Fibroblasts are the most abundant resident cells of connective tissue proper. In their active synthetic state, they display branching cytoplasmic processes, abundant rough ER, and a large pale euchromatic nucleus. When quiescent (fibrocytes), they shrink into dark, spindle-shaped cells nestled beside collagen bundles. During wound healing, myofibroblasts acquire smooth muscle actin to contract wound edges. Memory trick: Wound contraction during tissue repair is driven by myofibroblasts, which express both vimentin and smooth muscle actin.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2045,7 +2045,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Keratin filament"
       ],
       "answer": 1,
-      "explanation": "Elastic fibers are abundant in the aorta, lungs, and elastic ligaments (ligamentum flavum).",
+      "explanation": "A) Wrong: Stains pink with H&E and blue/green with Masson's trichrome, not orcein.\nB) Correct: Elastic fibers stretch and recoil up to 150% and stain selectively dark purple-black with orcein, Verhoeff, or aldehyde fuchsin.\nC) Wrong: Thin Type III collagen network demonstrated black with silver nitrate stains.\nD) Wrong: Intracellular 6 nm cytoskeletal filament invisible on routine orcein stains.\nE) Wrong: Intracellular epithelial intermediate filament identified by immunohistochemistry.\nKey concept: Elastic fibers are built from a cross-linked hydrophobic core of elastin deposited on a scaffolding of fibrillin-1 microfibrils. Cross-links formed by desmosine and isodesmosine confer remarkable elastic recoil. They are heavily concentrated in elastic arteries (aorta), lung parenchyma, vocal cords, and the ligamentum flavum. On routine H&E they appear faintly eosinophilic and are difficult to distinguish from collagen without special stains. Memory trick: Loss of elastic fiber recoil in lung alveoli by neutrophil elastase leads to emphysema (especially in α1-antitrypsin deficiency).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2059,7 +2059,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Elastic connective tissue"
       ],
       "answer": 1,
-      "explanation": "Wharton's jelly consists of abundant hyaluronic acid-rich ground substance with sparse stellate fibroblasts.",
+      "explanation": "A) Wrong: Tight parallel collagen bundles seen in tendons and ligaments.\nB) Correct: Wharton's jelly inside the umbilical cord is the classic textbook example of mucous (mucoid) connective tissue.\nC) Wrong: Type III collagen meshwork forming lymphoid organ stroma.\nD) Wrong: Multilocular thermogenic fat abundant in neonates' neck/interscapular regions.\nE) Wrong: Dense sheets of elastic fibers seen in aorta and ligamentum flavum.\nKey concept: Mucous connective tissue consists predominantly of abundant, gelatinous ground substance exceptionally rich in hyaluronic acid. Sparse stellate fibroblasts and delicate collagen fibers are suspended within this pale, basophilic jelly. Inside the umbilical cord, Wharton's jelly cushions and protects the two umbilical arteries and single umbilical vein from kinking or compression during gestation. Memory trick: In adults, the only remaining tissue resembling embryonic mucous CT is the nucleus pulposus of intervertebral discs and the vitreous humor.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2073,7 +2073,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Adipose tissue"
       ],
       "answer": 1,
-      "explanation": "Randomly oriented collagen bundles resist tensile stress applied from multiple directions.",
+      "explanation": "A) Wrong: Found in the superficial papillary dermis and lamina propria, rich in ground substance and immune cells.\nB) Correct: The reticular layer of the dermis and fibrous organ capsules consist of dense irregular connective tissue.\nC) Wrong: Parallel collagen bundles restricted to tendons, ligaments, and aponeuroses.\nD) Wrong: Soft Type III collagen framework supporting internal parenchyma of lymphoid organs.\nE) Wrong: Subcutaneous fat (hypodermis) specializing in lipid energy storage.\nKey concept: Dense irregular connective tissue packs thick Type I collagen bundles woven in seemingly random, interwoven directions with relatively few fibroblasts and minimal ground substance. Unlike dense regular tendons (which resist force along only one axis), this multidirectional weave resists tearing and stretching applied from any angle. Classic locations include the reticular dermis, periosteum, dura mater, sclera, and fibrous capsules around liver, spleen, and kidneys. Memory trick: Skin layers from out to in: Epidermis (stratified squamous keratinized) → Papillary dermis (loose CT) → Reticular dermis (dense irregular CT) → Hypodermis (adipose).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2087,7 +2087,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Fluorescence"
       ],
       "answer": 2,
-      "explanation": "Metachromasia occurs due to densely packed negative charges (e.g., heparin, glycosaminoglycans) polymerizing the dye.",
+      "explanation": "A) Wrong: Routine blue-purple staining of acidic structures without a wavelength shift of the dye itself.\nB) Wrong: Pink staining of basic proteins by acidic anionic dyes like eosin.\nC) Correct: Metachromasia is the color shift of a basic dye (e.g., toluidine blue shifting blue → purple-red) when binding densely packed polyanions.\nD) Wrong: Affinity for silver salts turning fibers black (reticular fibers).\nE) Wrong: Emission of visible light after absorbing shorter-wavelength excitation light (e.g., UV).\nKey concept: Certain cationic dyes such as toluidine blue absorb light at a different wavelength when their molecules stack into polymers along highly concentrated negative charges. Mast cell granules contain abundant sulfated glycosaminoglycans (heparin) that trigger this dramatic blue-to-purple-red shift. Cartilage matrix (chondroitin sulfate) and amyloid also exhibit metachromatic staining. Memory trick: High-yield metachromatic structures: Mast cell granules (heparin) and hyaline cartilage matrix (aggrecan/chondroitin sulfate).",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     },
@@ -2101,7 +2101,7 @@ const KMU_FOUNDATION_BLOCK_A_SET3 = {
         "Formalin turns lipid into gas"
       ],
       "answer": 1,
-      "explanation": "Frozen sections stained with Sudan III/IV or Oil Red O are required to preserve and visualize intracellular lipids.",
+      "explanation": "A) Wrong: They retain a thin peripheral cytoplasmic rim around the large lipid vacuole.\nB) Correct: White adipocytes look empty ('signet-ring') on routine H&E because alcohol and xylene dissolve their neutral lipid droplet.\nC) Wrong: Even if fat stayed, organic solvents physically extract it before staining begins.\nD) Wrong: Eosin is an acid dye that does not bleach triglycerides.\nE) Wrong: Formalin does not vaporize lipids; it preserves proteins while failing to fix neutral fats.\nKey concept: Unilocular white adipocytes store energy as a single colossal triglyceride droplet that pushes the flattened nucleus and a thin rim of cytoplasm tightly against the plasma membrane. During standard paraffin tissue processing, lipid-solvent steps—ethanol dehydration and xylene clearing—completely extract the fat, leaving behind an empty hollow ring. To visualize lipids directly, frozen sections stained with Oil Red O or Sudan III/IV must be used. Memory trick: Special fat stains require frozen sections (skipping alcohol/xylene) plus Oil Red O, Sudan III/IV, or Sudan Black B.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 3"
     }

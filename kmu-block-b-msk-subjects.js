@@ -53,7 +53,7 @@ const KMU_BLOCK_B_MSK = {
         "Cysteine"
       ],
       "answer": 1,
-      "explanation": "Histidine residues in hemoglobin account for most of blood's non-bicarbonate buffering capacity.",
+      "explanation": "A) Wrong: Nonpolar side chain (−H) lacking any ionizable R-group.\nB) Correct: Histidine is the most effective physiological protein buffer at pH 7.4 because its imidazole side chain has a pKa of ~6.0 (closest to 7.4).\nC) Wrong: Branched hydrophobic side chain incapable of buffering H+.\nD) Wrong: Strongly basic guanidinium side chain (pKa ~12.5), always protonated at pH 7.4.\nE) Wrong: Thiol side chain (pKa ~8.3), less abundant and weaker buffer than hemoglobin histidines.\nKey concept: Among all 20 standard amino acids, histidine is the only one whose ionizable side chain (imidazole ring) has a pKa (~6.0, shifted near 6.5–7.0 inside proteins) close to physiological blood pH (7.4). Consequently, abundant histidine residues on hemoglobin and plasma proteins absorb or release H+ effortlessly during CO2 transport. Memory trick: Remember Histidine = Imidazole ring = Blood protein buffer (accounts for most non-bicarbonate buffering in RBCs).",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -67,7 +67,7 @@ const KMU_BLOCK_B_MSK = {
         "Valine"
       ],
       "answer": 0,
-      "explanation": "Oxidation of two cysteine −SH groups creates a cystine (−S−S−) bridge.",
+      "explanation": "A) Correct: Two oxidized cysteine (−SH) residues join covalently via a disulfide bond (−S−S−) to form cystine, stabilizing secreted proteins.\nB) Wrong: Contains a thioether (−S−CH3) sulfur group lacking a free −SH; cannot form disulfide bonds.\nC) Wrong: Aromatic amino acid lacking sulfur.\nD) Wrong: Bulkiest aromatic amino acid lacking sulfur.\nE) Wrong: Nonpolar branched aliphatic amino acid lacking sulfur.\nKey concept: Inside the oxidizing environment of the rough ER, two cysteine sulfhydryl (−SH) groups cross-link covalently into cystine (−S−S−). These strong covalent disulfide bridges stabilize tertiary and quaternary folds of extracellular proteins—such as insulin (linking A and B chains) and immunoglobulins (linking heavy and light chains)—preventing unfolding in harsh extracellular fluids. Memory trick: Clinical link: Defective renal tubular reabsorption of cystine (and dibasic amino acids COLA: Cystine, Ornithine, Lysine, Arginine) causes cystinuria (hexagonal kidney stones).",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -81,7 +81,7 @@ const KMU_BLOCK_B_MSK = {
         "Ionic salt bridges"
       ],
       "answer": 1,
-      "explanation": "Peptide bonds are strong covalent bonds unaffected by mild denaturation.",
+      "explanation": "A) Wrong: Weak non-covalent bonds broken early during denaturation.\nB) Correct: Heat or urea denaturation disrupts non-covalent secondary, tertiary, and quaternary bonds while leaving covalent PRIMARY peptide bonds intact.\nC) Wrong: Cleaved by reducing agents (β-mercaptoethanol/DTT), not mild heat/urea alone.\nD) Wrong: Disrupted readily by heat and denaturants like urea.\nE) Wrong: Easily broken by pH shifts or high salt.\nKey concept: Denaturation unfolds a protein's native 3D shape (destroying biological activity and lowering solubility) by breaking weak hydrogen bonds, ionic salt bridges, and hydrophobic interactions. However, the strong covalent peptide bonds encoding the linear amino acid sequence (primary structure) remain completely intact. Memory trick: Because primary structure stays intact, some denatured proteins (e.g., RNase A) can spontaneously refold once urea is dialyzed away.",
       "difficulty": "Medium",
       "chapter": "PROTEINS & AMINO ACIDS — CH 4"
     },
@@ -95,7 +95,7 @@ const KMU_BLOCK_B_MSK = {
         "135–145 mEq/L"
       ],
       "answer": 1,
-      "explanation": "Roughly 50% of plasma calcium is ionized (physiologically active), 40% albumin-bound, and 10% complexed.",
+      "explanation": "A) Wrong: Normal serum phosphate (PO4³−) range, not calcium.\nB) Correct: Normal total serum calcium is 8.5–10.5 mg/dL (2.1–2.6 mmol/L): ~50% free ionized, ~40% albumin-bound, ~10% complexed.\nC) Wrong: Dangerous hypercalcemia (e.g., malignancy, hyperparathyroidism).\nD) Wrong: Normal serum potassium (K+) range.\nE) Wrong: Normal serum sodium (Na+) range.\nKey concept: Strictly regulated by PTH, calcitriol (active vitamin D), and calcitonin, only the free ionized Ca2+ fraction (~4.5–5.3 mg/dL) is physiologically active for muscle contraction, neuronal stability, clotting, and exocytosis. Always correct total Ca2+ for low albumin ( Corrected Ca = Measured Ca + 0.8 × [4.0 − Albumin]). Memory trick: Quick serum electrolyte sheet: Ca2+ 8.5–10.5 mg/dL | PO4 2.5–4.5 mg/dL | Na+ 135–145 mEq/L | K+ 3.5–5.0 mEq/L.",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -109,7 +109,7 @@ const KMU_BLOCK_B_MSK = {
         "Destroys myelin"
       ],
       "answer": 1,
-      "explanation": "Alkalosis increases albumin binding of Ca2+, lowering ionized Ca2+ and precipitating tetany.",
+      "explanation": "A) Wrong: Hypercalcemia (not hypocalcemia) raises the threshold and stabilizes membranes.\nB) Correct: Hypocalcemia increases neuronal membrane Na+ permeability, lowering the firing threshold and causing neuromuscular hyperexcitability (tetany).\nC) Wrong: Severe low Ca2+ lowers neurotransmitter release at high-threshold synapses, not the cause of peripheral tetany.\nD) Wrong: Unrelated to neuronal Na+ channel excitability.\nE) Wrong: Hypocalcemia is an acute ionic shift, not a demyelinating process.\nKey concept: Normally, extracellular Ca2+ electrostatically screens voltage-gated Na+ channels, keeping resting axons calm. When ionized Ca2+ drops (hypoparathyroidism, vitamin D deficiency, alkalosis increasing albumin binding), Na+ channels open with minimal stimulus—causing spontaneous firing (tetany): perioral tingling, Chvostek sign (facial twitch tapping CN VII), Trousseau sign (carpopedal spasm with BP cuff), and prolonged QT interval. Memory trick: Hyperventilation → respiratory alkalosis → ↑albumin binding of Ca2+ → ↓ionized Ca2+ → acute carpopedal spasm (with normal total Ca2+!).",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -123,7 +123,7 @@ const KMU_BLOCK_B_MSK = {
         "Iodine"
       ],
       "answer": 1,
-      "explanation": "Copper deficiency impairs cross-linking of collagen and elastin, causing fragile blood vessels and brittle hair.",
+      "explanation": "A) Wrong: Cofactor for prolyl/lysyl hydroxylases (with vitamin C), not lysyl oxidase.\nB) Correct: Copper is an essential cofactor for lysyl oxidase (collagen/elastin cross-linking); X-linked ATP7A deficiency causes Menkes kinky- hair disease.\nC) Wrong: Cofactor for carbonic anhydrase, ALP, zinc fingers (acrodermatitis enteropathica).\nD) Wrong: Cofactor for glutathione peroxidase (Keshan cardiomyopathy).\nE) Wrong: Essential component of thyroid hormones (T3/T4).\nKey concept: Lysyl oxidase converts lysine residues in tropocollagen and elastin into reactive allysine to build strong covalent cross-links. In X- linked recessive Menkes disease, defective intestinal copper absorption (ATP7A mutation) starves lysyl oxidase, tyrosinase, and cytochrome c oxidase—yielding brittle 'kinky' steely hair, fragile tortuous arteries, hypopigmentation, and severe neurodegeneration. Memory trick: Two copper gene diseases: Menkes = ATP7A (Absorption defect, LOW copper, kinky hair); Wilson's = ATP7B (Biliary excretion defect, HIGH copper, KF rings).",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -137,7 +137,7 @@ const KMU_BLOCK_B_MSK = {
         "Chromium"
       ],
       "answer": 0,
-      "explanation": "Zinc deficiency causes poor wound healing, hypogonadism, and acrodermatitis enteropathica.",
+      "explanation": "A) Correct: Zinc is a structural/catalytic cofactor for carbonic anhydrase, alkaline phosphatase (ALP), and DNA-binding zinc fingers.\nB) Wrong: Hardens tooth enamel into acid-resistant fluorapatite.\nC) Wrong: Activates ATP-dependent kinases/polymerases.\nD) Wrong: Cofactor for glutathione peroxidase.\nE) Wrong: Potentiates insulin receptor signaling.\nKey concept: Required by over 300 metalloenzymes and transcription factors (zinc finger motifs), zinc drives cell division, wound healing, taste perception, spermatogenesis, and immune function. Classic deficiency (acrodermatitis enteropathica — autosomal recessive defect in intestinal ZIP4 transporter) causes periorificial rash, diarrhea, alopecia, poor wound healing, hypogonadism, and dysgeusia. Memory trick: Deficiency triad of acrodermatitis enteropathica (zinc): periorificial/acral dermatitis, diarrhea, and alopecia.",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -151,7 +151,7 @@ const KMU_BLOCK_B_MSK = {
         "Transferrin directly"
       ],
       "answer": 1,
-      "explanation": "Vitamin C reduces Fe3+ to Fe2+, significantly enhancing intestinal iron absorption.",
+      "explanation": "A) Wrong: Must be reduced to Fe2+ before DMT1 transport.\nB) Correct: Intestinal enterocytes absorb non-heme iron BEST in the reduced FERROUS (Fe2+) state via the apical DMT1 transporter.\nC) Wrong: Dietary fiber/phytates/tannins inhibit iron absorption.\nD) Wrong: Intracellular storage protein inside enterocytes/macrophages, not the absorbed form.\nE) Wrong: Plasma transport protein circulating in blood, not luminal gut uptake.\nKey concept: Most dietary non-heme iron enters the duodenum in the oxidized ferric (Fe3+) form. Gastric acid and vitamin C (ascorbic acid) reduce Fe3+ → ferrous Fe2+ (assisted by duodenal cytochrome b), enabling uptake via divalent metal transporter 1 (DMT1). Iron exits into plasma through ferroportin (regulated by hepcidin). Memory trick: Prescribe oral iron together with orange juice (vitamin C) and avoid tea/milk/antacids to maximize Fe2+ absorption.",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -165,7 +165,7 @@ const KMU_BLOCK_B_MSK = {
         "Manganese"
       ],
       "answer": 1,
-      "explanation": "Excess fluoride intake causes dental and skeletal fluorosis (mottled enamel and bone sclerosis).",
+      "explanation": "A) Wrong: Synthesizes thyroid hormones (T3/T4).\nB) Correct: Fluoride converts dental hydroxyapatite into harder, acid-resistant fluorapatite; excess causes mottled enamel and skeletal fluorosis.\nC) Wrong: Antioxidant cofactor for glutathione peroxidase.\nD) Wrong: Cofactor for lysyl oxidase and cytochrome c oxidase.\nE) Wrong: Cofactor for mitochondrial superoxide dismutase (Mn-SOD) and arginase.\nKey concept: Trace fluoride (F−) substitutes for hydroxyl (−OH) ions inside hydroxyapatite crystals of developing and surface tooth enamel, generating fluorapatite—which resists acid dissolution by oral bacteria (S. mutans), markedly preventing dental caries. Chronic excess (>1.5–4 ppm in drinking water) produces chalky white/brown mottled teeth (dental fluorosis) and stiff, dense bones (skeletal fluorosis). Memory trick: Optimal community drinking water fluoridation is ~0.7–1.0 ppm to balance caries prevention against fluorosis.",
       "difficulty": "Medium",
       "chapter": "MINERAL METABOLISM — CH 18"
     },
@@ -179,7 +179,7 @@ const KMU_BLOCK_B_MSK = {
         "Ergocalciferol (D2)"
       ],
       "answer": 2,
-      "explanation": "Calcitriol increases intestinal Ca2+ and phosphate absorption and is stimulated by PTH.",
+      "explanation": "A) Wrong: Inactive precursor made in skin from 7-dehydrocholesterol via UV-B light.\nB) Wrong: Liver-produced storage form measured in serum labs.\nC) Correct: 1,25-dihydroxycholecalciferol (calcitriol) is the active Vitamin D hormone synthesized by renal 1α-hydroxylase in the PCT.\nD) Wrong: Skin cholesterol precursor before UV-B exposure.\nE) Wrong: Inactive plant-derived Vitamin D form.\nKey concept: Vitamin D activation requires two sequential hydroxylations: (1) Liver 25-hydroxylase converts cholecalciferol (D3) → 25- OH-D3 (calcidiol) (the circulating storage marker); (2) Kidney PCT 1α-hydroxylase (stimulated by PTH and low PO4) converts calcidiol → 1,25-(OH)2-D3 (calcitriol), the active hormone boosting gut Ca2+/PO4 absorption. Memory trick: In chronic kidney disease (CKD), loss of renal 1α-hydroxylase impairs calcitriol → hypocalcemia, secondary hyperparathyroidism, and renal osteodystrophy.",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -193,7 +193,7 @@ const KMU_BLOCK_B_MSK = {
         "Osteoporosis only"
       ],
       "answer": 1,
-      "explanation": "Failure to mineralize osteoid leads to soft, deformable bones.",
+      "explanation": "A) Wrong: Vitamin C deficiency (bleeding gums, corkscrew hairs).\nB) Correct: Vitamin D deficiency in children causes rickets (bowed legs, rachitic rosary, craniotabes, widened wrists); in adults it causes osteomalacia.\nC) Wrong: Vitamin B1 (thiamine) deficiency.\nD) Wrong: Vitamin B3 (niacin) deficiency.\nE) Wrong: Normal mineralization with reduced total bone mass (normal Ca/PO4/ALP).\nKey concept: Without active calcitriol, intestinal absorption of Ca2+ and PO4³− plummets, preventing mineralization of newly formed osteoid and epiphyseal growth plates. In growing children (rickets), soft deformable bones bend under weight (genu varum / bowed legs), costochondral junctions bead (rachitic rosary), skull softens (craniotabes), and growth plates widen on X-ray. Memory trick: Classic rickets labs: ↓Ca2+, ↓PO4³−, ↑PTH, ↑↑Alkaline Phosphatase (ALP).",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -207,7 +207,7 @@ const KMU_BLOCK_B_MSK = {
         "Fibrinogen only"
       ],
       "answer": 1,
-      "explanation": "Warfarin inhibits vitamin K epoxide reductase, preventing activation of factors II, VII, IX, and X.",
+      "explanation": "A) Wrong: Synthesized by liver/endothelium independently of vitamin K.\nB) Correct: Vitamin K is the cofactor for γ-carboxylation of glutamate residues on clotting factors II, VII, IX, X, and anticoagulants Protein C and Protein S.\nC) Wrong: Intrinsic contact factors independent of vitamin K.\nD) Wrong: Cellular fragments; vitamin K acts on hepatocyte clotting factors.\nE) Wrong: Factor I does not require γ-carboxylation.\nKey concept: Hepatic γ-glutamyl carboxylase requires reduced vitamin K (recycled by vitamin K epoxide reductase) to add a second negative carboxyl group onto glutamate residues of Factors II, VII, IX, X, Protein C, and Protein S. These extra negative charges chelate Ca2+ so clotting factors dock tightly onto platelet phospholipid surfaces. Warfarin blocks vitamin K recycling. Memory trick: Memory aid: 1972 = Factors X, IX, VII, II (plus C & S). Factor VII has the shortest half-life (~6 hrs), so PT/INR rises first!",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -221,7 +221,7 @@ const KMU_BLOCK_B_MSK = {
         "Vitamin B12"
       ],
       "answer": 2,
-      "explanation": "Vitamin E deficiency can cause hemolytic anemia and posterior column/spinocerebellar tract demyelination.",
+      "explanation": "A) Wrong: Vision (rhodopsin) and epithelial differentiation.\nB) Wrong: Calcium/phosphate homeostasis.\nC) Correct: Vitamin E (α-tocopherol) is the primary lipid-soluble antioxidant protecting RBC and neuronal membranes from free-radical lipid peroxidation.\nD) Wrong: γ-carboxylation of clotting factors.\nE) Wrong: Water-soluble vitamin for DNA synthesis and MMA metabolism.\nKey concept: Embedded inside the hydrophobic core of cell membranes, α-tocopherol donates hydrogen to neutralize destructive lipid peroxyl radicals, halting chain-reaction membrane lysis (regenerated afterward by vitamin C). Deficiency (fat malabsorption, cystic fibrosis, abetalipoproteinemia) causes hemolytic anemia (fragile RBCs) plus posterior column/spinocerebellar demyelination mimicking B12 deficiency (without megaloblastic anemia!). Memory trick: Board-exam distinguisher: Vitamin E deficiency causes neuropathy + ataxia + HEMOLYTIC anemia (normal MCV, normal MMA).",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -235,7 +235,7 @@ const KMU_BLOCK_B_MSK = {
         "Menadione"
       ],
       "answer": 1,
-      "explanation": "Prolonged deficiency causes xerophthalmia, Bitot's spots, and keratomalacia.",
+      "explanation": "A) Wrong: Nuclear hormone regulating epithelial differentiation, NOT the rhodopsin chromophore.\nB) Correct: Night blindness (nyctalopia) is the earliest clinical symptom of Vitamin A deficiency due to depleted 11-cis-retinal (rhodopsin chromophore).\nC) Wrong: Fungal/plant Vitamin D2 precursor.\nD) Wrong: Active form of Vitamin\nE) Wrong: Synthetic Vitamin K3.\nKey concept: In retinal rod photoreceptors, 11-cis-retinal binds opsin to form the dim-light visual pigment rhodopsin. Photon absorption isomerizes 11-cis-retinal → all-trans-retinal, firing the optic nerve. Progressive Vitamin A deficiency advances sequentially from nyctalopia (XN) → conjunctival xerosis → foamy Bitot's spots (X1B) → corneal ulceration/liquefaction (keratomalacia) → irreversible blindness. Memory trick: In developing regions, high-dose Vitamin A supplementation in measles significantly reduces mortality and corneal blindness.",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -249,7 +249,7 @@ const KMU_BLOCK_B_MSK = {
         "Cholecalciferol"
       ],
       "answer": 0,
-      "explanation": "All-trans-retinoic acid is used to treat acute promyelocytic leukemia (M3 AML).",
+      "explanation": "A) Correct: All-trans-retinoic acid (ATRA) regulates epithelial differentiation via nuclear RAR/RXR receptors and treats acute promyelocytic leukemia (M3 AML).\nB) Wrong: Storage ester form of Vitamin A inside hepatic stellate (Ito) cells.\nC) Wrong: Visual chromophore bound to opsin in retinal rods.\nD) Wrong: Dietary plant provitamin A dimer.\nE) Wrong: Inactive skin precursor of Vitamin D3.\nKey concept: Unlike 11-cis-retinal (vision), all-trans-retinoic acid enters the nucleus and binds retinoic acid receptors (RAR/RXR) to switch on genes driving normal epithelial maturation and mucus secretion. In acute promyelocytic leukemia (APL / M3 AML) carrying the t(15;17) PML-RARA fusion, pharmacologic ATRA forces arrested leukemic promyelocytes to mature into normal neutrophils. Memory trick: APL (M3 AML): t(15;17), Auer rods, high risk of DIC; treat with ATRA (all-trans-retinoic acid) + arsenic trioxide.",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -263,7 +263,7 @@ const KMU_BLOCK_B_MSK = {
         "Hemolytic anemia"
       ],
       "answer": 0,
-      "explanation": "Isotretinoin requires strict contraception in women of childbearing age.",
+      "explanation": "A) Correct: Hypervitaminosis A (e.g., isotretinoin) during early pregnancy is profoundly teratogenic, causing craniofacial, cardiac, and thymic defects.\nB) Wrong: Sign of Vitamin A deficiency, not excess.\nC) Wrong: Sign of Vitamin C deficiency.\nD) Wrong: Sign of Vitamin D deficiency.\nE) Wrong: Linked to Vitamin E deficiency (or oxidant drugs/G6PD).\nKey concept: Excess retinoic acid disrupts HOX gene signaling and cranial neural crest migration during weeks 3–8, producing severe craniofacial malformations (microtia/absent ears, cleft palate), conotruncal heart defects, and thymic aplasia. Therefore, oral acne retinoid isotretinoin mandates a negative pregnancy test and two forms of contraception. Memory trick: In non-pregnant adults, chronic hypervitaminosis A also causes pseudotumor cerebri (headache, papilledema), dry skin, alopecia, and liver toxicity.",
       "difficulty": "Medium",
       "chapter": "FAT-SOLUBLE VITAMINS (A, D, E, K) — CH 7"
     },
@@ -277,7 +277,7 @@ const KMU_BLOCK_B_MSK = {
         "Tryptophan"
       ],
       "answer": 0,
-      "explanation": "Replacing glycine with a bulkier amino acid destabilizes the triple helix, causing osteogenesis imperfecta.",
+      "explanation": "A) Correct: Glycine occupies every third residue (Gly–X–Y) of collagen α-chains because its single-hydrogen side chain is small enough to fit inside the helix core.\nB) Wrong: Branched hydrophobic side chain incompatible with the helix core.\nC) Wrong: Too bulky for every third axial position.\nD) Wrong: Large aromatic ring incompatible with the inner core.\nE) Wrong: Largest aromatic amino acid.\nKey concept: Three left-handed collagen α-chains wrap into a tight right-handed triple helix. Steric crowding along the inner axis allows only glycine at every third position ( Gly–Pro–Hyp). Substituting even one glycine with a bulkier residue destabilizes folding and produces brittle connective tissue (osteogenesis imperfecta). Memory trick: Collagen composition summary: ~33% Glycine, ~10–12% Proline, ~10% Hydroxyproline.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -291,7 +291,7 @@ const KMU_BLOCK_B_MSK = {
         "Fibrillin-1"
       ],
       "answer": 0,
-      "explanation": "Type I collagen accounts for ~90% of bone's organic matrix.",
+      "explanation": "A) Correct: Osteogenesis imperfecta ('brittle bone disease') is caused by mutations in Type I collagen (COL1A1/COL1A2), causing fractures and blue sclerae.\nB) Wrong: Found in cartilage; mutations cause severe chondrodysplasias.\nC) Wrong: Found in vessels/hollow organs; mutations cause vascular Ehlers–Danlos.\nD) Wrong: Found in basement membranes; mutated in Alport syndrome.\nE) Wrong: Elastic fiber scaffold mutated in Marfan syndrome.\nKey concept: Type I collagen builds ~90% of bone's organic matrix (osteoid), dentin, and the sclera. Autosomal dominant mutations causing decreased or defective Type I collagen present with multiple fractures from minimal trauma (can mimic child abuse!), blue sclerae (thin collagen exposes underlying dark choroid), hearing loss (middle ear ossicles), and translucent brittle teeth (dentinogenesis imperfecta). Memory trick: Classic exam differential: Multiple childhood fractures + blue sclerae + normal healing = Osteogenesis Imperfecta (NOT child abuse).",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -305,7 +305,7 @@ const KMU_BLOCK_B_MSK = {
         "Biotin"
       ],
       "answer": 0,
-      "explanation": "Vitamin C deficiency causes scurvy (bleeding gums, petechiae, poor wound healing).",
+      "explanation": "A) Correct: Vitamin C (ascorbic acid) is required for prolyl and lysyl hydroxylation inside the rough ER during procollagen synthesis.\nB) Wrong: Regulates calcium/phosphate absorption.\nC) Wrong: Cofactor for clotting factor γ-carboxylation.\nD) Wrong: Cofactor for extracellular lysyl oxidase (cross-linking), NOT intracellular hydroxylation.\nE) Wrong: Cofactor for carboxylases.\nKey concept: Inside the RER, procollagen α-chains undergo hydroxylation of proline and lysine residues by prolyl and lysyl hydroxylases, requiring molecular O2, α-ketoglutarate, Fe2+, and Vitamin C (which keeps iron reduced as Fe2+). Hydroxyproline stabilizes the triple helix via H-bonds; hydroxylysine enables subsequent glycosylation and cross-linking. Memory trick: Intracellular hydroxylation = Vitamin C (deficiency = scurvy); Extracellular cross-linking = Copper (deficiency = Menkes).",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -319,7 +319,7 @@ const KMU_BLOCK_B_MSK = {
         "Hyaluronidase"
       ],
       "answer": 1,
-      "explanation": "Defective cross-linking leads to fragile connective tissue in Ehlers–Danlos syndrome and copper deficiency.",
+      "explanation": "A) Wrong: Acts intracellularly in the RER (Vitamin C-dependent) before secretion.\nB) Correct: Copper-dependent lysyl oxidase works EXTRACELLULARLY to convert lysine into allysine, forming covalent cross-links between tropocollagen fibrils.\nC) Wrong: Matrix metalloproteinase that degrades collagen during remodeling.\nD) Wrong: Degrades elastin (inhibited by α1-antitrypsin).\nE) Wrong: Breaks down hyaluronic acid ground substance.\nKey concept: After tropocollagen self-assembles into staggered fibrils outside the cell, lysyl oxidase (requiring Cu2+) oxidatively deaminates lysine and hydroxylysine side chains into reactive aldehydes (allysine). Spontaneous condensation links adjacent chains covalently—conferring extraordinary tensile strength to bone, tendons, dermis, and arterial walls. Memory trick: Defective lysyl oxidase cross-linking causes fragile blood vessels, hyperextensible skin, and joint laxity (Menkes / Ehlers– Danlos).",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -333,7 +333,7 @@ const KMU_BLOCK_B_MSK = {
         "Dermatan sulfate"
       ],
       "answer": 1,
-      "explanation": "All other GAGs are sulfated and covalently linked to a core protein to form proteoglycans.",
+      "explanation": "A) Wrong: Heavily sulfated anticoagulant GAG.\nB) Correct: Hyaluronic acid is the ONLY un-sulfated glycosaminoglycan (GAG) and is not covalently bound to a core protein.\nC) Wrong: Sulfated cartilage GAG.\nD) Wrong: Sulfated corneal/cartilage GAG.\nE) Wrong: Sulfated skin/heart valve GAG.\nKey concept: Composed of massive repeating chains of D-glucuronic acid + N-acetylglucosamine, hyaluronic acid remains non-sulfated and unattached to proteoglycan core proteins. Its immense hydrodynamic volume lubricates joints (synovial fluid), cushions the eye (vitreous humor), and fills umbilical Wharton's jelly. Memory trick: Bacteria like Streptococcus pyogenes secrete hyaluronidase ('spreading factor') to cleave hyaluronic acid and invade tissues rapidly.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -347,7 +347,7 @@ const KMU_BLOCK_B_MSK = {
         "Fibrin"
       ],
       "answer": 0,
-      "explanation": "Negative charges on chondroitin sulfate and keratan sulfate attract water, creating a resilient gel matrix.",
+      "explanation": "A) Correct: Chondroitin sulfate is the most abundant GAG in hyaline cartilage, anchoring to aggrecan core proteins to resist compression.\nB) Wrong: Mast-cell anticoagulant GAG.\nC) Wrong: Central spine linking aggrecans, much less abundant by mass than chondroitin sulfate.\nD) Wrong: Elastic recoil protein (not a GAG).\nE) Wrong: Blood clotting protein (not a GAG).\nKey concept: Multiple negatively charged chondroitin sulfate (plus keratan sulfate) chains radiate outward from aggrecan core proteins like bottle-brush bristles. Electrostatical repulsion and water retention create a spongy, resilient matrix inside hyaline cartilage that absorbs cyclic weight-bearing impact. Memory trick: Osteoarthritis destroys aggrecan/chondroitin sulfate cartilage matrix faster than chondrocytes can repair it.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE, COLLAGEN & GAGS"
     },
@@ -361,7 +361,7 @@ const KMU_BLOCK_B_MSK = {
         "Valine"
       ],
       "answer": 1,
-      "explanation": "Methionine is encoded by AUG; its activated form (SAM) is the major biological methyl donor.",
+      "explanation": "A) Wrong: Sulfur-containing non-essential amino acid forming disulfide bonds, not the initiator codon.\nB) Correct: Methionine (AUG) is the sulfur-containing essential amino acid that initiates eukaryotic translation and forms SAM (universal methyl donor).\nC) Wrong: Small nonpolar amino acid lacking sulfur.\nD) Wrong: Simplest amino acid lacking sulfur.\nE) Wrong: Branched nonpolar amino acid lacking sulfur.\nKey concept: Nearly every eukaryotic polypeptide begins with methionine (encoded by start codon AUG). Beyond protein initiation, condensing methionine + ATP produces S-adenosylmethionine (SAM), the body's universal methyl-group donor driving DNA methylation, norepinephrine → epinephrine synthesis, and creatine formation. Memory trick: In prokaryotes (bacteria), translation starts with N-formylmethionine (fMet)—a potent neutrophil chemotactic signal!",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -375,7 +375,7 @@ const KMU_BLOCK_B_MSK = {
         "Proline"
       ],
       "answer": 1,
-      "explanation": "Tryptophan is also the precursor for serotonin, melatonin, and niacin (vitamin B3).",
+      "explanation": "A) Wrong: Aliphatic, lacks aromatic ring.\nB) Correct: Tryptophan (and tyrosine) are aromatic amino acids absorbing UV light strongly at 280 nm; tryptophan also forms serotonin, melatonin, and niacin.\nC) Wrong: Aliphatic, lacks aromatic ring.\nD) Wrong: Aliphatic, lacks aromatic ring.\nE) Wrong: Cyclic imino acid lacking aromatic UV-280 absorbance.\nKey concept: Conjugated aromatic rings in tryptophan (strongest), tyrosine, and weakly phenylalanine absorb UV radiation at 280 nm, letting labs quantify protein concentration quickly (A280). Biologically, tryptophan serves as the precursor for serotonin (5-HT), melatonin, and endogenous niacin (vitamin B3). Memory trick: Carcinoid tumors consume massive dietary tryptophan to make serotonin, depleting niacin and causing secondary pellagra.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -389,7 +389,7 @@ const KMU_BLOCK_B_MSK = {
         "Turns blue"
       ],
       "answer": 1,
-      "explanation": "Proteins have minimal solubility (tend to precipitate) at their pI.",
+      "explanation": "A) Wrong: Occurs far below the pI (very acidic pH).\nB) Correct: The isoelectric point (pI) is the exact pH at which a protein carries zero net electrical charge (zwitterion) and does not migrate in an electric field.\nC) Wrong: Isoelectric focusing moves proteins gently to their pI without irreversible denaturation.\nD) Wrong: Opposite—proteins are LEAST soluble at their pI.\nE) Wrong: pI is an electrostatic property unrelated to color.\nKey concept: Because ionizable amino acid side chains gain protons at low pH (positive charge) and lose protons at high pH (negative charge), every protein passes through a unique pI where positive and negative charges cancel exactly. At pH = pI, electrostatic repulsion vanishes—causing minimum solubility (precipitation) and zero electrophoretic migration. Memory trick: Isoelectric focusing separates proteins with ultra-high precision along a fixed pH gradient—each protein stops dead at its own pI.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -403,7 +403,7 @@ const KMU_BLOCK_B_MSK = {
         "Molisch test"
       ],
       "answer": 1,
-      "explanation": "Requires at least two peptide bonds (tripeptide or larger); free amino acids give a negative Biuret test.",
+      "explanation": "A) Wrong: Detects reducing sugars, not proteins.\nB) Correct: The Biuret test detects peptide bonds (tripeptides or larger), yielding a violet/purple color with alkaline CuSO4.\nC) Wrong: Detects ketoses (fructose).\nD) Wrong: Detects starch/glycogen polysaccharides.\nE) Wrong: Universal screening test for carbohydrates.\nKey concept: In strong alkaline solution, Cu2+ ions coordinate with at least two peptide bonds (requires a tripeptide or larger protein) to create a rich violet/purple chelate complex measured colorimetrically to quantify total serum protein. Free amino acids and dipeptides lack enough peptide bonds and yield a negative blue result. Memory trick: Biuret = proteins (needs ≥2 peptide bonds → violet); Ninhydrin = free α-amino acids (purple; proline → yellow).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -417,7 +417,7 @@ const KMU_BLOCK_B_MSK = {
         "Linear only"
       ],
       "answer": 3,
-      "explanation": "Quaternary structure describes the assembly of multiple folded polypeptide subunits.",
+      "explanation": "A) Wrong: Linear amino acid sequence only.\nB) Wrong: Local α-helices and β-sheets.\nC) Wrong: 3D folding of a single globin monomer (e.g., myoglobin).\nD) Correct: The four-subunit α2β2 assembly of adult hemoglobin (HbA) is the classic textbook example of QUATERNARY protein structure.\nE) Wrong: Describes unfolded primary peptide chain.\nKey concept: Four structural levels define protein architecture: Primary = linear amino acid sequence; Secondary = local H-bonded repeats (α- helix, β-sheet); Tertiary = full 3D folding of one polypeptide chain; Quaternary = non-covalent (or disulfide) assembly of two or more separate polypeptide subunits (such as α2β2 in HbA). Memory trick: Myoglobin (1 chain) stops at tertiary structure; Hemoglobin (4 chains, α2β2) reaches quaternary structure.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -431,7 +431,7 @@ const KMU_BLOCK_B_MSK = {
         "Sodium"
       ],
       "answer": 1,
-      "explanation": "Selenium deficiency is linked to Keshan disease (endemic cardiomyopathy).",
+      "explanation": "A) Wrong: Cofactor for hemoglobin, cytochromes, catalase, aconitase.\nB) Correct: Selenium is an essential cofactor for glutathione peroxidase, protecting cardiomyocytes and cells from oxidative damage (deficiency = Keshan disease).\nC) Wrong: Structural component of thyroid hormones (T3/T4).\nD) Wrong: Hardens dental enamel into fluorapatite.\nE) Wrong: Main extracellular cation controlling plasma osmolality.\nKey concept: Incorporated directly as the rare 21st amino acid selenocysteine, selenium empowers glutathione peroxidase to reduce toxic lipid peroxides and H2O2 into harmless water (consuming reduced GSH → GSSG). Severe dietary selenium deficiency causes Keshan disease (endemic dilated cardiomyopathy) in selenium-depleted regions. Memory trick: Match antioxidant enzymes: Glutathione peroxidase = Selenium; Catalase = Iron (heme); SOD = Cu/Zn (cytosol) or Mn (mitochondria).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -445,7 +445,7 @@ const KMU_BLOCK_B_MSK = {
         "Myoglobin"
       ],
       "answer": 1,
-      "explanation": "Transferrin transports iron in plasma; ferritin stores iron intracellularly.",
+      "explanation": "A) Wrong: Plasma transport β-globulin carrying Fe3+ in blood.\nB) Correct: Ferritin is the safe intracellular iron-storage protein (liver, spleen, marrow); transferrin transports iron safely in plasma.\nC) Wrong: Copper transport α2-globulin.\nD) Wrong: General plasma carrier/oncotic protein.\nE) Wrong: Muscle O2 storage hemoprotein.\nKey concept: Free ionic iron catalyzes destructive free radicals (Fenton reaction). Therefore, ferritin (hollow spherical protein shell) sequesters up to ~4,500 iron atoms safely as ferric hydroxide cores inside macrophages, hepatocytes, and marrow. Serum ferritin closely mirrors total body iron stores—making it the single best test for diagnosing iron deficiency anemia (low ferritin). Memory trick: Ferritin is also a positive acute-phase reactant—so in chronic inflammation, ferritin may stay normal/high even when iron stores are low!",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -459,7 +459,7 @@ const KMU_BLOCK_B_MSK = {
         "Phosphorus"
       ],
       "answer": 1,
-      "explanation": "Mutation in ATP7B leads to copper deposition in the liver, basal ganglia, and Descemet's membrane of the cornea.",
+      "explanation": "A) Wrong: Accumulates in hereditary hemochromatosis ('bronze diabetes').\nB) Correct: Wilson's disease (ATP7B mutation) impairs biliary copper excretion, causing cirrhosis, Kayser–Fleischer rings, and LOW serum ceruloplasmin.\nC) Wrong: Deficiency causes acrodermatitis enteropathica; zinc is actually used to treat Wilson's (blocks gut copper uptake!).\nD) Wrong: Causes stones/metastatic calcification when elevated.\nE) Wrong: Linked to renal osteodystrophy, not KF rings.\nKey concept: Defective hepatic ATP7B copper pump prevents both biliary copper excretion and loading of copper onto ceruloplasmin. Free copper spills into hepatocytes (chronic hepatitis/cirrhosis), basal ganglia (tremor, dysarthria, psychiatric illness), and corneal Descemet's membrane (golden-brown Kayser–Fleischer rings). Memory trick: Diagnostic triad for Wilson's disease: Kayser–Fleischer rings + LOW serum ceruloplasmin + HIGH 24-hr urinary copper.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -473,7 +473,7 @@ const KMU_BLOCK_B_MSK = {
         "Magnesium"
       ],
       "answer": 0,
-      "explanation": "Iodized salt prevents endemic goiter and congenital hypothyroidism.",
+      "explanation": "A) Correct: Iodine is required for thyroid hormone (T3/T4) synthesis; deficiency causes endemic goiter and congenital hypothyroidism (cretinism).\nB) Wrong: Aids peripheral T4→T3 deiodination, but iodine deficiency is the classic cause of endemic goiter/cretinism.\nC) Wrong: Cofactor for ALP/carbonic anhydrase/zinc fingers.\nD) Wrong: Cofactor for lysyl oxidase.\nE) Wrong: Cofactor for ATP-dependent kinases.\nKey concept: Thyroid follicular cells actively trap iodide (I−) via the Na+/I− symporter, oxidize it (thyroid peroxidase), and iodinate thyroglobulin tyrosine residues to build T3 and T4. Without dietary iodine, low T3/T4 removes pituitary negative feedback → soaring TSH enlarges the gland (endemic goiter). Severe fetal/neonatal deficiency impairs brain myelination (cretinism: intellectual disability, macroglossia, umbilical hernia). Memory trick: Classic cretinism triad (6 Ps): Pot-belly (umbilical hernia), Pale, Puffy face, Protruding tongue (macroglossia), Poor brain development, Prolonged jaundice.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -487,7 +487,7 @@ const KMU_BLOCK_B_MSK = {
         "70–100 mg/dL"
       ],
       "answer": 0,
-      "explanation": "Phosphate is critical for bone hydroxyapatite, ATP, DNA/RNA, and 2,3-BPG.",
+      "explanation": "A) Correct: Normal adult serum inorganic phosphate (PO4³−) concentration is 2.5–4.5 mg/dL.\nB) Wrong: Normal total serum calcium range.\nC) Wrong: Normal serum sodium range.\nD) Wrong: Normal serum potassium range.\nE) Wrong: Normal fasting blood glucose range.\nKey concept: Essential for hydroxyapatite bone mineral, ATP, DNA/RNA, phospholipids, and 2,3-BPG, serum phosphate is regulated inversely/tightly by PTH (promotes renal phosphate wasting → lowers serum PO4) and calcitriol (increases gut PO4 absorption). Severe hypophosphatemia (e.g., refeeding syndrome) causes ATP depletion, hemolysis, and respiratory muscle weakness. Memory trick: Refeeding syndrome classic electrolyte crash: abrupt insulin surge drives PO4³−, K+, and Mg2+ sharply intracellularly!",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -501,7 +501,7 @@ const KMU_BLOCK_B_MSK = {
         "Retinol dehydrogenase"
       ],
       "answer": 1,
-      "explanation": "25-OH-D3 (calcidiol) is the major circulating storage form measured clinically to assess Vitamin D status.",
+      "explanation": "A) Wrong: Renal PCT enzyme performing the second step (25-OH → active 1,25-OH2).\nB) Correct: Hepatic 25-hydroxylase converts cholecalciferol (D3) to 25-OH-D3 (calcidiol), the major circulating storage marker of Vitamin D status.\nC) Wrong: Inactivates excess Vitamin D metabolites into 24,25-(OH)2-D3.\nD) Wrong: Vitamin K clotting factor enzyme.\nE) Wrong: Vitamin A metabolic enzyme.\nKey concept: Step 1 of Vitamin D activation occurs inside the liver via 25-hydroxylase (minimally regulated). Because calcidiol (25-OH-D3) has a long half-life (~2–3 weeks) and reflects total sunlight + dietary intake accurately, clinicians measure 25-OH-D3 (NOT active 1,25-OH2-D3) to diagnose Vitamin D deficiency. Memory trick: Clinical ordering rule: Order 25-OH Vitamin D (storage) to screen for deficiency—NOT 1,25-(OH)2 D (stays normal until severe late deficiency).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -515,7 +515,7 @@ const KMU_BLOCK_B_MSK = {
         "Vitamin C"
       ],
       "answer": 3,
-      "explanation": "Newborns have sterile guts lacking bacterial Vitamin K synthesis and low placental transfer.",
+      "explanation": "A) Wrong: Not routinely injected to all newborns in Western birth protocols (used selectively in deficient regions).\nB) Wrong: Supplemented orally daily to breastfed infants, not as a birth IM shot.\nC) Wrong: Antioxidant; not given IM to prevent neonatal hemorrhage.\nD) Correct: ALL newborns receive prophylactic IM Vitamin K at birth to prevent hemorrhagic disease of the newborn (bleeding from sterile gut & low stores).\nE) Wrong: Water-soluble collagen cofactor; not given IM at birth.\nKey concept: Vitamin K crosses the placenta poorly, breast milk contains very little Vitamin K, and newborn intestines are initially sterile (lacking colonic flora that synthesize K2 menaquinone). Without a single prophylactic IM Vitamin K1 (phytonadione) shot at birth, infants risk life-threatening intracranial or umbilical hemorrhage (elevated PT/INR and aPTT, normal platelets). Memory trick: Classic board scenario: Home-delivered breastfed neonate with umbilical bleeding + ↑PT/↑aPTT + normal platelets = Vitamin K deficiency bleeding.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -529,7 +529,7 @@ const KMU_BLOCK_B_MSK = {
         "Thiamine"
       ],
       "answer": 0,
-      "explanation": "Calcitriol induces transcription of calbindin (calcium-binding protein) in enterocytes.",
+      "explanation": "A) Correct: Vitamin D (calcitriol) acts like a true steroid hormone, binding intracellular nuclear Vitamin D receptors (VDR) to induce calbindin transcription.\nB) Wrong: Acts non-enzymatically as a membrane lipid antioxidant.\nC) Wrong: Acts as an enzymatic cofactor for ER γ-glutamyl carboxylase.\nD) Wrong: Water-soluble enzymatic cofactor/antioxidant.\nE) Wrong: Water-soluble TPP enzyme cofactor.\nKey concept: Unlike water-soluble vitamins (which serve as enzyme cofactors), 1,25-(OH)2-D3 (calcitriol) diffuses across enterocyte membranes, binds the nuclear VDR/RXR complex, and alters gene transcription—notably upregulating calbindin-D (calcium- binding transport protein) to maximize active intestinal Ca2+ absorption. Memory trick: Only two fat-soluble vitamins act via nuclear transcription receptors: Vitamin A (RAR/RXR) and Vitamin D (VDR).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -543,7 +543,7 @@ const KMU_BLOCK_B_MSK = {
         "Ubiquinone"
       ],
       "answer": 0,
-      "explanation": "Excessive intake of β-carotene causes benign carotenemia (yellowish palms/soles) without Vitamin A toxicity.",
+      "explanation": "A) Correct: β-carotene (found in carrots and leafy greens) is cleaved in intestinal mucosa into two molecules of retinal (Vitamin A).\nB) Wrong: Active form of Vitamin E.\nC) Wrong: Fungal Vitamin D2 precursor.\nD) Wrong: Plant Vitamin K1.\nE) Wrong: Coenzyme Q10 in the mitochondrial electron transport chain.\nKey concept: Dietary β-carotene serves as the major plant provitamin A precursor. Because intestinal cleavage ( β-carotene dioxygenase) is tightly feedback-regulated, massive carrot intake causes harmless orange-yellow palms/soles (carotenemia, sparing the sclerae!—unlike jaundice) with zero risk of Vitamin A toxicity. Memory trick: Tell carotenemia apart from jaundice in 2 seconds: Carotenemia SPARES the sclerae (white eyes); jaundice turns sclerae yellow.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -557,7 +557,7 @@ const KMU_BLOCK_B_MSK = {
         "Retinal"
       ],
       "answer": 1,
-      "explanation": "K1 is from green leafy plants; K2 is from gut flora; K3 is synthetic.",
+      "explanation": "A) Wrong: Dietary plant-derived Vitamin K.\nB) Correct: Menaquinone (Vitamin K2) is synthesized by normal colonic gut flora; phylloquinone (K1) comes from green leafy vegetables.\nC) Wrong: Synthetic analog (rarely used clinically due to hemolysis risk).\nD) Wrong: Liver storage form of Vitamin D.\nE) Wrong: Visual form of Vitamin A.\nKey concept: Vitamin K exists in three principal forms: K1 (phylloquinone) from green leafy plants (spinach, kale), K2 (menaquinone) synthesized endogenously by normal colonic bacteria, and K3 (menadione) (synthetic water-soluble analog). Prolonged broad- spectrum antibiotics can wipe out colonic flora and precipitate Vitamin K2 deficiency in malnourished patients. Memory trick: Quick K table: K1 = Plants (Leafy greens) | K2 = Gut flora | K3 = Synthetic.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -571,7 +571,7 @@ const KMU_BLOCK_B_MSK = {
         "Translation on rough ER"
       ],
       "answer": 2,
-      "explanation": "Removal of propeptides converts soluble procollagen into insoluble tropocollagen.",
+      "explanation": "A) Wrong: Occurs intracellularly in the RER.\nB) Wrong: Occurs intracellularly in the RER.\nC) Correct: Procollagen peptidase cleavage of N- and C-terminal propeptides occurs EXTRACELLULARLY to convert soluble procollagen into insoluble tropocollagen.\nD) Wrong: Occurs intracellularly in the RER.\nE) Wrong: Occurs intracellularly on RER-bound ribosomes.\nKey concept: Collagen assembly spans two compartments: Intracellular (RER/Golgi) = translation (preprocollagen) → hydroxylation (Vit C) → glycosylation → triple-helix assembly (procollagen); Extracellular = N- and C-propeptide cleavage (converting soluble procollagen → insoluble tropocollagen) → staggered fibril assembly → cross-linking by copper-dependent lysyl oxidase. Memory trick: Keeping bulky propeptides attached inside the cell prevents collagen fibrils from precipitating prematurely inside the ER/ Golgi!",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -585,7 +585,7 @@ const KMU_BLOCK_B_MSK = {
         "Hydrogen bonds"
       ],
       "answer": 0,
-      "explanation": "α1-antitrypsin protects lung elastin from neutrophil elastase; deficiency causes panacinar emphysema.",
+      "explanation": "A) Correct: Elastin gains its rubber-like stretch and recoil from unique covalent desmosine (4-lysine) cross-links.\nB) Wrong: Stabilize secreted globular proteins (insulin, antibodies), not elastin.\nC) Wrong: Link carbohydrates.\nD) Wrong: Link nucleotides in DNA/RNA.\nE) Wrong: Weak non-covalent interactions, not covalent 4-lysine cross-links.\nKey concept: Built from proline- and glycine-rich tropoelastin wrapped around fibrillin-1 microfibrils, elastin undergoes cross-linking via copper-dependent lysyl oxidase—condensing four lysine residues into a bulky desmosine (or isodesmosine) ring. This allows large elastic arteries (aorta) and lung alveoli to stretch effortlessly and snap back without losing shape. Memory trick: Because elastin relies on lysyl oxidase, copper deficiency weakens both collagen AND elastin (risking aortic aneurysm!).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -599,7 +599,7 @@ const KMU_BLOCK_B_MSK = {
         "Dermatan sulfate"
       ],
       "answer": 0,
-      "explanation": "Loss of heparan sulfate negative charges in nephrotic syndrome leads to proteinuria.",
+      "explanation": "A) Correct: Heparan sulfate provides the negative charge-selective barrier in the glomerular basement membrane (GBM) that repels albumin.\nB) Wrong: Dominant GAG of hyaline cartilage.\nC) Wrong: Unsulfated lubricant of synovial fluid / vitreous humor.\nD) Wrong: Dominant GAG of cornea and cartilage.\nE) Wrong: Dominant GAG of skin, vessels, heart valves.\nKey concept: Glomerular ultrafiltration blocks protein loss via two barriers: a size filter (podocyte slit diaphragm) and a charge filter (negatively charged heparan sulfate proteoglycans lining the GBM). Because albumin is also negatively charged at pH 7.4, electrostatic repulsion keeps it inside blood. Loss of heparan sulfate charge (e.g., minimal change disease) triggers massive albuminuria. Memory trick: In minimal change disease, light microscopy looks normal, while EM shows podocyte foot-process effacement and loss of heparan sulfate negative charge.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -613,7 +613,7 @@ const KMU_BLOCK_B_MSK = {
         "Dermatan sulfate"
       ],
       "answer": 0,
-      "explanation": "Keratan sulfate is the only GAG lacking uronic acid.",
+      "explanation": "A) Correct: Keratan sulfate is the ONLY glycosaminoglycan containing NO uronic acid (pairs galactose + GlcNAc) and is abundant in the cornea.\nB) Wrong: Contains iduronic/glucuronic acid (mast-cell anticoagulant).\nC) Wrong: Contains glucuronic acid (unsulfated).\nD) Wrong: Contains glucuronic acid (cartilage).\nE) Wrong: Contains L-iduronic acid (skin/valves).\nKey concept: Every other GAG pairs an amino sugar with a uronic acid (glucuronic or iduronic acid). Keratan sulfate breaks this rule by substituting D-galactose alongside N-acetylglucosamine (GlcNAc). Uniformly spaced keratan sulfate proteoglycans keep stromal collagen fibrils precisely ordered to maintain corneal transparency. Memory trick: Pair the two GAG exceptions: Hyaluronic acid = NO sulfate | Keratan sulfate = NO uronic acid.",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -627,7 +627,7 @@ const KMU_BLOCK_B_MSK = {
         "Hemoglobinopathies"
       ],
       "answer": 1,
-      "explanation": "Patients present with coarse facial features, skeletal deformities (dysostosis multiplex), and organomegaly.",
+      "explanation": "A) Wrong: Defective glycogen synthesis/degradation (von Gierke, Pompe, McArdle).\nB) Correct: Mucopolysaccharidoses (MPS)—such as Hurler (MPS I) and Hunter (MPS II)—are lysosomal storage diseases from defective GAG degradation.\nC) Wrong: Defective sphingolipid breakdown (Tay–Sachs, Niemann–Pick, Gaucher).\nD) Wrong: Defective heme biosynthesis.\nE) Wrong: Structural globin mutations (HbS, HbC).\nKey concept: When lysosomal hydrolases fail to degrade heparan sulfate and dermatan sulfate, partially digested GAGs clog macrophages, bones, heart valves, and brain. Classic MPS presentation includes coarse facial features (gargoylism), skeletal dysplasia (dysostosis multiplex), hepatosplenomegaly, joint stiffness, and developmental delay. Memory trick: Classic MPS pair: Hurler (AR, α-L-iduronidase, corneal clouding) vs. Hunter (XR, iduronate sulfatase, NO corneal clouding).",
       "difficulty": "Medium",
       "chapter": "BATCH 2 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -641,7 +641,7 @@ const KMU_BLOCK_B_MSK = {
         "Proline"
       ],
       "answer": 1,
-      "explanation": "Glycine has two hydrogen atoms attached to its α-carbon.",
+      "explanation": "A) Wrong: Chiral ( R = CH3).\nB) Correct: Glycine is the simplest and ONLY optically inactive (achiral) standard amino acid because its α-carbon carries two identical hydrogen atoms.\nC) Wrong: Chiral ( R = isopropyl).\nD) Wrong: Chiral ( R = CH2OH).\nE) Wrong: Chiral cyclic imino acid.\nKey concept: A carbon atom is chiral (optically active) only when bonded to four different groups. Nineteen standard amino acids possess an asymmetric α-carbon (L-configuration in proteins). Glycine has two identical H atoms ( R = H), eliminating chirality and making it optically inactive—ideal for tight bends in collagen. Memory trick: Remember Glycine serves as precursor for heme, purines, glutathione, creatine, and bile acid conjugation.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -655,7 +655,7 @@ const KMU_BLOCK_B_MSK = {
         "Phenylalanine and tyrosine"
       ],
       "answer": 1,
-      "explanation": "Positively charged histones bind tightly to the negatively charged phosphate backbone of DNA.",
+      "explanation": "A) Wrong: Acidic (negatively charged) amino acids that would repel DNA.\nB) Correct: Arginine and lysine are basic (positively charged at pH 7.4) amino acids enriched in histones to bind negatively charged DNA.\nC) Wrong: Uncharged hydrophobic branched-chain amino acids.\nD) Wrong: Polar uncharged hydroxyl amino acids (sites of phosphorylation/O-glycosylation).\nE) Wrong: Uncharged aromatic amino acids.\nKey concept: Every nucleosome wraps ~147 bp of negatively charged DNA (phosphate backbone) tightly around an octamer of histone proteins ( H2A, H2B, H3, H4). Histones carry abundant positively charged basic amino acids—lysine and arginine— creating strong electrostatic attraction. Histone acetylation neutralizes lysine's positive charge, loosening chromatin to activate gene transcription. Memory trick: Acetylation = Activates transcription (neutralizes + lysine, opens euchromatin); Deacetylation = silences genes.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -669,7 +669,7 @@ const KMU_BLOCK_B_MSK = {
         "Glutamine"
       ],
       "answer": 1,
-      "explanation": "In phenylketonuria (PKU), tyrosine becomes an essential amino acid because phenylalanine hydroxylase is deficient.",
+      "explanation": "A) Wrong: Precursor for serotonin, melatonin, and niacin (B3).\nB) Correct: Tyrosine is the direct precursor of catecholamines (dopamine, NE, epi), thyroid hormones (T3/T4), and melanin pigment.\nC) Wrong: Precursor for heme, purines, creatine, glutathione.\nD) Wrong: Precursor for histamine (via decarboxylation).\nE) Wrong: Major nontoxic ammonia carrier and purine/pyrimidine nitrogen donor.\nKey concept: Synthesized normally from essential phenylalanine via phenylalanine hydroxylase (requiring BH4), tyrosine branches into three critical pathways: (1) DOPA → dopamine → norepinephrine → epinephrine; (2) DOPA → melanin (via tyrosinase; absent in albinism); and (3) iodination on thyroglobulin → T3/T4. In phenylketonuria (PKU), tyrosine becomes dietarily essential. Memory trick: In PKU, deficient phenylalanine hydroxylase leaves patients fair-skinned/blonde due to reduced tyrosine → melanin.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -683,7 +683,7 @@ const KMU_BLOCK_B_MSK = {
         "Primary sequence"
       ],
       "answer": 0,
-      "explanation": "Right-handed α-helices contain 3.6 amino acids per turn.",
+      "explanation": "A) Correct: The α-helix is stabilized by intrachain hydrogen bonds between the carbonyl oxygen (n) and amide hydrogen (n+4) with 3.6 residues per turn.\nB) Wrong: Stabilized by H-bonds between adjacent extended strands (parallel or antiparallel), not n to n+4.\nC) Wrong: Multi-subunit assembly level.\nD) Wrong: Covalent −S−S− bond between cysteines.\nE) Wrong: Covalent linear peptide order.\nKey concept: Right-handed α-helices twist the polypeptide backbone into a compact coil stabilized by regular intrachain H-bonds parallel to the helix axis ( C=O of residue n bonded to N−H of residue n+4). Amino acid side chains project outward. Proline creates rigid kinks (helix breaker), and crowded glycine destabilizes α-helices. Memory trick: Proline is the classic α-helix breaker (rigid ring, lacks amide H) yet sits happily inside β-turns and collagen.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -697,7 +697,7 @@ const KMU_BLOCK_B_MSK = {
         "Iodide (I−)"
       ],
       "answer": 1,
-      "explanation": "The true substrate for most kinases is the Mg2+–ATP complex.",
+      "explanation": "A) Wrong: Major extracellular monovalent cation driving osmolarity/action potentials.\nB) Correct: Magnesium (Mg2+) is the essential divalent cation cofactor for nearly all ATP-dependent enzymes (kinases, polymerases, ATPases).\nC) Wrong: Intracellular second messenger for contraction, exocytosis, clotting.\nD) Wrong: Major extracellular anion.\nE) Wrong: Required solely for thyroid hormone (T3/T4) synthesis.\nKey concept: Inside cells, negatively charged ATP binds tightly to Mg2+, neutralizing phosphate repulsion so enzymes (hexokinase, PFK-1, Na+/K+-ATPase, DNA/RNA polymerases) recognize the true catalytic substrate: the Mg2+–ATP complex. Hypomagnesemia impairs PTH secretion/action and causes refractory hypokalemia/hypocalcemia and torsades de pointes. Memory trick: In torsades de pointes, IV magnesium sulfate is the immediate first-line drug even when baseline serum Mg2+ is normal.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -711,7 +711,7 @@ const KMU_BLOCK_B_MSK = {
         "PTH"
       ],
       "answer": 0,
-      "explanation": "Chronic inflammation increases hepcidin, causing anemia of chronic disease.",
+      "explanation": "A) Correct: Hepcidin (secreted by the liver under IL-6) is the master negative regulator of iron absorption, binding and degrading ferroportin.\nB) Wrong: Renal hormone stimulating RBC marrow production (lowers hepcidin indirectly).\nC) Wrong: Regulates blood glucose and anabolic metabolism.\nD) Wrong: Thyroid C-cell hormone lowering serum calcium.\nE) Wrong: Parathyroid hormone raising serum calcium.\nKey concept: Ferroportin is the sole known cellular iron exporter on duodenal enterocytes and reticuloendothelial macrophages. When iron stores are high—or during chronic inflammation (IL-6)—hepatocytes secrete hepcidin, which internalizes and degrades ferroportin, trapping iron safely inside cells. Chronic hepcidin elevation drives anemia of chronic disease (low serum iron, low TIBC, high ferritin). Memory trick: In hereditary hemochromatosis, LOW/DEFECTIVE hepcidin leaves ferroportin stuck open → relentless iron overload.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -725,7 +725,7 @@ const KMU_BLOCK_B_MSK = {
         "Vitamin K"
       ],
       "answer": 0,
-      "explanation": "TIBC is typically decreased in hemochromatosis.",
+      "explanation": "A) Correct: Hereditary hemochromatosis ('bronze diabetes') shows markedly ELEVATED serum ferritin and transferrin saturation (often >45– 50%) with LOW TIBC.\nB) Wrong: Typically DECREASED in hemochromatosis (increases in iron deficiency).\nC) Wrong: Low in Wilson's disease (copper), unrelated to iron overload.\nD) Wrong: Not elevated as the primary diagnostic marker.\nE) Wrong: Clotting cofactor, unrelated.\nKey concept: Usually caused by autosomal recessive HFE (C282Y) mutation, inappropriately low hepcidin causes massive intestinal iron hyperabsorption. Excess iron deposits as hemosiderin in the liver (cirrhosis/HCC risk), pancreas (diabetes), skin (hyperpigmentation), heart (restrictive/dilated cardiomyopathy), joints (pseudogout), and pituitary (hypogonadism). Treat via serial phlebotomy. Memory trick: Iron panel flip: Iron deficiency = ↓Ferritin, ↓Fe, ↑TIBC; Hemochromatosis = ↑Ferritin, ↑Fe, ↓TIBC, ↑%Sat.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -739,7 +739,7 @@ const KMU_BLOCK_B_MSK = {
         "Phosphorus"
       ],
       "answer": 0,
-      "explanation": "Zinc is required for over 300 metalloenzymes and transcription factors.",
+      "explanation": "A) Correct: Zinc deficiency classically produces hypogonadism, delayed wound healing, alopecia, periorificial dermatitis, and loss of taste (dysgeusia).\nB) Wrong: Protects dental enamel from caries.\nC) Wrong: Maintains ECF volume and blood pressure.\nD) Wrong: Major ECF anion maintaining acid–base balance.\nE) Wrong: Bone hydroxyapatite and ATP backbone.\nKey concept: Essential for DNA/RNA polymerases, transcription zinc fingers, and metalloenzymes, zinc supports rapidly dividing epithelium, immunity, testicular function, and taste-bud renewal. Severe dietary deficiency or malabsorption (IBD, alcoholism, acrodermatitis enteropathica) causes poor wound healing, rash around mouth/anus, hair loss, hypogonadism, and impaired taste/smell. Memory trick: Zinc supplementation is also WHO-recommended adjunct therapy in pediatric acute diarrhea to shorten duration and restore mucosal healing.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -753,7 +753,7 @@ const KMU_BLOCK_B_MSK = {
         "Gout"
       ],
       "answer": 0,
-      "explanation": "Osteomalacia shows normal osteoid with poor mineralization; osteoporosis shows reduced bone mass with normal mineralization.",
+      "explanation": "A) Correct: Osteomalacia is adult Vitamin D deficiency with impaired osteoid mineralization, causing diffuse bone pain and Looser zones (pseudofractures).\nB) Wrong: Reduced bone quantity/density with normal mineralization (normal Ca, PO4, ALP).\nC) Wrong: Genetic failure of osteoclasts producing overly dense, chalk-brittle bone.\nD) Wrong: Vitamin C collagen defect.\nE) Wrong: Monosodium urate crystal arthritis.\nKey concept: After epiphyseal growth plates fuse in adulthood, Vitamin D deficiency cannot bend growing bones as in rickets—instead, newly laid osteoid fails to mineralize, softening the skeleton (osteomalacia). Patients present with diffuse bone pain, proximal muscle weakness, elevated ALP, low Ca2+/PO4, and radiolucent transverse Looser zones (pseudofractures) on X-ray. Memory trick: Osteoporosis = normal labs (Ca/PO4/ALP normal); Osteomalacia = ↓Ca, ↓PO4, ↑PTH, ↑ALP.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -767,7 +767,7 @@ const KMU_BLOCK_B_MSK = {
         "Vitamin B12"
       ],
       "answer": 0,
-      "explanation": "Hepatic stellate cells store up to 80% of total body Vitamin A.",
+      "explanation": "A) Correct: Up to 80% of total body Vitamin A is stored as retinyl esters inside lipid droplets of hepatic stellate (Ito) cells.\nB) Wrong: Stored modestly in hepatocytes (depleted within weeks), not Ito lipid droplets.\nC) Wrong: Stored chiefly inside adipose tissue.\nD) Wrong: Water-soluble; minimal long-term hepatic storage.\nE) Wrong: Stored inside hepatocytes (not stellate Ito cells).\nKey concept: Located inside the perisinusoidal space of Disse, quiescent hepatic stellate (Ito) cells serve as the body's main reservoir for Vitamin A (retinyl palmitate). During chronic liver injury, Ito cells lose Vitamin A, transform into myofibroblasts, and pump out Type I/III collagen—driving hepatic fibrosis and cirrhosis. Memory trick: Two dual jobs of Ito (stellate) cells: Normal = store Vitamin A; Liver injury = secrete collagen → Cirrhosis.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -781,7 +781,7 @@ const KMU_BLOCK_B_MSK = {
         "ESR"
       ],
       "answer": 0,
-      "explanation": "PT/INR monitors the extrinsic pathway (Factor VII) and warfarin anticoagulation.",
+      "explanation": "A) Correct: Prothrombin time (PT / INR) prolongs FIRST in Vitamin K deficiency or warfarin therapy because Factor VII has the shortest half-life (~6 hrs).\nB) Wrong: Assesses primary hemostasis (platelets/vWF), unaffected by Vitamin K.\nC) Wrong: Unchanged in pure Vitamin K deficiency.\nD) Wrong: Factor I is not vitamin K-dependent.\nE) Wrong: Non-specific inflammation marker.\nKey concept: Among the vitamin K-dependent factors (II, VII, IX, X), Factor VII (extrinsic pathway) clears fastest (half-life ~4–6 hours), whereas Factor II (prothrombin) lingers for ~60–72 hours. Therefore, PT / INR rises first before aPTT changes, making INR the standard monitoring test for warfarin therapy. Memory trick: Warfarin → PT/INR (Factor VII shortest t½); Heparin → aPTT (antithrombin III).",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -795,7 +795,7 @@ const KMU_BLOCK_B_MSK = {
         "Retinoic acid"
       ],
       "answer": 0,
-      "explanation": "Cholecalciferol is hydroxylated first in the liver (25-OH) and then in the kidney (1,25-OH2).",
+      "explanation": "A) Correct: UV-B sunlight converts 7-dehydrocholesterol in the epidermis (stratum basale/spinosum) into cholecalciferol (Vitamin D3).\nB) Wrong: Derived from plant/fungal ergosterol, not human skin.\nC) Wrong: Active final hormone made in the kidney.\nD) Wrong: Storage metabolite made in the liver.\nE) Wrong: Vitamin A derivative.\nKey concept: Cutaneous synthesis supplies the majority of human Vitamin D. Solar UV-B photons (290–315 nm) cleave the B-ring of 7- dehydrocholesterol in epidermal keratinocytes to form previtamin D3, which thermally isomerizes into cholecalciferol (Vitamin D3). It then travels bound to DBP to the liver (25-hydroxylation) and kidney (1α-hydroxylation). Memory trick: Vitamin D step map: Skin (UV-B) → D3 → Liver (25-OH) → Kidney (1,25-OH2 active).",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -809,7 +809,7 @@ const KMU_BLOCK_B_MSK = {
         "Type X"
       ],
       "answer": 2,
-      "explanation": "Type III collagen is laid down early in wound healing and later replaced by stronger Type I collagen.",
+      "explanation": "A) Wrong: Mature late scar, bone, tendon, and dermis.\nB) Wrong: Cartilage, nucleus pulposus, vitreous humor.\nC) Correct: Type III collagen (reticular collagen) predominates in blood vessels, uterus, and early wound-healing granulation tissue.\nD) Wrong: Sheet-forming basal lamina/basement membrane.\nE) Wrong: Minor collagen in hypertrophic zone of epiphyseal growth plates.\nKey concept: During early proliferative wound healing, fibroblasts lay down a flexible scaffold of Type III collagen inside granulation tissue. Weeks later during remodeling, matrix metalloproteinases gradually replace softer Type III with high-tensile Type I collagen (reaching ~80% of original skin strength). Mutations in Type III cause vascular Ehlers–Danlos syndrome (arterial/uterine rupture). Memory trick: Wound healing collagen switch: Early (granulation) = Type III → Late (mature scar) = Type I.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -823,7 +823,7 @@ const KMU_BLOCK_B_MSK = {
         "Maroteaux–Lamy syndrome"
       ],
       "answer": 1,
-      "explanation": "Mnemonic: \"Hunters see clearly (no corneal clouding) and aim for the X (X-linked).\"",
+      "explanation": "A) Wrong: Autosomal recessive (α-L-iduronidase) WITH severe corneal clouding.\nB) Correct: Hunter syndrome (MPS II, iduronate sulfatase deficiency) is X-linked recessive and lacks the corneal clouding seen in Hurler syndrome.\nC) Wrong: Autosomal recessive MPS III dominated by progressive CNS deterioration.\nD) Wrong: Autosomal recessive MPS IV (keratan sulfate, severe dwarfism, normal intellect).\nE) Wrong: Autosomal recessive MPS VI (corneal clouding, normal intellect).\nKey concept: Both Hurler (MPS I) and Hunter (MPS II) accumulate heparan sulfate and dermatan sulfate, causing coarse facial features, hepatosplenomegaly, and skeletal anomalies. Two critical exam clues separate them: Hunter is X-linked recessive (almost exclusively males), milder, and displays NO corneal clouding (vs. Hurler: autosomal recessive, severe, WITH corneal clouding). Memory trick: Unforgettable mnemonic: 'Hunters need clear vision (NO corneal clouding) to aim straight at the X (X-linked)!'",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     },
@@ -837,7 +837,7 @@ const KMU_BLOCK_B_MSK = {
         "Glycogen"
       ],
       "answer": 0,
-      "explanation": "Dermatan sulfate contributes to skin pliability and heart valve integrity.",
+      "explanation": "A) Correct: Dermatan sulfate is the sulfated GAG enriched in dermis (skin), blood vessels, and heart valves containing L-iduronic acid.\nB) Wrong: Lacks uronic acid entirely; abundant in cornea and cartilage.\nC) Wrong: Non-sulfated GAG containing glucuronic acid (synovial fluid).\nD) Wrong: Plant glucose storage homopolysaccharide.\nE) Wrong: Animal glucose storage homopolysaccharide.\nKey concept: Composed of repeating L-iduronic acid + N-acetylgalactosamine (GalNAc) units, dermatan sulfate maintains skin pliability, vascular wall resilience, and heart-valve integrity. Alongside heparan sulfate, it accumulates in lysosomal mucopolysaccharidoses (Hurler and Hunter syndromes). Memory trick: Dermatan = Dermis (skin), blood vessels, and heart valves.",
       "difficulty": "Medium",
       "chapter": "BATCH 3 — PROTEINS, MINERALS, ADEK, COLLAGEN & GAGS"
     }
@@ -853,7 +853,7 @@ const KMU_BLOCK_B_MSK = {
         "Notochord"
       ],
       "answer": 1,
-      "explanation": "Somitomere segmentation begins around day 20 to form paired somites flanking the neural tube and notochord.",
+      "explanation": "A) Wrong: Forms body cavities, limbs, heart, and smooth muscle.\nB) Correct: Somites segment cranio-caudally from paired columns of paraxial mesoderm beginning around day 20.\nC) Wrong: Forms the urogenital system (kidneys, gonads).\nD) Wrong: Contributes to chorion/umbilical cord outside the embryo.\nE) Wrong: Unsegmented axial signaling rod.\nKey concept: Flanking the axial notochord and neural tube, paraxial mesoderm organizes into somitomeres and then pinches off discrete paired blocks called somites (~3 pairs/day, enabling accurate embryonic age estimation in weeks 4–5). Each somite later splits into sclerotome, myotome, and dermatome. Memory trick: Mesoderm axial order: Notochord → Paraxial (somites) → Intermediate (kidneys/gonads) → Lateral plate (coelom/ limbs).",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -867,7 +867,7 @@ const KMU_BLOCK_B_MSK = {
         "Splanchnopleure"
       ],
       "answer": 2,
-      "explanation": "Sclerotome cells undergo epithelial-to-mesenchymal transition to form the axial skeleton.",
+      "explanation": "A) Wrong: Dorsal-most layer forming dermis of the back.\nB) Wrong: Middle layer forming skeletal muscles.\nC) Correct: The ventromedial sclerotome migrates around the notochord and neural tube to form the vertebrae, intervertebral annulus, and ribs.\nD) Wrong: Lateral plate mesoderm + ectoderm forming ventrolateral body wall.\nE) Wrong: Lateral plate mesoderm + endoderm forming gut wall.\nKey concept: Signaled by Sonic hedgehog (Shh) from the notochord and neural floor plate, cells in the ventromedial sclerotome lose epithelial cohesion (EMT) and migrate medially to encase the notochord (forming vertebral bodies) and dorsally around the neural tube (forming vertebral arches). Memory trick: Sclerotome = Skeleton (vertebrae/ribs); Myotome = Muscle; Dermatome = Dermis (back).",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -881,7 +881,7 @@ const KMU_BLOCK_B_MSK = {
         "Phrenic nerve"
       ],
       "answer": 1,
-      "explanation": "Hypaxial muscles (limb and anterolateral body wall) derive from the hypomere and receive anterior primary rami.",
+      "explanation": "A) Wrong: Supply hypaxial muscles (anterolateral body wall and limbs).\nB) Correct: Epaxial muscles (deep intrinsic back muscles) derive from the epimere and are innervated by POSTERIOR (dorsal) primary rami.\nC) Wrong: Supply head/neck pharyngeal arch muscles.\nD) Wrong: Supplies involuntary smooth muscle, glands, and vessels.\nE) Wrong: Supplies the diaphragm (C3, C4, C5).\nKey concept: Developing myotomes split into two domains carrying their own segmental spinal nerve branches: the dorsal epimere yields epaxial muscles (erector spinae, transversospinales) innervated strictly by dorsal (posterior) primary rami; the ventral hypomere yields hypaxial muscles (body wall, limbs) innervated by ventral (anterior) primary rami. Memory trick: Simple division: Deep back = Dorsal (posterior) rami; Everything else (front + limbs) = Ventral (anterior) rami.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -895,7 +895,7 @@ const KMU_BLOCK_B_MSK = {
         "Neural tube"
       ],
       "answer": 1,
-      "explanation": "Splanchnic mesoderm forms visceral smooth muscle and cardiac muscle.",
+      "explanation": "A) Wrong: Forms skeletal (not gut smooth) muscle via somites.\nB) Correct: Smooth muscle of the GI tract and respiratory tract walls develops from splanchnic (visceral) lateral plate mesoderm.\nC) Wrong: Forms parietal body-wall serosa and limb bones/cartilage.\nD) Wrong: Forms epidermis, lens, enamel.\nE) Wrong: Forms CNS neuroectoderm.\nKey concept: When lateral plate mesoderm splits around the intraembryonic coelom, its inner splanchnic (visceral) layer hugs the endodermal gut and respiratory tubes—differentiating into visceral smooth muscle, serosa, and connective tissue, as well as cardiac muscle. Memory trick: Gut tube wall layers: Mucosa epithelium = Endoderm; Smooth muscle / serosa = Splanchnic mesoderm; Enteric ganglia = Neural crest.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -909,7 +909,7 @@ const KMU_BLOCK_B_MSK = {
         "Duchenne dystrophy"
       ],
       "answer": 1,
-      "explanation": "Poland sequence often involves impaired subclavian artery blood supply during early embryogenesis.",
+      "explanation": "A) Wrong: Fused cervical vertebrae (short webbed neck, low hairline).\nB) Correct: Poland sequence features congenital absence of the sternocostal head of pectoralis major paired with ipsilateral syndactyly/ brachydactyly.\nC) Wrong: Congenital high-riding/undescended scapula.\nD) Wrong: Fibrillin-1 mutation (tall stature, aortic dilation, lens subluxation).\nE) Wrong: X-linked dystrophin mutation causing progressive proximal weakness.\nKey concept: Thought to arise from transient subclavian artery blood-flow disruption during week 6 of limb/chest development, Poland sequence typically affects the right side (males > females), presenting with unilateral absent sternocostal pectoralis major, nipple/rib hypoplasia, and ipsilateral webbed/short fingers (syndactyly). Memory trick: Exam clue: Unilateral sunken chest (absent pec major) + ipsilateral webbed fingers = Poland sequence.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -923,7 +923,7 @@ const KMU_BLOCK_B_MSK = {
         "Spina bifida"
       ],
       "answer": 0,
-      "explanation": "Thin, wrinkled abdominal skin resembles a prune due to deficient abdominal musculature.",
+      "explanation": "A) Correct: Prune belly (Eagle–Barrett) syndrome triad: absent abdominal wall musculature, cryptorchidism, and dilated urinary tract.\nB) Wrong: Absent pectoralis major + ipsilateral syndactyly.\nC) Wrong: Membrane-covered midline umbilical cord herniation.\nD) Wrong: Uncovered paraumbilical bowel evisceration.\nE) Wrong: Posterior neural tube/vertebral arch defect.\nKey concept: Predominantly affecting males, prune belly syndrome results from early severe urinary outlet obstruction or defective lateral mesoderm differentiation. Stretching and hypoplasia leave thin, wrinkled ('prune-like') abdominal skin, bilateral undescended testes (cryptorchidism), and massive hydroureter/hydronephrosis. Memory trick: Prune belly triad: 1) Wrinkled absent abs, 2) Cryptorchidism, 3) Megaureter/urinary tract dilation.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -937,7 +937,7 @@ const KMU_BLOCK_B_MSK = {
         "Retinoic acid"
       ],
       "answer": 0,
-      "explanation": "Shh activates Pax1, driving sclerotome differentiation into cartilage and bone.",
+      "explanation": "A) Correct: Sonic hedgehog (Shh) secreted by the notochord and neural floor plate induces ventromedial somite cells to form sclerotome (via Pax1).\nB) Wrong: Lateral signal opposing Shh/inducing surface ectoderm.\nC) Wrong: Intrinsic transcription factor driving myotome (skeletal muscle), not sclerotome.\nD) Wrong: Limb bud apical ectodermal ridge (AER) growth signal.\nE) Wrong: Anterior–posterior HOX patterning signal.\nKey concept: Somite patterning relies on competing opposing morphogen gradients: ventral Shh (from notochord + floor plate) turns on Pax1 to specify sclerotome (cartilage/bone); dorsal Wnt (from neural roof/ectoderm) activates MyoD/Myf5 for myotome; lateral BMP4 shifts cells toward hypaxial muscles. Memory trick: Shh drives two ventral jobs: ventral spinal cord (motor) and ventromedial somite (sclerotome/vertebrae).",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -951,7 +951,7 @@ const KMU_BLOCK_B_MSK = {
         "Scalp only"
       ],
       "answer": 1,
-      "explanation": "Ventral and lateral body wall/limb dermis arises from somatic lateral plate mesoderm.",
+      "explanation": "A) Wrong: Facial dermis derives largely from neural crest.\nB) Correct: The dorsal dermomyotome gives rise to skeletal muscle AND the dermis of the BACK (dorsal body wall).\nC) Wrong: Derives from somatic lateral plate mesoderm.\nD) Wrong: Limb dermis derives from somatic lateral plate mesoderm.\nE) Wrong: Cranial dermis/bones derive largely from neural crest/head mesoderm.\nKey concept: Whereas epidermis always arises from surface ectoderm, dermis has a dual mesodermal origin depending on body region: dermis of the back derives from somite dermatomes (paraxial mesoderm); dermis of limbs and ventrolateral body wall derives from somatic lateral plate mesoderm; dermis of face/neck derives from neural crest. Memory trick: Dermis origin map: Back = Somite (dermatome) | Limbs/Front = Lateral plate | Face = Neural crest.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -965,7 +965,7 @@ const KMU_BLOCK_B_MSK = {
         "Runx2"
       ],
       "answer": 1,
-      "explanation": "MyoD and Myf5 drive myoblast commitment; Sox9 drives cartilage; Runx2 drives osteoblast differentiation.",
+      "explanation": "A) Wrong: Drives sclerotome induction downstream of Shh.\nB) Correct: MyoD and Myf5 are the master myogenic transcription factors committing somite cells to the skeletal muscle lineage.\nC) Wrong: Extracellular signaling ligand promoting osteogenesis/chondrogenesis.\nD) Wrong: Master transcription factor for cartilage (also Sertoli cell testis determination).\nE) Wrong: Master transcription factor for osteoblast (bone) differentiation.\nKey concept: Lineage-specific master transcription factors govern musculoskeletal differentiation: MyoD / Myf5 → skeletal muscle (myoblasts); Sox9 → cartilage (chondroblasts); Runx2 → bone (osteoblasts); Pax1 → sclerotome. Memory trick: Lineage master switches: MyoD = Muscle | Sox9 = Cartilage | Runx2 = Bone.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -979,7 +979,7 @@ const KMU_BLOCK_B_MSK = {
         "Yolk sac wall"
       ],
       "answer": 0,
-      "explanation": "Pharyngeal arch muscles are innervated by cranial nerves (CN V, VII, IX, X).",
+      "explanation": "A) Correct: Head and neck skeletal muscles (mastication, facial expression, pharynx, larynx) derive from pharyngeal arch mesoderm (somitomeres).\nB) Wrong: Supply lower back, abdominal wall, and lower limb muscles.\nC) Wrong: Forms kidneys and gonads.\nD) Wrong: Forms GI/respiratory epithelial linings.\nE) Wrong: Early hematopoiesis and primordial germ cells.\nKey concept: Unlike trunk/limb muscles (from paired somites), craniofacial branchiomeric muscles arise from unsegmented cranial pharyngeal arch mesoderm—retaining strict cranial nerve innervation: Arch 1 (mastication → CN V3), Arch 2 (facial expression → CN VII), Arch 3 (stylopharyngeus → CN IX), Arches 4 & 6 (pharynx/larynx → CN X). Memory trick: Pharyngeal arch CN table: 1 = V | 2 = VII | 3 = IX | 4/6 = X.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -993,7 +993,7 @@ const KMU_BLOCK_B_MSK = {
         "Pericytes"
       ],
       "answer": 2,
-      "explanation": "Cardiac muscle cells do NOT fuse; they remain single cells linked by intercalated discs.",
+      "explanation": "A) Wrong: Individual branched cells linked by intercalated discs (do NOT fuse).\nB) Wrong: Individual spindle-shaped uninucleated cells.\nC) Correct: Skeletal muscle develops when mononucleated myoblasts fuse end-to-end into long multinucleated syncytial myotubes.\nD) Wrong: Single contractile epithelial-derived cells hugging exocrine acini.\nE) Wrong: Single contractile mesenchymal cells wrapping capillaries.\nKey concept: During skeletal myogenesis, committed myoblasts withdraw from the cell cycle, align, and fuse plasma membranes to form long cylindrical multinucleated myotubes—pushing nuclei to the periphery as sarcomeres fill the core. Cardiac myocytes remain separate single cells coupled by intercalated discs. Memory trick: Remember multinucleated peripheral nuclei in skeletal muscle = direct result of embryonic myoblast fusion.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -1007,7 +1007,7 @@ const KMU_BLOCK_B_MSK = {
         "Scalenus anterior"
       ],
       "answer": 1,
-      "explanation": "Tearing of SCM fibers during breech or difficult delivery creates a fibrous hematoma that shortens the muscle.",
+      "explanation": "A) Wrong: Elevates/retracts scapula; not the classic congenital wryneck hematoma muscle.\nB) Correct: Congenital torticollis (wryneck) results most commonly from birth-trauma fibrosis and shortening of the sternocleidomastoid (SCM) muscle.\nC) Wrong: Thin superficial neck skin muscle.\nD) Wrong: Elevates scapula; unrelated to classic SCM birth-trauma torticollis.\nE) Wrong: Deep neck accessory breathing muscle.\nKey concept: During a difficult or breech delivery, stretching tears fibers inside one SCM muscle, creating a palpable fibrous hematoma (pseudotumor) that heals into a shortened, tight band. The infant's head tilts TOWARD the affected side while the chin rotates AWAY toward the opposite side. Early physical stretching cures most cases. Memory trick: Notice the classic head tilt: Right SCM contraction tilts head RIGHT and turns chin LEFT.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -1021,7 +1021,7 @@ const KMU_BLOCK_B_MSK = {
         "Notochord splits longitudinally"
       ],
       "answer": 0,
-      "explanation": "Because of sclerotome resegmentation, spinal nerves emerge between adjacent vertebrae rather than through the middle of vertebral bodies.",
+      "explanation": "A) Correct: Sclerotome resegmentation fuses the CAUDAL half of one sclerotome with the CRANIAL half of the next, placing spinal nerves between vertebrae.\nB) Wrong: Would eliminate intervertebral joints and spinal mobility.\nC) Wrong: Anatomically impossible.\nD) Wrong: Myotomes persist to become paraspinal/intercostal muscles.\nE) Wrong: Notochord remains central and forms nucleus pulposus.\nKey concept: Originally, each myotome spans the same level as its matching sclerotome—making movement impossible. During week 4, each sclerotome splits horizontally: its caudal dense half fuses with the cranial loose half of the sclerotome below (resegmentation). Consequently, spinal nerves emerge cleanly through intervertebral foramina and myotomes bridge across adjacent vertebrae! Memory trick: Resegmentation also explains why C1–C7 spinal nerves exit above their vertebrae, while C8 exits between C7 and T1.",
       "difficulty": "Medium",
       "chapter": "SOMATOGENESIS & MUSCULAR SYSTEM — CH 6 & 11"
     },
@@ -1035,7 +1035,7 @@ const KMU_BLOCK_B_MSK = {
         "Floor plate"
       ],
       "answer": 1,
-      "explanation": "Removal of the AER halts distal limb bud growth, causing limb truncation (amelia/meromelia).",
+      "explanation": "A) Wrong: Posterior mesodermal signal secreting Shh for thumb-to-pinky patterning.\nB) Correct: The apical ectodermal ridge (AER) at the distal limb-bud tip secretes FGFs to drive proximodistal (shoulder-to-finger) elongation.\nC) Wrong: Establishes left–right body asymmetry.\nD) Wrong: Forms PNS ganglia, melanocytes, craniofacial bone.\nE) Wrong: Ventral neural tube Shh source.\nKey concept: Limb outgrowth depends on three orthogonal signaling centers: (1) AER (FGFs) → proximodistal axis (shoulder → hand); (2) ZPA (Shh) → anteroposterior axis (thumb → pinky); (3) Dorsal ectoderm (Wnt7a) → dorsoventral axis (knuckles vs. palm). Experimental removal of the AER abruptly halts distal limb growth (truncation). Memory trick: Three limb axes: AER (FGF) = Length | ZPA (Shh) = Thumb-to-Pinky | Wnt7a = Back vs. Palm.",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1049,7 +1049,7 @@ const KMU_BLOCK_B_MSK = {
         "Dermomyotome"
       ],
       "answer": 1,
-      "explanation": "Ectopic transplantation of ZPA to the anterior margin produces mirror-image digit duplication.",
+      "explanation": "A) Wrong: Distal FGF center controlling proximodistal length.\nB) Correct: The zone of polarizing activity (ZPA) at the posterior limb-bud margin secretes Sonic hedgehog (Shh) to pattern the anteroposterior axis.\nC) Wrong: Axial midline organizer inducing neural plate/sclerotome.\nD) Wrong: Forms vertebrae and ribs.\nE) Wrong: Forms dorsal dermis and skeletal muscles.\nKey concept: Located along the posterior (ulnar/fibular) edge of each limb bud, the ZPA emits a diffusing gradient of Sonic hedgehog (Shh)—highest near the 5th digit (pinky) and lowest near the 1st digit (thumb). Grafting a second ZPA to the anterior margin produces mirror-image digit duplication (polydactyly). Memory trick: Shh mutations or ectopic ZPA signaling explain congenital polydactyly (extra digits).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1063,7 +1063,7 @@ const KMU_BLOCK_B_MSK = {
         "Neither limb rotates"
       ],
       "answer": 1,
-      "explanation": "As a result, elbows point posteriorly/laterally and thumbs lie laterally, while knees point anteriorly and great toes lie medially.",
+      "explanation": "A) Wrong: Would leave elbows pointing forward like knees.\nB) Correct: During week 7, the upper limb rotates 90° LATERALLY and the lower limb rotates 90° MEDIALLY.\nC) Wrong: Reverses both limbs completely.\nD) Wrong: Incorrect angle.\nE) Wrong: Leaves preaxial digits pointing superiorly.\nKey concept: Early limb buds project directly laterally with thumbs/great toes pointing cranially (upward). During week 7: upper limbs rotate 90° LATERALLY, swinging elbows posteriorly and thumbs laterally (extensors posterior, flexors anterior); lower limbs rotate 90° MEDIALLY, swinging knees anteriorly and great toes medially (extensors anterior, flexors posterior). Memory trick: Look at your own body: Elbow points back = Upper Lateral (UL); Knee points front = Lower Medial (LM).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1077,7 +1077,7 @@ const KMU_BLOCK_B_MSK = {
         "Clubfoot"
       ],
       "answer": 1,
-      "explanation": "BMP signaling normally induces apoptosis in interdigital spaces to separate individual fingers and toes.",
+      "explanation": "A) Wrong: Extra digits (abnormal ZPA/Shh signaling).\nB) Correct: Failure of BMP-mediated apoptosis inside interdigital webbing during weeks 6–8 causes syndactyly (webbed/fused digits).\nC) Wrong: Complete absence of an entire limb.\nD) Wrong: Severe limb-reduction defect (thalidomide).\nE) Wrong: Foot malpositioning (plantarflexed, inverted, adducted).\nKey concept: Hand and foot plates initially form as solid paddles. Around weeks 6–8, BMP signaling triggers programmed cell death (apoptosis) strictly within the tissue between digital rays, carving out five separate fingers and toes. Failed apoptosis leaves persistent soft-tissue or bony webbing (syndactyly — most common congenital hand anomaly). Memory trick: Syndactyly = failed apoptosis (normal physiological example of programmed cell death sculpting anatomy).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1091,7 +1091,7 @@ const KMU_BLOCK_B_MSK = {
         "Neural crest"
       ],
       "answer": 1,
-      "explanation": "Skeletal MUSCLE of the limbs migrates from somites (hypaxial myotomes), while limb BONE comes from lateral plate mesoderm.",
+      "explanation": "A) Wrong: Supplies limb skeletal muscles, NOT limb bones.\nB) Correct: Limb bones, cartilage, and ligaments derive from somatic lateral plate mesoderm; limb skeletal MUSCLES migrate from somites (hypaxial myotomes).\nC) Wrong: Forms urogenital system.\nD) Wrong: Forms GI/respiratory epithelial linings.\nE) Wrong: Supplies peripheral nerves/Schwann cells/melanocytes.\nKey concept: Developing limbs unite two separate mesodermal lineages cleanly: somatic lateral plate mesoderm proliferates into the paddle core to build all bones, hyaline cartilage models, tendons, ligaments, and dermis; meanwhile, somitic hypaxial myoblasts migrate in from adjacent levels to build all limb skeletal muscles. Memory trick: Classic exam trap: Limb BONE = Lateral plate mesoderm; Limb MUSCLE = Somites (paraxial).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1105,7 +1105,7 @@ const KMU_BLOCK_B_MSK = {
         "Achondroplasia"
       ],
       "answer": 1,
-      "explanation": "Meromelia is partial absence of a limb; phocomelia is a \"seal-limb\" defect where hands/feet attach close to the trunk.",
+      "explanation": "A) Wrong: Partial (not complete) absence of a limb.\nB) Correct: Amelia is complete absence of one or more limbs; meromelia is partial absence; phocomelia is hands/feet attached close to the trunk.\nC) Wrong: Presence of extra digits.\nD) Wrong: Fused/webbed digits.\nE) Wrong: Short-limbed dwarfism from FGFR3 mutation (limbs are present, just short).\nKey concept: Limb-reduction defects reflect disruption of early limb-bud outgrowth (weeks 4–6, e.g., thalidomide or vascular disruption). Amelia = total failure of limb bud initiation (zero limb); meromelia = partial absence of limb segments; phocomelia = specific loss of long bones leaving 'seal-like' distal flippers. Memory trick: Prefix check: a- = none (amelia = no limb); mero- = part (meromelia = partial); phoco- = seal.",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1119,7 +1119,7 @@ const KMU_BLOCK_B_MSK = {
         "After birth"
       ],
       "answer": 0,
-      "explanation": "Upper limb development consistently leads lower limb development by about 1–2 days.",
+      "explanation": "A) Correct: Upper limb buds appear around day 26–28—approximately 1–2 days earlier than lower limb buds—reflecting the craniocaudal developmental wave.\nB) Wrong: Reverses normal order and grossly exaggerates timing.\nC) Wrong: Far too long; both appear in late week 4.\nD) Wrong: Upper buds consistently lead lower buds by 1–2 days.\nE) Wrong: Limb buds form in embryonic week 4.\nKey concept: Vertebrate morphogenesis sweeps strictly cranio-caudally (head-to-tail). Accordingly, upper limb buds emerge opposite C5–T1 around day 26–27, leading the lower limb buds (opposite L2–S2, day 28–29) by a consistent 1–2 day head start through chondrification, rotation, and ossification. Memory trick: Notice this 1–2 day craniocaudal lead also explains why hands/fingers separate slightly before feet/toes.",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1133,7 +1133,7 @@ const KMU_BLOCK_B_MSK = {
         "Erythropoietin"
       ],
       "answer": 0,
-      "explanation": "Wnt7a activates Lmx1b in dorsal mesenchyme to specify dorsal structures (nails, knuckles).",
+      "explanation": "A) Correct: Wnt7a (dorsal ectoderm) and En1 (ventral ectoderm) regulate dorsoventral patterning of the limb bud (knuckles/nails vs. palm/ sole).\nB) Wrong: Drives sclerotome differentiation in somites.\nC) Wrong: Metabolic hormone unrelated to limb dorsoventral patterning.\nD) Wrong: Structural bone/tendon matrix protein.\nE) Wrong: Renal hormone driving RBC production.\nKey concept: The dorsal ectoderm secretes Wnt7a, activating Lmx1b in dorsal mesenchyme to form nails, knuckles, and dorsal extensors. The ventral ectoderm expresses En1 (Engrailed-1) to repress Wnt7a—producing smooth palms/soles and ventral flexors. Memory trick: Mutations in LMX1B (downstream of Wnt7a) cause nail–patella syndrome (hypoplastic nails + absent patellae + renal disease).",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1147,7 +1147,7 @@ const KMU_BLOCK_B_MSK = {
         "Oligodactyly"
       ],
       "answer": 1,
-      "explanation": "Postaxial polydactyly occurs on the ulnar/fibular side; preaxial occurs on the radial/tibial side.",
+      "explanation": "A) Wrong: Fused/webbed digits (failed apoptosis).\nB) Correct: Polydactyly (extra finger or toe) is commonly inherited as an autosomal dominant trait with variable expressivity.\nC) Wrong: Complete absence of a limb.\nD) Wrong: Abnormally short limbs.\nE) Wrong: Fewer than five digits (missing digits).\nKey concept: Presence of supernumerary digits divides anatomically into postaxial (ulnar/fibular/pinky side — most common) and preaxial (radial/tibial/thumb side). Isolated polydactyly is often autosomal dominant, while syndromic forms occur in trisomy 13 (Patau syndrome) and Ellis–van Creveld syndrome. Memory trick: Polydactyly = Plus digits; remember trisomy 13 (Patau) classically presents with postaxial polydactyly.",
       "difficulty": "Medium",
       "chapter": "LIMB DEVELOPMENT — CHAPTER 12"
     },
@@ -1767,7 +1767,7 @@ const KMU_BLOCK_B_MSK = {
         "Type V"
       ],
       "answer": 1,
-      "explanation": "Type II collagen resists compression in hyaline and elastic cartilage; fibrocartilage also contains abundant Type I collagen.",
+      "explanation": "A) Wrong: Dominant in bone, tendon, skin, and mixed into fibrocartilage.\nB) Correct: Type II collagen is the predominant fibrillar collagen inside the extracellular matrix of hyaline and elastic cartilage.\nC) Wrong: Forms reticular fibers in soft lymphoid organs and vessels.\nD) Wrong: Sheet-forming collagen of basal laminae.\nE) Wrong: Minor fibrillar collagen paired with Type I in cornea/placenta.\nKey concept: Hyaline and elastic cartilage matrices trap hydrated aggrecan proteoglycans inside a delicate meshwork of Type II collagen fibrils. Because Type II collagen shares the same refractive index as the glassy ground substance, hyaline cartilage appears smooth and homogeneous on routine H&E. Memory trick: Hyaline & Elastic = Type II; Fibrocartilage = Type I + Type II.",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1781,7 +1781,7 @@ const KMU_BLOCK_B_MSK = {
         "Epiglottic cartilage"
       ],
       "answer": 2,
-      "explanation": "Fibrocartilage (intervertebral discs, pubic symphysis, menisci) and articular cartilage both lack a perichondrium.",
+      "explanation": "A) Wrong: Enclosed by a vascular perichondrium.\nB) Wrong: Wrapped by a distinct perichondrium.\nC) Correct: Fibrocartilage (intervertebral discs, pubic symphysis, menisci) and articular hyaline cartilage both LACK a perichondrium.\nD) Wrong: Hyaline cartilage enclosed by perichondrium.\nE) Wrong: Elastic cartilage enclosed by perichondrium.\nKey concept: Most hyaline and elastic cartilages are wrapped by a vascular fibrous perichondrium supplying nutrients and chondroblasts for appositional growth. Fibrocartilage (merging seamlessly into dense tendons/bone) and articular cartilage (exposed inside frictionless synovial joints) lack a perichondrium—nourishing chondrocytes strictly by diffusion from synovial fluid or adjacent vessels. Memory trick: Because articular cartilage lacks both blood vessels AND perichondrium, adult joint-surface injuries heal exceedingly poorly.",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1795,7 +1795,7 @@ const KMU_BLOCK_B_MSK = {
         "Myotubes"
       ],
       "answer": 1,
-      "explanation": "Isogenous groups arise via interstitial growth of cartilage.",
+      "explanation": "A) Wrong: Concentric Haversian units of mature compact bone.\nB) Correct: Isogenous groups are clusters of 2–8 chondrocytes sharing a single lacuna formed by mitotic division (interstitial growth) of one parent chondrocyte.\nC) Wrong: Transverse vascular tunnels connecting osteons in bone.\nD) Wrong: Shallow bone-resorption pits carved by osteoclasts.\nE) Wrong: Multinucleated skeletal muscle precursors.\nKey concept: Cartilage grows by two modes: interstitial growth (mitosis of mature chondrocytes trapped inside rigid matrix → forming isogenous nests/groups pushed slowly apart by new matrix) and appositional growth (new chondroblasts added from the perichondrium surface). Interstitial growth expands cartilage from within. Memory trick: Easy histology cue: Isogenous = 'same origin' (daughter chondrocytes dividing inside a common lacuna).",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1809,7 +1809,7 @@ const KMU_BLOCK_B_MSK = {
         "Synovium"
       ],
       "answer": 1,
-      "explanation": "Appositional growth adds new cartilage layers to the outer surface.",
+      "explanation": "A) Wrong: Outer covering of bone (supplies osteoblasts, not cartilage).\nB) Correct: Appositional growth of cartilage adds fresh layers to the outer surface via chondroblasts differentiating from the inner perichondrium.\nC) Wrong: Thin inner lining of bone marrow cavities.\nD) Wrong: Dark proteoglycan-rich ring immediately surrounding chondrocyte lacunae.\nE) Wrong: Vascular membrane lining joint capsules and producing synovial fluid.\nKey concept: The perichondrium has two layers: an outer fibrous layer (Type I collagen, fibroblasts, blood vessels) and an inner chondrogenic (cellular) layer of flat mesenchymal stem cells. These cells differentiate into chondroblasts, lay down new matrix at the periphery, and gradually become encased inside lacunae as chondrocytes—widening cartilage girth. Memory trick: Growth comparison: Appositional = outer edge (perichondrium); Interstitial = from inside (isogenous groups).",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1823,7 +1823,7 @@ const KMU_BLOCK_B_MSK = {
         "Dense regular CT"
       ],
       "answer": 1,
-      "explanation": "Elastic cartilage provides flexibility and recoil and rarely calcifies with age.",
+      "explanation": "A) Wrong: Forms costal cartilages, tracheal rings, nasal septum, and articular surfaces.\nB) Correct: Elastic cartilage contains dense branching elastic fibers alongside Type II collagen, forming the epiglottis, pinna (auricle), and Eustachian tube.\nC) Wrong: Forms intervertebral discs, pubic symphysis, and knee menisci.\nD) Wrong: Immature rapidly formed bone with random collagen bundles.\nE) Wrong: Forms tendons and ligaments.\nKey concept: Built similarly to hyaline cartilage—chondrocytes in lacunae, Type II collagen, and perichondrium—elastic cartilage weaves a rich meshwork of dark-staining elastic fibers (visible clearly with orcein/Verhoeff stain) throughout its matrix. This provides springy shape-memory flexibility and rarely calcifies with aging. Memory trick: Classic elastic cartilage sites (Elastic): Epiglottis, External ear (pinna), Eustachian tube, External auditory canal.",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1837,7 +1837,7 @@ const KMU_BLOCK_B_MSK = {
         "Perichondrium"
       ],
       "answer": 1,
-      "explanation": "Territorial matrix contains high concentrations of aggrecan (chondroitin and keratan sulfate).",
+      "explanation": "A) Wrong: Paler-staining region positioned between isogenous groups.\nB) Correct: The territorial (capsular) matrix is the intensely basophilic ring immediately encircling each chondrocyte lacuna due to concentrated sulfated GAGs.\nC) Wrong: Unmineralized bone matrix (Type I collagen).\nD) Wrong: Mineralized boundary demarcating outer borders of osteons.\nE) Wrong: Outer fibrous sleeve enveloping cartilage.\nKey concept: Chondrocytes continuously secrete fresh sulfated proteoglycans (aggrecan) rich in negatively charged chondroitin and keratan sulfate directly around their lacunae. Because basic hematoxylin binds these dense negative charges avidly, the narrow territorial matrix stains dark purple-blue, contrasting sharply with the paler, more collagen-rich interterritorial matrix further away. Memory trick: Dark blue moat right around cartilage lacunae = territorial matrix (most sulfated GAGs, fewest collagen fibrils).",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1851,7 +1851,7 @@ const KMU_BLOCK_B_MSK = {
         "Compact bone"
       ],
       "answer": 2,
-      "explanation": "Fibrocartilage resists both heavy compression and tensile shearing forces.",
+      "explanation": "A) Wrong: Glassy, Type II-only matrix suited to smooth joints/trachea.\nB) Wrong: Flexible recoil matrix in epiglottis and pinna.\nC) Correct: Intervertebral discs (annulus fibrosus), pubic symphysis, and knee menisci consist of tough, perichondrium-free fibrocartilage.\nD) Wrong: Trabecular spongy bone inside metaphyses/epiphyses.\nE) Wrong: Dense cortical lamellar bone organized into osteons.\nKey concept: Fibrocartilage blends the tensile strength of dense regular connective tissue (thick parallel Type I collagen bundles) with the compressive shock absorption of hyaline cartilage (Type II collagen + proteoglycans). It lacks a perichondrium and displays rows of chondrocytes squeezed neatly between acidophilic pink collagen bundles. Memory trick: Look for rows of chondrocytes alternating with thick pink Type I collagen bands and NO perichondrium → Fibrocartilage.",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1865,7 +1865,7 @@ const KMU_BLOCK_B_MSK = {
         "It lacks ground substance"
       ],
       "answer": 1,
-      "explanation": "Damaged adult cartilage is frequently replaced by dense fibrous scar tissue rather than true hyaline cartilage.",
+      "explanation": "A) Wrong: Cartilage is rich in Type II collagen.\nB) Correct: Cartilage heals slowly after injury because it is AVASCULAR and relies strictly on slow passive diffusion across dense matrix for nutrients.\nC) Wrong: Osteoclasts resorb bone, not healthy cartilage.\nD) Wrong: Chondrocytes actively reside in lacunae throughout cartilage.\nE) Wrong: Cartilage is dominated by heavily hydrated proteoglycan ground substance.\nKey concept: Unlike richly vascularized bone (which mounts a robust osteoblastic callus), mature cartilage contains zero blood vessels, lymphatics, or nerves. Chondrocytes depend entirely on diffusion from the perichondrium or synovial fluid. Adult chondrocytes also show limited mitotic capacity, so deep defects are usually patched with fibrocartilage or fibrous scar rather than true hyaline cartilage. Memory trick: Three major avascular adult human structures: cartilage, cornea, and epithelium.",
       "difficulty": "Medium",
       "chapter": "CARTILAGE — CHAPTER 7"
     },
@@ -1879,7 +1879,7 @@ const KMU_BLOCK_B_MSK = {
         "Chondrocyte"
       ],
       "answer": 2,
-      "explanation": "Osteoclasts form a ruffled border and secrete H+ and proteolytic enzymes (cathepsin K) to dissolve bone matrix.",
+      "explanation": "A) Wrong: Mononuclear mesenchymal cell that builds unmineralized osteoid.\nB) Wrong: Mature trapped osteoblast maintaining bone matrix via canaliculi.\nC) Correct: Osteoclasts are giant multinucleated bone-resorbing cells derived from circulating monocytes that occupy Howship's lacunae.\nD) Wrong: Stem cell lining periosteum/endosteum giving rise to osteoblasts.\nE) Wrong: Cartilage-maintaining cell inside cartilage lacunae.\nKey concept: Unlike osteoblasts and osteocytes (derived from osteoprogenitor mesenchymal stem cells), osteoclasts fuse from monocyte/ macrophage precursors (RANKL-driven). They attach to bone via sealing zones, project an acidic ruffled border, and pump H+ (via H+-ATPase) plus cathepsin K to dissolve hydroxyapatite and osteoid inside shallow scalloped pits called Howship's lacunae. Memory trick: Lineage split: Osteoblasts/Osteocytes = Mesenchyme; Osteoclasts = Monocyte/Macrophage (blocked by bisphosphonates & calcitonin).",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1893,7 +1893,7 @@ const KMU_BLOCK_B_MSK = {
         "Laminin"
       ],
       "answer": 0,
-      "explanation": "Type I collagen provides tensile strength, while hydroxyapatite crystals confer compressive hardness.",
+      "explanation": "A) Correct: Type I collagen accounts for ~90% of organic unmineralized bone matrix (osteoid), giving bone its tensile strength.\nB) Wrong: Restricted to cartilage, not bone osteoid.\nC) Wrong: Elastic fiber protein of aorta and lungs.\nD) Wrong: Epithelial intermediate filament.\nE) Wrong: Basement membrane adhesion glycoprotein.\nKey concept: Mature bone combines two complementary phases: organic osteoid (~35% dry weight, ~90% Type I collagen conferring flexibility/tensile resistance) and inorganic mineral (~65%, calcium hydroxyapatite crystals conferring compressive hardness). Loss of Type I collagen causes osteogenesis imperfecta; loss of mineral causes rickets/osteomalacia. Memory trick: Bone strength partnership: Type I collagen = rebar (tensile); Hydroxyapatite = concrete (compressive).",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1907,7 +1907,7 @@ const KMU_BLOCK_B_MSK = {
         "Trabeculae"
       ],
       "answer": 1,
-      "explanation": "Unlike Haversian canals, Volkmann's canals are NOT surrounded by concentric lamellae.",
+      "explanation": "A) Wrong: Tiny radiating tunnels housing osteocyte cytoplasmic processes.\nB) Correct: Volkmann's (perforating) canals run transversely across compact bone to connect adjacent Haversian canals, periosteum, and marrow cavity.\nC) Wrong: Entire concentric lamellar cylinders surrounding longitudinal Haversian canals.\nD) Wrong: Small cavities housing individual osteocyte cell bodies.\nE) Wrong: Spongy bony struts forming cancellous bone.\nKey concept: Mature cortical bone houses longitudinal Haversian (central) canals surrounded by concentric lamellae forming osteons. Perpendicular/oblique Volkmann's canals carry blood vessels and nerves across the bone shaft from periosteum and endosteum to feed those Haversian canals. Critically, Volkmann's canals are NOT encircled by concentric lamellae. Memory trick: Instant histology differentiator: Haversian canal = WITH concentric lamellae (longitudinal); Volkmann's canal = NO concentric lamellae (transverse).",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1921,7 +1921,7 @@ const KMU_BLOCK_B_MSK = {
         "Interstitial lamellae"
       ],
       "answer": 1,
-      "explanation": "Canaliculi permit nutrient and waste diffusion through the calcified bone matrix.",
+      "explanation": "A) Wrong: Large transverse vascular tunnels for whole blood vessels.\nB) Correct: Canaliculi are microscopic radiating matrix tunnels through which osteocyte processes exchange nutrients and signals via gap junctions.\nC) Wrong: Thick Type I collagen anchors fastening periosteum into bone.\nD) Wrong: Outer boundary rings framing individual osteons.\nE) Wrong: Angular remnants of older partially remodeled osteons.\nKey concept: Because mineralized hydroxyapatite bone matrix is completely impermeable to diffusion, trapped osteocytes cannot receive blood directly. Long slender cytoplasmic processes extend outward through tiny radiating channels (canaliculi) to touch neighboring osteocytes and Haversian capillaries—linking them via gap junctions to share nutrients, waste, and mechanical stress signals. Memory trick: Compare bone vs. cartilage: Osteocytes stay alive deep inside hard bone thanks to gap junctions inside canaliculi (cartilage lacks canaliculi).",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1935,7 +1935,7 @@ const KMU_BLOCK_B_MSK = {
         "Microtubules"
       ],
       "answer": 1,
-      "explanation": "Sharpey's fibers resist avulsion of the periosteum under tendon pull.",
+      "explanation": "A) Wrong: Recoil fibers of aorta and lungs, not periosteal bone anchors.\nB) Correct: Sharpey's (perforating) fibers are thick Type I collagen bundles firmly anchoring the outer periosteum into underlying cortical bone.\nC) Wrong: Thin Type III collagen meshwork in lymphoid organs.\nD) Wrong: Intracellular contractile rods in muscle cells.\nE) Wrong: Intracellular 25 nm tubulin transport rails.\nKey concept: Tendons, ligaments, and the fibrous layer of periosteum penetrate obliquely into the outer circumferential lamellae of compact bone as dense Type I collagen anchors (Sharpey's fibers). They prevent mechanical shearing or peeling of the periosteum during forceful muscle contraction. Similar Sharpey's fibers anchor teeth inside alveolar bone via the periodontal ligament. Memory trick: Remember Sharpey's fibers = anchoring collagen in two places: periosteum → bone AND periodontal ligament → tooth/cementum.",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1949,7 +1949,7 @@ const KMU_BLOCK_B_MSK = {
         "Isogenous group"
       ],
       "answer": 1,
-      "explanation": "Osteons run parallel to the long axis of the diaphysis to resist bending forces.",
+      "explanation": "A) Wrong: Strut-like unit of spongy (cancellous) bone (lacks Haversian canals).\nB) Correct: The osteon (Haversian system) is the structural and functional cylinder of mature compact bone.\nC) Wrong: Hyaline cartilage growth zone lengthening long bones.\nD) Wrong: Resorption pit housing an active osteoclast.\nE) Wrong: Dividing cluster of chondrocytes inside cartilage.\nKey concept: Arranged parallel to the long axis of the diaphysis to resist bending forces, each osteon wraps 4–20 concentric mineralized lamellae around a central Haversian canal containing capillaries, venules, and unmyelinated nerves. Osteocytes reside between lamellae inside lacunae, bounded externally by a dark cement line. Memory trick: Spongy (cancellous) bone lacks osteons—its thin trabeculae draw nutrients directly by diffusion from surrounding bone marrow sinusoids.",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1963,7 +1963,7 @@ const KMU_BLOCK_B_MSK = {
         "Zone of ossification"
       ],
       "answer": 1,
-      "explanation": "Ordered sequence toward diaphysis: Reserve → Proliferation → Hypertrophy → Calcification → Ossification.",
+      "explanation": "A) Wrong: Quiescent hyaline cartilage anchoring the plate.\nB) Correct: In the epiphyseal growth plate, chondrocytes divide rapidly and stack into neat vertical columns inside the Zone of Proliferation.\nC) Wrong: Enlarged dying chondrocytes accumulating glycogen and VEGF.\nD) Wrong: Matrix calcifies while chondrocytes undergo apoptosis.\nE) Wrong: Blood vessels and osteoblasts invade to deposit bone.\nKey concept: Moving from epiphysis toward diaphysis, endochondral growth proceeds across five distinct zones: (1) Reserve (resting) — small dormant chondrocytes; (2) Proliferation — rapid mitosis forming vertical coin-like stacks driving lengthwise growth; (3) Hypertrophy — chondrocytes swell enormously; (4) Calcification — matrix mineralizes and chondrocytes die; (5) Ossification — osteoblasts lay osteoid onto calcified cartilage spicules. Memory trick: Achondroplasia (FGFR3 gain-of-function mutation) specifically inhibits chondrocyte mitosis inside the Zone of Proliferation, causing short-limbed dwarfism.",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1977,7 +1977,7 @@ const KMU_BLOCK_B_MSK = {
         "Aldosterone"
       ],
       "answer": 1,
-      "explanation": "PTH binds receptors on osteoblasts, which upregulate RANKL to activate osteoclasts.",
+      "explanation": "A) Wrong: Thyroid C-cell hormone that directly inhibits osteoclasts to lower Ca2+.\nB) Correct: Parathyroid hormone (PTH) binds osteoblasts (NOT osteoclasts directly!) to upregulate RANKL, indirectly stimulating osteoclast bone resorption.\nC) Wrong: Anabolic glucose-regulating hormone.\nD) Wrong: Renal hormone stimulating RBC production.\nE) Wrong: Adrenal mineralocorticoid regulating renal Na+/K+ balance.\nKey concept: Paradoxically, osteoclasts lack PTH receptors. When serum Ca2+ falls, chief cells release PTH, which binds osteoblasts, inducing them to express RANKL (and reduce decoy receptor OPG). RANKL docks onto RANK receptors on monocyte precursors, driving osteoclast maturation and bone resorption to restore blood calcium. Memory trick: Denosumab (monoclonal antibody against RANKL) mimics OPG to halt osteoclast activation and treat osteoporosis.",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -1991,7 +1991,7 @@ const KMU_BLOCK_B_MSK = {
         "Lacks osteoblasts"
       ],
       "answer": 0,
-      "explanation": "Woven bone is gradually remodeled into stronger lamellar bone.",
+      "explanation": "A) Correct: Immature (woven) bone contains randomly oriented collagen fibers and more osteocytes per unit area than organized mature lamellar bone.\nB) Wrong: Woven bone is rich in Type I collagen (just disorganized).\nC) Wrong: It is weaker and less mineralized than lamellar bone.\nD) Wrong: Only mature compact lamellar bone forms osteons.\nE) Wrong: Formed rapidly by very active osteoblasts.\nKey concept: Woven bone is laid down rapidly in fetal development, early fracture calluses, and high-turnover states (e.g., Paget disease). Its haphazard Type I collagen weave gives low mechanical strength and high cellularity. Over subsequent months, osteoclasts and osteoblasts remodel it systematically into parallel, strong mature lamellar bone. Memory trick: Think of woven bone as 'quick emergency patch' (random collagen); lamellar bone = 'engineered final brick wall'.",
       "difficulty": "Medium",
       "chapter": "BONE — CHAPTER 8"
     },
@@ -2005,7 +2005,7 @@ const KMU_BLOCK_B_MSK = {
         "Voluntary somatic control"
       ],
       "answer": 1,
-      "explanation": "Intercalated discs contain fascia adherens, desmosomes, and gap junctions for synchronized contraction.",
+      "explanation": "A) Wrong: Classic feature of skeletal muscle.\nB) Correct: Cardiac muscle uniquely features branching fibers, 1–2 central nuclei, and step-like intercalated discs (desmosomes, fascia adherens, gap junctions).\nC) Wrong: Classic feature of smooth muscle.\nD) Wrong: Classic feature of skeletal muscle (cardiac has diads at Z-disc).\nE) Wrong: Cardiac muscle is strictly involuntary.\nKey concept: Involuntary striated cardiac myocytes branch and interlock end-to-end across dark transverse intercalated discs. Each disc combines fascia adherens (actin anchoring), desmosomes (preventing tearing during beats), and gap junctions (rapid ionic syncytium transmission). Cardiac muscle displays diads at the Z-disc (not triads). Memory trick: Histology check: Striated + Branching + Central nucleus + Intercalated disc = Cardiac muscle.",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2019,7 +2019,7 @@ const KMU_BLOCK_B_MSK = {
         "One Z-disc and two M-lines"
       ],
       "answer": 0,
-      "explanation": "Cardiac muscle contains diads located at the Z-disc rather than triads at the A–I junction.",
+      "explanation": "A) Correct: A skeletal muscle triad consists of ONE T-tubule flanked by TWO terminal cisternae of sarcoplasmic reticulum located at the A–I junction.\nB) Wrong: Incorrect structure.\nC) Wrong: Describes a cardiac muscle diad, NOT a skeletal triad.\nD) Wrong: Thin contractile filaments, not SR-tubule coupling.\nE) Wrong: Sarcomere landmarks, not a triad.\nKey concept: Rapid depolarization sweeps down invaginated T-tubules straight into the fiber interior. Positioned precisely at each A–I junction (so 2 triads per sarcomere), every T-tubule couples directly between two swollen SR terminal cisternae. Voltage-sensing DHPR mechanically unlocks RyR1 Ca2+ channels, triggering synchronous Ca2+ release and contraction. Memory trick: Compare side-by-side: Skeletal = TRIAD at A–I junction; Cardiac = DIAD at Z-disc.",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2033,7 +2033,7 @@ const KMU_BLOCK_B_MSK = {
         "All bands shorten equally"
       ],
       "answer": 2,
-      "explanation": "During sliding filament contraction, I-band and H-zone shorten while the A-band remains constant.",
+      "explanation": "A) Wrong: Shortens as thick filaments overlap further onto actin.\nB) Wrong: Shortens (even vanishes in full contraction) as actin slides inward.\nC) Correct: During sliding-filament muscle contraction, the A-band (full length of thick myosin filaments) ALWAYS stays CONSTANT.\nD) Wrong: Shortens (defines sarcomere shortening).\nE) Wrong: Incorrect—A-band stays fixed.\nKey concept: As myosin heads pull thin actin filaments inward toward the central M-line, neither thick nor thin filaments shorten in actual length. Consequently, Z-discs pull closer, the I-band (thin filaments only) shortens, and the H-zone (thick filaments only) shrinks—while the A-band (exact length of myosin) stays completely constant. Memory trick: Mnemonic H-I shrinks, A stays: H-zone and I-band shorten; A-band is Always the same!",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2047,7 +2047,7 @@ const KMU_BLOCK_B_MSK = {
         "Perichondrium"
       ],
       "answer": 2,
-      "explanation": "Endomysium contains capillaries and nerve fibers supplying each myofiber.",
+      "explanation": "A) Wrong: Outer sheath wrapping the whole muscle.\nB) Wrong: Intermediate sheath wrapping a bundle (fascicle) of fibers.\nC) Correct: Endomysium is the delicate reticular connective tissue wrapping each individual skeletal muscle fiber outside its external lamina.\nD) Wrong: Deep thick fascia enveloping the entire thigh.\nE) Wrong: Dense fibrous sleeve around cartilage.\nKey concept: Skeletal muscle packs neatly within three nested connective tissue sleeves: (1) Epimysium (dense CT enveloping the entire muscle); (2) Perimysium (dividing muscle into fascicles carrying larger vessels/nerves); (3) Endomysium (thin reticular/ capillary layer hugging each individual muscle fiber). Memory trick: Inner → Outer sleeves: Endomysium (fiber) → Perimysium (fascicle) → Epimysium (whole muscle).",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2061,7 +2061,7 @@ const KMU_BLOCK_B_MSK = {
         "Macrophage"
       ],
       "answer": 1,
-      "explanation": "Satellite cells are quiescent myoblasts activated after skeletal muscle trauma; cardiac muscle lacks satellite cells.",
+      "explanation": "A) Wrong: Forms scar tissue, not regenerated contractile muscle.\nB) Correct: Satellite cells are quiescent adult stem cells nestled beneath the external lamina of skeletal muscle that drive repair after injury.\nC) Wrong: Myelinating glial cell of peripheral nerves.\nD) Wrong: Bone-forming cell.\nE) Wrong: Clears necrotic debris to prepare for repair rather than forming myocytes.\nKey concept: Although mature multinucleated skeletal muscle fibers cannot divide, satellite cells lie dormant between the sarcolemma and external (basal) lamina. Upon injury or intense exercise, they activate, proliferate, and fuse to repair or thicken damaged myofibers. Cardiac muscle lacks satellite cells, healing infarcts strictly with non-contractile fibrous scar. Memory trick: Muscle regeneration capacity: Smooth (BEST — mitosis) > Skeletal (limited — satellite cells) > Cardiac (NONE — scar).",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2075,7 +2075,7 @@ const KMU_BLOCK_B_MSK = {
         "T-tubules"
       ],
       "answer": 1,
-      "explanation": "Dense bodies serve as functional equivalents of Z-discs in smooth muscle.",
+      "explanation": "A) Wrong: Unique to cardiac muscle.\nB) Correct: Smooth muscle lacks sarcomeres and Z-discs; its actin and myosin filaments anchor to α-actinin–rich dense bodies.\nC) Wrong: Sarcomeric bands absent in smooth muscle.\nD) Wrong: Central sarcomere lines absent in smooth muscle.\nE) Wrong: Absent in smooth muscle (uses shallow caveolae instead).\nKey concept: Spindle-shaped smooth muscle cells arrange thin actin and thick myosin filaments obliquely across the cytoplasm in a diamond lattice tethered to cytoplasmic and membrane-bound dense bodies (functional equivalents of skeletal Z-discs, containing α- actinin). Contracting filaments pull dense bodies inward, twisting the cell into a corkscrew shape. Memory trick: Smooth muscle also lacks troponin—it activates contraction via Ca2+ → Calmodulin → MLCK.",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2089,7 +2089,7 @@ const KMU_BLOCK_B_MSK = {
         "Intercalated disc"
       ],
       "answer": 1,
-      "explanation": "A sarcomere extends from one Z-disc to the next Z-disc (~2.2 μm at rest).",
+      "explanation": "A) Wrong: Bisects the center of the A-band/H-zone, anchoring thick myosin filaments.\nB) Correct: The dark Z-disc (Z-line) bisects each light I-band and marks the exact structural boundaries of a single sarcomere.\nC) Wrong: Pale central region inside the A-band containing thick filaments only.\nD) Wrong: Dark band spanning full thick myosin filament length.\nE) Wrong: Whole cell-to-cell junction between adjacent cardiac myocytes.\nKey concept: A sarcomere—the basic contractile unit of striated muscle—runs strictly from one Z-disc to the next Z-disc (~2.2 μm at rest). Thin actin filaments anchor into α-actinin at the Z-disc and project inward through the I-band into the A-band. Memory trick: Remember Z = ends of sarcomere (Z-to-Z); M = Middle of myosin (A-band).",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     },
@@ -2103,7 +2103,7 @@ const KMU_BLOCK_B_MSK = {
         "Purkinje fiber"
       ],
       "answer": 2,
-      "explanation": "Smooth muscle nuclei often appear corkscrew-shaped when the cell is fixed in a contracted state.",
+      "explanation": "A) Wrong: Long cylindrical, striated, multiple peripheral nuclei.\nB) Wrong: Branched, striated, central nucleus, intercalated discs.\nC) Correct: Smooth muscle cells are fusiform (spindle-shaped), non-striated, and contain a single central cigar-shaped (often corkscrew) nucleus.\nD) Wrong: Voluntary striated skeletal muscle derived from pharyngeal arches.\nE) Wrong: Modified pale glycogen-rich cardiac conducting cells.\nKey concept: Found lining blood vessels, GI tract, airways, uterus, and urinary bladder, smooth muscle lacks visible cross-striations because actin/myosin do not stack into sarcomeres. Each cell holds one central elongated nucleus that folds into a classic corkscrew when fixed mid-contraction. Memory trick: Quick 3-muscle ID: Peripheral multi = Skeletal; Central + discs = Cardiac; Central cigar, NO stripes = Smooth.",
       "difficulty": "Medium",
       "chapter": "MUSCLE TISSUE — CHAPTER 10"
     }

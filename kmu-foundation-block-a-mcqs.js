@@ -11,7 +11,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Proteasome"
       ],
       "answer": 1,
-      "explanation": "Zellweger syndrome is a peroxisomal biogenesis disorder leading to accumulation of VLCFAs.",
+      "explanation": "A) Wrong: Oxidizes short-, medium-, and long-chain fatty acids (≤C20), not VLCFAs.\nB) Correct: Zellweger syndrome is a fatal peroxisomal biogenesis disorder causing hypotonia, seizures, hepatomegaly, and elevated very-long- chain fatty acids (VLCFAs).\nC) Wrong: Translates secreted and membrane proteins.\nD) Wrong: Sorts proteins and adds mannose-6-phosphate tags (I-cell disease).\nE) Wrong: Degrades ubiquitin-tagged misfolded cytosolic proteins.\nKey concept: Peroxisomes perform β-oxidation of very-long-chain fatty acids (VLCFAs, >C22), α-oxidation of branched-chain phytanic acid, and plasmalogen synthesis (vital for myelin). In Zellweger (cerebrohepatorenal) syndrome, defective PEX genes prevent matrix enzyme import, leaving empty peroxisomal 'ghosts'. Toxic VLCFA accumulation and absent plasmalogens cause severe neonatal hypotonia, craniofacial dysmorphism, liver cysts, and death in infancy. Memory trick: Always link elevated VLCFAs in a hypotonic newborn directly to peroxisomes (Zellweger syndrome or X-linked adrenoleukodystrophy).",
       "difficulty": "Medium",
       "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
     },
@@ -25,7 +25,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Phosphatidylcholine"
       ],
       "answer": 1,
-      "explanation": "Mannose-6-phosphate serves as the sorting signal directing acid hydrolases from the Golgi to lysosomes.",
+      "explanation": "A) Wrong: Terminal sugar capping glycoproteins and gangliosides, not the lysosomal sorting signal.\nB) Correct: I-cell disease (mucolipidosis II) occurs when the Golgi fails to phosphorylate mannose into mannose-6-phosphate, diverting lysosomal enzymes into plasma.\nC) Wrong: Cytosolic protein tag targeting misfolded proteins to the 26S proteasome.\nD) Wrong: Hydrophobic lipid storage form transported in lipoproteins.\nE) Wrong: Major membrane phospholipid (lecithin) and lung surfactant component.\nKey concept: Lysosomal acid hydrolases synthesized on the rough ER must receive a mannose-6-phosphate (M6P) routing tag inside the cis- Golgi via N-acetylglucosamine-1-phosphotransferase. Without M6P, receptors in the trans-Golgi cannot capture these enzymes; they are mistakenly secreted extracellularly (high plasma enzyme levels!), while lysosomes choke with undigested debris (inclusion bodies), causing coarse facial features, gingival hyperplasia, and restricted joints. Memory trick: Diagnostic lab pearl for I-cell disease: sky-high lysosomal enzymes in serum paired with absent enzymes inside patient fibroblasts.",
       "difficulty": "Medium",
       "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
     },
@@ -39,7 +39,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Peroxisome"
       ],
       "answer": 1,
-      "explanation": "Glycolysis and the HMP shunt occur in the cytosol; the Krebs cycle and β-oxidation occur in the mitochondrial matrix. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 1 of 5",
+      "explanation": "A) Wrong: Houses Krebs cycle, PDH, β-oxidation, and ketogenesis.\nB) Correct: Both glycolysis (Embden–Meyerhof pathway) and the pentose phosphate pathway (HMP shunt) occur exclusively in the cytosol.\nC) Wrong: Contains acid hydrolases for degradation of macromolecules.\nD) Wrong: Site of DNA replication and RNA transcription.\nE) Wrong: Performs VLCFA β-oxidation and H2O2 breakdown via catalase.\nKey concept: Compartmentalization prevents futile cycles across metabolic pathways. The cytosol hosts glycolysis, the HMP shunt (producing NADPH and ribose-5-phosphate), fatty acid synthesis, and glycogenesis/glycogenolysis. The mitochondrial matrix hosts the pyruvate dehydrogenase complex, TCA (Krebs) cycle, β-oxidation, and ketogenesis. Gluconeogenesis, urea cycle, and heme synthesis span both. Memory trick: Dual-compartment pathways mnemonic (Hugs Take Us Ground): Heme, Urea cycle, Gluconeogenesis (split between mitochondria & cytosol).",
       "difficulty": "Medium",
       "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
     },
@@ -53,7 +53,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "DNA polymerase"
       ],
       "answer": 1,
-      "explanation": "Acid phosphatase marks lysosomes, catalase marks peroxisomes, and succinate dehydrogenase marks mitochondria.",
+      "explanation": "A) Wrong: Classic inner mitochondrial membrane marker (Complex II).\nB) Correct: Na+/K+-ATPase (and 5′-nucleotidase) serve as the classic biochemical marker enzymes for the plasma membrane fraction.\nC) Wrong: Classic lysosomal marker enzyme.\nD) Wrong: Classic peroxisomal marker enzyme.\nE) Wrong: Nuclear/mitochondrial enzyme replicating DNA.\nKey concept: During differential centrifugation, biochemists verify the purity of isolated subcellular fractions by assaying unique marker enzymes. Plasma membrane = Na+/K+-ATPase, 5′-nucleotidase; mitochondria = succinate dehydrogenase; lysosomes = acid phosphatase; peroxisomes = catalase; ER (microsomes) = glucose-6-phosphatase; Golgi = galactosyltransferase. Memory trick: Match organelle markers fast: ER = G6Pase, Golgi = Galactosyltransferase, Mito = SDH, Lysosome = Acid phosphatase, Peroxisome = Catalase.",
       "difficulty": "Medium",
       "chapter": "EUKARYOTIC CELL STRUCTURE & BIOMOLECULES"
     },
@@ -67,7 +67,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "D-mannose and D-fructose"
       ],
       "answer": 1,
-      "explanation": "Glucose and galactose differ only at C-4; glucose and mannose are C-2 epimers.",
+      "explanation": "A) Wrong: Differ at C-2 (C-2 epimers), not C-4.\nB) Correct: D-glucose and D-galactose are C-4 epimers; D-glucose and D-mannose are C-2 epimers.\nC) Wrong: Aldose–ketose isomers (functional group isomers), not epimers.\nD) Wrong: Differ by an entire oxygen atom at C-2, not stereochemistry.\nE) Wrong: Aldose vs. ketose isomers.\nKey concept: Epimers are stereoisomers that differ in spatial configuration (−H vs. −OH orientation) at only ONE chiral carbon other than the anomeric carbon. Because D-glucose, D-galactose, and D-mannose share identical molecular formulas (C6H12O6) and configurations elsewhere, swapping only C-4 produces galactose, while swapping only C-2 produces mannose. Specific epimerase enzymes interconvert them metabolically. Memory trick: Quick epimer check: Galactose = C-4 epimer of glucose; Mannose = C-2 epimer of glucose (Galactose = 4 letters? Think 4 = Gal, 2 = Man).",
       "difficulty": "Medium",
       "chapter": "CARBOHYDRATES"
     },
@@ -81,7 +81,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Isomaltose"
       ],
       "answer": 2,
-      "explanation": "In sucrose (α1→β2 glycosidic bond), both anomeric carbons are tied up in the linkage, preventing ring opening.",
+      "explanation": "A) Wrong: Glc α(1→4) Glc; retains a free anomeric carbon → reducing.\nB) Wrong: Gal β(1→4) Glc; retains a free anomeric carbon on glucose → reducing.\nC) Correct: Sucrose (glucose α1→β2 fructose) is a NON-reducing sugar because both anomeric carbons are locked in the glycosidic bond.\nD) Wrong: Glc β(1→4) Glc; retains a free anomeric carbon → reducing.\nE) Wrong: Glc α(1→6) Glc; retains a free anomeric carbon → reducing.\nKey concept: A sugar reduces Benedict's/Fehling's reagent (Cu2+ → brick-red Cu2O) only if it has a free anomeric carbon able to open into a reactive aldehyde or ketone. Maltose, lactose, cellobiose, and isomaltose all keep one anomeric carbon free (reducing sugars). In sucrose (table sugar), the α(1→β2) linkage ties up both anomeric carbons simultaneously, giving a negative Benedict's test unless acid-hydrolyzed first. Memory trick: Classic exam pair of NON-reducing disaccharides: Sucrose (α1→β2) and Trehalose (α1→α1).",
       "difficulty": "Medium",
       "chapter": "CARBOHYDRATES"
     },
@@ -95,7 +95,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "α(1→1)"
       ],
       "answer": 2,
-      "explanation": "Lactase hydrolyzes the β(1→4) bond of lactose into galactose and glucose. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 2 of 5",
+      "explanation": "A) Wrong: Found in starch, glycogen, and maltose (cleaved by amylase/maltase).\nB) Wrong: Forms branch points in glycogen and amylopectin (cleaved by isomaltase).\nC) Correct: Lactase cleaves the β(1→4) glycosidic bond of lactose into galactose and glucose; deficiency causes osmotic diarrhea and bloating.\nD) Wrong: Found in sucrose (cleaved by sucrase).\nE) Wrong: Found in trehalose (cleaved by trehalase).\nKey concept: Milk sugar (lactose) is a disaccharide linking galactose and glucose via a β(1→4) glycosidic bond. Brush-border lactase hydrolyzes this bond in the small intestine so both monosaccharides can be absorbed. In primary adult hypolactasia (or post- infectious mucosal injury), undigested lactose pulls water into the colon (osmotic diarrhea) and is fermented by gut bacteria into H2 gas, CO2, and short-chain fatty acids (bloating, acidic stools). Memory trick: Lactose intolerance diagnosis: Hydrogen breath test (elevated exhaled H2 after oral lactose) and stool pH <5.5 with positive reducing substances.",
       "difficulty": "Medium",
       "chapter": "CARBOHYDRATES"
     },
@@ -109,7 +109,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Dermatan sulfate"
       ],
       "answer": 1,
-      "explanation": "Heparin is heavily sulfated and negatively charged, potentiating antithrombin III inhibition of thrombin and factor Xa.",
+      "explanation": "A) Wrong: Non-sulfated GAG acting as lubricant/shock absorber in synovial fluid.\nB) Correct: Heparin is a heavily sulfated glycosaminoglycan (GAG) that acts as an anticoagulant by activating antithrombin III.\nC) Wrong: Major structural GAG of hyaline cartilage, not an anticoagulant.\nD) Wrong: GAG abundant in cornea and cartilage; lacks anticoagulant activity.\nE) Wrong: GAG found in skin, valves, and blood vessels.\nKey concept: Found inside mast cell and basophil granules, heparin carries the highest negative charge density of any biological macromolecule due to extensive sulfation of its repeating glucosamine and uronic acid units. It binds antithrombin III, inducing a conformational change that accelerates inactivation of thrombin (Factor IIa) and Factor Xa up to 1,000-fold. Clinically monitored via aPTT and reversed by positively charged protamine sulfate. Memory trick: Because heparin is strongly negative (sulfated), its antidote protamine sulfate works by being strongly positive (electrostatic neutralization).",
       "difficulty": "Medium",
       "chapter": "CARBOHYDRATES"
     },
@@ -123,7 +123,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "α(1→2) bonds"
       ],
       "answer": 1,
-      "explanation": "Linear chains use α(1→4) bonds; branching every 8–12 residues uses α(1→6) bonds for rapid mobilization.",
+      "explanation": "A) Wrong: Form the linear straight segments between branches.\nB) Correct: Glycogen uses linear α(1→4) glycosidic bonds and α(1→6) branch points every 8–12 glucose residues for rapid enzymatic mobilization.\nC) Wrong: Found in indigestible plant cellulose, never human glycogen.\nD) Wrong: Not used in mammalian glycogen structure.\nE) Wrong: Found in sucrose (α1→β2).\nKey concept: Glycogen is the storage homopolysaccharide of D-glucose in liver (maintains blood glucose) and skeletal muscle (fuels local contraction). Glycogen synthase builds linear α(1→4) chains while branching enzyme transfers short oligomers to create α(1→6) branch points every 8–12 units. Dense branching creates abundant non-reducing ends where glycogen phosphorylase can cleave glucose-1-phosphate rapidly and simultaneously. Memory trick: Deficiency of glycogen debranching enzyme causes Cori disease (Type III GSD); branching enzyme deficiency causes Andersen disease (Type IV).",
       "difficulty": "Medium",
       "chapter": "CARBOHYDRATES"
     },
@@ -137,7 +137,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "80%"
       ],
       "answer": 1,
-      "explanation": "A = T = 20% (total 40%); remaining 60% is split equally between G and C (30% each).",
+      "explanation": "A) Wrong: Equals thymine (T), not cytosine (C).\nB) Correct: By Chargaff's rules in dsDNA (A=T, G=C): if A = 20%, then T = 20%, leaving 60% split equally → G = 30% and C = 30%.\nC) Wrong: Equals A + T combined, not C alone.\nD) Wrong: Equals G + C combined, forgetting to divide by 2.\nE) Wrong: Equals 100% − A, mathematically impossible in dsDNA.\nKey concept: Watson–Crick base pairing enforces strict complementarity in double-stranded DNA: adenine (purine) pairs exclusively with thymine (pyrimidine), and guanine (purine) pairs exclusively with cytosine (pyrimidine). Therefore, total purines always equal total pyrimidines ( A + G = T + C = 50%), allowing instant calculation of any missing base percentage. Memory trick: Note: Chargaff's rules apply strictly to double-stranded DNA—they do not hold for single-stranded RNA or ssDNA viruses.",
       "difficulty": "Medium",
       "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
     },
@@ -151,7 +151,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "G–C DNA is single-stranded"
       ],
       "answer": 0,
-      "explanation": "Three hydrogen bonds and stronger base-stacking interactions make G–C-rich regions more resistant to thermal denaturation. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 3 of 5",
+      "explanation": "A) Correct: G–C-rich DNA has a higher melting temperature (Tm) because G≡C pairs form 3 hydrogen bonds (vs. 2 for A=T) and stronger base stacking.\nB) Wrong: All nucleotides along both strands connect via identical 3′→5′ phosphodiester bonds.\nC) Wrong: Complementary bases connect via non-covalent hydrogen bonds, never covalent bonds.\nD) Wrong: Cytosine is a single-ring pyrimidine.\nE) Wrong: Tm measures denaturation of double-stranded DNA.\nKey concept: The melting temperature (Tm) is the temperature at which 50% of double-stranded DNA denatures into single strands. Because each G–C pair shares three hydrogen bonds plus greater hydrophobic π–π base-stacking energy than A–T pairs (two hydrogen bonds), G–C-rich genomes (such as thermophilic bacteria) require higher thermal energy to separate. Memory trick: Origins of replication (e.g., TATA boxes / AT-rich sequences) are deliberately A–T rich so they melt open easily with minimal energy.",
       "difficulty": "Medium",
       "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
     },
@@ -165,7 +165,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Thymine"
       ],
       "answer": 3,
-      "explanation": "RNA contains uracil instead of thymine (5-methyluracil).",
+      "explanation": "A) Wrong: Purine present in both DNA and RNA.\nB) Wrong: Purine present in both DNA and RNA.\nC) Wrong: Pyrimidine present in both DNA and RNA.\nD) Correct: Uracil replaces thymine in RNA; DNA contains thymine (5-methyluracil) to protect against cytosine deamination mutations.\nE) Wrong: Pyrimidine present in DNA, replaced by uracil in RNA.\nKey concept: Both DNA and RNA share three nitrogenous bases—adenine, guanine, and cytosine. For the fourth base, RNA uses uracil (U) while DNA uses thymine (T, methylated uracil). Methylating uracil allows DNA repair enzymes to spot spontaneous deamination of cytosine → uracil immediately as foreign damage rather than mistaking it for a normal base. Memory trick: Why does DNA use thymine instead of uracil? So uracil-DNA glycosylase can safely remove uracil produced by accidental cytosine deamination.",
       "difficulty": "Medium",
       "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
     },
@@ -179,7 +179,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "miRNA"
       ],
       "answer": 2,
-      "explanation": "Transfer RNA (tRNA) possesses an anticodon loop and a 3′-CCA amino acid attachment arm.",
+      "explanation": "A) Wrong: Linear single-stranded template carrying the genetic code from DNA.\nB) Wrong: Catalytic and structural core of ribosomes forming peptide bonds (peptidyl transferase).\nC) Correct: Transfer RNA (tRNA) displays a classic cloverleaf secondary structure and delivers activated amino acids to the ribosome during translation.\nD) Wrong: Small nuclear RNAs composing the spliceosome to remove introns.\nE) Wrong: ~22-nt non-coding RNAs that post-transcriptionally silence target mRNAs.\nKey concept: Each tRNA folds via intramolecular base pairing into a characteristic cloverleaf (2D) / L-shape (3D) containing: (1) a 3′-CCA amino acid attachment arm (charged by aminoacyl-tRNA synthetase using ATP), (2) an anticodon loop that reads mRNA codons, and (3) D-arm and TΨC-arm holding rare modified bases (dihydrouridine, pseudouridine). Memory trick: Aminoacyl-tRNA synthetase performs 'proofreading' and burns 2 high-energy ATP bonds (ATP → AMP + PPi) to charge each tRNA accurately.",
       "difficulty": "Medium",
       "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
     },
@@ -193,7 +193,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Glycolysis"
       ],
       "answer": 1,
-      "explanation": "Xanthine oxidase converts hypoxanthine → xanthine → uric acid; allopurinol inhibits this enzyme.",
+      "explanation": "A) Wrong: Yields water-soluble β-alanine, β-aminoisobutyrate, NH3, and CO2 (never gout crystals).\nB) Correct: Uric acid is the poorly soluble end product of PURINE (adenine/guanine) catabolism in humans; excess crystallizes in joints causing gout.\nC) Wrong: Disposes of toxic amino acid ammonia as soluble urea.\nD) Wrong: Produces biliverdin → bilirubin → urobilinogen.\nE) Wrong: Converts glucose to pyruvate (or lactate anaerobically).\nKey concept: Because humans lack the enzyme uricase (which converts uric acid to soluble allantoin), purine nucleotides (AMP, GMP) degrade strictly to hypoxanthine → xanthine → uric acid via xanthine oxidase. High purine turnover (tumor lysis, red meat, alcohol) or reduced renal excretion precipitates needle-shaped, negatively birefringent monosodium urate crystals, most classically in the 1st MTP joint (podagra). Memory trick: Gout crystals on polarized light: Negatively birefringent Needles (yellow when parallel to slow axis); allopurinol/febuxostat inhibit xanthine oxidase.",
       "difficulty": "Medium",
       "chapter": "NUCLEOTIDES & NUCLEIC ACIDS"
     },
@@ -207,7 +207,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Temperature is 0°C"
       ],
       "answer": 1,
-      "explanation": "Buffering power is maximal within ±1 pH unit of the buffer's pKa. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 4 of 5",
+      "explanation": "A) Wrong: Only optimal if the buffer's pKa happens to be near 7.4.\nB) Correct: A weak acid–conjugate base buffer exerts MAXIMUM buffering capacity when pH = pKa (i.e., [A−] = [HA]).\nC) Wrong: No weak acid remains to buffer added base.\nD) Wrong: Strongly acidic; reflects buffering capacity only for an acid with pKa ~1.\nE) Wrong: Buffering capacity depends on pH relative to pKa, not freezing temperature.\nKey concept: According to the Henderson–Hasselbalch equation ( pH = pKa + log([A−]/[HA])), when pH = pKa, the ratio [A−]/[HA] equals 1 ( log 1 = 0). Having equal concentrations of proton donor ( HA) and proton acceptor ( A−) maximizes resistance to both added acid and added base. Practical buffering range spans roughly pKa ± 1 pH unit. Memory trick: Despite a pKa of 6.1 (far from 7.4!), plasma bicarbonate dominates extracellular buffering because it is an open system regulated by lungs and kidneys.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     },
@@ -221,7 +221,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Sulfate buffer"
       ],
       "answer": 1,
-      "explanation": "Although its pKa is 6.1, the bicarbonate system is an \"open\" buffer continuously regulated by lungs (CO2) and kidneys (HCO3 −).",
+      "explanation": "A) Wrong: Most effective intracellularly and in renal tubular fluid (urine), low concentration in plasma.\nB) Correct: The bicarbonate–carbonic acid (HCO3−/H2CO3) buffer is the most important extracellular buffer system in human blood.\nC) Wrong: Hemoglobin is the primary intracellular RBC buffer, not extracellular.\nD) Wrong: Major urinary buffer handling renal acid excretion during chronic acidosis.\nE) Wrong: Negligible physiological buffering role in blood.\nKey concept: Although its pKa (~6.1) lies >1 unit below arterial pH (7.4), the bicarbonate buffer achieves massive effectiveness because it is an open physiological system: the lungs rapidly blow off CO2 (minutes) while the kidneys reclaim or generate HCO3− (hours– days). Maintaining a normal [HCO3−] : [H2CO3] ratio of 20 : 1 keeps blood tightly clamped at pH 7.35–7.45. Memory trick: Quick buffer locations: Extracellular = Bicarbonate; Intracellular (RBC) = Hemoglobin; Urine = Phosphate & Ammonia.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     },
@@ -235,7 +235,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Normal acid–base status"
       ],
       "answer": 0,
-      "explanation": "Low pH and low HCO3 − indicate metabolic acidosis; hyperventilation (Kussmaul breathing) lowers pCO2 as compensation.",
+      "explanation": "A) Correct: pH 7.22 (<7.35), HCO3− 12 mEq/L (<22), and low pCO2 28 mmHg (<35) define metabolic acidosis with respiratory compensation.\nB) Wrong: Would show high pH (>7.45) and high HCO3−.\nC) Wrong: Would show low pH with high pCO2 (>45 mmHg).\nD) Wrong: Would show high pH (>7.45) with low pCO2.\nE) Wrong: Normal arterial pH is 7.35–7.45.\nKey concept: Stepwise ABG interpretation: (1) pH 7.22 = acidemia; (2) HCO3− 12 mEq/L is markedly low → primary metabolic acidosis (in DKA, excess acetoacetate and β-hydroxybutyrate consume HCO3−); (3) pCO2 28 mmHg drops via rapid deep Kussmaul hyperventilation to compensate partially. Checking Winter's formula ( 1.5 × HCO3− + 8 ± 2 = 24–28 mmHg) confirms pure, appropriate compensation. Memory trick: Verify metabolic acidosis compensation with Winter's formula: Expected pCO2 = (1.5 × HCO3−) + 8 ± 2.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     },
@@ -249,7 +249,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "[HCO3 −] ÷ [CO2]"
       ],
       "answer": 0,
-      "explanation": "Anion gap helps differentiate high-AG metabolic acidosis (DKA, lactic acidosis, uremia) from normal- AG acidosis (diarrhea).",
+      "explanation": "A) Correct: Serum anion gap = [Na+] − ([Cl−] + [HCO3−]); normal value is approximately 8–12 mEq/L.\nB) Wrong: Nonsensical sum of one cation and one anion.\nC) Wrong: Multiplication is physically meaningless for electroneutrality.\nD) Wrong: Yields a large negative number.\nE) Wrong: Reflects the ratio used inside Henderson–Hasselbalch, not anion gap.\nKey concept: Blood is always electrically neutral, so unmeasured anions (chiefly albumin, plus small phosphates/sulfates/organic acids) make up the mathematical gap between measured cation (Na+) and measured anions (Cl− + HCO3−). Adding endogenous/exogenous acids (MUDPILES: methanol, uremia, DKA, propylene glycol, isoniazid/iron, lactic acidosis, ethylene glycol, salicylates) raises the anion gap >12. Memory trick: Hypoalbuminemia lowers the measured anion gap: add ~2.5 mEq/L to the gap for every 1 g/dL drop in albumin below 4.0 g/dL.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     },
@@ -263,7 +263,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Radioactivity"
       ],
       "answer": 1,
-      "explanation": "At pH 8.6, plasma proteins carry negative charges and migrate toward the anode; albumin migrates fastest.",
+      "explanation": "A) Wrong: Thermal property unrelated to electrophoretic mobility.\nB) Correct: Serum protein electrophoresis (SPEP) at pH 8.6 separates proteins by net electrical charge and molecular size inside an electric field.\nC) Wrong: Measures lipid extraction rather than protein separation.\nD) Wrong: Proteins are colorless until stained after separation.\nE) Wrong: Routine SPEP uses dyes (e.g., Ponceau S/amido black), not radioactive emissions.\nKey concept: At alkaline buffer pH 8.6 (above the isoelectric point pI of almost all plasma proteins), albumin and globulins acquire negative charges and migrate toward the positive anode (+). Albumin (smallest mass + highest negative charge) migrates fastest, followed sequentially by α1, α2, β, and γ-globulins. Abnormal band peaks (e.g., monoclonal M-spike in multiple myeloma) provide immediate diagnostic clues. Memory trick: At pH 8.6, serum protein bands migrate fastest → slowest: Albumin > α1 > α2 > β > γ.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     },
@@ -277,7 +277,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Flame photometry"
       ],
       "answer": 1,
-      "explanation": "SDS coats proteins uniformly with negative charge so migration speed depends solely on molecular mass. KMU 1st Year MBBS Foundation Module • Biochemistry (20 High-Yield MCQs) Page 5 of 5",
+      "explanation": "A) Wrong: Quantifies analyte concentration via light absorbance (Beer–Lambert law).\nB) Correct: SDS-PAGE denatures proteins and coats them uniformly with negative charge, separating them strictly by molecular weight (size).\nC) Wrong: Semi-quantitative copper reduction assay for reducing sugars.\nD) Wrong: Measures hydrogen ion activity of a solution.\nE) Wrong: Measures emission intensity of metal ions (Na+, K+, Li+).\nKey concept: Sodium dodecyl sulfate (SDS) is an anionic detergent that unfolds native proteins and binds proportionally along the polypeptide backbone (~1.4 g SDS per g protein), completely masking each protein's intrinsic charge. When run across a porous polyacrylamide gel (PAGE), small proteins slip quickly through pores while large proteins lag behind—separating strictly by molecular mass. Memory trick: Adding β-mercaptoethanol or DTT during SDS-PAGE breaks disulfide bonds, separating multimeric subunits by individual mass.",
       "difficulty": "Medium",
       "chapter": "PH, ACID–BASE BALANCE & ANALYTICAL TECHNIQUES"
     }
@@ -293,7 +293,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Estrogen withdrawal"
       ],
       "answer": 1,
-      "explanation": "OMI arrests primary oocytes in prophase I; the preovulatory LH surge resumes meiosis I, arresting the secondary oocyte in metaphase II until fertilization.",
+      "explanation": "A) Wrong: Resumes meiosis I and triggers ovulation rather than maintaining arrest.\nB) Correct: Oocyte maturation inhibitor (OMI) secreted by follicular granulosa cells arrests primary oocytes in diplotene of prophase I until puberty.\nC) Wrong: Placental hormone maintaining the corpus luteum after implantation.\nD) Wrong: Sperm enzyme that digests the corona radiata during fertilization.\nE) Wrong: Triggers menstrual endometrial shedding rather than meiotic arrest.\nKey concept: All primary oocytes begin meiosis I during fetal life and enter prolonged arrest in the diplotene stage of prophase I—a quiescent state maintained for 12–50 years by follicular OMI (and high intra-oocyte cAMP). Each month after puberty, the preovulatory LH surge overrides OMI, triggering resumption and completion of meiosis I to yield a secondary oocyte that arrests again in metaphase II until fertilization. Memory trick: Two female meiotic arrests: Prophase I (diplotene) until ovulation; Metaphase II until fertilization.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -307,7 +307,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "2 haploid spermatids"
       ],
       "answer": 2,
-      "explanation": "One primary spermatocyte (2n) yields 4 spermatids (n), which undergo spermiogenesis to form 4 mature spermatozoa.",
+      "explanation": "A) Wrong: Confuses spermatogenesis with oogenesis, which undergoes unequal cytokinesis.\nB) Wrong: Polar bodies never form during spermatogenesis.\nC) Correct: One diploid primary spermatocyte (2n) divides via meiosis I and II to yield 4 equal haploid spermatids (n).\nD) Wrong: Meiosis halves ploidy to haploid (n) and yields 4 cells, not 8 diploid cells.\nE) Wrong: Represents only half the total output of meiosis II.\nKey concept: Spermatogenesis occurs continuously in the seminiferous tubules starting at puberty. Each primary spermatocyte (46,XY) completes meiosis I to produce two secondary spermatocytes (23,X or 23,Y), which rapidly complete meiosis II to produce four equal-sized haploid spermatids. Spermiogenesis then remodels these round spermatids into streamlined motile spermatozoa (acrosome formation, condensation, tail growth). Memory trick: Output comparison: 1 primary spermatocyte → 4 equal sperm; 1 primary oocyte → 1 ovum + 2–3 polar bodies.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -321,7 +321,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Implantation"
       ],
       "answer": 1,
-      "explanation": "Capacitation lasts ~7 hours in the uterus and uterine tubes and enables the acrosome reaction upon binding the zona pellucida. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 1 of 5",
+      "explanation": "A) Wrong: Oocyte enzyme release after sperm entry that hardens the zona pellucida to block polyspermy.\nB) Correct: Capacitation is the ~7-hour conditioning process in the female reproductive tract that strips glycoprotein coats off the sperm acrosome.\nC) Wrong: Rapid mitotic divisions of the zygote into blastomeres without growth in total size.\nD) Wrong: Tightening of 8-cell stage blastomeres via E-cadherin into a compact morula.\nE) Wrong: Blastocyst invasion into maternal endometrium around day 6–7.\nKey concept: Freshly ejaculated sperm are motile but functionally incompetent to fertilize an oocyte. During transit through the uterus and uterine tubes (~7 hours), epithelial secretions trigger capacitation—removing seminal plasma proteins and glycoprotein coats covering the acrosomal membrane and altering membrane fluidity/Ca2+ permeability. Only capacitated sperm can undergo the acrosome reaction upon binding ZP3 on the zona pellucida. Memory trick: Capacitation occurs strictly in the female genital tract (or artificially in vitro during IVF); without it, the acrosome reaction cannot proceed.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -335,7 +335,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Cervix"
       ],
       "answer": 1,
-      "explanation": "The ampulla is the widest portion of the fallopian tube and the most common site of fertilization.",
+      "explanation": "A) Wrong: Narrower medial segment connecting ampulla to uterus; less common site of fertilization/ ectopic.\nB) Correct: Fertilization normally occurs in the ampulla of the uterine (fallopian) tube within 12–24 hours after ovulation.\nC) Wrong: Shortest, narrowest segment inside uterine myometrium; rare ectopic site with severe rupture risk.\nD) Wrong: Normal site of blastocyst implantation, not fertilization.\nE) Wrong: Lower fibromuscular outlet; rare ectopic site, never normal fertilization site.\nKey concept: The uterine tube has four segments from lateral to medial: infundibulum (with fimbriae), ampulla, isthmus, and intramural (interstitial) part. The ampulla is the widest and longest portion, offering optimal mucosal folds and fluid currents to meet the ovulated secondary oocyte and ascending capacitated sperm. Because it is also the site where delayed transport causes entrapment, it is the commonest site of ectopic pregnancy. Memory trick: Normal fertilization AND most common ectopic pregnancy site = Ampulla of the fallopian tube (~95% of ectopics are tubal).",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -349,7 +349,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Trophoblast invasion"
       ],
       "answer": 0,
-      "explanation": "Lysosomal enzymes released from cortical granules alter sperm receptor sites (ZP3) in the zona pellucida to block additional sperm.",
+      "explanation": "A) Correct: The cortical (zona) reaction releases lysosomal enzymes from oocyte cortical granules to modify ZP3 and prevent polyspermy.\nB) Wrong: Begins in week 2 from syncytiotrophoblast to preserve the corpus luteum.\nC) Wrong: Initiates gastrulation in week 3, far after fertilization.\nD) Wrong: Occurs prior to zona penetration and does not stop extra sperm.\nE) Wrong: Occurs during implantation around days 6–12.\nKey concept: As soon as one spermatozoon fuses with the secondary oocyte plasma membrane, a wave of intracellular Ca2+ triggers exocytosis of cortical granules beneath the oolemma. These enzymes cross-link and harden the zona pellucida and cleave ZP3 sperm- binding receptors (slow block to polyspermy), permanently excluding extra sperm while triggering completion of oocyte meiosis II. Memory trick: Failure of the cortical reaction permits dispermy (two sperm fertilizing one ovum), causing lethal triploidy (69,XXX / 69,XXY) or partial hydatidiform mole.",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -363,7 +363,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Extraembryonic reticulum"
       ],
       "answer": 1,
-      "explanation": "The embryoblast gives rise to the embryo proper, while the trophoblast forms the fetal contribution to the placenta.",
+      "explanation": "A) Wrong: Forms extraembryonic placental tissues (cytotrophoblast/syncytiotrophoblast), not the embryo.\nB) Correct: The inner cell mass (embryoblast) forms the embryo proper, while the outer cell mass (trophoblast) forms the fetal placenta.\nC) Wrong: Acellular glycoprotein shell shed ('hatching') prior to implantation.\nD) Wrong: Multinucleated invasive outer trophoblast secreting hCG.\nE) Wrong: Loose transient mesh lining the primary yolk sac/chorionic cavity.\nKey concept: As the solid morula enters the uterine cavity (~day 4), fluid seeps in to carve out the blastocoel cavity, polarizing cells into two distinct lineages. The inner cell mass (embryoblast) clusters at one embryonic pole and later differentiates into epiblast and hypoblast → all three germ layers of the embryo proper. The flattened outer trophoblast invades the endometrium to form chorionic villi and placental membranes. Memory trick: Blastocyst rule: Inner cell mass = Inside baby (embryo); Trophoblast = To feed (placenta).",
       "difficulty": "Medium",
       "chapter": "GAMETOGENESIS & FIRST WEEK"
     },
@@ -377,7 +377,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Amnioblasts"
       ],
       "answer": 1,
-      "explanation": "The multinucleated syncytiotrophoblast erodes maternal endometrium and secretes hCG starting in the second week. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 2 of 5",
+      "explanation": "A) Wrong: Inner proliferative cellular layer that feeds cells into the syncytiotrophoblast; does not secrete hCG.\nB) Correct: The multinucleated syncytiotrophoblast erodes maternal endometrium and secretes hCG starting in week 2 to rescue the corpus luteum.\nC) Wrong: Forms the amniotic cavity floor and all three definitive germ layers.\nD) Wrong: Forms the roof of the primary yolk sac.\nE) Wrong: Thin cells derived from epiblast lining the amniotic cavity.\nKey concept: As the blastocyst implants, the outer trophoblast splits into an inner mitotically active cytotrophoblast and an outer invasive multinucleated syncytiotrophoblast. The syncytiotrophoblast invades maternal spiral arteries and glands via proteolytic enzymes while secreting human chorionic gonadotropin (hCG). hCG mimics LH to sustain corpus luteum progesterone output, preventing menstruation until the placenta takes over around weeks 8–10. Memory trick: Serum β-hCG becomes detectable roughly 8–9 days post-fertilization (urine ~12–14 days) and normally doubles every ~48 hours in early pregnancy.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -391,7 +391,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Heart tube and septum transversum"
       ],
       "answer": 0,
-      "explanation": "In week 2, the embryoblast forms 2 layers (epiblast & hypoblast), trophoblast forms 2 layers, and 2 cavities form (amniotic cavity & yolk sac).",
+      "explanation": "A) Correct: Week 2 is the 'week of twos': 2 embryoblast layers (epiblast & hypoblast), 2 trophoblast layers, and 2 cavities (amniotic & yolk sac).\nB) Wrong: Appear during week 3 (gastrulation and early neurulation).\nC) Wrong: Differentiate starting in week 3–4.\nD) Wrong: Three definitive germ layers form in week 3 ('week of threes').\nE) Wrong: Develop prominently in week 3–4.\nKey concept: During the second week of development, the inner cell mass splits into the bilaminar embryonic disc: tall columnar epiblast (dorsal) and small cuboidal hypoblast (ventral). Simultaneously, the trophoblast splits into cytotrophoblast and syncytiotrophoblast, two cavities form (amniotic cavity and primary yolk sac), and extraembryonic mesoderm splits into somatic and splanchnic layers. Memory trick: Weeks summary: Week 2 = twos (bilaminar disc); Week 3 = threes (trilaminar disc: ecto/meso/endoderm via gastrulation).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -405,7 +405,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Umbilical vein"
       ],
       "answer": 1,
-      "explanation": "Remnants of pluripotent cells from the primitive streak give rise to sacrococcygeal teratoma, the most common tumor in newborns.",
+      "explanation": "A) Wrong: Persistent remnants cause chordoma (clivus or sacrum in adults), not teratoma.\nB) Correct: Persistence of pluripotent remnants of the primitive streak causes sacrococcygeal teratoma—the most common neoplasm in newborns.\nC) Wrong: Remnant persists as the urachus (median umbilical ligament).\nD) Wrong: Remnant causes Meckel's diverticulum of the ileum.\nE) Wrong: Obliterates to form the ligamentum teres hepatis (round ligament of liver).\nKey concept: Normally, the primitive streak regresses caudally during week 4 and disappears completely. If remnants of its pluripotent epiblast-derived stem cells persist in the sacrococcygeal region, they differentiate chaotically into derivatives of all three germ layers (hair, teeth, bone, cartilage, neural tissue). Sacrococcygeal teratomas occur ~3–4× more often in female infants and carry malignant risk if resection is delayed. Memory trick: Compare two caudal midline tumors: Sacrococcygeal teratoma (newborns, primitive streak); Chordoma (adults, notochord).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -419,7 +419,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Extraembryonic somatic mesoderm"
       ],
       "answer": 1,
-      "explanation": "Epiblast cells migrate through the primitive streak; the first displace hypoblast to form endoderm, middle form mesoderm, and remaining form ectoderm.",
+      "explanation": "A) Wrong: Displaced entirely by incoming epiblast; contributes no cells to the embryo proper.\nB) Correct: During week 3 gastrulation, the epiblast gives rise to ALL three definitive germ layers (ectoderm, mesoderm, and endoderm).\nC) Wrong: Forms placental membranes rather than embryonic germ layers.\nD) Wrong: Multinucleated invasive outer placental layer secreting hCG.\nE) Wrong: Lines the chorion and outer amniotic cavity outside the embryo proper.\nKey concept: Gastrulation transforms the bilaminar disc into a trilaminar disc via the primitive streak. Epiblast cells invaginate through the primitive groove: the first wave displaces the hypoblast to form definitive endoderm; the second wave spreads between layers to form intraembryonic mesoderm; and cells remaining in the epiblast become definitive ectoderm. The hypoblast contributes only to extraembryonic yolk sac lining. Memory trick: One-line exam truth: Hypoblast = displaced & gone; Epiblast = ALL three germ layers.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -433,7 +433,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Spinal cord central canal"
       ],
       "answer": 1,
-      "explanation": "The notochord defines the primordial axis, induces neurulation, and persists in adults only as the nucleus pulposus. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 3 of 5",
+      "explanation": "A) Wrong: Tough outer fibrocartilage ring derived from sclerotome (paraxial mesoderm).\nB) Correct: The nucleus pulposus of the intervertebral disc is the ONLY normal adult remnant of the embryonic notochord.\nC) Wrong: Elastic ligament connecting adjacent vertebral laminae.\nD) Wrong: Fibrous band derived from surrounding paraxial mesoderm.\nE) Wrong: Lumen of the neural tube (neuroectoderm).\nKey concept: Formed by cranial migration of epiblast cells through the primitive node, the notochord defines the body's primordial axial skeleton and secretes signals (noggin, chordin) inducing neural plate formation. As vertebral bodies condense from surrounding sclerotome mesenchyme, the notochord degenerates between vertebrae—persisting strictly as the gelatinous shock-absorbing nucleus pulposus inside each intervertebral disc. Memory trick: Intervertebral disc dual origin: Nucleus pulposus = notochord; Annulus fibrosus = sclerotome (paraxial mesoderm).",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -447,7 +447,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Prechordal plate"
       ],
       "answer": 1,
-      "explanation": "Chordomas are rare tumors arising from remnants of the notochord, most commonly at the cranial base or sacrum.",
+      "explanation": "A) Wrong: Gives rise to melanoma, pheochromocytoma, neuroblastoma, and schwannoma.\nB) Correct: Chordomas are rare slow-growing malignant tumors arising from embryonic notochord remnants, classically at the clivus or sacrum.\nC) Wrong: Lateral plate mesoderm + ectoderm forming the ventrolateral body wall.\nD) Wrong: Persisting remnants cause neonatal sacrococcygeal teratoma.\nE) Wrong: Endoderm-ectoderm organizer anterior to the notochord forming forebrain/head structures.\nKey concept: When small islands of notochordal tissue fail to involute completely along the axial midline, they may undergo malignant transformation decades later into a chordoma. The two classic sites are the clivus (base of skull/spheno-occipital synchondrosis) and the sacrococcygeal region. Histologically, chordomas feature diagnostic bubbly, vacuolated cells called physaliphorous cells. Memory trick: Chordoma histology buzzword: physaliphorous cells (bubbly, mucin-filled vacuolated cells) positive for brachyury and S100.",
       "difficulty": "Medium",
       "chapter": "SECOND WEEK & THIRD WEEK"
     },
@@ -461,7 +461,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Prechordal mesoderm"
       ],
       "answer": 0,
-      "explanation": "Paraxial mesoderm forms somites; intermediate mesoderm forms the urogenital system; lateral plate mesoderm forms body wall and serous membranes.",
+      "explanation": "A) Correct: Paraxial mesoderm segments cranio-caudally into paired somites, dividing into sclerotome, myotome, and dermatome.\nB) Wrong: Forms the nephrogenic cord and gonadal ridges (urogenital system).\nC) Wrong: Forms heart, limbs, serous cavities, and ventrolateral body wall.\nD) Wrong: Contributes to chorion, umbilical cord, and yolk sac wall outside the embryo.\nE) Wrong: Unsegmented cranial head mesoderm forming extraocular muscles.\nKey concept: Intraembryonic mesoderm flanking the notochord organizes into three mediolateral columns: (1) paraxial mesoderm (forming paired somites: bone, skeletal muscle, dorsal dermis), (2) intermediate mesoderm (forming urogenital structures: kidneys, gonads, ducts), and (3) lateral plate mesoderm (splitting around the intraembryonic coelom to form body wall, limbs, and serous membranes). Memory trick: Mesoderm columns left-to-right from notochord: Paraxial (somites/skeleton) → Intermediate (urogenital) → Lateral plate (body wall/heart).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -475,7 +475,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Lateral plate mesoderm"
       ],
       "answer": 1,
-      "explanation": "Neural crest cells migrate extensively from the lateral edges of the neural folds to give rise to diverse craniofacial, PNS, and endocrine structures.",
+      "explanation": "A) Wrong: Forms epidermis, hair, nails, lens, enamel, and anterior pituitary (Rathke's pouch).\nB) Correct: Neural crest cells ('fourth germ layer') form dorsal root ganglia, adrenal medulla, melanocytes, and enteric ganglia.\nC) Wrong: Forms the CNS (brain, spinal cord, retina, posterior pituitary).\nD) Wrong: Forms epithelial linings of the GI/respiratory tracts and liver/pancreas parenchyma.\nE) Wrong: Forms adrenal cortex (not medulla), heart, limbs, and serous membranes.\nKey concept: As the neural plate folds into the neural tube, neuroectodermal cells along the lateral fold borders detach and migrate extensively throughout the body. These multipotent neural crest cells differentiate into PNS sensory/autonomic ganglia (DRG, sympathetic chain, enteric plexus), Schwann cells, chromaffin cells of the adrenal medulla, melanocytes, craniofacial cartilage/bone, and aorticopulmonary septum. Memory trick: Defective neural crest migration into the distal colon causes Hirschsprung disease (aganglionic megacolon); adrenal cortex = mesoderm, medulla = neural crest.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -489,7 +489,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "DiGeorge syndrome"
       ],
       "answer": 1,
-      "explanation": "Cranial neuropore closure occurs on day 25 (failure = anencephaly); caudal neuropore closure occurs on day 28 (failure = spina bifida). KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 4 of 5",
+      "explanation": "A) Wrong: Mild caudal defect where vertebral arch fails to fuse without neural exposure.\nB) Correct: Failure of the anterior (cranial) neuropore to close (~day 25) causes anencephaly, incompatible with prolonged extrauterine life.\nC) Wrong: Ventral abdominal wall defect into the umbilical cord covered by peritoneum/amnion.\nD) Wrong: Paraumbilical abdominal wall defect lacking a covering membrane.\nE) Wrong: 22q11.2 deletion impairing 3rd/4th pharyngeal pouch development.\nKey concept: Primary neurulation zips the neural tube shut centrally first, progressing toward both ends. The cranial (anterior) neuropore closes around day 25, and the caudal (posterior) neuropore closes around day 28. Failure of cranial closure leaves developing brain tissue exposed to amniotic fluid, destroying the cerebral hemispheres and cranial vault (anencephaly), accompanied by polyhydramnios and markedly elevated maternal AFP. Memory trick: Neuropore timing: Anterior/Cranial = Day 25 (anencephaly); Posterior/Caudal = Day 28 (spina bifida).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -503,7 +503,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Postnatal period"
       ],
       "answer": 1,
-      "explanation": "Organogenesis peaks during weeks 3–8; insults during weeks 1–2 typically cause either embryonic death or complete recovery.",
+      "explanation": "A) Wrong: Insults typically cause either miscarriage or complete recovery without organ malformations.\nB) Correct: Weeks 3–8 (embryonic period / organogenesis) represent the window of maximum susceptibility to teratogen-induced major malformations.\nC) Wrong: Fetal period; insults mainly cause growth restriction or CNS functional impairment.\nD) Wrong: Late fetal growth period; structural organogenesis is largely complete.\nE) Wrong: Cannot cause congenital structural malformations of organogenesis.\nKey concept: Teratogen sensitivity follows three clear phases: Weeks 1–2 follow an 'all-or-none' rule (severe damage causes spontaneous abortion; minor damage allows full stem-cell recovery). Weeks 3–8 encompass active organogenesis, when each developing organ system undergoes rapid morphogenesis and is maximally vulnerable to structural birth defects. Week 9 to birth (fetal period) generally yields functional deficits or growth restriction rather than gross malformations. Memory trick: Always remember: Weeks 3–8 = maximum structural teratogen risk (e.g., thalidomide limb buds in weeks 4–6).",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -517,7 +517,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Patau syndrome (trisomy 13)"
       ],
       "answer": 1,
-      "explanation": "Elevated AFP occurs in open NTDs, omphalocele, and gastroschisis; decreased AFP is associated with trisomy 21 and trisomy 18.",
+      "explanation": "A) Wrong: Typically presents with decreased MSAFP (alongside low estriol, high hCG/inhibin A).\nB) Correct: Elevated maternal serum AFP (MSAFP) at 16 weeks points strongly to open neural tube defects or ventral abdominal wall defects.\nC) Wrong: Associated with decreased MSAFP, estriol, and hCG.\nD) Wrong: Twins can mildly raise AFP, but open NTDs and wall defects are the classic pathological cause.\nE) Wrong: Not classically associated with markedly elevated MSAFP.\nKey concept: Alpha-fetoprotein (AFP) is a major fetal plasma protein synthesized initially by the yolk sac and subsequently by the fetal liver. When an open neural tube defect (anencephaly, myelomeningocele) or ventral wall defect (omphalocele, gastroschisis) breaks the fetal skin barrier, AFP leaks generously into amniotic fluid and crosses into maternal serum. By contrast, decreased MSAFP is characteristic of trisomies 21 and 18. Memory trick: Distinguish open NTD vs. wall defect using amniotic acetylcholinesterase (AChE): positive strictly in open NTDs.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -531,7 +531,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Meconium aspiration only"
       ],
       "answer": 1,
-      "explanation": "Fetal urine maintains amniotic fluid volume in late gestation; renal agenesis leads to oligohydramnios and mechanical compression of the fetus.",
+      "explanation": "A) Wrong: Excess amniotic fluid (e.g., esophageal atresia, anencephaly, maternal diabetes).\nB) Correct: Oligohydramnios (severely reduced amniotic fluid) causes Potter sequence: pulmonary hypoplasia, limb deformities, and flattened facies.\nC) Wrong: Pathologic fetal fluid accumulation in ≥2 body cavities (edema, ascites, effusions).\nD) Wrong: Cannot produce compressive Potter deformities.\nE) Wrong: Acute intrapartum airway obstruction, unrelated to bilateral renal agenesis.\nKey concept: From the second trimester onward, fetal urine is the principal source of amniotic fluid. Bilateral renal agenesis, posterior urethral valves, or chronic amniotic fluid leakage precipitates severe oligohydramnios. Without adequate fluid cushioning, the uterine wall compresses the fetus mechanically (flat nose, recessed chin, clubfeet) and prevents fetal breathing movements needed for lung maturation (pulmonary hypoplasia—the usual cause of death). Memory trick: Potter sequence mnemonic (POTTER): Pulmonary hypoplasia, Oligohydramnios, Twisted skin/wrinkled facies, Twisted face (flat), Extremity defects (clubfeet), Renal agenesis.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -545,7 +545,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Anomaly scan at 20 weeks"
       ],
       "answer": 1,
-      "explanation": "CVS is done at 10–12 weeks; amniocentesis is typically performed at 15–20 weeks.",
+      "explanation": "A) Wrong: Performed later (15–20 weeks) to sample shed fetal cells and measure AFP/AChE.\nB) Correct: Chorionic villus sampling (CVS) is performed at 10–12 weeks' gestation for early karyotyping; amniocentesis is done at 15–20 weeks.\nC) Wrong: Performed much later (>18–20 weeks) with higher miscarriage risk.\nD) Wrong: Non-invasive blood screen (15–20 weeks), cannot directly obtain fetal tissue for karyotyping.\nE) Wrong: Non-invasive ultrasound imaging rather than tissue karyotyping.\nKey concept: CVS biopsies placental chorionic villi transcervically or transabdominally as early as 10–12 weeks, providing rapid chromosomal/ DNA results in the first trimester. Performing CVS before 10 weeks carries an elevated risk of limb reduction defects and oromandibular hypoplasia due to vascular disruption. Unlike amniocentesis, CVS cannot measure amniotic fluid AFP to detect open neural tube defects. Memory trick: CVS (10–12 wks) = rapid first-trimester DNA/karyotype, NO AFP; Amniocentesis (15–20 wks) = karyotype + AFP/AChE.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     },
@@ -559,7 +559,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Vitamin K"
       ],
       "answer": 1,
-      "explanation": "Daily folic acid supplementation prevents up to 70% of neural tube defects; excess vitamin A is teratogenic. KMU 1st Year MBBS Foundation Module • Embryology (20 High-Yield MCQs) Page 5 of 5",
+      "explanation": "A) Wrong: Excess vitamin A (e.g., isotretinoin) is a potent teratogen causing craniofacial/cardiac defects.\nB) Correct: Preconception folic acid (vitamin B9) supplementation prevents up to 70% of neural tube defects.\nC) Wrong: Required for collagen hydroxylation; does not prevent NTDs.\nD) Wrong: Regulates calcium homeostasis and bone mineralization.\nE) Wrong: Required for γ-carboxylation of clotting factors II, VII, IX, and X.\nKey concept: Folic acid provides one-carbon methyl donors indispensable for purine, thymidine, and DNA synthesis during rapid cell proliferation of the closing neural plate (weeks 3–4). Because the neural tube closes before many women realize they are pregnant (days 25– 28), daily supplementation (400 μg/day standard; 4 mg/day for high-risk prior NTD) must begin at least 1 month before conception. Memory trick: Anticonvulsants valproic acid and carbamazepine antagonize folate metabolism and significantly raise neural tube defect risk.",
       "difficulty": "Medium",
       "chapter": "WEEKS 3–8, FETAL PERIOD & BIRTH DEFECTS"
     }
@@ -857,7 +857,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Smooth muscle actin filaments"
       ],
       "answer": 1,
-      "explanation": "Hematoxylin is a basic dye that binds negatively charged (acidic) nucleic acids in DNA and RNA.",
+      "explanation": "A) Wrong: Extracellular collagen is positively charged and acidophilic, staining pink with eosin.\nB) Correct: Hematoxylin is a basic (cationic) dye that binds negatively charged nucleic acids, staining nuclei and rough ER blue-purple (basophilic).\nC) Wrong: Protein-rich mitochondria are eosinophilic and stain pink rather than blue-purple.\nD) Wrong: Neutral lipids dissolve in alcohol/xylene during routine processing, leaving empty unstained vacuoles.\nE) Wrong: Contractile proteins are cationic and bind eosin, appearing pink on H&E.\nKey concept: In routine H&E staining, basophilic structures carry abundant anionic phosphate groups—chiefly DNA in heterochromatin and ribosomal RNA in free ribosomes or rough endoplasmic reticulum (RER). Acidophilic structures, such as cytoplasmic proteins and collagen, bind the acidic dye eosin and stain pink-red. Clinically, intense cytoplasmic basophilia signals active protein synthesis, as seen in plasma cells and pancreatic acinar cells. Memory trick: Basophilic = Blue = Basic dye (hematoxylin) binding acidic DNA/RNA; Eosinophilic = Pink = Acidic dye (eosin) binding basic proteins.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -871,7 +871,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Sudan black"
       ],
       "answer": 1,
-      "explanation": "PAS oxidizes 1,2-glycol groups in carbohydrates to aldehydes, which react with Schiff reagent to produce a magenta color.",
+      "explanation": "A) Wrong: This stain differentiates collagen (blue/green) from muscle and cytoplasm (red), not glycogen.\nB) Correct: Periodic acid–Schiff (PAS) stains glycogen, neutral mucins, and basement membranes bright magenta.\nC) Wrong: Orcein selectively stains elastic fibers dark brown-purple rather than carbohydrates.\nD) Wrong: Silver impregnation demonstrates argyrophilic reticular fibers (Type III collagen) as black threads.\nE) Wrong: Sudan dyes are lipophilic stains used on frozen sections to demonstrate intracellular lipids.\nKey concept: Periodic acid oxidizes adjacent 1,2-glycol groups in carbohydrates into aldehyde groups. These aldehydes then react with colorless Schiff reagent to yield an insoluble bright magenta-purple precipitate. PAS is essential in diagnostic pathology for highlighting glomerular basement membranes, goblet-cell mucin, fungal cell walls, and intracellular glycogen. Memory trick: To prove PAS positivity is specifically due to glycogen (rather than mucin), run a PAS–diastase control: diastase digests glycogen and abolishes staining.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -885,7 +885,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "ATP synthesis via oxidative phosphorylation"
       ],
       "answer": 1,
-      "explanation": "SER specializes in lipid/steroid synthesis, calcium storage, and enzymatic detoxification of drugs and alcohol. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 1 of 5",
+      "explanation": "A) Wrong: Exporting proteins is the function of rough endoplasmic reticulum studded with ribosomes.\nB) Correct: Smooth endoplasmic reticulum (SER) proliferation in hepatocytes represents adaptive upregulation of cytochrome P450 detoxification enzymes.\nC) Wrong: Ribosomal subunits are assembled in the nucleolus, not the smooth ER.\nD) Wrong: Mannose-6-phosphate tagging of lysosomal hydrolases takes place in the Golgi apparatus.\nE) Wrong: Oxidative phosphorylation occurs across the inner mitochondrial membrane cristae.\nKey concept: Hepatocyte SER houses the cytochrome P450 monooxygenase system responsible for phase I biotransformation of ethanol, barbiturates, and xenobiotics. Chronic exposure induces enzymatic hypertrophy and visible expansion of SER membranes. SER also mediates lipid and steroid hormone synthesis, glycogen metabolism, and calcium storage in muscle (sarcoplasmic reticulum). Memory trick: Abundant SER is also a hallmark of steroid-secreting cells (adrenal cortex, Leydig cells, corpus luteum), giving them pale, eosinophilic, foamy cytoplasm.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -899,7 +899,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Nucleolus"
       ],
       "answer": 1,
-      "explanation": "The large juxtanuclear Golgi apparatus appears pale next to the intensely basophilic RER-filled cytoplasm in immunoglobulin-secreting plasma cells.",
+      "explanation": "A) Wrong: Lysosomes are small, scattered acidic vesicles that do not form a prominent perinuclear clear zone.\nB) Correct: The pale perinuclear halo (Hof) of a plasma cell is occupied by its large juxtanuclear Golgi apparatus.\nC) Wrong: Peroxisomes are tiny oxidative organelles dispersed in cytoplasm, prominent mainly in hepatocytes and renal tubules.\nD) Wrong: Mitochondria are eosinophilic organelles distributed throughout the cytoplasm to supply ATP, not concentrated as a pale halo.\nE) Wrong: The nucleolus resides inside the nucleus and stains intensely basophilic, not as a perinuclear cytoplasmic clearing.\nKey concept: Plasma cells are terminally differentiated B-lymphocytes specialized for mass production of immunoglobulins. Their cytoplasm is intensely basophilic because it is packed with RER translating antibody chains. Immediately adjacent to the eccentric clock-face nucleus sits an expansive Golgi complex that modifies, packages, and ships antibodies, appearing as a clear unstained crescent (Hof) on H&E. Memory trick: Classic plasma cell triad on exam slides: eccentric clock-face (cartwheel) nucleus, intensely basophilic cytoplasm, and pale perinuclear Golgi Hof.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -913,7 +913,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Glial fibrillary acidic protein (GFAP)"
       ],
       "answer": 2,
-      "explanation": "Intermediate filaments are tissue-specific: cytokeratin marks epithelium, vimentin marks mesenchyme, and desmin marks muscle.",
+      "explanation": "A) Wrong: Vimentin marks mesenchymal cells and is positive in sarcomas, not carcinomas.\nB) Wrong: Desmin is a muscle-specific intermediate filament found in skeletal, cardiac, and smooth muscle tumors.\nC) Correct: Cytokeratin intermediate filaments are the immunohistochemical hallmark of epithelial tissues and carcinomas.\nD) Wrong: Neurofilaments are restricted to neurons and identify tumors of neuronal origin.\nE) Wrong: GFAP selectively marks astrocytes and astroglial CNS neoplasms such as glioblastoma.\nKey concept: Intermediate filaments (~10 nm) provide mechanical stability and display strict tissue specificity, making them indispensable diagnostic markers in surgical pathology. Antibodies against cytokeratin confirm carcinoma (epithelial origin), even in poorly differentiated metastases. By contrast, sarcomas express vimentin, muscle tumors express desmin, and glial tumors express GFAP. Memory trick: High-yield IHC map: Cytokeratin = Carcinoma, Vimentin = Sarcoma, Desmin = Muscle, GFAP = Astrocytes, Neurofilament = Neurons.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -927,7 +927,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Centrosome"
       ],
       "answer": 1,
-      "explanation": "Lysosomes house acid hydrolases maintained at low pH by membrane proton pumps (H+ ATPase).",
+      "explanation": "A) Wrong: Peroxisomes perform β-oxidation of VLCFAs and break down H2O2 using catalase at neutral pH, not acid hydrolases.\nB) Correct: Lysosomes contain acid hydrolases active at pH ~5.0 and mediate autophagy and intracellular digestion.\nC) Wrong: Proteasomes are non-membranous barrel complexes that degrade ubiquitin-tagged cytosolic proteins at neutral pH.\nD) Wrong: SER handles lipid synthesis, detoxification, and calcium storage rather than acid hydrolysis.\nE) Wrong: The centrosome organizes microtubules and mitotic spindle poles without digestive enzymes.\nKey concept: Lysosomes are membrane-bound organelles packed with over 40 hydrolytic enzymes (proteases, lipases, nucleases, glycosidases) tagged with mannose-6-phosphate in the Golgi. Vacuolar H+-ATPase proton pumps maintain the acidic luminal pH (~4.5–5.0) required for enzyme activation while protecting the cytosol if leakage occurs. They digest phagocytosed microbes (heterophagy) and senescent organelles (autophagy). Memory trick: Failure to add mannose-6-phosphate in the Golgi causes I-cell disease (inclusion cell disease), diverting lysosomal enzymes out into the extracellular space.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -941,7 +941,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Absent nuclear pores"
       ],
       "answer": 1,
-      "explanation": "Cilia have a 9+2 microtubule axoneme; dynein arms drive sliding between adjacent doublets to produce beating motion. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 2 of 5",
+      "explanation": "A) Wrong: Actin forms the core of microvilli and stereocilia, whereas motile cilia have a microtubule axoneme.\nB) Correct: Primary ciliary dyskinesia (Kartagener syndrome) results from absent or defective dynein arms on the 9+2 microtubule axoneme.\nC) Wrong: Basal bodies (9+0 triplets) anchor cilia at the apex; Kartagener classically disrupts axonemal dynein arms.\nD) Wrong: Desmosomes provide intercellular adhesion and are unrelated to ciliary motility.\nE) Wrong: Nuclear pores control nucleocytoplasmic transport and have no role in ciliary beating.\nKey concept: Motile cilia and sperm flagella share a 9+2 axonemal architecture: nine peripheral microtubule doublets encircling a central singlet pair. ATP-dependent dynein motor arms project from each outer doublet to walk along the adjacent doublet, converting chemical energy into ciliary bending. Defective dynein impairs mucociliary clearance (sinusitis, bronchiectasis), sperm motility (infertility), and embryonic nodal flow (situs inversus). Memory trick: Kartagener syndrome triad: Bronchiectasis, Chronic sinusitis, and Situs inversus (plus male infertility from immotile sperm flagella).",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & THE CELL"
     },
@@ -955,7 +955,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Simple columnar with microvilli"
       ],
       "answer": 2,
-      "explanation": "Urothelium lines the urinary tract and features specialized apical plaques (uroplakins) that protect against hypertonic urine and allow distension.",
+      "explanation": "A) Wrong: Lines dry skin (epidermis) with anucleate flattened surface cells, not umbrella cells.\nB) Wrong: Lines the trachea and conducting airways with motile cilia and goblet cells.\nC) Correct: Transitional epithelium (urothelium) lines the urinary tract and features dome-shaped superficial umbrella cells.\nD) Wrong: Single layer of cube-shaped cells lining thyroid follicles and small ducts, lacking umbrella cells.\nE) Wrong: Single layer of absorptive cells with a brush border lining the small intestine.\nKey concept: Urothelium lines the renal calyces, pelvis, ureters, urinary bladder, and proximal urethra. Its superficial dome-shaped umbrella cells contain specialized apical membrane plaques (uroplakins) that act as an impermeable barrier against hypertonic urine. As the bladder fills and stretches, the epithelial layer flattens and thins from 5–7 layers down to 2–3 layers without tearing. Memory trick: In the urinary bladder, umbrella cells are often binucleated and feature rigid apical plaques (uroplakins) that unfold during distension.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -969,7 +969,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Focal adhesion"
       ],
       "answer": 1,
-      "explanation": "Tight junctions form a circumferential belt sealing apical intercellular spaces via claudins and occludins.",
+      "explanation": "A) Wrong: Desmosomes resist mechanical shear stress via cadherins and keratin, but do not form a watertight seal.\nB) Correct: Tight junctions (zonula occludens) seal the apical intercellular space using claudins and occludins to prevent paracellular leakage.\nC) Wrong: Gap junctions create connexin channels for direct ionic and metabolic coupling between cells.\nD) Wrong: Hemidesmosomes anchor basal epithelial cells to the underlying basement membrane via integrins.\nE) Wrong: Focal adhesions link intracellular actin filaments to extracellular matrix proteins during migration.\nKey concept: The apical junctional complex locks adjacent epithelial cells together, with the zonula occludens positioned most apically. Transmembrane proteins (claudins and occludins) fuse outer leaflets of neighboring plasma membranes into a circumferential belt. This prevents unwanted paracellular fluid movement and maintains apical-basolateral membrane polarity by restricting lipid and protein diffusion. Memory trick: Cholera toxin and Clostridioides difficile toxins disrupt tight junctions, leading to severe paracellular fluid loss and secretory diarrhea.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -983,7 +983,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Desmosomes"
       ],
       "answer": 1,
-      "explanation": "Stereocilia are unusually long microvilli that increase absorptive surface area in the male reproductive tract and act in mechanosensation in the inner ear.",
+      "explanation": "A) Wrong: Motile projections containing a 9+2 microtubule axoneme and dynein arms, found in respiratory tract and fallopian tubes.\nB) Correct: Stereocilia are exceptionally long, non-motile, actin-cored microvilli found in the epididymis, vas deferens, and inner ear.\nC) Wrong: Long, singular motile microtubule-based whip-like appendages driving sperm locomotion.\nD) Wrong: Basolateral membrane pleats containing mitochondria that drive active ion transport (e.g., renal tubules, striated ducts).\nE) Wrong: Spot-weld intercellular junctions resisting mechanical shear, not apical projections.\nKey concept: Despite their misleading name, stereocilia are structurally unrelated to motile cilia—they lack microtubules and a basal body. Instead, they are elongated, sometimes branching apical microvilli supported by cross-linked actin filaments. In the male reproductive tract (epididymis and vas deferens), they maximize fluid absorption; in the inner ear hair cells, they serve as mechanosensors for hearing and balance. Memory trick: Do not get trapped by the name: stereocilia = ACTIN (non-motile); kinocilia/flagella = MICROTUBULES (motile).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -997,7 +997,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Pseudostratified columnar"
       ],
       "answer": 1,
-      "explanation": "Simple squamous epithelium lining vessels is endothelium; lining serous body cavities is mesothelium. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 3 of 5",
+      "explanation": "A) Wrong: Lines closed serous cavities (pleural, pericardial, peritoneal), not vascular lumens.\nB) Correct: Endothelium is the simple squamous epithelium lining blood vessels, lymphatic vessels, and heart chambers.\nC) Wrong: Lines thyroid follicles, ovarian surface, and small exocrine/renal ducts.\nD) Wrong: Forms a durable two-layer lining inside sweat and large salivary gland ducts.\nE) Wrong: Lines conducting respiratory airways with cilia and goblet cells.\nKey concept: Simple squamous epithelium minimizes barrier thickness and provides a frictionless surface. When lining the interior of the cardiovascular and lymphatic systems, it is termed endothelium; when lining serous body cavities (pleura, pericardium, peritoneum), it is termed mesothelium. Endothelial cells also actively secrete vasoactive factors (nitric oxide, endothelin-1) and antithrombotic molecules. Memory trick: Endothelium = vascular lumen (produces vWF, Weibel-Palade bodies, CD31); Mesothelium = serous body cavities (calretinin positive).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1011,7 +1011,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Paracrine"
       ],
       "answer": 2,
-      "explanation": "In holocrine secretion, the entire cell fills with product and ruptures; merocrine uses exocytosis; apocrine pinches off apical cytoplasm.",
+      "explanation": "A) Wrong: Releases vesicles via exocytosis while leaving the cell completely intact (e.g., eccrine sweat, parotid glands).\nB) Wrong: Sheds an apical pinch of membrane-bound cytoplasm along with the secretion (e.g., milk fat globules in lactating breast).\nC) Correct: Holocrine secretion destroys the entire secretory cell as it fills with product and ruptures, classically in sebaceous glands.\nD) Wrong: Ductless glands secreting hormones directly into the bloodstream rather than onto a surface.\nE) Wrong: Local signaling where secreted mediators act on immediately adjacent cells.\nKey concept: Exocrine glands release products by three mechanisms: merocrine (exocytosis with intact cell), apocrine (pinching off apical cytoplasm), and holocrine (complete cell disintegration). In sebaceous glands of the skin and tarsal (Meibomian) glands of the eyelid, basal stem cells continuously proliferate to replace cells lost during sebum release. Clinically, androgen-driven overactivity of sebaceous glands contributes to acne vulgaris. Memory trick: Memory aid: Holocrine = Whole cell dies (sebaceous & Meibomian glands); Apocrine = Apex pinches off; Merocrine = Membrane intact.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1025,7 +1025,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Brunner's glands"
       ],
       "answer": 1,
-      "explanation": "Serous demilunes are characteristic of mixed (seromucous) salivary glands such as the submandibular and sublingual glands.",
+      "explanation": "A) Wrong: Concentric whorls of Type VI epithelial reticular cells located exclusively in the thymic medulla.\nB) Correct: Serous demilunes (of Giannuzzi) are crescent-shaped caps of serous cells overlying pale mucous acini in mixed salivary glands.\nC) Wrong: Aggregated lymphoid nodules found in the lamina propria and submucosa of the ileum.\nD) Wrong: Pale endocrine cell clusters scattered inside the pancreas secreting insulin, glucagon, and somatostatin.\nE) Wrong: Alkaline mucus-secreting coiled glands situated in the submucosa of the duodenum.\nKey concept: Mixed (seromucous) salivary glands—specifically the submandibular and sublingual glands—contain both mucous and serous secretory cells. In routine paraffin-processed sections, mucous cells swell and appear pale and foamy, pushing the denser, basophilic serous cells into crescentic caps (demilunes) at the periphery. Serous secretions travel through narrow intercellular canaliculi between mucous cells to reach the acinar lumen. Memory trick: Salivary gland guide: Parotid = pure Serous; Submandibular = mixed (Serous > mucous); Sublingual = mixed (Mucous > serous).",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1039,7 +1039,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Macrophage"
       ],
       "answer": 1,
-      "explanation": "Myoepithelial cells are contractile epithelial-derived cells containing actin and myosin located between secretory cells and the basement membrane.",
+      "explanation": "A) Wrong: Connective tissue cell responsible for synthesizing extracellular matrix fibers and ground substance.\nB) Correct: Myoepithelial cells wrap around the basal aspect of exocrine acini and contract to expel secretions into ducts.\nC) Wrong: Resident immune cell storing histamine and heparin granules involved in Type I hypersensitivity.\nD) Wrong: Unicellular intraepithelial exocrine gland filled with PAS-positive mucigen granules.\nE) Wrong: Monocyte-derived phagocytic antigen-presenting cell in connective tissue.\nKey concept: Myoepithelial (basket) cells are specialized epithelial-derived cells positioned between the secretory epithelium and the basal lamina of salivary, sweat, lacrimal, and mammary glands. They express smooth muscle actin, myosin, and epithelial cytokeratin. Upon autonomic stimulation (or oxytocin in the breast), their radiating processes contract around acini to propel secretions toward the ductal system. Memory trick: In the mammary gland, oxytocin triggers myoepithelial cell contraction around alveoli to cause the milk let-down reflex.",
       "difficulty": "Medium",
       "chapter": "EPITHELIUM & GLANDS"
     },
@@ -1053,7 +1053,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Type V"
       ],
       "answer": 0,
-      "explanation": "Type I collagen forms thick tensile fibers in bone, tendon, fascia, and dermis; Type II is in cartilage; Type III is reticular; Type IV is basement membrane. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 4 of 5",
+      "explanation": "A) Correct: Type I collagen is the most abundant collagen (~90% of body collagen), providing high tensile strength in bone, dermis, and tendons.\nB) Wrong: Found primarily in hyaline and elastic cartilage, nucleus pulposus, and vitreous humor.\nC) Wrong: Forms delicate argyrophilic reticular fibers in lymphoid organs, liver, blood vessels, and granulation tissue.\nD) Wrong: Forms a non-fibrillar sheet-like meshwork in the basal lamina of basement membranes.\nE) Wrong: A minor fibrillar collagen found in cornea, placenta, and cell surfaces alongside Type I.\nKey concept: Collagens are triple-helical structural proteins classified by tissue distribution. Type I collagen forms thick, cross-linked fibrils resisting stretching in bone, tendon, fascia, dentin, and the reticular dermis. Mutations in Type I collagen cause osteogenesis imperfecta (brittle bones, blue sclerae), whereas classic and vascular Ehlers–Danlos syndromes typically involve Type V or Type III collagen defects. Memory trick: Mnemonic Be So Totally Cool, Read Books: Type I (Bone, Skin, Tendon), Type II (Cartilage), Type III (Reticulin/vessels), Type IV (Basement membrane).",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1067,7 +1067,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Vitamin K"
       ],
       "answer": 1,
-      "explanation": "Vitamin C is an essential cofactor for prolyl and lysyl hydroxylases required to stabilize the collagen triple helix.",
+      "explanation": "A) Wrong: Essential for rhodopsin visual pigment and epithelial differentiation; deficiency causes night blindness and xerophthalmia.\nB) Correct: Vitamin C (ascorbic acid) is a mandatory cofactor for prolyl and lysyl hydroxylases needed to stabilize the collagen triple helix.\nC) Wrong: Regulates intestinal calcium/phosphate absorption and bone mineralization; deficiency causes rickets or osteomalacia.\nD) Wrong: Lipid-soluble antioxidant protecting cell membranes from free-radical peroxidation.\nE) Wrong: Cofactor for γ-carboxylation of clotting factors II, VII, IX, X, and proteins C and S.\nKey concept: Inside the rough ER, proline and lysine residues on newly synthesized procollagen α-chains must be hydroxylated to allow stable hydrogen bonding and cross-linking of the triple helix. Prolyl and lysyl hydroxylases require reduced iron (Fe2+) maintained by vitamin C. Deficiency causes scurvy—characterized by fragile capillaries, perifollicular hemorrhage, bleeding gums, corkscrew hairs, and impaired wound healing. Memory trick: Stepwise collagen defects: Vitamin C deficiency = failed hydroxylation (scurvy); Copper deficiency = failed lysyl oxidase cross-linking.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1081,7 +1081,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Osteocyte"
       ],
       "answer": 1,
-      "explanation": "Mast cells contain metachromatic cytoplasmic granules rich in histamine, heparin, and proteases involved in Type I hypersensitivity.",
+      "explanation": "A) Wrong: Synthesizes collagen, elastin, and ground substance; does not store histamine or bind IgE.\nB) Correct: Mast cells are resident connective tissue cells that release preformed histamine and heparin upon IgE receptor (FcεRI) cross- linking.\nC) Wrong: Stores triglycerides for energy insulation and secretes adipokines like leptin.\nD) Wrong: Cartilage cell housed in lacunae that synthesizes Type II collagen and proteoglycans.\nE) Wrong: Mature bone cell embedded in mineralized matrix lacunae that maintains bone homeostasis.\nKey concept: Mast cells originate from bone marrow precursors and mature inside connective tissue, especially near blood vessels, mucosa, and skin. Their cytoplasm is packed with metachromatic granules containing preformed histamine, heparin, neutral proteases (tryptase), and eosinophil chemotactic factor. During Type I hypersensitivity (anaphylaxis), allergen binding cross-links surface IgE, triggering rapid degranulation, vasodilation, and bronchospasm. Memory trick: Serum tryptase elevation confirms acute systemic mast cell degranulation in suspected anaphylaxis.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1095,7 +1095,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Myofibril"
       ],
       "answer": 1,
-      "explanation": "Argyrophilic (silver-staining) reticular fibers are composed of Type III collagen and provide structural scaffolding in hematopoietic and lymphoid tissues.",
+      "explanation": "A) Wrong: Composed of elastin and fibrillin-1; stains dark brown-black with orcein or Verhoeff stain, not silver.\nB) Correct: Reticular fibers (Type III collagen) form a delicate argyrophilic scaffolding in lymphoid organs, liver, and bone marrow.\nC) Wrong: Thick, unbranching eosinophilic bundles conferring tensile strength in tendons and bone.\nD) Wrong: Polymerized clotting protein formed temporarily during hemostasis and acute exudative inflammation.\nE) Wrong: Intracellular contractile rod composed of actin and myosin sarcomeres inside muscle fibers.\nKey concept: Reticular fibers consist of thin bundles of Type III collagen heavily coated with glycoproteins and proteoglycans. Because of this carbohydrate coating, they stain poorly with routine H&E but avidly bind silver salts (argyrophilia), turning jet black, and stain magenta with PAS. They create flexible, open 3D meshworks that support soft parenchymal organs including lymph nodes, spleen, red bone marrow, and liver sinusoids. Memory trick: Argyrophilic (silver-loving) = Reticular fibers (Type III collagen) in soft hematopoietic/lymphoid organs and hepatocyte plates.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1109,7 +1109,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Absence of blood capillaries"
       ],
       "answer": 1,
-      "explanation": "Brown fat is richly vascularized and packed with mitochondria expressing thermogenin (UCP-1), which uncouples oxidative phosphorylation to produce heat.",
+      "explanation": "A) Wrong: This signet-ring appearance describes unilocular white adipocytes.\nB) Correct: Brown adipocytes contain multilocular lipid droplets, a central round nucleus, and abundant mitochondria expressing UCP-1 (thermogenin).\nC) Wrong: Brown adipocytes actually contain abundant eosinophilic, mitochondria-rich cytoplasm.\nD) Wrong: Describes skeletal muscle fibers and osteoclasts, not brown adipocytes.\nE) Wrong: Brown fat is richly vascularized to rapidly distribute generated heat into systemic circulation.\nKey concept: Brown adipose tissue is specialized for non-shivering thermogenesis in neonates and hibernating mammals, located around the scapulae, neck, and great vessels. Its cells contain multiple small lipid droplets (multilocular), a central nucleus, and dense iron- rich mitochondria that impart a brown gross color. Thermogenin (UCP-1) sits in the inner mitochondrial membrane, allowing protons to bypass ATP synthase and dissipate energy directly as heat. Memory trick: UCP-1 (thermogenin) uncouples oxidative phosphorylation—decreasing ATP synthesis while generating heat and increasing oxygen consumption.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     },
@@ -1123,7 +1123,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Reticular connective tissue"
       ],
       "answer": 1,
-      "explanation": "Dense regular connective tissue (tendons, ligaments, aponeuroses) resists high tensile forces directed along one axis. KMU 1st Year MBBS Foundation Module • Histology (20 High-Yield MCQs) Page 5 of 5",
+      "explanation": "A) Wrong: Features abundant ground substance, loosely arranged fibers, and diverse immune cells beneath epithelia.\nB) Correct: Dense regular connective tissue features tightly packed, parallel collagen bundles with flattened fibroblast nuclei, typifying tendons and ligaments.\nC) Wrong: Collagen bundles run in random orientations to resist multidirectional stress (e.g., reticular dermis).\nD) Wrong: Rich in hyaluronic acid ground substance with sparse stellate cells (e.g., Wharton's jelly).\nE) Wrong: Delicate branching network of Type III collagen supporting lymphoid organs.\nKey concept: Connective tissue proper is divided by fiber density and orientation. In dense regular connective tissue, thick Type I collagen bundles align strictly parallel along the line of mechanical pull, compressing quiescent fibroblast (tendinocyte) nuclei into thin, elongated dark spindles between bundles. This gives tendons, ligaments, and aponeuroses extraordinary unidirectional tensile strength, though low vascularity limits healing speed. Memory trick: Because tendons are dense regular CT with scarce blood supply, healing after rupture is slow and often requires surgical repair.",
       "difficulty": "Medium",
       "chapter": "CONNECTIVE TISSUE & CONNECTIVE TISSUE PROPER"
     }
