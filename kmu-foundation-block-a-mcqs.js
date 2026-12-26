@@ -575,7 +575,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Oblique plane"
       ],
       "answer": 2,
-      "explanation": "The median plane passes vertically through the midline dividing the body into equal right and left halves.",
+      "explanation": "A) Wrong: Coronal (frontal) plane divides the body vertically into anterior (front) and posterior (back) parts rather than right and left.\nB) Wrong: Transverse (horizontal) plane cuts horizontally to divide the body into superior (upper) and inferior (lower) segments.\nC) Correct: The median (midsagittal) plane is the unique vertical plane dividing the body into equal right and left halves.\nD) Wrong: Parasagittal plane runs parallel to the median plane but divides the body into unequal right and left portions.\nE) Wrong: Oblique plane passes through the body at any angle other than a right angle to the cardinal planes.\nKey concept: Anatomical planes serve as standardized reference planes relative to the anatomical position for surgical approaches and cross-sectional imaging (CT/MRI). The median plane passes precisely through the midline, whereas parallel vertical planes offset to either side are parasagittal. Clear plane terminology prevents ambiguity when localizing lesions or describing incisions. Memory trick: On standard MRI and CT imaging, sagittal views are ideal for assessing midline structures such as the corpus callosum, pituitary gland, and spinal cord alignment.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & SKELETON"
     },
@@ -589,7 +589,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "It eliminates articular hyaline cartilage"
       ],
       "answer": 1,
-      "explanation": "The epiphyseal (growth) plate is responsible for lengthwise growth of long bones; damage can cause growth arrest or angular deformity.",
+      "explanation": "A) Wrong: It destroys the nutrient foramen of the diaphysis does not apply because the nutrient foramen lies in the shaft (diaphysis), away from the distal growth plate.\nB) Correct: Fractures involving the epiphyseal (growth) plate risk longitudinal growth arrest and angular limb deformity in children.\nC) Wrong: It severs the periosteal nerve supply permanently is incorrect because growth failure, not permanent periosteal denervation, is the primary danger of physeal injury.\nD) Wrong: It converts cancellous bone into compact bone is not a physiological consequence of a pediatric physeal fracture.\nE) Wrong: It eliminates articular hyaline cartilage describes an intra-articular osteochondral surface injury rather than a growth plate fracture.\nKey concept: The epiphyseal plate (physis) is a hyaline cartilage disc separating the epiphysis from the metaphysis where endochondral ossification drives lengthwise growth of long bones. Because cartilage is weaker than adjacent ossified bone and ligaments in children, trauma often shears through the physis (Salter–Harris fractures). Disrupting the zone of proliferating chondrocytes can halt growth symmetrically or produce asymmetric shortening/angulation. Memory trick: Use the SALTR mnemonic for Salter–Harris fractures (Straight across, Above, Lower, Through, Rammed/crush)—type V carries the highest risk of premature growth arrest.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & SKELETON"
     },
@@ -603,7 +603,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "It has direct contact with synovial fluid KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 1 of 6"
       ],
       "answer": 1,
-      "explanation": "End-arteries in the metaphysis make sharp hairpin loops before draining into venous sinusoids, causing sluggish circulation that traps bacteria.",
+      "explanation": "A) Wrong: It lacks blood supply entirely is false because the metaphysis is actually one of the most richly vascularized regions of a growing bone.\nB) Correct: Sharp hairpin loops of metaphyseal end-arteries slow blood flow, predisposing children to hematogenous osteomyelitis.\nC) Wrong: It is composed solely of yellow marrow is incorrect; pediatric long bone metaphyses contain active red hematopoietic marrow.\nD) Wrong: It contains no periosteum is false; periosteum surrounds the metaphysis and elevates subperiosteally when pus accumulates.\nE) Wrong: It has direct contact with synovial fluid occurs only in select intracapsular metaphyses (e.g., proximal femur), not as the universal explanation for metaphyseal seeding.\nKey concept: In growing long bones, terminal branches of the nutrient artery reach the metaphysis just beneath the epiphyseal plate and make sharp 180-degree hairpin bends into wide venous sinusoids. This abrupt change in caliber and direction causes sluggish circulation and turbulent flow, allowing circulating bacteria (most commonly Staphylococcus aureus) to settle and proliferate. Clinically, patients present with fever, focal metaphyseal tenderness, and refusal to bear weight. Memory trick: In neonates and infants under 1 year, transphyseal vessels still cross the growth plate, allowing metaphyseal osteomyelitis to spread directly into the epiphysis and adjacent joint (septic arthritis).",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & SKELETON"
     },
@@ -617,7 +617,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Vertebral body"
       ],
       "answer": 2,
-      "explanation": "The clavicle (first bone to begin ossifying) and flat bones of the skull vault ossify largely in membrane; long bones of limbs use endochondral ossification.",
+      "explanation": "A) Wrong: Humerus is an appendicular long bone formed via endochondral ossification.\nB) Wrong: Femur develops from a hyaline cartilage model through endochondral ossification.\nC) Correct: The clavicle (most of its shaft) and flat skull vault bones ossify by intramembranous ossification directly from mesenchyme.\nD) Wrong: Tibia forms by endochondral ossification typical of lower limb long bones.\nE) Wrong: Vertebral body develops endochondrally from sclerotome-derived cartilage models.\nKey concept: Intramembranous ossification forms bone directly within condensed mesenchymal sheets without a preceding hyaline cartilage model, characteristic of the cranial vault, most facial bones, and the majority of the clavicle. By contrast, endochondral ossification replaces a hyaline cartilage template and accounts for long bones of the limbs, vertebrae, and skull base. Notably, the clavicle is the first bone in the body to begin ossification (around week 5–6 of fetal life). Memory trick: Cleidocranial dysplasia (mutation in RUNX2) selectively impairs intramembranous ossification, causing hypoplastic/absent clavicles and widely patent cranial fontanelles.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & SKELETON"
     },
@@ -631,7 +631,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "It replaces the articular capsule"
       ],
       "answer": 1,
-      "explanation": "Sesamoid bones alter the direction of pull of a tendon, decrease friction over bony prominences, and improve mechanical leverage.",
+      "explanation": "A) Wrong: It produces red blood cells is incorrect because sesamoid bones do not contain significant hematopoietic red marrow.\nB) Correct: Sesamoid bones such as the patella reduce tendon friction and increase the mechanical lever arm of the muscle.\nC) Wrong: It prevents knee extension is the opposite of its true role, which is to facilitate and strengthen knee extension.\nD) Wrong: It acts as a pneumatic sinus describes air-filled skull bones such as the maxilla or sphenoid, not a knee sesamoid.\nE) Wrong: It replaces the articular capsule is false; the patella forms only part of the anterior wall while a true fibrous capsule encloses the joint.\nKey concept: Sesamoid bones are small nodular bones embedded within tendons where they cross bony prominences or joints. By displacing the quadriceps tendon anteriorly away from the knee's axis of rotation, the patella increases the effective moment arm and boosts knee extension torque while shielding the tendon from wear and friction. Unlike most long bones, sesamoid bones lack a periosteum and a medullary cavity. Memory trick: The largest sesamoid bone is the patella, and the pisiform in the flexor carpi ulnaris tendon is the classic upper limb sesamoid; both lack periosteum, slowing healing after fracture.",
       "difficulty": "Medium",
       "chapter": "INTRODUCTION & SKELETON"
     },
@@ -645,7 +645,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Fibrocartilage replaces all sensory endings"
       ],
       "answer": 0,
-      "explanation": "Articular cartilage has no blood vessels or nerves; pain arises from the richly innervated capsule, synovium, ligaments, and subchondral bone.",
+      "explanation": "A) Correct: Hyaline articular cartilage is avascular and aneural, so joint pain originates from surrounding innervated structures.\nB) Wrong: Synovial fluid blocks all nerve impulses is false; synovial fluid lubricates the joint and nourishes cartilage rather than acting as an anesthetic.\nC) Wrong: Subchondral bone contains no sensory nerves is incorrect because subchondral bone is richly innervated and is a major pain generator in osteoarthritis.\nD) Wrong: Joint capsules are strictly motor-innervated is false; capsules are densely supplied by sensory proprioceptive and nociceptive fibers.\nE) Wrong: Fibrocartilage replaces all sensory endings does not occur across normal central synovial articular surfaces, which are lined by hyaline cartilage.\nKey concept: Articular hyaline cartilage consists of chondrocytes embedded in a dense type II collagen and proteoglycan matrix devoid of blood vessels, lymphatics, and nerves, receiving nutrition entirely by diffusion from synovial fluid. Consequently, early cartilage wear is painless; clinically noticeable osteoarthritis pain arises when inflammation or mechanical load irritates the richly innervated joint capsule, synovium, ligaments, periosteum, or subchondral bone. Memory trick: Because hyaline cartilage is avascular, deep articular tears heal poorly and are often repaired by weaker fibrocartilage (type I collagen) rather than native hyaline cartilage (type II collagen).",
       "difficulty": "Medium",
       "chapter": "JOINTS & MUSCLES"
     },
@@ -659,7 +659,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "The periosteum of the tibia only"
       ],
       "answer": 1,
-      "explanation": "Hilton's law explains referred pain (e.g., hip pathology presenting as knee pain via the obturator nerve). KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 2 of 6",
+      "explanation": "A) Wrong: Only the contralateral limb is incorrect because joint innervation is strictly ipsilateral.\nB) Correct: Hilton's law states that a nerve supplying a joint also supplies the muscles moving it and the skin overlying their insertions.\nC) Wrong: Exclusively the autonomic supply of the pelvic viscera does not follow Hilton's somatic musculoskeletal rule.\nD) Wrong: The articular cartilage directly is false because hyaline articular cartilage is aneural.\nE) Wrong: The periosteum of the tibia only is unrelated to the hip joint's local capsule, muscles, and overlying skin.\nKey concept: Hilton's law describes the shared segmental innervation of a joint, the muscles acting across that joint, and the overlying cutaneous territory. This shared neural wiring coordinates proprioceptive reflexes to protect the joint during movement and explains referred pain in clinical practice. For example, hip joint disease often presents as medial knee pain because both joints share branches of the obturator and femoral nerves. Memory trick: Always examine the hip in a child presenting with unexplained knee pain—slipped capital femoral epiphysis (SCFE) and Perthes disease classically refer pain to the knee via the obturator nerve.",
       "difficulty": "Medium",
       "chapter": "JOINTS & MUSCLES"
     },
@@ -673,7 +673,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Ball-and-socket (spheroidal)"
       ],
       "answer": 2,
-      "explanation": "Saddle joints have reciprocally concavo-convex articular surfaces allowing biaxial movement plus opposition in the thumb.",
+      "explanation": "A) Wrong: Hinge (ginglymus) permits uniaxial flexion and extension only, as seen at the elbow (humeroulnar) and interphalangeal joints.\nB) Wrong: Pivot (trochoid) allows uniaxial rotation around a single longitudinal axis, such as the atlanto-axial joint.\nC) Correct: Saddle (sellar) joints possess reciprocally concavo-convex surfaces enabling biaxial movement and thumb opposition.\nD) Wrong: Plane (gliding) has flat or nearly flat surfaces allowing limited sliding motion, such as intercarpal joints.\nE) Wrong: Ball-and-socket (spheroidal) is a multiaxial joint allowing full rotation in three planes, such as the shoulder and hip.\nKey concept: In a saddle joint, each articular surface is concave in one axis and convex in the perpendicular axis, fitting together like a rider in a saddle. This geometry permits flexion/extension, abduction/adduction, and circumduction without true free axial rotation —except the subtle conjunct rotation enabling opposition at the first carpometacarpal (CMC) joint. The sternoclavicular and incudomalleolar joints are also classic saddle joints. Memory trick: The first CMC saddle joint is the single most common site in the hand for symptomatic osteoarthritis (basal thumb arthritis), causing pain with pinching and jar opening.",
       "difficulty": "Medium",
       "chapter": "JOINTS & MUSCLES"
     },
@@ -687,7 +687,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "It contracts only involuntarily"
       ],
       "answer": 1,
-      "explanation": "Oblique fiber arrangement maximizes physiological cross-sectional area (force), sacrificing total range of shortening.",
+      "explanation": "A) Wrong: It has fewer muscle fibers per unit volume is the exact opposite of pennate architecture.\nB) Correct: Pennate muscles pack more oblique fibers per unit volume, increasing physiological cross-sectional area (PCSA) and maximum force.\nC) Wrong: It lacks tendons is false; pennate muscles depend on broad aponeurotic or central tendons along which oblique fibers insert.\nD) Wrong: Its fibers never shorten is incorrect because pennate fibers actively shorten and rotate to a steeper pennation angle during contraction.\nE) Wrong: It contracts only involuntarily describes smooth or cardiac muscle, whereas rectus femoris is voluntary skeletal muscle.\nKey concept: Muscle force is directly proportional to the number of sarcomeres arranged in parallel, reflected by physiological cross- sectional area (PCSA). Pennate muscles (unipennate, bipennate like rectus femoris, multipennate like deltoid) attach short fibers obliquely to a central tendon, stuffing far more parallel fibers into a given volume than parallel-fibered strap muscles. The trade-off is a shorter range of excursion and slower shortening speed. Memory trick: Contrast strap muscles (like sartorius), which maximize range of motion via long parallel fibers, with multipennate muscles (like deltoid), which maximize force via huge PCSA.",
       "difficulty": "Medium",
       "chapter": "JOINTS & MUSCLES"
     },
@@ -701,7 +701,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Tonic postural only"
       ],
       "answer": 2,
-      "explanation": "In concentric contraction, the muscle actively shortens as it overcomes resistance; in eccentric contraction, it lengthens under load.",
+      "explanation": "A) Wrong: Isometric contraction develops tension without any change in muscle length or joint movement.\nB) Wrong: Eccentric isotonic contraction involves controlled lengthening of the muscle while under tension.\nC) Correct: Concentric isotonic contraction occurs when a muscle actively shortens while generating tension to lift a load.\nD) Wrong: Reflex flaccid describes absence of active muscle tone rather than purposeful lifting.\nE) Wrong: Tonic postural only refers to low-level sustained background contraction maintaining upright posture.\nKey concept: Isotonic contractions maintain relatively constant muscle tension as the muscle changes length to move a joint. When muscle tension exceeds the external load and the muscle shortens (lifting a book with biceps brachii), it is concentric. Conversely, when the muscle actively lengthens under control while resisting gravity (lowering the book slowly), it is eccentric. Memory trick: Eccentric contractions produce greater peak force per fiber than concentric contractions and are the primary trigger for delayed-onset muscle soreness (DOMS).",
       "difficulty": "Medium",
       "chapter": "JOINTS & MUSCLES"
     },
@@ -715,7 +715,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Popliteal artery"
       ],
       "answer": 1,
-      "explanation": "The central artery of the retina has no functional precapillary anastomoses; occlusion produces sudden, permanent blindness. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 3 of 6",
+      "explanation": "A) Wrong: Radial artery anastomoses freely with the ulnar artery via the superficial and deep palmar arches.\nB) Correct: The central artery of the retina is a true anatomical end-artery whose occlusion causes sudden, permanent blindness.\nC) Wrong: Facial artery participates in abundant bilateral and ipsilateral anastomoses across the face.\nD) Wrong: Superior thyroid artery anastomoses extensively with the inferior thyroid artery and contralateral branches.\nE) Wrong: Popliteal artery forms a rich genicular collateral network around the knee joint.\nKey concept: An anatomical end-artery lacks significant precapillary anastomoses with neighboring vessels, so its territory has no collateral blood supply if blocked. Occlusion of the central retinal artery (branch of the ophthalmic artery) rapidly infarcts the inner layers of the retina, producing acute, painless monocular vision loss. On fundoscopy, the retina appears pale with a classic cherry-red spot at the fovea. Memory trick: Other classic anatomical end-arteries include the labyrinthine artery (inner ear) and medullary/central branches of the circle of Willis; coronary arteries are functional end-arteries.",
       "difficulty": "Medium",
       "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
     },
@@ -729,7 +729,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Negative pressure inside the ankle joint"
       ],
       "answer": 1,
-      "explanation": "Skeletal muscle contraction compresses deep veins and drives blood proximally past one-way valves toward the heart.",
+      "explanation": "A) Wrong: Elastic recoil of arterioles drives arterial pressure regulation and capillary inflow rather than clearing stagnant venous pools in the lower limb.\nB) Correct: The calf muscle pump (soleal sinuses) working with one-way venous valves drives lower-limb venous return against gravity.\nC) Wrong: Absence of valves in deep veins is false and would actually worsen venous stasis and reflux.\nD) Wrong: Arterial pulsation alone provides minimal return force compared with active calf muscle compression.\nE) Wrong: Negative pressure inside the ankle joint does not exist as a physiological venous return mechanism.\nKey concept: Deep veins of the lower limb are enclosed within tight osteofascial compartments alongside major muscles and contain numerous bicuspid one-way valves. During walking, contraction of the soleus and gastrocnemius squeezes the deep veins and soleal venous sinuses, propelling blood proximally while distal valves prevent backflow. Prolonged immobility disables this pump, causing venous stasis and predisposing to DVT (Virchow's triad). Memory trick: Failure of venous valves in perforating veins causes blood to leak from deep to superficial veins, producing varicose veins and venous stasis ulcers over the medial malleolus.",
       "difficulty": "Medium",
       "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
     },
@@ -743,7 +743,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Venae comitantes"
       ],
       "answer": 2,
-      "explanation": "Sinusoids have large lumens and discontinuous linings allowing macromolecules and blood cells to move freely between blood and parenchyma.",
+      "explanation": "A) Wrong: Continuous capillary has an intact basement membrane and tight interendothelial junctions that block passage of cells and large proteins.\nB) Wrong: Fenestrated capillary has smaller pores (usually bridged by diaphragms) and a continuous basement membrane suited for fluid/solute filtration rather than blood cells.\nC) Correct: Sinusoids have wide lumens, large intercellular gaps, and discontinuous basement membranes for free passage of cells and macromolecules.\nD) Wrong: Muscular artery is a thick-walled distributing vessel with smooth muscle layers, not an exchange microvessel.\nE) Wrong: Venae comitantes are paired deep veins accompanying arteries to aid venous return via arterial pulsation.\nKey concept: Capillaries are categorized into continuous (tight junctions; muscle, skin, CNS), fenestrated (small pores with diaphragms; kidney, endocrine glands, gut), and discontinuous/sinusoidal. Sinusoids, found in the liver, spleen, and bone marrow, possess irregular wide channels, large fenestrations without diaphragms, and an incomplete basal lamina. This leaky architecture enables whole blood cells and large plasma proteins to move freely between blood and tissue parenchyma. Memory trick: In the liver, the perisinusoidal space of Disse lies directly between sinusoidal endothelium and hepatocytes, allowing rapid exchange of albumin, clotting factors, and lipoproteins.",
       "difficulty": "Medium",
       "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
     },
@@ -757,7 +757,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Cisterna chyli only in the thorax"
       ],
       "answer": 1,
-      "explanation": "The thoracic duct drains lymph from the entire body below the diaphragm and the left upper half into the left venous angle.",
+      "explanation": "A) Wrong: Right lymphatic duct drains only the right upper limb, right head/neck, and right thorax into the right venous angle.\nB) Correct: The thoracic duct drains the entire lower body and left upper quadrant into the left venous angle near Virchow's node.\nC) Wrong: Bronchomediastinal trunk drains thoracic viscera rather than abdominal organs like the stomach.\nD) Wrong: Subclavian trunk directly drains the upper limb, not the abdominal cavity.\nE) Wrong: Cisterna chyli only in the thorax is doubly wrong: the cisterna chyli lies in the abdomen (L1–L2), not the thorax, and drains upward via the thoracic duct.\nKey concept: Originating from the cisterna chyli at L1–L2, the thoracic duct ascends through the aortic hiatus of the diaphragm, crosses to the left near T5, and empties into the junction of the left internal jugular and left subclavian veins (left venous angle). Because it carries lymph from the abdomen, pelvis, lower limbs, and left thorax/head/arm, abdominal malignancies (like gastric cancer) can metastasize retrogradely into the left supraclavicular (Virchow) node. Memory trick: A palpable, hard left supraclavicular lymph node (Virchow's node) is termed Troisier's sign—a classic physical exam red flag for occult gastric or abdominal malignancy.",
       "difficulty": "Medium",
       "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
     },
@@ -771,7 +771,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Subcutaneous tissue"
       ],
       "answer": 2,
-      "explanation": "Avascular tissues (cornea, epidermis, hyaline cartilage) and the CNS parenchyma lack true lymphatic capillaries. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 4 of 6",
+      "explanation": "A) Wrong: Dermis of skin contains a dense superficial and deep lymphatic plexus.\nB) Wrong: Intestinal villi contain specialized lymphatic capillaries called lacteals that absorb dietary chylomicrons.\nC) Correct: True lymphatic capillaries are absent from the central nervous system parenchyma and avascular tissues such as the cornea.\nD) Wrong: Skeletal muscle perimysium houses lymphatic channels draining interstitial fluid from contracting muscle.\nE) Wrong: Subcutaneous tissue contains extensive collecting lymphatic networks accompanying superficial veins.\nKey concept: Lymphatic vessels drain excess interstitial fluid and transport immune cells from most vascularized tissues back to the bloodstream. However, the brain and spinal cord parenchyma lack conventional lymphatics (relying instead on CSF/ glymphatic clearance), and avascular tissues—including the cornea, epidermis, nails, hair, and hyaline cartilage—contain no lymphatic capillaries. The spleen pulp and bone marrow also lack traditional lymphatic capillaries. Memory trick: Because the cornea lacks both blood vessels and lymphatics, it is an immunologically privileged site—explaining the exceptionally high success rate of corneal transplantation without systemic immunosuppression.",
       "difficulty": "Medium",
       "chapter": "CIRCULATORY & LYMPHATIC SYSTEMS"
     },
@@ -785,7 +785,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Only parasympathetic fibers"
       ],
       "answer": 1,
-      "explanation": "Dorsal roots are purely sensory (afferent); ventral roots are motor (efferent) carrying somatic and autonomic outflow.",
+      "explanation": "A) Wrong: Exclusively motor (efferent) fibers describes the ventral (anterior) root, whose alpha motor neuron cell bodies reside in the ventral horn.\nB) Correct: The dorsal (posterior) root of a spinal nerve carries purely sensory (afferent) fibers whose cell bodies reside in the dorsal root ganglion.\nC) Wrong: Preganglionic sympathetic fibers only exit via the ventral roots of T1–L2, not the dorsal roots.\nD) Wrong: Mixed motor and sensory fibers describes the spinal nerve trunk and its dorsal/ ventral rami distal to root fusion.\nE) Wrong: Only parasympathetic fibers is false; preganglionic parasympathetic fibers exit via specific cranial nerves and S2–S4 ventral roots.\nKey concept: According to the Bell–Magendie law, each spinal nerve attaches to the spinal cord via a purely sensory dorsal root and a predominantly motor ventral root before uniting in the intervertebral foramen to form a mixed spinal nerve. Sensory pseudounipolar neuron cell bodies sit inside the dorsal root ganglion (DRG). Central processes enter the dorsal horn, while peripheral processes travel distally to sensory receptors. Memory trick: In herpes zoster (shingles), varicella-zoster virus lies dormant in the dorsal root ganglion and reactivates along a single sensory dermatome as a painful vesicular rash that stops at the midline.",
       "difficulty": "Medium",
       "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
     },
@@ -799,7 +799,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Deep fascia"
       ],
       "answer": 2,
-      "explanation": "Endoneurium invests individual axons, perineurium surrounds fascicles, and epineurium binds the entire nerve trunk.",
+      "explanation": "A) Wrong: Epineurium is the outermost dense connective tissue sheath binding the entire peripheral nerve trunk.\nB) Wrong: Perineurium encloses an entire bundle (fascicle) of nerve fibers rather than a single axon.\nC) Correct: From innermost to outermost, peripheral nerve sheaths are endoneurium (axon), perineurium (fascicle), and epineurium (whole nerve).\nD) Wrong: Pia mater is the innermost meningeal covering of the central nervous system (brain and spinal cord), not peripheral nerves.\nE) Wrong: Deep fascia invests muscles and neurovascular bundles broadly but is not an intrinsic nerve sheath.\nKey concept: Peripheral nerves are organized by three concentric connective tissue layers that protect axons and carry nutrient vessels (vasa nervorum). The delicate endoneurium wraps individual myelinated or unmyelinated axons and their Schwann cells; the perineurium surrounds bundles of axons (fascicles) and forms the blood–nerve barrier; and the tough outer epineurium binds multiple fascicles together into the complete nerve trunk. Memory trick: In Seddon's classification of nerve injury, axonotmesis disrupts the axon and myelin sheath but leaves the endoneurium intact—allowing guided regeneration at ~1 mm/day.",
       "difficulty": "Medium",
       "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
     },
@@ -813,7 +813,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Increased lymphatic obstruction"
       ],
       "answer": 1,
-      "explanation": "Langer's lines correspond to the orientation of collagen fibers in the dermis; incisions along them minimize gaping and scarring.",
+      "explanation": "A) Wrong: Decreased anesthesia requirement is unrelated to dermal collagen alignment.\nB) Correct: Incisions made parallel to Langer's (cleavage) lines align with dermal collagen orientation, minimizing gaping and scarring.\nC) Wrong: Complete elimination of blood supply would cause wound necrosis, not improved healing.\nD) Wrong: Prevention of hair growth is unrelated to the direction of skin incisions.\nE) Wrong: Increased lymphatic obstruction would impair healing and cause edema.\nKey concept: Langer's lines map the predominant orientation of collagen and elastic fiber bundles within the reticular dermis. When a surgical incision cuts parallel to these lines, fewer fibers are transected, reducing lateral tension across the wound edges. Clinically, this promotes rapid healing, less wound dehiscence, and a narrower, cosmetically superior scar. Memory trick: Over joints and the face, surgeons often prefer relaxed skin tension lines (RSTLs), which form perpendicular to underlying muscle pull and give the best cosmetic outcome.",
       "difficulty": "Medium",
       "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
     },
@@ -827,7 +827,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "There are no blood vessels in the face"
       ],
       "answer": 1,
-      "explanation": "Absence of deep fascia in the face allows cutaneous muscles of facial expression to move the overlying skin freely. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 5 of 6",
+      "explanation": "A) Wrong: Facial skin contains no dermis is false; facial skin has a richly vascular dermis with sebaceous glands.\nB) Correct: Deep fascia is absent over the face so muscles of facial expression can insert directly into skin to move it freely.\nC) Wrong: The face has no subcutaneous tissue is false; superficial fascia (containing fat, muscles of expression, and vessels) is well developed.\nD) Wrong: Facial bones lack periosteum is incorrect; facial bones are covered by normal periosteum.\nE) Wrong: There are no blood vessels in the face is blatantly false—the face has one of the richest arterial supplies in the body.\nKey concept: Deep fascia is a dense, inelastic fibrous membrane wrapping limb muscles and forming intermuscular septa to keep compartments tight and aid venous return. Over the face (and anterior abdominal wall), deep fascia is absent so that cutaneous muscles of facial expression (derived from the second pharyngeal arch, supplied by CN VII) can attach directly to the dermis and wrinkle or animate the skin. Memory trick: Because the face lacks deep fascia and has lax subcutaneous tissue, facial lacerations gape easily and edema (e.g., periorbital swelling) spreads rapidly across the soft tissues.",
       "difficulty": "Medium",
       "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
     },
@@ -841,7 +841,7 @@ const KMU_FOUNDATION_BLOCK_A = {
         "Direct continuity with the epidermis"
       ],
       "answer": 1,
-      "explanation": "Because deep fascia is inelastic, edema or hemorrhage inside a compartment raises tissue pressure above capillary perfusion pressure, requiring urgent fasciotomy. KMU 1st Year MBBS Foundation Module • General Anatomy (20 High-Yield MCQs) Page 6 of 6",
+      "explanation": "A) Wrong: High elasticity and stretchability would accommodate swelling safely and prevent compartment syndrome.\nB) Correct: Inelastic deep fascia creates closed osteofascial compartments, causing pressure to spike rapidly during edema or hemorrhage.\nC) Wrong: Rich fat content characterizes superficial fascia, not deep fascia.\nD) Wrong: Absence of collagen is false; deep fascia is made predominantly of densely packed collagen fibers.\nE) Wrong: Direct continuity with the epidermis is false; superficial fascia lies between the dermis and deep fascia.\nKey concept: Strong deep fascia (like fascia lata and crural fascia) sends intermuscular septa to bone, dividing limbs into rigid, closed osteofascial compartments. Because the fibrous walls cannot stretch significantly, trauma-induced swelling or bleeding sharply elevates intracompartmental pressure above capillary perfusion pressure, triggering muscle and nerve ischemia (acute compartment syndrome). Definitive management is urgent surgical fasciotomy. Memory trick: Pain out of proportion to exam findings—especially exacerbated by passive stretch of the compartment muscles—is the earliest and most reliable clinical sign of acute compartment syndrome.",
       "difficulty": "Medium",
       "chapter": "NERVOUS SYSTEM & SKIN/FASCIAE"
     }
