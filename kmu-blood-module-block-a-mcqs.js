@@ -1415,7 +1415,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Calcitriol"
       ],
       "answer": 1,
-      "explanation": "About 90% of erythropoietin is produced by the kidneys in response to tissue hypoxia (via HIF-1α).",
+      "explanation": "A) Wrong: TPO platelets.\nB) Correct: EPO lack causes renal anaemia.\nC) Wrong: Aldosterone salt.\nD) Wrong: Renin pressure.\nE) Wrong: Calcitriol calcium.\nKey concept: Peritubular cells make EPO. Memory trick: Give iron with EPO therapy.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1429,7 +1429,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Somatostatin"
       ],
       "answer": 1,
-      "explanation": "Intrinsic factor binds vitamin B12 and enables its receptor-mediated absorption in the terminal ileum.",
+      "explanation": "A) Wrong: Pepsinogen digests protein.\nB) Correct: Intrinsic factor is needed for B12.\nC) Wrong: Gastrin stimulates acid.\nD) Wrong: Mucin protects.\nE) Wrong: Somatostatin inhibits.\nKey concept: Parietal cells secrete it. Memory trick: Neuropathy: dorsal columns.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1443,7 +1443,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Reduced blood viscosity"
       ],
       "answer": 1,
-      "explanation": "Low ambient PO2 stimulates erythropoietin synthesis, raising hematocrit to boost oxygen-carrying capacity.",
+      "explanation": "A) Wrong: Volume is not the trigger.\nB) Correct: Hypoxia drives EPO.\nC) Wrong: Iron excess is not.\nD) Wrong: Breathing increases.\nE) Wrong: Viscosity rises as a result.\nKey concept: Red cell mass rises. Memory trick: Secondary polycythaemia.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1457,7 +1457,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Total peripheral vasodilation"
       ],
       "answer": 1,
-      "explanation": "Blood viscosity rises exponentially as hematocrit exceeds ~50%, increasing cardiac workload and thrombotic risk.",
+      "explanation": "A) Wrong: Plasma volume not dramatic.\nB) Correct: High haematocrit raises viscosity.\nC) Wrong: Permeability not.\nD) Wrong: Deformability not increased.\nE) Wrong: Not generalized dilation.\nKey concept: Flow resistance rises. Memory trick: Phlebotomy treats.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1471,7 +1471,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "365 days"
       ],
       "answer": 2,
-      "explanation": "Senescent RBCs become fragile after ~120 days and are cleared mainly by macrophages in the spleen and liver.",
+      "explanation": "A) Wrong: 10 too short.\nB) Wrong: 30 too short.\nC) Correct: Red cells live 120 days.\nD) Wrong: 240 too long.\nE) Wrong: 365 too long.\nKey concept: Spleen removes old cells. Memory trick: HbA1c reflects this.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1485,7 +1485,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Albumin"
       ],
       "answer": 1,
-      "explanation": "Transferrin transports iron in blood; ferritin is the main soluble intracellular storage form of iron.",
+      "explanation": "A) Wrong: Ferritin stores.\nB) Correct: Transferrin carries iron.\nC) Wrong: Hemosiderin stores.\nD) Wrong: Ceruloplasmin copper.\nE) Wrong: Albumin general.\nKey concept: It delivers to marrow. Memory trick: TIBC measures it.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1499,7 +1499,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Sickle-shaped"
       ],
       "answer": 1,
-      "explanation": "Inadequate iron limits heme synthesis, resulting in small (low MCV) and pale (low MCHC) erythrocytes.",
+      "explanation": "A) Wrong: Macrocytes are megaloblastic.\nB) Correct: Iron lack: small pale cells.\nC) Wrong: Normocytic is other causes.\nD) Wrong: Spherocytes differ.\nE) Wrong: Sickles are HbS.\nKey concept: Haemoglobin synthesis falls. Memory trick: Ferritin low first.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1513,7 +1513,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Kidney"
       ],
       "answer": 1,
-      "explanation": "Hematopoiesis shifts from yolk sac (early) → liver/spleen (middle trimester) → bone marrow (last month and postnatal).",
+      "explanation": "A) Wrong: Yolk sac early.\nB) Correct: Liver makes cells mid-gestation.\nC) Wrong: Marrow late.\nD) Wrong: Thymus T cells.\nE) Wrong: Kidney not primary.\nKey concept: Spleen and nodes help. Memory trick: Young liver yields blood.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1527,7 +1527,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Hexokinase"
       ],
       "answer": 1,
-      "explanation": "Carbonic anhydrase accelerates the CO2 + H2O ⇌ H2CO3 reaction roughly 5,000-fold inside erythrocytes.",
+      "explanation": "A) Wrong: Catalase H2O2.\nB) Correct: Carbonic anhydrase hydrates CO2.\nC) Wrong: MPO HOCl.\nD) Wrong: SOD superoxide.\nE) Wrong: Hexokinase glucose.\nKey concept: HCO3- then exits for Cl-. Memory trick: Chloride shift.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1541,7 +1541,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Plasminogen"
       ],
       "answer": 0,
-      "explanation": "Haptoglobin binds free hemoglobin; serum haptoglobin drops sharply in intravascular hemolysis.",
+      "explanation": "A) Correct: Haptoglobin binds free Hb.\nB) Wrong: Transferrin iron.\nC) Wrong: Fibrinogen clot.\nD) Wrong: Heparin anticoagulant.\nE) Wrong: Plasminogen lysis.\nKey concept: Complex cleared by macrophages. Memory trick: Level falls in haemolysis.",
       "difficulty": "Medium",
       "chapter": "RBCS, ANEMIA & POLYCYTHEMIA"
     },
@@ -1555,7 +1555,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Chemotaxis"
       ],
       "answer": 1,
-      "explanation": "Leukocyte recruitment proceeds via margination → rolling → tight adhesion → diapedesis → chemotaxis.",
+      "explanation": "A) Wrong: Margination is lining wall.\nB) Correct: Diapedesis is squeezing through.\nC) Wrong: Opsonization is coating.\nD) Wrong: Phagocytosis is eating.\nE) Wrong: Chemotaxis is directed movement.\nKey concept: Neutrophils leave vessels. Memory trick: Uses PECAM-1.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1569,7 +1569,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Degranulation"
       ],
       "answer": 1,
-      "explanation": "Phagocytes express Fc receptors (for IgG) and complement receptors (for C3b) to rapidly engulf opsonized microbes.",
+      "explanation": "A) Wrong: Chemotaxis is migration.\nB) Correct: Opsonization aids uptake.\nC) Wrong: Diapedesis exit.\nD) Wrong: Margination adherence.\nE) Wrong: Degranulation release.\nKey concept: Fc and C3b receptors bind. Memory trick: Encapsulated organisms need it.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1583,7 +1583,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Bone marrow stem cell proliferation"
       ],
       "answer": 0,
-      "explanation": "Resident tissue macrophages form the first line of defense; neutrophil invasion is the second line (~1 hour).",
+      "explanation": "A) Correct: Tissue macrophages act first.\nB) Wrong: Monocytes later.\nC) Wrong: Antibody days.\nD) Wrong: T cells days.\nE) Wrong: Marrow response days.\nKey concept: They are already present. Memory trick: Neutrophils are second line.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1597,7 +1597,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Margination"
       ],
       "answer": 1,
-      "explanation": "NADPH oxidase generates reactive oxygen species essential for intracellular killing of ingested bacteria.",
+      "explanation": "A) Wrong: Chemotaxis intact.\nB) Correct: CGD impairs the burst.\nC) Wrong: Diapedesis intact.\nD) Wrong: Antibody intact.\nE) Wrong: Margination intact.\nKey concept: No superoxide forms. Memory trick: Prophylactic antimicrobials.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1611,7 +1611,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Destroy local fibroblasts"
       ],
       "answer": 1,
-      "explanation": "Fibrinogen leaking into inflamed tissue forms clots that wall off the infected area.",
+      "explanation": "A) Wrong: It does not aid spread.\nB) Correct: Walling off limits spread.\nC) Wrong: Leukocytes enter.\nD) Wrong: Permeability is raised early.\nE) Wrong: Not aimed at fibroblasts.\nKey concept: Fibrinogen clots block tissue spaces and lymph. Memory trick: Staphylococci are walled off quickly.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1625,7 +1625,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "B lymphocyte"
       ],
       "answer": 1,
-      "explanation": "Eosinophils attach to parasites and release hydrolytic enzymes, reactive oxygen species, and major basic protein.",
+      "explanation": "A) Wrong: Neutrophil bacteria.\nB) Correct: Eosinophils attack helminths.\nC) Wrong: Basophil mediators.\nD) Wrong: Monocyte macrophages.\nE) Wrong: B cell antibody.\nKey concept: They also degrade allergy mediators. Memory trick: Raised in allergy too.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1639,7 +1639,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Erythropoietin"
       ],
       "answer": 0,
-      "explanation": "Histamine induces redness (rubor), heat (calor), and swelling (tumor) in acute inflammation.",
+      "explanation": "A) Correct: Histamine dilates and leaks.\nB) Wrong: Epinephrine constricts mostly.\nC) Wrong: TXA2 constricts.\nD) Wrong: ADH water.\nE) Wrong: EPO red cells.\nKey concept: Bradykinin and prostaglandins assist. Memory trick: Redness and swelling.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1653,7 +1653,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "2 months in blood"
       ],
       "answer": 0,
-      "explanation": "During serious infection, tissue neutrophils die within hours while phagocytosing bacteria, forming pus.",
+      "explanation": "A) Correct: Neutrophils last hours in blood.\nB) Wrong: 120 days is RBC.\nC) Wrong: 10 years no.\nD) Wrong: A week no.\nE) Wrong: 2 months no.\nKey concept: Then days in tissue. Memory trick: Infection shortens it.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1667,7 +1667,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Langerhans cells"
       ],
       "answer": 1,
-      "explanation": "Kupffer cells line hepatic sinusoids and clear bacteria absorbed from the GI tract via portal blood.",
+      "explanation": "A) Wrong: Microglia brain.\nB) Correct: Kupffer cells are hepatic macrophages.\nC) Wrong: Alveolar lung.\nD) Wrong: Osteoclasts bone.\nE) Wrong: Langerhans skin.\nKey concept: They clear portal microbes. Memory trick: Monocyte derived or embryonic.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1681,7 +1681,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Lymphocytosis"
       ],
       "answer": 0,
-      "explanation": "Normal flora in the mouth, colon, and respiratory tract rapidly invade tissues when neutrophils vanish.",
+      "explanation": "A) Correct: Agranulocytosis removes defence.\nB) Wrong: Polycythaemia is red excess.\nC) Wrong: Thrombocytosis platelets.\nD) Wrong: Eosinophilia excess.\nE) Wrong: Lymphocytosis excess.\nKey concept: Marrow stops making WBCs. Memory trick: Drugs: clozapine, carbimazole.",
       "difficulty": "Medium",
       "chapter": "LEUKOCYTES, MACROPHAGES & INFLAMMATION"
     },
@@ -1695,7 +1695,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "IgE"
       ],
       "answer": 1,
-      "explanation": "IgM is a potent activator of complement; IgG dominates the secondary (anamnestic) response.",
+      "explanation": "A) Wrong: IgG later.\nB) Correct: IgM is first.\nC) Wrong: IgA dimer.\nD) Wrong: IgD receptor.\nE) Wrong: IgE monomer.\nKey concept: Pentamer. Memory trick: Best complement activator.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1709,7 +1709,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "IgD"
       ],
       "answer": 1,
-      "explanation": "Maternal IgG provides passive protection during the first few months of life.",
+      "explanation": "A) Wrong: IgM no.\nB) Correct: IgG crosses placenta.\nC) Wrong: IgA no.\nD) Wrong: IgE no.\nE) Wrong: IgD no.\nKey concept: Via FcRn. Memory trick: Longest half-life.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1723,7 +1723,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "IgD"
       ],
       "answer": 3,
-      "explanation": "Cross-linking of allergen-specific IgE on mast cells triggers rapid degranulation of histamine and leukotrienes.",
+      "explanation": "A) Wrong: IgG no.\nB) Wrong: IgM no.\nC) Wrong: IgA no.\nD) Correct: IgE mediates anaphylaxis.\nE) Wrong: IgD no.\nKey concept: Binds mast cell Fc receptors. Memory trick: Omalizumab targets it.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1737,7 +1737,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "IgD"
       ],
       "answer": 1,
-      "explanation": "Secretory IgA protects epithelial linings from viral and bacterial colonization.",
+      "explanation": "A) Wrong: IgG serum.\nB) Correct: IgA is secretory.\nC) Wrong: IgM pentamer.\nD) Wrong: IgE allergy.\nE) Wrong: IgD receptor.\nKey concept: Dimer with secretory piece. Memory trick: In colostrum.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1751,7 +1751,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Fibrinogen"
       ],
       "answer": 1,
-      "explanation": "Rule of 8: CD4 × MHC II = 8; CD8 × MHC I = 8.",
+      "explanation": "A) Wrong: Class I CD8.\nB) Correct: CD4 sees class II.\nC) Wrong: C3b complement.\nD) Wrong: IgE receptors allergy.\nE) Wrong: Fibrinogen clotting.\nKey concept: APCs present. Memory trick: Rule of 8.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1765,7 +1765,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Thrombin"
       ],
       "answer": 1,
-      "explanation": "CD8+ T cells recognize viral peptides displayed on MHC Class I molecules of nucleated cells.",
+      "explanation": "A) Wrong: Histamine basophils.\nB) Correct: CTLs use perforin and granzyme.\nC) Wrong: IgG plasma cells.\nD) Wrong: EPO kidney.\nE) Wrong: Thrombin clotting.\nKey concept: Pores let granzymes in. Memory trick: Also Fas ligand.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1779,7 +1779,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Factor H and Factor I"
       ],
       "answer": 1,
-      "explanation": "The MAC inserts directly into bacterial membranes, causing osmotic lysis.",
+      "explanation": "A) Wrong: C1qrs initiates.\nB) Correct: MAC is C5b-9.\nC) Wrong: C3a, C5a inflame.\nD) Wrong: C2b, C4b are fragments.\nE) Wrong: H and I regulate.\nKey concept: It forms a pore. Memory trick: Lack: Neisseria.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1793,7 +1793,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Non-specific mechanical barrier"
       ],
       "answer": 1,
-      "explanation": "Administering tetanus antitoxin (preformed antibodies) would be artificial passive immunity.",
+      "explanation": "A) Wrong: Natural passive is maternal.\nB) Correct: Toxoid gives active artificial immunity.\nC) Wrong: Artificial passive is antiserum.\nD) Wrong: Innate is nonspecific.\nE) Wrong: Barriers are physical.\nKey concept: The host makes antibody and memory. Memory trick: Booster every 10 years.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1807,7 +1807,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "CD4+ T cells form complement proteins directly"
       ],
       "answer": 0,
-      "explanation": "Loss of CD4+ T-helper cells leaves the host vulnerable to opportunistic infections and malignancies.",
+      "explanation": "A) Correct: CD4 cells orchestrate immunity.\nB) Wrong: No RBC production.\nC) Wrong: No O2 carriage.\nD) Wrong: No clotting factors.\nE) Wrong: No complement synthesis.\nKey concept: Cytokines activate other cells. Memory trick: AIDS infections follow.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1821,7 +1821,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Complement deficiency"
       ],
       "answer": 3,
-      "explanation": "Type IV hypersensitivity is mediated by sensitized T lymphocytes and macrophages rather than antibodies.",
+      "explanation": "A) Wrong: Type I minutes.\nB) Wrong: Type II antibody.\nC) Wrong: Type III complexes.\nD) Correct: PPD is type IV.\nE) Wrong: Not complement lack.\nKey concept: T cells and macrophages. Memory trick: Induration, not redness, is measured.",
       "difficulty": "Medium",
       "chapter": "IMMUNITY & ALLERGY"
     },
@@ -1835,7 +1835,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Antigen A; Anti-A antibodies"
       ],
       "answer": 0,
-      "explanation": "Type A has A antigens and naturally occurring IgM anti-B antibodies.",
+      "explanation": "A) Correct: Group A: A antigen, anti-B.\nB) Wrong: That is B.\nC) Wrong: That is AB.\nD) Wrong: That is O.\nE) Wrong: Anti-A would self-agglutinate.\nKey concept: Antibodies target the absent antigen. Memory trick: Anti-B is mostly IgM.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1849,7 +1849,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "AB negative"
       ],
       "answer": 1,
-      "explanation": "O-negative RBCs lack A, B, and Rh(D) antigens, minimizing risk of agglutination by recipient plasma antibodies.",
+      "explanation": "A) Wrong: AB+ is recipient.\nB) Correct: O negative is universal donor.\nC) Wrong: A+ has antigens.\nD) Wrong: B+ has antigens.\nE) Wrong: AB- has A and B.\nKey concept: No A, B, D antigens. Memory trick: Plasma rule is reversed.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1863,7 +1863,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "O positive"
       ],
       "answer": 1,
-      "explanation": "AB-positive individuals lack anti-A, anti-B, and anti-D antibodies in their plasma.",
+      "explanation": "A) Wrong: O- receives only O-.\nB) Correct: AB positive receives all.\nC) Wrong: A- limited.\nD) Wrong: B- limited.\nE) Wrong: O+ only O.\nKey concept: No anti-A, anti-B or need to avoid D. Memory trick: AB plasma is universal.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1877,7 +1877,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Iron supplementation"
       ],
       "answer": 1,
-      "explanation": "Anti-D antibodies neutralize fetal Rh+ RBCs entering maternal circulation before maternal immune sensitization occurs.",
+      "explanation": "A) Wrong: Vitamin K is for clotting.\nB) Correct: Anti-D prevents sensitization.\nC) Wrong: AB blood would harm.\nD) Wrong: Aspirin no.\nE) Wrong: Iron no.\nKey concept: It clears fetal cells. Memory trick: Also after miscarriage.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1891,7 +1891,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Maternal IgM blocks Rh antigens"
       ],
       "answer": 0,
-      "explanation": "Unlike ABO antibodies (naturally occurring IgM), anti-D antibodies require prior Rh+ blood exposure.",
+      "explanation": "A) Correct: Anti-D is not natural.\nB) Wrong: Fetus has antigen.\nC) Wrong: IgG can cross.\nD) Wrong: Placenta does not destroy.\nE) Wrong: IgM does not block.\nKey concept: Sensitization mainly at delivery. Memory trick: Later pregnancies at risk.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1905,7 +1905,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Metabolic alkalosis"
       ],
       "answer": 0,
-      "explanation": "Intravascular hemolysis triggers shock and acute tubular necrosis.",
+      "explanation": "A) Correct: Haemolysis damages kidneys.\nB) Wrong: EPO no.\nC) Wrong: Albumin no.\nD) Wrong: GFR falls.\nE) Wrong: Acidosis likelier.\nKey concept: Vasoconstriction and casts. Memory trick: Give fluids.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1919,7 +1919,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Two units of donor blood together"
       ],
       "answer": 0,
-      "explanation": "Major cross-match verifies that the recipient's plasma contains no antibodies against the donor's RBCs.",
+      "explanation": "A) Correct: Major: donor cells, recipient serum.\nB) Wrong: That is minor.\nC) Wrong: Not serum with serum.\nD) Wrong: Not platelets.\nE) Wrong: Not two donors.\nKey concept: Finds recipient antibodies. Memory trick: Done before transfusion.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1933,7 +1933,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Homograft"
       ],
       "answer": 1,
-      "explanation": "Autograft = same person; Isograft = identical twin; Allograft = same species; Xenograft = different species.",
+      "explanation": "A) Wrong: Autograft self.\nB) Correct: Twin transplant is isograft.\nC) Wrong: Allograft non-identical.\nD) Wrong: Xenograft other species.\nE) Wrong: Homograft means allograft.\nKey concept: Identical genes. Memory trick: No rejection expected.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1947,7 +1947,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Tolerance"
       ],
       "answer": 0,
-      "explanation": "Hyperacute rejection is mediated by preformed anti-ABO or anti-HLA antibodies and complement.",
+      "explanation": "A) Correct: Hyperacute is immediate.\nB) Wrong: Acute is weeks.\nC) Wrong: Chronic months.\nD) Wrong: GVHD differs.\nE) Wrong: Tolerance is acceptance.\nKey concept: Preformed antibodies thrombose vessels. Memory trick: Remove the graft.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1961,7 +1961,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Vitamin K"
       ],
       "answer": 0,
-      "explanation": "By suppressing T-cell IL-2 production, cyclosporine dramatically improves solid organ transplant survival.",
+      "explanation": "A) Correct: Calcineurin inhibitors block IL-2.\nB) Wrong: Aspirin COX.\nC) Wrong: Heparin clotting.\nD) Wrong: Warfarin clotting.\nE) Wrong: Vitamin K clotting.\nKey concept: T cells cannot expand. Memory trick: Tacrolimus similar.",
       "difficulty": "Medium",
       "chapter": "BLOOD TYPES, TRANSFUSION & TRANSPLANTATION"
     },
@@ -1975,7 +1975,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Growth of fibrous tissue"
       ],
       "answer": 1,
-      "explanation": "Local myogenic spasm, autacoids (thromboxane A2), and nervous reflexes constrict the injured vessel immediately.",
+      "explanation": "A) Wrong: Fibrin later.\nB) Correct: Spasm comes first.\nC) Wrong: Lysis last.\nD) Wrong: Retraction later.\nE) Wrong: Fibrosis last.\nKey concept: Vessel constricts. Memory trick: Then platelet plug.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -1989,7 +1989,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Inhibits thrombin directly"
       ],
       "answer": 1,
-      "explanation": "vWF deficiency impairs primary hemostasis (prolonged bleeding time) and lowers Factor VIII levels.",
+      "explanation": "A) Wrong: Not plasminogen activator.\nB) Correct: vWF bridges platelets to collagen.\nC) Wrong: Thrombin makes fibrin.\nD) Wrong: Plasmin dissolves.\nE) Wrong: Antithrombin inhibits.\nKey concept: It also protects factor VIII. Memory trick: Commonest inherited bleeding disorder.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2003,7 +2003,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Fibrinogen"
       ],
       "answer": 1,
-      "explanation": "TXA2 promotes platelet aggregation and vasoconstriction; platelets cannot synthesize new COX-1 because they lack nuclei.",
+      "explanation": "A) Wrong: PGI2 is endothelial.\nB) Correct: Aspirin lowers TXA2.\nC) Wrong: Heparin unaffected.\nD) Wrong: VIII unaffected.\nE) Wrong: Fibrinogen unaffected.\nKey concept: Platelets cannot resynthesize COX. Memory trick: Low dose spares endothelium.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2017,7 +2017,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Plasmin"
       ],
       "answer": 1,
-      "explanation": "Tissue factor complexes with Factor VIIa to activate Factor X; monitored clinically by prothrombin time (PT / INR).",
+      "explanation": "A) Wrong: XII intrinsic.\nB) Correct: Tissue factor starts extrinsic.\nC) Wrong: VIII cofactor.\nD) Wrong: IX intrinsic.\nE) Wrong: Plasmin lyses.\nKey concept: Binds VII. Memory trick: Tested by PT.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2031,7 +2031,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Factor XIII"
       ],
       "answer": 1,
-      "explanation": "Hemophilia A (X-linked recessive) = Factor VIII deficiency; Hemophilia B = Factor IX deficiency.",
+      "explanation": "A) Wrong: VII prolongs PT.\nB) Correct: Haemophilia A lacks VIII.\nC) Wrong: IX is haemophilia B.\nD) Wrong: X prolongs both.\nE) Wrong: XIII has normal aPTT.\nKey concept: Intrinsic path fails. Memory trick: X-linked.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2045,7 +2045,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Factor VII"
       ],
       "answer": 2,
-      "explanation": "Thrombin activates Factor XIII to covalently cross-link adjacent fibrin strands.",
+      "explanation": "A) Wrong: I is substrate.\nB) Wrong: II is prothrombin.\nC) Correct: XIII cross-links fibrin.\nD) Wrong: XII contact.\nE) Wrong: VII extrinsic.\nKey concept: Stabilizes clot. Memory trick: Urea solubility test.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2059,7 +2059,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Antithrombin III"
       ],
       "answer": 1,
-      "explanation": "Mnemonic: 1972 (Factors X, IX, VII, II). Warfarin therapy is monitored via PT/INR.",
+      "explanation": "A) Wrong: Not I, V, VIII, XIII.\nB) Correct: Warfarin affects II, VII, IX, X.\nC) Wrong: Not XII only.\nD) Wrong: Not vWF.\nE) Wrong: Not antithrombin.\nKey concept: Carboxylation fails. Memory trick: Monitor INR.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2073,7 +2073,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Factor XIII"
       ],
       "answer": 1,
-      "explanation": "Heparin is monitored clinically using aPTT; its antidote is protamine sulfate.",
+      "explanation": "A) Wrong: Not vitamin K.\nB) Correct: Heparin activates antithrombin.\nC) Wrong: Not tissue factor.\nD) Wrong: Not TXA2.\nE) Wrong: Not XIII.\nKey concept: IIa and Xa are inactivated. Memory trick: Watch for HIT.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2087,7 +2087,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Catalase"
       ],
       "answer": 1,
-      "explanation": "Tissue plasminogen activator (tPA) is used therapeutically in acute ischemic stroke to dissolve thrombi.",
+      "explanation": "A) Wrong: Thrombin forms fibrin.\nB) Correct: Plasmin digests fibrin.\nC) Wrong: Xa makes thrombin.\nD) Wrong: Renin splits angiotensinogen.\nE) Wrong: Catalase splits H2O2.\nKey concept: tPA activates it. Memory trick: Tranexamic acid blocks it.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     },
@@ -2101,7 +2101,7 @@ const KMU_BLOOD_MODULE_BLOCK_A = {
         "Fe2+"
       ],
       "answer": 2,
-      "explanation": "Citrate and EDTA prevent blood clotting in lab tubes by chelating free Ca2+.",
+      "explanation": "A) Wrong: Na+ monovalent.\nB) Wrong: K+ monovalent.\nC) Correct: Ca2+ is essential for clotting.\nD) Wrong: Cl- anion.\nE) Wrong: Fe2+ is not the cofactor.\nKey concept: It anchors factors to phospholipid. Memory trick: EDTA prevents clotting.",
       "difficulty": "Medium",
       "chapter": "HEMOSTASIS & BLOOD COAGULATION"
     }

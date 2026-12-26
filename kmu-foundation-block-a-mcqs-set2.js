@@ -2259,7 +2259,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Final value ÷ Initial value"
       ],
       "answer": 1,
-      "explanation": "Gain = Correction / Residual Error. A larger negative gain indicates greater effectiveness in correcting disturbances.",
+      "explanation": "A) Wrong: This inverts the formula.\nB) Correct: Gain is correction divided by error.\nC) Wrong: Set point is not multiplied.\nD) Wrong: They are not added.\nE) Wrong: This ratio is not gain.\nKey concept: Correction is 94-50 = 44 and error 94-100 = -6, so gain is about -7.3. Memory trick: This question is an exact repeat of Q301.",
       "difficulty": "Medium",
       "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
     },
@@ -2273,7 +2273,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Antagonistic hormonal control"
       ],
       "answer": 2,
-      "explanation": "Uncontrolled positive feedback amplifies the initial disturbance rather than opposing it.",
+      "explanation": "A) Wrong: Negative feedback opposes.\nB) Wrong: Feed-forward anticipates.\nC) Correct: Vicious cycle is positive feedback.\nD) Wrong: Adaptive learns.\nE) Wrong: Antagonism opposes.\nKey concept: Each fall worsens the next. Memory trick: This question is an exact repeat of Q302.",
       "difficulty": "Medium",
       "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
     },
@@ -2287,7 +2287,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Intracellular proteins"
       ],
       "answer": 3,
-      "explanation": "ECF is rich in Na+ (~142 mEq/L), Cl− (~103 mEq/L), and HCO3 −; ICF is rich in K+ (~140 mEq/L).",
+      "explanation": "A) Wrong: K+ is high inside.\nB) Wrong: Mg2+ is high inside.\nC) Wrong: Phosphate is high inside.\nD) Correct: Na+ is the main ECF cation.\nE) Wrong: Proteins are high inside.\nKey concept: The pump keeps it out of cells. Memory trick: This question is an exact repeat of Q303.",
       "difficulty": "Medium",
       "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
     },
@@ -2301,7 +2301,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Osmotic regulation"
       ],
       "answer": 2,
-      "explanation": "Feed-forward control initiates corrective responses before the actual physiological variable deviates.",
+      "explanation": "A) Wrong: Negative feedback is reactive.\nB) Wrong: Positive amplifies.\nC) Correct: Anticipation is feed-forward.\nD) Wrong: Delay is opposite.\nE) Wrong: Not osmotic.\nKey concept: The brain acts before a change. Memory trick: This question is an exact repeat of Q304.",
       "difficulty": "Medium",
       "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
     },
@@ -2315,7 +2315,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "It requires no hormones"
       ],
       "answer": 1,
-      "explanation": "Dividing correction by zero residual error yields an infinite theoretical gain.",
+      "explanation": "A) Wrong: It is slow.\nB) Correct: Infinite gain means no residual error.\nC) Wrong: It is negative feedback.\nD) Wrong: It uses kidneys.\nE) Wrong: Hormones modify it.\nKey concept: Pressure natriuresis persists until set point. Memory trick: This question is an exact repeat of Q305.",
       "difficulty": "Medium",
       "chapter": "HOMEOSTASIS & CONTROL SYSTEMS"
     },
@@ -2329,7 +2329,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Claudin"
       ],
       "answer": 1,
-      "explanation": "Cholesterol acts as a fluidity buffer in the lipid bilayer, preventing excessive rigidity or fluidity.",
+      "explanation": "A) Wrong: Glycocalyx is surface sugar.\nB) Correct: Cholesterol buffers fluidity.\nC) Wrong: Spectrin is skeleton.\nD) Wrong: Actin is skeleton.\nE) Wrong: Claudin seals junctions.\nKey concept: It sits between fatty tails. Memory trick: This question is an exact repeat of Q306.",
       "difficulty": "Medium",
       "chapter": "THE CELL & ITS FUNCTIONS"
     },
@@ -2343,7 +2343,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Primary active transport"
       ],
       "answer": 1,
-      "explanation": "LDL particles normally bind cell-surface LDL receptors and enter via clathrin-coated pits.",
+      "explanation": "A) Wrong: No simple diffusion role.\nB) Correct: LDL uptake is receptor endocytosis.\nC) Wrong: Water pinocytosis is separate.\nD) Wrong: Bile exocytosis is separate.\nE) Wrong: Not pumping.\nKey concept: Clathrin pits internalize receptor and LDL. Memory trick: This question is an exact repeat of Q307.",
       "difficulty": "Medium",
       "chapter": "THE CELL & ITS FUNCTIONS"
     },
@@ -2357,7 +2357,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Nucleolus"
       ],
       "answer": 1,
-      "explanation": "Peroxisomes perform β-oxidation of very-long-chain fatty acids and neutralize H2O2 via catalase.",
+      "explanation": "A) Wrong: Lysosomes digest.\nB) Correct: Peroxisomes handle H2O2.\nC) Wrong: Golgi sorts.\nD) Wrong: Rough ER makes protein.\nE) Wrong: Nucleolus makes rRNA.\nKey concept: Oxidases make it and catalase removes it. Memory trick: This question is an exact repeat of Q308.",
       "difficulty": "Medium",
       "chapter": "THE CELL & ITS FUNCTIONS"
     },
@@ -2371,7 +2371,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Neither involves the plasma membrane"
       ],
       "answer": 2,
-      "explanation": "Pinocytosis (\"cell drinking\") takes in extracellular fluid continuously; phagocytosis (\"cell eating\") engulfs bacteria and debris.",
+      "explanation": "A) Wrong: Not all cells.\nB) Wrong: Reversed.\nC) Correct: Phagocytosis takes large particles.\nD) Wrong: Pinocytosis needs ATP.\nE) Wrong: Both use membrane.\nKey concept: Mainly neutrophils and macrophages. Memory trick: This question is an exact repeat of Q309.",
       "difficulty": "Medium",
       "chapter": "THE CELL & ITS FUNCTIONS"
     },
@@ -2385,7 +2385,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Integrin"
       ],
       "answer": 1,
-      "explanation": "Kinesin moves cargo toward the (+) end (anterograde); dynein moves cargo toward the (−) end (retrograde).",
+      "explanation": "A) Wrong: Dynein is retrograde.\nB) Correct: Kinesin moves anterograde.\nC) Wrong: Myosin II contracts muscle.\nD) Wrong: Tropomyosin regulates.\nE) Wrong: Integrin adheres.\nKey concept: It walks toward microtubule plus ends. Memory trick: This question is an exact repeat of Q310.",
       "difficulty": "Medium",
       "chapter": "THE CELL & ITS FUNCTIONS"
     },
@@ -2399,7 +2399,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Simple diffusion plateaus at high concentrations"
       ],
       "answer": 1,
-      "explanation": "Carrier-mediated facilitated diffusion plateaus when all binding sites on the carrier protein become saturated.",
+      "explanation": "A) Wrong: No direct ATP.\nB) Correct: Carriers saturate.\nC) Wrong: Simple diffusion needs no carrier.\nD) Wrong: It goes downhill.\nE) Wrong: Simple diffusion does not plateau.\nKey concept: Transport reaches Vmax. Memory trick: This question is an exact repeat of Q311.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE TRANSPORT"
     },
@@ -2413,7 +2413,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Voltage-gated Na+ channel"
       ],
       "answer": 1,
-      "explanation": "SGLT1 uses secondary active symport to absorb Na+ and glucose, creating an osmotic gradient that pulls water back into enterocytes.",
+      "explanation": "A) Wrong: CFTR drives loss.\nB) Correct: SGLT1 survives cholera.\nC) Wrong: H+-K+ is gastric.\nD) Wrong: AQP2 is renal.\nE) Wrong: Na+ channels are not the route.\nKey concept: It co-absorbs Na+ and glucose; water follows. Memory trick: This question is an exact repeat of Q312.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE TRANSPORT"
     },
@@ -2427,7 +2427,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Voltage-gated K+ channel"
       ],
       "answer": 1,
-      "explanation": "Inhibiting Na+-K+ ATPase raises intracellular Na+, slowing the Na+-Ca2+ exchanger and increasing SR Ca2+ stores.",
+      "explanation": "A) Wrong: SERCA no.\nB) Correct: Digoxin blocks the Na+ pump.\nC) Wrong: L-type no.\nD) Wrong: Ryanodine no.\nE) Wrong: K+ channel no.\nKey concept: NCX slows and SR Ca2+ rises. Memory trick: This question is an exact repeat of Q313.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE TRANSPORT"
     },
@@ -2441,7 +2441,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "It operates without ATP"
       ],
       "answer": 1,
-      "explanation": "Unequal positive ion transport directly contributes about −4 mV to the resting membrane potential.",
+      "explanation": "A) Wrong: Not voltage opened.\nB) Correct: 3:2 ratio is electrogenic.\nC) Wrong: No Cl-.\nD) Wrong: No spikes.\nE) Wrong: Needs ATP.\nKey concept: Net positive charge leaves. Memory trick: This question is an exact repeat of Q314.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE TRANSPORT"
     },
@@ -2455,7 +2455,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Pump urea out actively"
       ],
       "answer": 2,
-      "explanation": "Urea enters the RBC freely, making the solution effectively hypotonic (reflection coefficient ≈ 0), driving water inward until lysis.",
+      "explanation": "A) Wrong: Crenation needs hypertonicity.\nB) Wrong: Volume changes.\nC) Correct: Urea causes haemolysis.\nD) Wrong: Water still crosses.\nE) Wrong: No active urea pump.\nKey concept: It enters cells, and water follows. Memory trick: This question is an exact repeat of Q315.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE TRANSPORT"
     },
@@ -2469,7 +2469,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "−140 mV"
       ],
       "answer": 3,
-      "explanation": "Resting membrane potential (~−90 mV) lies close to EK (−94 mV) because resting K+ permeability greatly exceeds Na+ permeability.",
+      "explanation": "A) Wrong: +61 is ENa.\nB) Wrong: 0 means no gradient.\nC) Wrong: -40 is too depolarized.\nD) Correct: EK is about -94 mV.\nE) Wrong: -140 is too negative.\nKey concept: High inside K+ drives outward diffusion. Memory trick: This question is an exact repeat of Q316.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE & ACTION POTENTIALS"
     },
@@ -2483,7 +2483,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Unaffected by the Nernst equation"
       ],
       "answer": 1,
-      "explanation": "Raising extracellular K+ reduces the outward K+ concentration gradient, depolarizing the resting membrane potential.",
+      "explanation": "A) Wrong: Not hyperpolarized.\nB) Correct: Hyperkalaemia depolarizes.\nC) Wrong: It changes.\nD) Wrong: No reversal.\nE) Wrong: Nernst applies.\nKey concept: EK becomes less negative. Memory trick: This question is an exact repeat of Q317.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE & ACTION POTENTIALS"
     },
@@ -2497,7 +2497,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Failure of the Na+-K+ pump"
       ],
       "answer": 1,
-      "explanation": "No stimulus, regardless of strength, can initiate another action potential while Na+ channels are inactivated.",
+      "explanation": "A) Wrong: ATP is not depleted.\nB) Correct: Na+ inactivation causes refractoriness.\nC) Wrong: Cl- is not the cause.\nD) Wrong: Myelin is intact.\nE) Wrong: Pump is not acute cause.\nKey concept: h gates stay shut. Memory trick: This question is an exact repeat of Q318.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE & ACTION POTENTIALS"
     },
@@ -2511,7 +2511,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "It destroys Schwann cells"
       ],
       "answer": 1,
-      "explanation": "Reduced surface charge screening by Ca2+ allows Na+ channels to open with minimal depolarization, causing spontaneous firing.",
+      "explanation": "A) Wrong: Not hyperpolarized.\nB) Correct: Low Ca2+ lowers threshold.\nC) Wrong: No AChE block.\nD) Wrong: Not K+ increase.\nE) Wrong: No Schwann destruction.\nKey concept: Na+ channels open more easily. Memory trick: This question is an exact repeat of Q319.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE & ACTION POTENTIALS"
     },
@@ -2525,7 +2525,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "K+ leak stops completely"
       ],
       "answer": 0,
-      "explanation": "Loss of myelin decreases membrane resistance and increases capacitance, disrupting saltatory conduction.",
+      "explanation": "A) Correct: Demyelination leaks current.\nB) Wrong: Diameter does not double.\nC) Wrong: Nodes remain.\nD) Wrong: Channels do not invert.\nE) Wrong: Leak does not stop.\nKey concept: Next node may not reach threshold. Memory trick: This question is an exact repeat of Q320.",
       "difficulty": "Medium",
       "chapter": "MEMBRANE & ACTION POTENTIALS"
     },
@@ -2539,7 +2539,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Sodium thiosulfate"
       ],
       "answer": 2,
-      "explanation": "Albumin-bound indicators cannot readily cross the capillary endothelium and stay restricted to plasma.",
+      "explanation": "A) Wrong: Inulin marks ECF.\nB) Wrong: D2O marks total water.\nC) Correct: Labelled albumin marks plasma.\nD) Wrong: Tritiated water too.\nE) Wrong: Thiosulfate marks ECF.\nKey concept: It largely stays in vessels. Memory trick: Same as Q9.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2553,7 +2553,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Both osmolarities decrease"
       ],
       "answer": 2,
-      "explanation": "Isotonic saline adds water and salt only to the ECF without creating an osmotic gradient across cell membranes.",
+      "explanation": "A) Wrong: ICF does not rise.\nB) Wrong: ICF does not fall.\nC) Correct: Saline expands ECF only.\nD) Wrong: ICF not alone.\nE) Wrong: Osmolarity unchanged.\nKey concept: No osmotic gradient. Memory trick: Same as Q5.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2567,7 +2567,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Peroxisome"
       ],
       "answer": 1,
-      "explanation": "Smooth ER lacks ribosomes and specializes in lipid metabolism, Ca2+ storage, and detoxification.",
+      "explanation": "A) Wrong: Rough ER makes protein.\nB) Correct: Smooth ER makes steroids.\nC) Wrong: Golgi sorts.\nD) Wrong: Lysosome digests.\nE) Wrong: Peroxisome oxidizes.\nKey concept: It holds P450. Memory trick: Same as Q51.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2581,7 +2581,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Actin"
       ],
       "answer": 2,
-      "explanation": "Dynamin uses GTP hydrolysis to sever the neck of clathrin-coated pits into intracellular vesicles.",
+      "explanation": "A) Wrong: Kinesin transports.\nB) Wrong: Dynein transports.\nC) Correct: Dynamin pinches vesicles.\nD) Wrong: Spectrin supports.\nE) Wrong: Actin assists but is not this GTPase.\nKey concept: GTP hydrolysis cuts the neck. Memory trick: Same as Q68.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2595,7 +2595,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Stop diffusion completely"
       ],
       "answer": 1,
-      "explanation": "Rate of diffusion is inversely proportional to diffusion distance (membrane thickness).",
+      "explanation": "A) Wrong: Not doubled.\nB) Correct: Double thickness halves rate.\nC) Wrong: Not quadrupled.\nD) Wrong: It does affect.\nE) Wrong: Does not stop.\nKey concept: Rate is inversely proportional. Memory trick: Same as Q43.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2609,7 +2609,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Simple diffusion"
       ],
       "answer": 1,
-      "explanation": "NCX moves 3 Na+ INTO the cell down its gradient to drive 1 Ca2+ OUT against its gradient.",
+      "explanation": "A) Wrong: No direct ATP.\nB) Correct: NCX is antiport.\nC) Wrong: Not symport.\nD) Wrong: Not passive alone.\nE) Wrong: Not diffusion.\nKey concept: Na+ in, Ca2+ out. Memory trick: Same as Q61.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2623,7 +2623,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Closing Ca2+ channels in the SR"
       ],
       "answer": 1,
-      "explanation": "Lidocaine crosses the membrane in its uncharged form and blocks the inner pore of voltage-gated Na+ channels.",
+      "explanation": "A) Wrong: No K+ opening.\nB) Correct: Local anaesthetics block Na+ channels.\nC) Wrong: No pump block.\nD) Wrong: No demyelination.\nE) Wrong: Not SR.\nKey concept: They act from inside. Memory trick: Same as Q93.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2637,7 +2637,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Post-ganglionic sympathetic fibers"
       ],
       "answer": 2,
-      "explanation": "Conduction velocity rises with both larger axon diameter (lower internal resistance) and myelination (saltatory conduction).",
+      "explanation": "A) Wrong: C is slowest.\nB) Wrong: A-delta slower.\nC) Correct: A-alpha is fastest.\nD) Wrong: B slower.\nE) Wrong: Postganglionic are slow.\nKey concept: Large and myelinated. Memory trick: Same as Q98.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2651,7 +2651,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "Ca2+ channels open"
       ],
       "answer": 0,
-      "explanation": "Lingering K+ efflux drives the membrane potential temporarily closer to EK (−94 mV).",
+      "explanation": "A) Correct: K+ channels stay open briefly.\nB) Wrong: Na+ channels inactivate.\nC) Wrong: Pump continues.\nD) Wrong: Cl- not the cause.\nE) Wrong: Ca2+ not the cause.\nKey concept: Vm moves toward EK. Memory trick: Same as Q102.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     },
@@ -2665,7 +2665,7 @@ const KMU_FOUNDATION_BLOCK_A_SET2 = {
         "K+ channels block forward flow"
       ],
       "answer": 1,
-      "explanation": "Inactivated voltage-gated Na+ channels behind the impulse prevent retrograde re-excitation.",
+      "explanation": "A) Wrong: Na+ channels lie along axon.\nB) Correct: Refractoriness gives one-way spread.\nC) Wrong: Myelin is not chemical.\nD) Wrong: ATP is present.\nE) Wrong: K+ does not block.\nKey concept: Segment behind cannot fire. Memory trick: Same as Q99.",
       "difficulty": "Medium",
       "chapter": "HIGH-YIELD BATCH 2"
     }
