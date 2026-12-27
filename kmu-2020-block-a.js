@@ -291,7 +291,7 @@ const KMU_2020_A = [
       "Vagina"
     ],
     "answer": 2,
-    "explanation": "The stomach and small/large intestines are lined by simple columnar epithelium specialized for secretion and absorption.",
+    "explanation": "A) Wrong: Oesophagus is lined by non-keratinised stratified squamous epithelium (abrasion protection).\nB) Wrong: Trachea is pseudostratified ciliated columnar (respiratory epithelium).\nC) Correct: The stomach and small/large intestines are lined by simple columnar epithelium specialized for secretion and absorption.\nD) Wrong: Urinary bladder is transitional epithelium (urothelium, stretch).\nE) Wrong: Vagina is non-keratinised stratified squamous.\nKey concept: Stomach and intestines are lined by simple columnar epithelium specialised for secretion and absorption (with goblet cells in the intestines). Memory trick: Gut tube = simple columnar (secrete and absorb).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -319,7 +319,7 @@ const KMU_2020_A = [
       "Urinary bladder"
     ],
     "answer": 1,
-    "explanation": "The conducting respiratory tract (trachea and primary bronchi) is lined by respiratory epithelium: pseudostratified ciliated columnar with goblet cells.",
+    "explanation": "A) Wrong: Ureter is transitional epithelium (urothelium).\nB) Correct: The conducting respiratory tract (trachea and primary bronchi) is lined by respiratory epithelium: pseudostratified ciliated columnar with goblet cells.\nC) Wrong: The right bronchus shares the same respiratory epithelium as the trachea, but the stem asks the classic textbook site — trachea (and bronchi generally) is the keyed answer; singling out the right bronchus is too narrow/side-specific.\nD) Wrong: Jejunum is simple columnar with goblet cells (villi).\nE) Wrong: Urinary bladder is transitional epithelium.\nKey concept: The conducting airways (trachea and bronchi) are lined by pseudostratified ciliated columnar (respiratory) epithelium with goblet cells driving the mucociliary escalator. Memory trick: Trachea wears pseudostratified cilia.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -795,7 +795,7 @@ const KMU_2020_A = [
       "Lymphocytes (general)"
     ],
     "answer": 1,
-    "explanation": "MHC class II is expressed on professional antigen-presenting cells (APCs): macrophages/monocytes, dendritic cells, and B cells.",
+    "explanation": "A) Wrong: NK cells are innate lymphocytes without MHC class II presentation (they kill MHC-I-low cells).\nB) Correct: MHC class II is expressed on professional antigen-presenting cells (APCs): macrophages/monocytes, dendritic cells, and B cells.\nC) Wrong: Basophils are granulocytes (allergy), not professional APCs.\nD) Wrong: Eosinophils are anti-parasite granulocytes, not MHC-II presenters (only weak non-professional presentation).\nE) Wrong: 'Lymphocytes (general)' — T cells never present on MHC II; only B cells among lymphocytes do, so the general option is wrong while B names the monocyte/APC answer.\nKey concept: MHC class II (HLA-DR/DQ/DP) is expressed on professional antigen-presenting cells: monocytes/macrophages, dendritic cells and B cells, presenting exogenous antigen to CD4 T cells. Memory trick: MHC II sits on APCs (macrophage, dendritic, B cell).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },

@@ -206,7 +206,7 @@ const KMU_2019_B = [
       "Increase urinary excretion of chromium"
     ],
     "answer": 1,
-    "explanation": "in Wilson's disease there is low level of both Cu and ceruloplasmin in plasma with increased excretion of copper in urine. Copper absorption is also very high",
+    "explanation": "A) Wrong: Chromium is not the biliary-excretion metal lost in Wilson disease (chromium handling is unrelated).\nB) Correct: in Wilson's disease there is low level of both Cu and ceruloplasmin in plasma with increased excretion of copper in urine. Copper absorption is also very high\nC) Wrong: Urinary copper excretion INCREASES in Wilson disease (the kidneys spill free copper), it does not decrease.\nD) Wrong: Cobalt is not raised in Wilson disease (it is the vitamin B12 core metal).\nE) Wrong: Chromium excretion is irrelevant here (copper is the accumulating metal).\nKey concept: Wilson disease: defective biliary copper excretion (ATP7B) lowers serum ceruloplasmin/total copper while free copper deposits in liver, brain and cornea (Kayser-Fleischer rings) and urinary copper rises. Memory trick: Wilson: low serum copper/ceruloplasmin, high urine copper.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -262,7 +262,7 @@ const KMU_2019_B = [
       "II, III, VII, X"
     ],
     "answer": 2,
-    "explanation": "C) Correct: Classic mnemonic “1972.” A/B/D/E: Include factor III (tissue factor) or IV (calcium), which are not vitamin K-dependent. Vitamin K is a cofactor for γ-glutamyl carboxylase activating factors II, VII, IX, and X (plus proteins C and S).\nKey concept: Γ-carboxylation adds negative charges that allow clotting factors to chelate Ca2+ on platelet membranes. Warfarin inhibits vitamin K epoxide reductase.",
+    "explanation": "A) Wrong: Includes factor III (tissue factor), which is not vitamin K-dependent.\nB) Wrong: Includes factor III (tissue thromboplastin), not a vitamin K factor.\nC) Correct: Vitamin K promotes coagulation by enabling post-translational gamma-carboxylation of factors II, VII, IX and X (the classic '1972' set, plus proteins C and S).\nD) Wrong: Includes factor IV (calcium), an ion, not a vitamin K-carboxylated factor.\nE) Wrong: Includes factor III again — tissue factor needs no gamma-carboxylation.\nKey concept: Vitamin K is the cofactor for gamma-glutamyl carboxylase, which activates factors II, VII, IX and X so they can chelate Ca2+ on platelet membranes; warfarin blocks vitamin K epoxide reductase. Memory trick: 1972: factors 10, 9, 7, 2 need vitamin K.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -276,7 +276,7 @@ const KMU_2019_B = [
       "Valinexylations"
     ],
     "answer": 1,
-    "explanation": "B) Correct: Only standard imino acid. A/C/D/E: Standard primary α-amino acids. Proline is an imino acid because its side chain loops back to form a rigid ring with its α-amino nitrogen.\nKey concept: This cyclic pyrrolidine structure limits flexibility and disrupts α-helices. Proline acts as an α-helix breaker.",
+    "explanation": "A) Wrong: Lysine is a basic primary alpha-amino acid (long charged side chain).\nB) Correct: Proline is the only standard imino acid: its side chain loops back onto its alpha-amino nitrogen, forming a rigid pyrrolidine ring.\nC) Wrong: Glycine is the smallest primary amino acid (H side chain, achiral).\nD) Wrong: Arginine is a basic primary amino acid (guanidinium group).\nE) Wrong: Valine is a branched-chain primary amino acid (the stem's garbled 'Valinexylations' still denotes valine).\nKey concept: Proline's imino (secondary amine) ring breaks alpha-helices and introduces kinks; it is heavily used in collagen (hydroxylated to hydroxyproline). Memory trick: Proline is the imino odd-one-out (helix breaker).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -304,7 +304,7 @@ const KMU_2019_B = [
       "Vitamin K"
     ],
     "answer": 4,
-    "explanation": "E) Correct: Classic neonatal bleeding cause. A/B/C/D: Do not produce isolated neonatal factor II/VII/IX/X deficiency. Hemorrhagic disease of the newborn reflects vitamin K deficiency due to low hepatic stores and immature gut flora.\nKey concept: Without vitamin K, factors II, VII, IX, and X fail to carboxylate, causing prolonged PT/INR and bleeding. Prevented by routine IM vitamin K injection at birth.",
+    "explanation": "A) Wrong: Vitamin A deficiency causes xerophthalmia/night blindness, not neonatal bleeding.\nB) Wrong: Vitamin C deficiency causes scurvy (gum/perifollicular bleeding in older infants), not this classic newborn picture.\nC) Wrong: Vitamin D deficiency causes rickets (bone deformity), not purpura.\nD) Wrong: Vitamin E deficiency causes haemolytic anaemia/neurological signs in prematurity, not isolated factor deficiency bleeding.\nE) Correct: Haemorrhagic disease of the newborn reflects vitamin K deficiency (low hepatic stores, sterile neonatal gut, poor placental transfer), so factors II, VII, IX and X fail to carboxylate and the baby bruises and bleeds (e.g. from the umbilicus).\nKey concept: Newborns are vitamin K-deficient by default; IM vitamin K at birth prevents vitamin K deficiency bleeding (VKDB). Without it, PT/INR prolongs and spontaneous bleeding follows. Memory trick: Bleeding newborn = missing vitamin K shot.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -346,7 +346,7 @@ const KMU_2019_B = [
       "The nature of contactile proteins Source: Guyton page no.100 (14 Edition), chapter: 8, Topic: source of calcium that causes contraction"
     ],
     "answer": 0,
-    "explanation": "A) Correct: Key classic distinction (Guyton). B/C/D/E: Both use Ca2+ to trigger actin–myosin sliding powered by ATP. Smooth muscle relies heavily on extracellular Ca2+ influx, whereas skeletal muscle depends almost entirely on sarcoplasmic reticulum Ca2+.\nKey concept: Smooth muscle has poorly developed SR and uses calmodulin/MLCK instead of troponin. Ca2+ channel blockers preferentially relax vascular smooth muscle.",
+    "explanation": "A) Correct: The most different feature between smooth and skeletal muscle is the source of activator calcium: smooth muscle relies heavily on extracellular Ca2+ influx (poorly developed SR), skeletal muscle almost entirely on sarcoplasmic reticulum stores (Guyton, Ch. 8).\nB) Wrong: Calcium initiates contraction in BOTH (troponin in skeletal, calmodulin-MLCK in smooth) — same principle.\nC) Wrong: Force generation is actin-myosin cross-bridge cycling in both.\nD) Wrong: ATP is the energy source in both muscle types.\nE) Wrong: Both use actin and myosin as their contractile proteins (only regulation differs).\nKey concept: Smooth muscle depends on extracellular Ca2+ entering through sarcolemmal channels (hence Ca2+ channel blockers relax vessels); skeletal muscle recycles SR Ca2+ via RyR1 and barely needs extracellular calcium. Memory trick: Smooth sips outside calcium; skeletal raids its SR vault.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -416,7 +416,7 @@ const KMU_2019_B = [
       "Increase in the number of neuromuscular junctions"
     ],
     "answer": 1,
-    "explanation": "B) Correct: Exact mechanism. A/C/D/E: Do not account for the dramatic bulk increase. Resistance training increases muscle cross-sectional area via myofibrillar hypertrophy, not hyperplasia.\nKey concept: Satellite cells donate nuclei and protein synthesis adds actin and myosin filaments inside existing fibers. Disuse/casting produces rapid atrophy via protein breakdown.",
+    "explanation": "A) Wrong: Sarcomeres do not fuse between adjacent fibrils (fibrils add sarcomeres in parallel inside one fibre).\nB) Correct: Weight lifting increases muscle mass mainly by hypertrophy of individual muscle fibres: satellite cells donate nuclei and protein synthesis adds actin and myosin within existing fibres, not by making new fibres.\nC) Wrong: Increased blood supply supports training but does not itself create the mass gain.\nD) Wrong: Motor neuron number is fixed; training recruits existing units better, it does not grow new neurons.\nE) Wrong: Neuromuscular junction number per fibre stays essentially one (endplate), not multiplied.\nKey concept: Resistance training causes myofibrillar hypertrophy (more contractile protein per fibre, satellite-cell nuclear donation); disuse causes the reverse (atrophy by protein breakdown). Memory trick: Lift heavy: fibres fatten, they don't multiply.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -430,7 +430,7 @@ const KMU_2019_B = [
       "A decrease in ATP level"
     ],
     "answer": 4,
-    "explanation": "E) Correct: Prevents myosin detachment. A–D: Do not produce locked rigor cross-bridges. ATP is required to detach myosin heads from actin; ATP depletion locks cross-bridges in rigor.\nKey concept: After death, cessation of aerobic respiration depletes ATP, producing rigor mortis. Rigor mortis resolves later due to proteolytic breakdown of muscle proteins.",
+    "explanation": "A) Wrong: Absent action potentials alone cause flaccid paralysis, not locked cross-bridges (living flaccid muscle has ATP).\nB) Wrong: Raised intracellular Ca2+ activates contraction but bridges still cycle while ATP lasts (no rigor).\nC) Wrong: Falling intracellular Ca2+ permits relaxation (bridges detach with ATP present).\nD) Wrong: Increased ATP would detach myosin heads faster (the opposite of rigor).\nE) Correct: Rigor results from a decrease in ATP: after death, ATP synthesis stops, so myosin heads cannot detach from actin and cross-bridges lock (rigor mortis), until proteolysis later dissolves them.\nKey concept: ATP is needed to DETACH myosin from actin (and to pump Ca2+ back). ATP depletion therefore locks muscle stiff — rigor mortis begins 2-4 hours after death. Memory trick: No ATP: myosin can't let go (rigor).",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -444,7 +444,7 @@ const KMU_2019_B = [
       "Binding of Actin and Myosin"
     ],
     "answer": 0,
-    "explanation": "A) Correct: Immediate preceding step. B–E: All occur after T-tubule depolarization. The muscle action potential originates at the motor endplate and sweeps across the sarcolemma before diving down T-tubules.\nKey concept: T-tubules are invaginations of the sarcolemma that transmit excitation deep to the sarcoplasmic reticulum. DHP receptors in T-tubules mechanically open RyR1 channels on SR.",
+    "explanation": "A) Correct: In excitation-contraction coupling, depolarization of the sarcolemma (the action potential sweeping out from the motor endplate) occurs immediately before depolarization of the T-tubules, which then triggers SR Ca2+ release.\nB) Wrong: SR Ca2+ release channels (RyR1) open AFTER T-tubule depolarization (via DHPR coupling).\nC) Wrong: Ca2+ uptake into the SR by SERCA causes relaxation — the end of the cycle, not the start.\nD) Wrong: Ca2+ binding to troponin C follows SR release (downstream of T-tubules).\nE) Wrong: Actin-myosin binding is the final mechanical step, after Ca2+ binds troponin.\nKey concept: Sequence: endplate potential, sarcolemmal action potential, T-tubule depolarization, DHPR-RyR1 opening, Ca2+ release, troponin binding, cross-bridges. Memory trick: Surface first, then the T-tubules dive.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -458,7 +458,7 @@ const KMU_2019_B = [
       "Glucose"
     ],
     "answer": 1,
-    "explanation": "B) Correct: Byproduct associated with fatigue. A/C/D/E: Direct or indirect energy substrates for contraction. Lactic acid is an end-product/byproduct of anaerobic glycolysis, not a primary fuel source inside muscle contraction.\nKey concept: Muscle consumes ATP directly, buffered by creatine phosphate, glycogen, and glucose. Lactate is recycled back to glucose by the liver (Cori cycle).",
+    "explanation": "A) Wrong: ATP is the direct, immediate energy currency of the myosin ATPase.\nB) Correct: Lactic acid is a byproduct of anaerobic glycolysis, not an energy source for contraction; contraction energy comes from ATP directly, buffered by creatine phosphate, muscle glycogen and glucose.\nC) Wrong: Muscle glycogen fuels glycolysis to regenerate ATP during exercise.\nD) Wrong: Creatine phosphate rapidly rephosphorylates ADP to ATP (the first reserve).\nE) Wrong: Glucose (blood-borne and from glycogen) is oxidised/glycolysed to make ATP.\nKey concept: Muscles spend ATP, refilled by creatine phosphate, glycolysis (glycogen/glucose) and oxidative phosphorylation; lactate is exported and recycled by the liver (Cori cycle). Memory trick: Lactate is the exhaust, not the fuel.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -472,7 +472,7 @@ const KMU_2019_B = [
       "Release of K+ ions"
     ],
     "answer": 4,
-    "explanation": "release of calcium from troponin occurs when contraction has completed and relaxation starts i.e when intracellular Ca+2 levels begin to drop, Ca+2 is released from troponin",
+    "explanation": "A) Wrong: Ca2+ unbinding from troponin is part of the ECC-relaxation cycle described in the source note (Ca2+ is pumped back into the SR as levels fall).\nB) Wrong: Cross-bridge formation between actin and myosin is the core mechanical event of ECC.\nC) Wrong: Spread of depolarization along the T-tubules carries the signal from surface to SR in ECC.\nD) Wrong: ATP hydrolysis powers the myosin power stroke and detachment within ECC.\nE) Correct: The original flat note stands: release of calcium from troponin occurs when contraction has completed and relaxation starts — when intracellular Ca2+ levels begin to drop, Ca2+ is released from troponin. Release of K+ ions is not a step of excitation-contraction coupling.\nKey concept: ECC = depolarization, T-tubule spread, SR Ca2+ release, troponin-C binding, cross-bridge cycling (ATP-driven). Potassium release plays no role; K+ moves only in restoring the membrane potential. Memory trick: ECC runs on calcium and ATP, never potassium release.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -486,7 +486,7 @@ const KMU_2019_B = [
       "Is caused by influx of K+"
     ],
     "answer": 1,
-    "explanation": "Na-K+ pump contributes 4 mV to the total 90 mV potential so it is very little therefore can be neglected.",
+    "explanation": "A) Wrong: Equal ion distribution would give zero potential; RMP exists because ions are unequally distributed and selectively permeant.\nB) Correct: The resting membrane potential is explained mainly by the selective permeability of the membrane (dominant K+ leak conductance) with the ion gradients maintained by the Na+/K+ pump, whose direct electrogenic contribution is only a few millivolts (about -4 mV of the roughly -90 mV).\nC) Wrong: The pump DOES have a role: it maintains the Na+/K+ gradients and adds a small direct electrogenic component.\nD) Wrong: Inward Na+ movement depolarizes (that is the upstroke of the action potential, not the resting state).\nE) Wrong: RMP is generated mainly by K+ EFFLUX (outward leak down its gradient), not influx.\nKey concept: RMP (about -70 to -90 mV) is a K+-dominated diffusion potential (Goldman equation) resting on gradients built by the Na+/K+-ATPase, which directly contributes only a few mV. Memory trick: Resting potential: potassium leaks out, pump tidies up.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },
@@ -1368,7 +1368,7 @@ const KMU_2019_B = [
       "Teres minor"
     ],
     "answer": 4,
-    "explanation": "The original key lists D and E. Teres minor (E) is part of the rotator cuff; teres major (D) is not.",
+    "explanation": "A) Wrong: Deltoid caps the shoulder and abducts, but is not a rotator cuff muscle.\nB) Wrong: Latissimus dorsi is a large back muscle (extensor/adductor), not cuff.\nC) Wrong: Pectoralis major is an anterior chest muscle, not cuff.\nD) Wrong: Teres major (the 'lat's little helper') adducts and medially rotates; despite its name and the source key's ambiguity, it is NOT one of the SITS rotator cuff muscles — teres minor is.\nE) Correct: The original key lists D and E. Teres minor (E) is part of the rotator cuff; teres major (D) is not.\nKey concept: Rotator cuff = SITS: supraspinatus, infraspinatus, teres minor, subscapularis. They centre the humeral head in the glenoid during movement. Memory trick: SITS cuff: teres minor yes, teres major no.",
     "difficulty": "Medium",
     "subject": "KMU Block B"
   },

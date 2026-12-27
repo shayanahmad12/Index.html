@@ -879,7 +879,7 @@ const KMU_2023_A = [
       "Minors"
     ],
     "answer": 0,
-    "explanation": "A) Correct: Life-threatening emergencies permit implied consent to save life/limb.\nB) Note: A competent patient may waive detailed disclosure.\nC) Note: Incompetent patients need surrogate consent.\nD) Note: Therapeutic privilege is narrow and rarely invoked.\nE) Note: Minors require parental/guardian permission + assent.\nKey concept: Emergency care never waits for written consent when delay risks life.",
+    "explanation": "A) Correct: In a life-threatening emergency (e.g. an unconscious patient needing immediate life-saving care), implied consent permits treatment without waiting for formal informed consent — the classic emergency exception.\nB) Wrong: Waiver by a competent patient is a genuine consent doctrine (patients may waive detailed disclosure), but it is not the classic emergency exception singled out here.\nC) Wrong: Incompetent patients are treated via surrogate/proxy consent, not the emergency implied-consent doctrine itself.\nD) Wrong: Therapeutic privilege (withholding information that would harm the patient) is a narrow, rarely invoked disclosure exception, not the classic emergency exception.\nE) Wrong: Minors are consented through parental/guardian permission with assent — a substituted-consent rule, not the emergency exception.\nKey concept: Emergency care never waits for written consent when delay risks life or limb: consent is implied by law for the unconscious patient in a life-threatening emergency. The other options are separate doctrines (waiver, surrogacy, therapeutic privilege, parental permission). Memory trick: Emergency = implied consent: treat first, paperwork later.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
