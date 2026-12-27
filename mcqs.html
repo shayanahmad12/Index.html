@@ -670,12 +670,8 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 #splash .sp-cross.c4{top:11%;left:6%;width:20px;height:20px;animation-delay:.3s}
 #splash .sp-cross.c5{top:31%;right:8%;width:30px;height:30px;animation-delay:1.5s}
 #splash .sp-cross.c6{bottom:32%;left:10%;width:22px;height:22px;animation-delay:.9s}
-#splash .sp-steth-prop{position:absolute;left:1.5%;bottom:3%;z-index:0;font-size:clamp(54px,7vw,92px);color:#0B4F6C;opacity:.92;transform:rotate(-14deg);pointer-events:none;animation:sp-float 6s ease-in-out infinite}
-#splash .sp-books{position:absolute;right:2.5%;bottom:4%;z-index:0;pointer-events:none;width:92px;height:68px}
-#splash .sp-books i{position:absolute;right:0;font-size:54px;color:#2563EB;text-shadow:0 10px 18px rgba(11,47,111,.25)}
-#splash .sp-books i:nth-child(1){bottom:26px;color:#3B82F6;transform:rotate(-3deg)}
-#splash .sp-books i:nth-child(2){bottom:13px;color:#1D4ED8;transform:rotate(2deg)}
-#splash .sp-books i:nth-child(3){bottom:0;color:#0B4F6C;transform:rotate(-1deg)}
+#splash .sp-steth-prop{position:absolute;left:0;bottom:0;z-index:0;width:clamp(190px,24vw,320px);height:auto;mix-blend-mode:multiply;pointer-events:none;animation:sp-float 6s ease-in-out infinite}
+#splash .sp-books{position:absolute;right:0;bottom:1.5%;z-index:0;pointer-events:none;width:clamp(165px,20vw,270px);height:auto;mix-blend-mode:multiply;animation:sp-float 7s ease-in-out 1s infinite}
 #splash .sp-ecgside{position:absolute;top:44%;width:23vw;min-width:130px;height:44px;z-index:0;overflow:visible;pointer-events:none}
 #splash .sp-ecgside.left{left:2%}
 #splash .sp-ecgside.right{right:2%}
@@ -713,7 +709,7 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.5)}30%{transform:scale(1)}45%{transform:scale(1.3)}60%{transform:scale(1)}}
-@media(max-width:720px){#splash .sp-skel{font-size:130px;opacity:.7}#splash .sp-heart{font-size:104px}#splash .sp-lungs{font-size:92px;bottom:14%}#splash .sp-cross.c1{left:8%}#splash .sp-cross.c2{right:8%}#splash .sp-steth-prop{font-size:50px;left:-6px}#splash .sp-books{transform:scale(.72);transform-origin:bottom right;right:0}#splash .sp-ecgside{width:26vw;min-width:90px;top:40%}}
+@media(max-width:720px){#splash .sp-skel{font-size:130px;opacity:.7}#splash .sp-heart{font-size:104px}#splash .sp-lungs{font-size:92px;bottom:14%}#splash .sp-cross.c1{left:8%}#splash .sp-cross.c2{right:8%}#splash .sp-steth-prop{width:150px}#splash .sp-books{width:135px}#splash .sp-ecgside{width:26vw;min-width:90px;top:40%}}
 @media(prefers-reduced-motion:reduce){
  #splash .sp-logo .tube,#splash .sp-logo .ecg-line{animation:none;stroke-dashoffset:0}
  #splash .sp-logo .ear,#splash .sp-logo .disc,#splash .sp-logo .core-dot,#splash .sp-logo .book{animation:none;opacity:1}
@@ -1363,8 +1359,8 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         </svg>
         <svg class="sp-ecgside left" viewBox="0 0 200 44" aria-hidden="true"><path pathLength="1" d="M0 24 H62 L72 24 L79 8 L88 40 L96 14 L102 24 H200"/></svg>
         <svg class="sp-ecgside right" viewBox="0 0 200 44" aria-hidden="true"><path pathLength="1" d="M0 24 H82 L92 24 L99 8 L108 40 L116 14 L122 24 H200"/></svg>
-        <i class="fa-solid fa-stethoscope sp-steth-prop" aria-hidden="true"></i>
-        <div class="sp-books" aria-hidden="true"><i class="fa-solid fa-book"></i><i class="fa-solid fa-book"></i><i class="fa-solid fa-book"></i></div>
+        <img class="sp-steth-prop" src="assets/splash-stethoscope.jpg" alt="" aria-hidden="true">
+        <img class="sp-books" src="assets/splash-books.jpg" alt="" aria-hidden="true">
         <span class="sp-cross c1" aria-hidden="true"></span><span class="sp-cross c2" aria-hidden="true"></span><span class="sp-cross c3" aria-hidden="true"></span><span class="sp-cross c4" aria-hidden="true"></span><span class="sp-cross c5" aria-hidden="true"></span><span class="sp-cross c6" aria-hidden="true"></span>
         <div class="sp-core">
             <svg class="sp-logo" viewBox="0 0 340 200" aria-hidden="true">
