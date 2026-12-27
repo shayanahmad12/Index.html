@@ -291,7 +291,7 @@ const KMU_2022_A = [
       "Palatine tonsil"
     ],
     "answer": 3,
-    "explanation": "The thymus stroma is formed by epithelioreticular cells rather than type III collagen reticular fibers.",
+    "explanation": "A) Wrong: Bone marrow stroma is a reticular fibre (type III collagen) network supporting haematopoiesis.\nB) Wrong: Lymph node parenchyma rests on reticular fibres made by reticular cells.\nC) Wrong: Spleen's red/white pulp is scaffolded by reticular fibres.\nD) Correct: The thymus stroma is formed by epithelioreticular cells rather than type III collagen reticular fibers.\nE) Wrong: Palatine tonsil crypts/parenchyma are supported by reticular fibres beneath the surface epithelium.\nKey concept: The thymus is the exception: its stroma is a network of epithelioreticular (epithelial) cells with NO reticular fibres, matching its endodermal epithelial origin. Memory trick: Thymus stands on epithelial cells, not reticular fibres.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -879,7 +879,7 @@ const KMU_2022_A = [
       "All of the above"
     ],
     "answer": 3,
-    "explanation": "Lymphocytes and monocytes are agranulocytes; neutrophils, eosinophils, and basophils are granulocytes.",
+    "explanation": "A) Wrong: Basophils are granulocytes (coarse water-soluble basophilic granules).\nB) Wrong: Eosinophils are granulocytes (acidophilic granules, anti-parasite).\nC) Wrong: Neutrophils are granulocytes (specific + azurophilic granules).\nD) Correct: Lymphocytes and monocytes are agranulocytes; neutrophils, eosinophils, and basophils are granulocytes.\nE) Wrong: 'All of the above' fails because A-C are all granulocytes, the opposite family.\nKey concept: Agranulocytes lack specific cytoplasmic granules: lymphocytes and monocytes. The monocyte is the largest circulating leukocyte and becomes a macrophage in tissues. Memory trick: Agranulocytes: lymphocytes and monocytes only.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -963,7 +963,7 @@ const KMU_2022_A = [
       "Variable segments only on heavy chain"
     ],
     "answer": 1,
-    "explanation": "The five heavy chain isotypes (γ, α, μ, δ, ε) determine the five immunoglobulin classes.",
+    "explanation": "A) Wrong: Immunoglobulins are produced by PLASMA cells; memory B cells must first differentiate into plasma cells to secrete antibody.\nB) Correct: The five heavy chain isotypes (γ, α, μ, δ, ε) determine the five immunoglobulin classes.\nC) Wrong: The FAB (variable) portion binds antigen; Fc binds receptors/complement (effector).\nD) Wrong: J chains join IgA dimers and IgM pentamers — not IgE (monomeric).\nE) Wrong: Variable regions exist on BOTH heavy and light chains (VH + VL form the binding site).\nKey concept: Five heavy-chain isotypes (mu, delta, gamma, alpha, epsilon) define the five immunoglobulin classes IgM, IgD, IgG, IgA and IgE. Memory trick: Five heavy chains, five antibody classes (MADGE).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -991,7 +991,7 @@ const KMU_2022_A = [
       "Sodium-chloride pump"
     ],
     "answer": 2,
-    "explanation": "It transports 3 Na+ out of the cell and 2 K+ into the cell in opposite directions.",
+    "explanation": "A) Wrong: Sodium-glucose transport is SYMPORT (secondary active co-transport, same direction).\nB) Wrong: Na+-K+-2Cl- is a symporter (all ions move the same way into the cell).\nC) Correct: It transports 3 Na+ out of the cell and 2 K+ into the cell in opposite directions.\nD) Wrong: Sodium-amino acid transport is symport (co-transport into the cell).\nE) Wrong: 'Sodium-chloride pump' as listed denotes co-transport (symport) of Na+ and Cl- in the same direction.\nKey concept: Counter-transport (antiport) moves solutes in OPPOSITE directions: the Na+-K+ ATPase pumps 3 Na+ out and 2 K+ in per ATP (it is also electrogenic and primary active). Note the older terminology in the source treats the Na+/K+ pump as the antiport exemplar; strictly it is a primary-active antiporter. Memory trick: Antiport trades ions in opposite directions (3 Na out, 2 K in).",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1005,7 +1005,7 @@ const KMU_2022_A = [
       "Simple diffusion"
     ],
     "answer": 0,
-    "explanation": "Transporting two solutes in the same direction across a membrane defines a symport system.",
+    "explanation": "A) Correct: A carrier moving both H+ and Cl- out of the cell using ATP is, by the source's classification, treated as a symport system — symport (cotransport) is defined by two solutes crossing the membrane in the SAME direction.\nB) Wrong: A voltage-gated channel is a passive pore opened by membrane voltage, not an ATP-driven carrier.\nC) Wrong: Facilitated diffusion is passive, carrier-mediated and ATP-free (downhill only).\nD) Wrong: Antiport moves solutes in OPPOSITE directions; here both ions move out (same direction), excluding antiport.\nE) Wrong: Simple diffusion needs no carrier and no ATP (small lipophilic molecules only).\nKey concept: Symport/cotransport = two solutes, same direction, often ATP-driven (directly or via gradients); uniport carries one, antiport exchanges in opposite directions. Memory trick: Same direction = symport; opposite = antiport.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1033,7 +1033,7 @@ const KMU_2022_A = [
       "Occurs due to Na-K pump"
     ],
     "answer": 1,
-    "explanation": "Inactivation of Na+ channels stops influx while opening of K+ channels initiates efflux.",
+    "explanation": "A) Wrong: 'Gradual then fast' does not describe repolarization's mechanism (the fall is rapid once K+ conductance dominates).\nB) Correct: Inactivation of Na+ channels stops influx while opening of K+ channels initiates efflux.\nC) Wrong: The ASCENDING limb is depolarization (Na+ influx upstroke), not repolarization.\nD) Wrong: 'Followed by response' is not a mechanism of repolarization.\nE) Wrong: The Na+-K+ pump restores gradients slowly over time; it does not produce the rapid repolarizing phase (it is electrogenic by only a few mV).\nKey concept: Repolarization results from inactivation/closure of voltage-gated Na+ channels (stopping influx) together with opening of voltage-gated K+ channels (K+ efflux restoring negativity). Memory trick: Repolarization: sodium gates shut, potassium gates open.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1061,7 +1061,7 @@ const KMU_2022_A = [
       "Niacin"
     ],
     "answer": 1,
-    "explanation": "A) Wrong: Thiamine is not bound by avidin.\nB) Correct: Avidin in raw egg whites binds biotin tightly, blocking its absorption.\nC) Wrong: Riboflavin is unaffected.\nE) Wrong: Niacin is unaffected.",
+    "explanation": "A) Wrong: Thiamine is not bound by avidin (its deficiency is beriberi/Wernicke).\nB) Correct: Avidin in raw egg whites binds biotin (vitamin B7) with extremely high affinity, blocking its absorption; cooking denatures avidin. Excess raw egg white consumption therefore causes biotin deficiency (dermatitis, alopecia, neurological symptoms).\nC) Wrong: Riboflavin is unaffected by avidin (deficiency causes cheilosis/photophobia).\nD) Wrong: Pyridoxine (B6) is not sequestered by egg-white avidin; nothing in raw egg white antagonises it.\nE) Wrong: Niacin is unaffected (deficiency is pellagra).\nKey concept: Avidin-biotin binding is so tight it is exploited in laboratory assays; dietary biotin deficiency is otherwise rare because gut bacteria synthesise biotin. Memory trick: Raw egg white avidin abducts biotin.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1089,7 +1089,7 @@ const KMU_2022_A = [
       "Thiamine"
     ],
     "answer": 0,
-    "explanation": "Classic triad of pellagra (dermatitis, diarrhea, dementia/neurologic symptoms) points to niacin (B3) deficiency.",
+    "explanation": "A) Correct: Classic triad of pellagra (dermatitis, diarrhea, dementia/neurologic symptoms) points to niacin (B3) deficiency.\nB) Wrong: Pantothenic acid deficiency is rare ('burning feet'), not this dermatitis-diarrhoea-neurology picture.\nC) Wrong: Pyridoxine (B6) deficiency causes sideroblastic anaemia, convulsions and cheilosis (notably with isoniazid), not the classic pellagra triad asked.\nD) Wrong: Retinol (vitamin A) deficiency causes night blindness and xerophthalmia, not dermatitis-diarrhoea-convulsions.\nE) Wrong: Thiamine deficiency causes beriberi/Wernicke encephalopathy (a neurological mimic, but skin/gut triad points to niacin).\nKey concept: Rough photosensitive dermatitis + diarrhoea + neurological features (dementia/convulsions) in a 13-year-old is pellagra from niacin (B3) deficiency — the 3 Ds (dermatitis, diarrhoea, dementia); niacin is also made from tryptophan. Memory trick: Pellagra's 3 Ds mean niacin is missing.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
@@ -1229,7 +1229,7 @@ const KMU_2022_A = [
       "Straight ↔ cyclic forms"
     ],
     "answer": 1,
-    "explanation": "Mutarotation is the gradual change in optical rotation as α and β anomers equilibrate via the open-chain form.",
+    "explanation": "A) Wrong: Furanose-pyranose interconversion is ring-size change (5- vs 6-membered), a structural equilibrium, not the definition of mutarotation tested.\nB) Correct: Mutarotation is the gradual change in optical rotation as α and β anomers equilibrate via the open-chain form.\nC) Wrong: Aldose-ketose conversion is isomerisation (e.g. glucose-fructose via phosphohexose isomerase), a different reaction.\nD) Wrong: D and L enantiomers cannot interconvert spontaneously (that would need epimerase/racemase enzymes and breaks stereocentres).\nE) Wrong: Straight-cyclic (open chain-ring) equilibrium is the mechanism enabling mutarotation, but mutarotation itself is measured as the change in optical rotation from anomer equilibration.\nKey concept: Mutarotation is the gradual change in optical rotation as alpha and beta anomers interconvert through the open-chain form until equilibrium (glucose: from +112/+19 to a constant +52.7 degrees). Memory trick: Mutarotation: alpha and beta anomers swap until rotation settles.",
     "difficulty": "Medium",
     "subject": "KMU Block A"
   },
