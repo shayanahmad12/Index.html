@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MedPrep Pro — MBBS MCQs & Exam Preparation</title>
     <meta name="description" content="Practise 1,700+ MBBS MCQs with instant explanations, past papers, review notes and progress tracking. A free study platform for medical students.">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
     <meta name="theme-color" content="#0C3F3B">
     <link rel="canonical" href="https://indexhtml-ten-psi-29.vercel.app/mcqs.html">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C3F3B'/%3E%3Cpath d='M5 16h6l3-6 4 12 3-6h6' fill='none' stroke='%2370D3C3' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -2113,6 +2114,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
     </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="security.js"></script>
 <script src="supabase-config.js"></script>
 <script src="questions.js"></script>
 <script src="kmu-foundation-physiology-200.js"></script>
@@ -3101,7 +3103,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         });
         if (questions.some(question => !question)) { store.activeQuiz = null; save(); renderHomeSection(); return; }
         stopTimer();
-        quiz = { questions, mode: saved.mode || 'tutor', answers: saved.answers || {}, struck: saved.struck || {}, current: Math.min(saved.current || 0, questions.length - 1), timeLeft: saved.timeLeft || questions.length * 60 };
+        quiz = { questions, mode: saved.mode || 'tutor', sessionId: saved.sessionId || (window.MedPrepSecurity ? MedPrepSecurity.uuid() : null), answers: saved.answers || {}, struck: saved.struck || {}, current: Math.min(saved.current || 0, questions.length - 1), timeLeft: saved.timeLeft || questions.length * 60 };
         history.pushState({ quizSession: true }, '');
         $('quizModeLabel').textContent = quiz.mode === 'exam' ? 'Exam Mode' : 'Tutor Mode';
         $('timerPill').classList.toggle('hidden', quiz.mode !== 'exam');
@@ -3139,6 +3141,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
         if (!quiz) return;
         store.activeQuiz = {
             ids: quiz.questions.map(question => question.id), mode: quiz.mode,
+            sessionId: quiz.sessionId || null,
             answers: quiz.answers, struck: quiz.struck, current: quiz.current,
             timeLeft: quiz.timeLeft, updatedAt: Date.now()
         };
@@ -3167,7 +3170,7 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
 
     function beginQuiz(questions, mode) {
         stopTimer();
-        quiz = { questions, mode, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
+        quiz = { questions, mode, sessionId: window.MedPrepSecurity ? MedPrepSecurity.uuid() : null, answers: {}, struck: {}, current: 0, timeLeft: questions.length * 60 };
         store.last = { ids: questions.map(x => x.id), mode };
         persistActiveQuiz();
         history.pushState({ quizSession: true }, '');
@@ -3486,6 +3489,8 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
     $('signupForm').onsubmit = async e => {
         e.preventDefault();
         if (!sb) return openAuth('signup');
+        const sec = window.MedPrepSecurity;
+        if (sec) { const g = sec.authGuard('signup'); if (!g.allowed) return msg(g.message, 'error'); if (sec.honeypotFilled(e.target)) return msg('Sign-up blocked. Please try again.', 'error'); }
         const v = id => $(id).value.trim();
         const wa = v('suWa').replace(/[\s-]/g, '');
         if (!v('suName') || !v('suEmail') || !v('suYear') || !v('suCollege')) return msg('Fill in every field.', 'error');
@@ -3497,17 +3502,21 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             options: { data: { full_name: v('suName'), mbbs_year: v('suYear'), college: v('suCollege'), whatsapp: wa } }
         });
         busy($('suBtn'), false, 'Create account');
-        if (error) return msg(error.message, 'error');
+        if (error) { if (sec) sec.recordAuthFailure('signup'); return msg(error.message, 'error'); }
+        if (sec) sec.recordAuthSuccess('signup');
         if (data.session) showUser(data.user);
         else msg('Account created. Open the email we sent you and confirm your address, then log in.', 'ok');
     };
     $('loginForm').onsubmit = async e => {
         e.preventDefault();
         if (!sb) return openAuth('login');
+        const sec = window.MedPrepSecurity;
+        if (sec) { const g = sec.authGuard('login'); if (!g.allowed) return msg(g.message, 'error'); if (sec.honeypotFilled(e.target)) return msg('Sign-in blocked. Please try again.', 'error'); }
         busy($('liBtn'), true, 'Log in'); msg('');
         const { data, error } = await sb.auth.signInWithPassword({ email: $('liEmail').value.trim(), password: $('liPass').value });
         busy($('liBtn'), false, 'Log in');
-        if (error) return msg(error.message, 'error');
+        if (error) { if (sec) sec.recordAuthFailure('login'); return msg(error.message, 'error'); }
+        if (sec) sec.recordAuthSuccess('login');
         showUser(data.user);
     };
     $('logoutBtn').onclick = async () => {

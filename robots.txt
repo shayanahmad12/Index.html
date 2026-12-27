@@ -1,0 +1,29 @@
+# MedPrep Pro — crawler rules
+# The landing page may be indexed. The app, question banks and exports may not:
+# they are the site's content and are not for crawling, scraping or AI training.
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /assets/
+Disallow: /mcqs.html
+Disallow: /trial.html
+Disallow: /supabase-config.js
+Disallow: /security.js
+Disallow: /middleware.js
+Disallow: /questions.js
+Disallow: /*.js$
+Disallow: /MedPrep-Pro-Subject-MCQs.pdf
+Disallow: /*.pdf$
+Crawl-delay: 10
+
+# Known scrapers / AI crawlers: no access anywhere.
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Bytespider
+User-agent: Scrapy
+User-agent: python-requests
+User-agent: curl
+User-agent: wget
+Disallow: /

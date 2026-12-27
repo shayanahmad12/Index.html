@@ -534,6 +534,7 @@ button,input,select{font-family:inherit;color:inherit}
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="security.js"></script>
     <script src="supabase-config.js"></script>
     <script>
     (function () {
@@ -586,10 +587,13 @@ button,input,select{font-family:inherit;color:inherit}
         $('loginForm').onsubmit = async e => {
             e.preventDefault();
             if (!sb) return openLogin('login');
+            const sec = window.MedPrepSecurity;
+            if (sec) { const g = sec.authGuard('login'); if (!g.allowed) return msg(g.message, 'error'); if (sec.honeypotFilled(e.target)) return msg('Sign-in blocked. Please try again.', 'error'); }
             busy($('liBtn'), true, 'Log in & start trial'); msg('');
             const { data, error } = await sb.auth.signInWithPassword({ email: $('liEmail').value.trim(), password: $('liPass').value });
             busy($('liBtn'), false, 'Log in & start trial');
-            if (error) return msg(error.message, 'error');
+            if (error) { if (sec) sec.recordAuthFailure('login'); return msg(error.message, 'error'); }
+            if (sec) sec.recordAuthSuccess('login');
             showUser(data.user);
             enterMcqSection();
         };
@@ -597,6 +601,8 @@ button,input,select{font-family:inherit;color:inherit}
         $('signupForm').onsubmit = async e => {
             e.preventDefault();
             if (!sb) return openLogin('signup');
+            const sec = window.MedPrepSecurity;
+            if (sec) { const g = sec.authGuard('signup'); if (!g.allowed) return msg(g.message, 'error'); if (sec.honeypotFilled(e.target)) return msg('Sign-up blocked. Please try again.', 'error'); }
             const v = id => $(id).value.trim();
             const wa = v('suWa').replace(/[\s-]/g, '');
             if (!v('suName') || !v('suEmail') || !v('suYear') || !v('suCollege')) return msg('Fill in every field.', 'error');
@@ -608,7 +614,8 @@ button,input,select{font-family:inherit;color:inherit}
                 options: { data: { full_name: v('suName'), mbbs_year: v('suYear'), college: v('suCollege'), whatsapp: wa } }
             });
             busy($('suBtn'), false, 'Create account & start trial');
-            if (error) return msg(error.message, 'error');
+            if (error) { if (sec) sec.recordAuthFailure('signup'); return msg(error.message, 'error'); }
+            if (sec) sec.recordAuthSuccess('signup');
             if (data.session) { showUser(data.user); enterMcqSection(); }
             else msg('Account created. Open the email we sent you and confirm your address, then log in.', 'ok');
         };
