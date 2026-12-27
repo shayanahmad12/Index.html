@@ -667,6 +667,25 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 #splash .sp-cross.c1{top:19%;left:21%;width:30px;height:30px}
 #splash .sp-cross.c2{top:13%;right:23%;width:36px;height:36px;animation-delay:1.2s}
 #splash .sp-cross.c3{bottom:24%;right:19%;width:26px;height:26px;animation-delay:.6s}
+#splash .sp-cross.c4{top:11%;left:6%;width:20px;height:20px;animation-delay:.3s}
+#splash .sp-cross.c5{top:31%;right:8%;width:30px;height:30px;animation-delay:1.5s}
+#splash .sp-cross.c6{bottom:32%;left:10%;width:22px;height:22px;animation-delay:.9s}
+#splash .sp-steth-prop{position:absolute;left:1.5%;bottom:3%;z-index:0;font-size:clamp(92px,12vw,158px);color:#0B4F6C;opacity:.92;transform:rotate(-14deg);pointer-events:none;animation:sp-float 6s ease-in-out infinite}
+#splash .sp-books{position:absolute;right:2.5%;bottom:4%;z-index:0;pointer-events:none;width:150px;height:110px}
+#splash .sp-books i{position:absolute;right:0;font-size:92px;color:#2563EB;text-shadow:0 10px 18px rgba(11,47,111,.25)}
+#splash .sp-books i:nth-child(1){bottom:44px;color:#3B82F6;transform:rotate(-3deg)}
+#splash .sp-books i:nth-child(2){bottom:22px;color:#1D4ED8;transform:rotate(2deg)}
+#splash .sp-books i:nth-child(3){bottom:0;color:#0B4F6C;transform:rotate(-1deg)}
+#splash .sp-ecgside{position:absolute;top:44%;width:23vw;min-width:130px;height:44px;z-index:0;overflow:visible;pointer-events:none}
+#splash .sp-ecgside.left{left:2%}
+#splash .sp-ecgside.right{right:2%}
+#splash .sp-ecgside path{fill:none;stroke:rgba(99,155,224,.65);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-in-out infinite}
+#splash .sp-tag{display:flex;align-items:center;gap:.85rem;color:#0B2F6F;font:700 .82rem var(--body);letter-spacing:.38em;text-indent:.38em;animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .35s backwards}
+#splash .sp-tag::before,#splash .sp-tag::after{content:"";width:52px;height:2px;background:#0B2F6F;border-radius:2px}
+#splash .sp-progress{width:min(340px,72vw);height:9px;border-radius:99px;background:#D8E8F6;overflow:hidden;margin-top:.35rem;animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .6s backwards}
+#splash .sp-progress span{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#2F7BF6,#12A3A0);animation:sp-load 1.9s cubic-bezier(.25,.7,.3,1) forwards}
+@keyframes sp-load{to{width:92%}}
+#splash .sp-load{color:#62748C;font-size:.92rem;animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .7s backwards}
 #splash .sp-core{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;max-width:560px}
 #splash .sp-logo{width:min(330px,78vw);height:auto;overflow:visible;animation:sp-float 3.6s ease-in-out infinite}
 #splash .sp-logo .tube{fill:none;stroke:#0B4F6C;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s cubic-bezier(.5,0,.2,1) forwards}
@@ -681,7 +700,7 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 #splash .sp-logo .ecg-line{fill:none;stroke:#12A3A0;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease-in-out .8s infinite}
 #splash .name{font:800 clamp(2.2rem,6vw,3.2rem) var(--display);letter-spacing:-.02em;color:#0B2F6F;line-height:1.05;animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .25s backwards}
 #splash .name b{color:#0E9384;font-weight:800}
-#splash .sub{color:#33526E;font:italic 600 clamp(1rem,2.4vw,1.25rem) var(--body);animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .4s backwards}
+#splash .sub{color:#43597A;font:500 clamp(1.02rem,2.6vw,1.32rem) var(--body);animation:sp-rise .55s cubic-bezier(.2,.7,.3,1) .5s backwards}
 #splash .sub .dot{animation:sp-dot 1.4s ease-in-out infinite;display:inline-block}
 #splash .sub .dot.d2{animation-delay:.2s}#splash .sub .dot.d3{animation-delay:.4s}
 @keyframes sp-dot{0%,60%,100%{opacity:.15}30%{opacity:1}}
@@ -694,11 +713,14 @@ html[data-theme="dark"] .nt-note path{stroke:#8ec6ff}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.5)}30%{transform:scale(1)}45%{transform:scale(1.3)}60%{transform:scale(1)}}
-@media(max-width:720px){#splash .sp-skel{font-size:130px;opacity:.7}#splash .sp-heart{font-size:104px}#splash .sp-lungs{font-size:92px;bottom:14%}#splash .sp-cross.c1{left:8%}#splash .sp-cross.c2{right:8%}}
+@media(max-width:720px){#splash .sp-skel{font-size:130px;opacity:.7}#splash .sp-heart{font-size:104px}#splash .sp-lungs{font-size:92px;bottom:14%}#splash .sp-cross.c1{left:8%}#splash .sp-cross.c2{right:8%}#splash .sp-steth-prop{font-size:84px;left:-6px}#splash .sp-books{transform:scale(.72);transform-origin:bottom right;right:0}#splash .sp-ecgside{width:26vw;min-width:90px;top:40%}}
 @media(prefers-reduced-motion:reduce){
  #splash .sp-logo .tube,#splash .sp-logo .ecg-line{animation:none;stroke-dashoffset:0}
  #splash .sp-logo .ear,#splash .sp-logo .disc,#splash .sp-logo .core-dot,#splash .sp-logo .book{animation:none;opacity:1}
  #splash .sp-ring,#splash .sp-wave-top,#splash .sp-wave-bot,#splash .sp-side,#splash .sp-cross,#splash .sp-logo,#splash .sub .dot{animation:none}
+ #splash .sp-ecgside path{animation:none;stroke-dashoffset:0}
+ #splash .sp-progress span{animation:none;width:92%}
+ #splash .sp-steth-prop{animation:none}
 }
 @media(max-width:920px){
  .hero{grid-template-columns:1fr}
@@ -1339,10 +1361,11 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
             <path d="M0 150V92C260 40 520 128 800 92C1060 60 1240 84 1440 44V150Z" fill="rgba(18,163,160,.25)"/>
             <path d="M0 150V116C280 74 540 148 820 116C1080 88 1250 110 1440 76V150Z" fill="rgba(11,47,111,.32)"/>
         </svg>
-        <i class="fa-solid fa-person sp-side sp-skel" aria-hidden="true"></i>
-        <i class="fa-solid fa-heart sp-side sp-heart" aria-hidden="true"></i>
-        <i class="fa-solid fa-lungs sp-side sp-lungs" aria-hidden="true"></i>
-        <span class="sp-cross c1" aria-hidden="true"></span><span class="sp-cross c2" aria-hidden="true"></span><span class="sp-cross c3" aria-hidden="true"></span>
+        <svg class="sp-ecgside left" viewBox="0 0 200 44" aria-hidden="true"><path pathLength="1" d="M0 24 H62 L72 24 L79 8 L88 40 L96 14 L102 24 H200"/></svg>
+        <svg class="sp-ecgside right" viewBox="0 0 200 44" aria-hidden="true"><path pathLength="1" d="M0 24 H82 L92 24 L99 8 L108 40 L116 14 L122 24 H200"/></svg>
+        <i class="fa-solid fa-stethoscope sp-steth-prop" aria-hidden="true"></i>
+        <div class="sp-books" aria-hidden="true"><i class="fa-solid fa-book"></i><i class="fa-solid fa-book"></i><i class="fa-solid fa-book"></i></div>
+        <span class="sp-cross c1" aria-hidden="true"></span><span class="sp-cross c2" aria-hidden="true"></span><span class="sp-cross c3" aria-hidden="true"></span><span class="sp-cross c4" aria-hidden="true"></span><span class="sp-cross c5" aria-hidden="true"></span><span class="sp-cross c6" aria-hidden="true"></span>
         <div class="sp-core">
             <svg class="sp-logo" viewBox="0 0 340 200" aria-hidden="true">
                 <defs>
@@ -1350,7 +1373,6 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                         <stop offset="0" stop-color="#12A3A0"/><stop offset="1" stop-color="#0B4F6C"/>
                     </linearGradient>
                 </defs>
-                <path class="ecg-line" pathLength="1" d="M4 104 H104 L114 104 L122 82 L132 126 L140 92 L146 104 H236 L246 104 L254 84 L264 124 L272 94 L278 104 H336"/>
                 <g class="book">
                     <path d="M170 128 C138 102 96 96 58 108 V154 C96 142 138 148 170 172 C202 148 244 142 282 154 V108 C244 96 202 102 170 128 Z" fill="url(#spBookG)"/>
                     <path d="M170 128 C150 112 122 104 96 106 C122 114 148 124 164 138 C168 134 170 131 170 128 Z" fill="rgba(255,255,255,.35)"/>
@@ -1365,9 +1387,11 @@ html[data-theme="dark"] .hbc-copy h3{color:var(--text-primary)}
                 <circle class="core-dot" cx="221" cy="152" r="5"/>
             </svg>
             <div class="name">MedPrep <b>Pro</b></div>
-            <div class="sub">Getting your questions ready<span class="dot d1">.</span><span class="dot d2">.</span><span class="dot d3">.</span></div>
+            <div class="sp-tag">MBBS MCQ PRACTICE</div>
             <div class="sp-ring" aria-hidden="true"></div>
-            <div class="sp-pill"><i class="fa-solid fa-graduation-cap"></i> Study Smart <span class="sep">&bull;</span> Score Higher <span class="sep">&bull;</span> Achieve Your Goals</div>
+            <div class="sub">Preparing your personal medical training environment</div>
+            <div class="sp-progress" aria-hidden="true"><span></span></div>
+            <div class="sp-load">Loading your study resources...</div>
         </div>
     </div>
     <script>setTimeout(function(){var s=document.getElementById('splash');if(s)s.remove()},8000)</script>
